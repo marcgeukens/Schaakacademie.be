@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; script-src 'self' 'sha256-XS+fmw9khLV0H69v2qS5ID9cAc0WILhdHB+e0B0Mv2U='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Schaakacademie — Leren en trainen</title>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; script-src 'self' 'sha256-8MhMdOzNw7SH97SYVJCVkdoJKl+jR0UGR9JCtFKReHo='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Schaakacademie — Leren en trainen</title>
 <style>
 
 :root{
@@ -1353,14 +1353,6 @@ function duelPage(){
  duelSchedule(d);
 }
 
-function readRidderText(text){
- if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined')return false;
- try{
-  const voices=window.speechSynthesis.getVoices().filter(v=>v.localService&&/^nl(?:-|_)/i.test(v.lang));
-  const voice=voices.find(v=>/^nl[-_]BE$/i.test(v.lang))||voices[0];if(!voice)return false;
-  window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(text);utterance.voice=voice;utterance.lang=voice.lang;utterance.rate=.92;window.speechSynthesis.speak(utterance);return true;
- }catch{return false}
-}
 function mentorRecommendation(){
  const r=suggest(),p=levelProfile(),e=experience(),paused=continuation(),errors=all.filter(q=>history.attempts[q.id]&&!history.attempts[q.id].last);
  if(paused)return {mood:'listen',head:'Welkom terug! We gaan verder.',body:'Je vorige training staat nog klaar. We nemen de draad weer op.',label:'Hervat mijn training',run:resume};
@@ -1370,7 +1362,7 @@ function mentorRecommendation(){
 }
 function coachHTML(){
  const rec=mentorRecommendation(),opening=nextOpening(history.openingLessons||{});
- return '<section class="mentor-room"><div class="mentor-hero"><div class="mentor-person">'+ridderPortrait(rec.mood,'mentor-portrait')+'<span>De Ridder</span><small>Jouw schaakmentor</small></div><div class="mentor-dialog"><h1>'+esc(rec.head)+'</h1><p>'+esc(rec.body)+'</p><div class="mentor-actions">'+btn('mentorNext',esc(rec.label))+btn('ridderPlay','Speel tegen mij','secondary')+'</div></div></div><div class="mentor-dock"><button id="mentorOpening" class="mentor-tile"><span class="mentor-icon" aria-hidden="true">♟</span><span><strong>Openingsschool</strong><small>'+esc(opening?opening.title:'Herhaal een openingslijn')+'</small></span><span aria-hidden="true">›</span></button><button id="mentorAsk" class="mentor-tile" aria-expanded="false" aria-controls="mentorTalk"><span class="mentor-icon" aria-hidden="true">?</span><span><strong>Vraag het De Ridder</strong><small>Een tip op jouw niveau</small></span><span aria-hidden="true">›</span></button></div><div id="mentorTalk" hidden class="mentor-talk"><div id="mentorAnswer" aria-live="polite"></div><div class="mentor-questions">'+btn('askPlan','Wat oefen ik best?','secondary')+btn('askMistakes','Hoe leer ik uit fouten?','secondary')+btn('askOpening','Welke opening kies ik?','secondary')+btn('askPlay','Hoe speel ik rustiger?','secondary')+'</div><p class="mentor-note">Mijn tips gebruiken je oefenresultaten en lokale schaaklogica. Geen externe chatdienst.</p>'+btn('mentorSpeak','Lees advies voor','secondary')+'<p class="mentor-note" id="voiceStatus" role="status"></p>'+soundButton('soundHome')+'</div></section>';
+ return '<section class="mentor-room"><div class="mentor-hero"><div class="mentor-person">'+ridderPortrait(rec.mood,'mentor-portrait')+'<span>De Ridder</span><small>Jouw schaakmentor</small></div><div class="mentor-dialog"><h1>'+esc(rec.head)+'</h1><p>'+esc(rec.body)+'</p><div class="mentor-actions">'+btn('mentorNext',esc(rec.label))+btn('ridderPlay','Speel tegen mij','secondary')+'</div></div></div><div class="mentor-dock"><button id="mentorOpening" class="mentor-tile"><span class="mentor-icon" aria-hidden="true">♟</span><span><strong>Openingsschool</strong><small>'+esc(opening?opening.title:'Herhaal een openingslijn')+'</small></span><span aria-hidden="true">›</span></button><button id="mentorAsk" class="mentor-tile" aria-expanded="false" aria-controls="mentorTalk"><span class="mentor-icon" aria-hidden="true">?</span><span><strong>Vraag het De Ridder</strong><small>Een tip op jouw niveau</small></span><span aria-hidden="true">›</span></button></div><div id="mentorTalk" hidden class="mentor-talk"><div id="mentorAnswer" aria-live="polite"></div><div class="mentor-questions">'+btn('askPlan','Wat oefen ik best?','secondary')+btn('askMistakes','Hoe leer ik uit fouten?','secondary')+btn('askOpening','Welke opening kies ik?','secondary')+btn('askPlay','Hoe speel ik rustiger?','secondary')+'</div><p class="mentor-note">Mijn tips gebruiken je oefenresultaten en lokale schaaklogica. Geen externe chatdienst.</p>'+soundButton('soundHome')+'</div></section>';
 }
 function bindCoach(){
  const rec=mentorRecommendation(),opening=nextOpening(history.openingLessons||{});
@@ -1381,7 +1373,6 @@ function bindCoach(){
  bind('askMistakes',()=>{const n=all.filter(q=>history.attempts[q.id]&&!history.attempts[q.id].last).length;reply('reassure','Een fout is een leerkans',n?'Je hebt '+n+' stellingen om opnieuw te proberen. Kijk eerst naar dreigingen en ongedekte stukken.':'Je hebt geen gemiste stellingen in je huidige overzicht. Vraag vóór elke zet wat je tegenstander dreigt.')});
  bind('askOpening',()=>reply('approve','Kies eerst één opening',opening?'Probeer '+families.find(f=>f.id===opening.family).title+': '+opening.plan:'Je hebt de basislessen gezien. Oefen nu de lijnen zonder pijlen en probeer het plan in een echte partij.'));
  bind('askPlay',()=>reply('think','Neem even de tijd','Kijk naar schaakzetten, slagzetten en dreigingen. Controleer je gekozen zet op een onmiddellijke tegenzet. Speel liever een langere partij dan gehaaste blitz.'));
- bind('mentorSpeak',()=>{const el=$('#mentorAnswer .ridder-words');if($('#voiceStatus'))$('#voiceStatus').textContent=readRidderText(el?.textContent||rec.body)?'':'Geen lokale Nederlandstalige stem beschikbaar op dit toestel.'});
  bindSoundToggles();
 }
 
