@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-2cG4SMKcE0TxJ1PTLyITcysCXyAW48Mc3fn5XS55gGA='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-tyKLFUpn7YFJKOyWnpmtBHkrrErO0sxmcpfJvxmIfyU='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
 <style>
 
 :root{
@@ -1667,17 +1667,17 @@ function duelJudgment(start,played,best,actual){
  const better=best.move&&move(start,best.move),a=duelScore(best.score),b=duelScore(actual.score);
  const same=best.move===played,stable=best.depth>=7&&actual.depth>=7&&Math.abs(best.depth-actual.depth)<=4&&a!==null&&b!==null;
  const loss=stable?Math.max(0,a-b):null;
- let head='Geen duidelijk verschil',kind='',body='De berekening is nog te kort om deze zet betrouwbaar als goed of fout te beoordelen.';
+ let head='Geen duidelijk betere zet',kind='',body='Ik kan nu niet met zekerheid zeggen of een andere zet beter was.';
  const playedMove=move(start,played),after=playedMove?play(start,playedMove):null,playedFacts=playedMove&&after?duelMoveAnalysis(start,playedMove,after):null;
  const mateBest=best.score?.kind==='mate'?best.score.value:null,mateActual=actual.score?.kind==='mate'?actual.score.value:null;
  const sameMate=mateBest!==null&&mateActual!==null&&Math.sign(mateBest)===Math.sign(mateActual);
- if(same||(stable&&(loss<=30||sameMate))){head='Sterke zet!';kind='good';body=same?'Je koos de sterkste gevonden zet.':'Je keuze is ongeveer even sterk als het gevonden alternatief.';}
- else if(stable&&loss<85){head='Goede keuze';kind='good';body='De kleine afwijking is nauwelijks van belang in deze stelling.';}
- else if(stable&&loss<160){head='Kleine onnauwkeurigheid';kind='';body='Je zet is speelbaar, maar een ander plan lijkt iets gunstiger.';}
- else if(stable&&loss<300){head='Een kans gemist';kind='warning';body='Je zet geeft een deel van het voordeel weg.';}
- else if(stable){head='Belangrijke fout';kind='warning';body='Deze zet maakt je stelling duidelijk moeilijker.';}
- if(stable&&!same&&mateBest!==null&&mateBest>0&&!(mateActual!==null&&mateActual>0)){head='Een matkans gemist';kind='warning';body='Er was een geforceerde mat gevonden, maar na jouw zet is die niet meer aangetoond.';}
- if(stable&&!same&&mateActual!==null&&mateActual<0&&!(mateBest!==null&&mateBest<0)){head='Matgevaar';kind='warning';body='Je tegenstander krijgt na deze zet een geforceerde matmogelijkheid.';}
+ if(same||(stable&&(loss<=30||sameMate))){head='Sterke zet!';kind='good';body=same?'Goed gezien! Dit is een sterke keuze.':'Je zet is goed. Met een andere zet kom je ongeveer even ver.';}
+ else if(stable&&loss<85){head='Goede keuze';kind='good';body='Dat is een goede zet. Er was ook een andere mogelijkheid.';}
+ else if(stable&&loss<160){head='Dit kan net beter';kind='';body='Je zet is niet slecht, maar een ander plan was iets beter.';}
+ else if(stable&&loss<300){head='Een kans gemist';kind='warning';body='Je liet een kans liggen om je stelling te verbeteren.';}
+ else if(stable){head='Belangrijke fout';kind='warning';body='Met deze zet geef je je tegenstander een duidelijk voordeel.';}
+ if(stable&&!same&&mateBest!==null&&mateBest>0&&!(mateActual!==null&&mateActual>0)){head='Een matkans gemist';kind='warning';body='Er was een weg naar schaakmat. Na jouw zet zie ik die niet meer.';}
+ if(stable&&!same&&mateActual!==null&&mateActual<0&&!(mateBest!==null&&mateBest<0)){head='Matgevaar';kind='warning';body='Je tegenstander kan nu schaakmat bereiken, ook als je goed verdedigt.';}
  let liveBody=body;
  if(kind==='warning'){
   const theme=playedFacts?.head||'';
@@ -1745,12 +1745,12 @@ function duelReplayControls(d){
 function duelReplayDetailHTML(d){
  const f=duelReplayFrame(d),b=f.branch,e=f.entry,r=e?.review;
  if(b){
-  const label=b.kind==='played'?'Berekend vervolg na jouw zet':r?.same?'Mogelijk vervolg':'Alternatieve variant';
+  const label=b.kind==='played'?'Mogelijk vervolg na jouw zet':r?.same?'Mogelijk vervolg':'Alternatieve variant';
   return '<section class="duel-engine duel-review-card"><div class="duel-engine-label">'+esc(label)+'</div><h3>'+esc(f.text)+'</h3>'+(f.explanation?'<p>'+esc(f.explanation.body)+'</p>':'<p>Hier begon de oorspronkelijke stelling.</p>')+'<div class="duel-variant-moves">'+b.frames.slice(1).map((x,i)=>'<button class="secondary '+(b.step===i+1?'active':'')+'" data-variant-step="'+(i+1)+'" aria-pressed="'+(b.step===i+1)+'">'+esc(x.text)+'</button>').join('')+'</div>'+btn('replayReturn','Terug naar gespeelde partij','secondary')+'</section>';
  }
  if(!e)return '<section class="duel-engine"><h3>Beginstelling</h3><p>Ga naar de volgende zet om te zien wat er op het bord verandert.</p></section>';
  const title=String(Math.floor((f.ply-1)/2)+1)+(e.color==='w'?'. ':'… ')+e.text, own=e.color===d.human;
- return '<section class="duel-engine duel-review-card '+esc(own?r?.kind||'':'')+'"><div class="duel-engine-label">'+(own?'Jouw zet':'De zet van De Ridder')+'</div><h3>'+esc(title)+'</h3>'+(own&&r?.state==='ready'?'<strong>'+esc(r.head)+'</strong><p>'+esc(r.body)+'</p>':'')+(f.explanation?.body?'<p>'+esc(f.explanation.body)+'</p>':'')+(own&&r?.state==='pending'?'<p>De vergelijking wordt nog berekend…</p>':'')+(own&&r?.state==='unavailable'?'<p>Geen berekende vergelijking beschikbaar.</p>':'')+(own&&r?.state==='ready'?(r.consequence?'<p>'+esc(r.consequence)+'</p>':'')+(!r.same&&r.bestMove?'<p><strong>'+esc(r.kind==='warning'?'Sterker gevonden alternatief: ':'Ander gevonden alternatief: ')+esc(r.bestMove)+'</strong></p><p>'+esc(r.alternative)+'</p>':'')+'<div class="controls duel-variant-actions">'+(r.pv?.length?btn('replayBest',r.same?'Bekijk vervolg op bord':'Bekijk alternatief op bord','secondary'):'')+(!r.same&&r.playedPV?.length?btn('replayPlayed','Bekijk berekend vervolg','secondary'):'')+'</div><small>Indicatieve korte analyse</small>':'')+'</section>';
+ return '<section class="duel-engine duel-review-card '+esc(own?r?.kind||'':'')+'"><div class="duel-engine-label">'+(own?'Jouw zet':'De zet van De Ridder')+'</div><h3>'+esc(title)+'</h3>'+(own&&r?.state==='ready'?'<strong>'+esc(r.head)+'</strong><p>'+esc(r.body)+'</p>':'')+(f.explanation?.body?'<p>'+esc(f.explanation.body)+'</p>':'')+(own&&r?.state==='pending'?'<p>Ik kijk nog even naar deze zet…</p>':'')+(own&&r?.state==='unavailable'?'<p>Ik heb hier geen ander zetidee kunnen vinden.</p>':'')+(own&&r?.state==='ready'?(r.consequence?'<p>'+esc(r.consequence)+'</p>':'')+(!r.same&&r.bestMove?'<p><strong>'+esc(r.kind==='warning'?'Beter idee: ':'Ander idee: ')+esc(r.bestMove)+'</strong></p><p>'+esc(r.alternative)+'</p>':'')+'<div class="controls duel-variant-actions">'+(r.pv?.length?btn('replayBest',r.same?'Bekijk vervolg op bord':'Bekijk alternatief op bord','secondary'):'')+(!r.same&&r.playedPV?.length?btn('replayPlayed','Bekijk vervolg na jouw zet','secondary'):'')+'</div><small>Een mogelijk verloop van de partij</small>':'')+'</section>';
 }
 function duelReplayMoveList(d){
  const f=duelReplayFrame(d),rows=[];
@@ -1777,11 +1777,11 @@ function duelReplayPage(d){
 function duelEngineReviewHTML(d){
  if(d.over)return duelReplayDetailHTML(d);
  const entry=latestHumanEntry(d),r=entry?.review;if(!r)return '';
- if(r.state==='pending')return d.pace==='manual'?'<section class="duel-engine pending"><div class="duel-engine-label">Beoordeling van jouw zet</div><p>Ik beoordeel je vorige zet…</p></section>':'';
- if(r.state==='unavailable')return d.pace==='manual'?'<section class="duel-engine"><p>De berekende beoordeling is even niet beschikbaar. De schaakregel-uitleg blijft werken.</p></section>':'';
+ if(r.state==='pending')return d.pace==='manual'?'<section class="duel-engine pending"><div class="duel-engine-label">Beoordeling van jouw zet</div><p>Ik kijk nog even naar je zet…</p></section>':'';
+ if(r.state==='unavailable')return d.pace==='manual'?'<section class="duel-engine"><p>Ik kan je zet nu niet helemaal beoordelen. De gewone uitleg blijft wel beschikbaar.</p></section>':'';
  if(d.pace!=='manual'&&!r.kind)return '';
  const body=r.liveBody||r.body;
- return '<section class="duel-engine '+esc(r.kind)+'"><div class="duel-engine-label">Jouw zet · '+esc(entry.text)+'</div><h3>'+esc(r.head)+'</h3><p>'+esc(body)+'</p>'+(d.pace==='manual'?'<small>De concrete alternatieven volgen na de partij.</small>':'')+'</section>';
+ return '<section class="duel-engine '+esc(r.kind)+'"><div class="duel-engine-label">Jouw zet · '+esc(entry.text)+'</div><h3>'+esc(r.head)+'</h3><p>'+esc(body)+'</p>'+'</section>';
 }
 function refreshDuelEngineReview(d){if(d.over){duelReplayPage(d);return}const el=$('#duelEngineReview');if(el)el.innerHTML=duelEngineReviewHTML(d)}
 async function duelHintIdea(d){
@@ -1791,7 +1791,7 @@ async function duelHintIdea(d){
  if(d.hintId!==hintId)return;if(duel!==d||view!=='duel'||d.over||d.pos!==start){d.hintPending=false;return}
  if(!m)m=duelChoose(start,2,d.counts);d.hintPending=false;if(!m)return;
  const next=play(start,m),full=duelMoveAnalysis(start,m,next),f=duelLiveMoveAnalysis(start,m,next,full,true);
- d.hintFeedback={...f,head:'Een zet om te onderzoeken',body:describem(start,m)+'. '+f.body+' Dit is een suggestie, geen gegarandeerd beste zet.'};d.hintSource=m.f;duelPage();
+ d.hintFeedback={...f,head:'Een zet om te onderzoeken',body:describem(start,m)+'. '+f.body+' Bekijk zelf waarom deze zet kan helpen.'};d.hintSource=m.f;duelPage();
 }
 function duelFeedbackInline(d){
  const current=d.hintFeedback||(d.over?duelFeedback(d):d.lastMoveFeedback||duelFeedback(d));
