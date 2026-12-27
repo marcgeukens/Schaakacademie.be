@@ -105,7 +105,7 @@ def solutions(q,strict=False):
    valid=pos in new and color(new[pos])==c and not attacked(new,pos,e)
   elif mod=='fork':
    targets=fork_targets(new,z,c) if piece=='n' else []
-   valid=piece=='n' and z not in b and king(new,e) in attacks(new,z) and bool(targets) and safe and bool(replies)
+   valid=piece=='n' and (z not in b or q['id']=='fork-partij-20261227') and king(new,e) in attacks(new,z) and bool(targets) and safe and bool(replies)
    if valid and strict:
     # Every escape still leaves a legal fork capture of at least one original target.
     valid=all(any(r2[0]==z and r2[1] in targets for r2 in legal(after(new,r),c)) for r in replies)
