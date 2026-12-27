@@ -1011,7 +1011,7 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 </aside><main id="main"></main></div>
 <script type="module">
 import {Cloud} from './cloud.mjs';
-import {createBeginnerCourse} from './beginners.mjs?v=20261227-focus';
+import {createBeginnerCourse} from './beginners.mjs';
 import {families,openingLessons as guides,openingById,mergeOpeningProgress,nextOpening} from './openings.mjs';
 const FILES='abcdefgh', W='w', B='b';
 const opp=c=>c==='w'?'b':'w', color=p=>p&&(/[A-Z]/.test(p)?'w':'b'), type=p=>p?.toUpperCase(), xy=i=>[i%8,Math.floor(i/8)], at=(x,y)=>x>=0&&x<8&&y>=0&&y<8?y*8+x:-1, sq=i=>FILES[i%8]+(8-Math.floor(i/8)), idx=s=>at(FILES.indexOf(s[0]),8-Number(s[1]));
