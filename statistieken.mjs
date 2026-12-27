@@ -5,7 +5,7 @@ const fmt=n=>Number(n).toLocaleString('nl-BE');
 const localDay=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Brussels',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 function shift(day,num){const d=new Date(day+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+num);return d.toISOString().slice(0,10)}
 function access(title,body,link=false){$('access').hidden=false;$('dashboard').hidden=true;$('refresh').hidden=true;$('access').replaceChildren();const h=document.createElement('h2');h.textContent=title;const p=document.createElement('p');p.textContent=body;$('access').append(h,p);if(link){const a=document.createElement('a');a.className='linkbtn';a.href='./?account=1';a.textContent='Naar Mijn account';$('access').append(a)}}
-const labels={home:'Mijn Ridder',training:'Trainingen',beginner:'Leren schaken',duel:'Speel tegen mij',openings:'Openingen',news:'Schaaknieuws',progress:'Voortgang'};
+const labels={home:'Mijn Ridder',training:'Trainingen',beginner:'Leren schaken',duel:'Speel & leer met je coach',openings:'Openingen',news:'Schaaknieuws',progress:'Voortgang'};
 function draw(rows){
  const day=localDay(),month=day.slice(0,7)+'-01',days=Array.from({length:14},(_,i)=>shift(day,i-13)),sum=(event,start,end=day)=>rows.filter(r=>r.event===event&&r.day>=start&&r.day<=end).reduce((a,r)=>a+Number(r.total),0);
  $('today').textContent=fmt(sum('visit',day));$('month').textContent=fmt(sum('visit',month));$('fortnight').textContent=fmt(sum('visit',days[0]));$('completed').textContent=fmt(sum('training_complete',month));

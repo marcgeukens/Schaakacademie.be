@@ -7,7 +7,7 @@ let source=html.match(/<script type="module">([\s\S]*?)<\/script>/)[1];
 assert(html.includes('sha256-'+createHash('sha256').update(source).digest('base64')));
 const nodes=new Map();
 class Elem {
- constructor(){this.innerHTML='';this.textContent='';this.hidden=true;this.dataset={};this.style={};}
+ constructor(){this.innerHTML='';this.textContent='';this.hidden=true;this.dataset={};this.style={};this.classList={toggle(){},add(){},remove(){}};}
  setAttribute(k,v){this[k]=v} addEventListener(){} querySelector(){return null} querySelectorAll(){return []}
 }
 function node(k){if(!nodes.has(k))nodes.set(k,new Elem());return nodes.get(k)}
@@ -21,8 +21,10 @@ source+='\nexport {parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
- assert(node('#main').innerHTML.includes('Jouw schaakmentor'));
+ assert(node('#main').innerHTML.includes('Jouw schaakcoach'));
  assert(node('#main').innerHTML.includes('Vraag het De Ridder'));
+ assert(node('#main').innerHTML.indexOf('Start een coachpartij')<node('#main').innerHTML.indexOf('Naar trainingen'));
+ assert(node('#nav').innerHTML.indexOf('Speel &amp; leer met je coach')<node('#nav').innerHTML.indexOf('Trainingen'));
  assert.equal(nextOpening({}).id,'italian-1');
  app.go('openings');
  assert.equal((node('#main').innerHTML.match(/class="panel opening-family"/g)||[]).length,4);
