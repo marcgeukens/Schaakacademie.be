@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#171d1c"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; script-src 'self' 'sha256-gN4zr9T1GCOP0qpA4mNt4h2BB4VNq/mZD+tVOvqzpXs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Schaakacademie — Leren en trainen</title>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#171d1c"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; script-src 'self' 'sha256-bbG+LX/2wqdE+OGVEjPNdyB9BwennW225xmjh/yWrfk='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Schaakacademie — Leren en trainen</title>
 <style>
 
 :root{
@@ -823,6 +823,41 @@ main{max-width:1270px;padding:27px 32px 38px}
 .opening-lesson-list{display:grid;gap:9px}.opening-lesson{border-top:1px solid var(--line);padding:12px 0 2px;display:grid;gap:10px;min-width:0}.opening-lesson h3{margin:4px 0}.opening-lesson p{font-size:14px}.opening-tier{color:var(--accent);font-size:12px;font-weight:700}.opening-lesson-actions{display:flex;gap:8px;flex-wrap:wrap}.opening-lesson-actions button{min-height:44px;font-size:14px;flex:1}.opening-done{font-size:12px;font-weight:700;color:var(--accent);display:block;margin-top:6px}.opening-expand{text-align:left;min-height:44px}.opening-more{display:block;width:100%;margin:16px 0;min-height:46px}.guide-controls button{min-height:44px}
 @media(max-width:950px){.opening-repertoire{grid-template-columns:1fr}}
 @media(max-width:560px){.mentor-hero{grid-template-columns:92px minmax(0,1fr);gap:12px;padding:12px}.mentor-dialog h1{font-size:23px}.mentor-dialog p{font-size:14px}.mentor-person small{font-size:10px}.mentor-actions{display:grid;margin-top:12px}.mentor-actions button{width:100%;min-height:44px;font-size:14px}.mentor-dock{grid-template-columns:1fr}.mentor-tile{min-height:58px}.opening-family{padding:12px}.opening-family-head{grid-template-columns:85px minmax(0,1fr);gap:10px}.opening-mini{width:85px}.opening-family-head h2{font-size:19px}.opening-meter{gap:7px}.opening-meter button{width:100%}.opening-lesson-actions button{padding:10px 8px}.mentor-questions button{flex:1 1 43%;padding:8px;font-size:14px}}
+
+/* Schaakacademie — eigen toernooibord en expressieve Ridder */
+.board,.preview{--light:#e9dfc9;--dark:#638779; border:1px solid #283f35;border-radius:8px;overflow:hidden;box-shadow:0 12px 28px #081b1740}
+.boardwrap{border-radius:11px;background:#263f36;padding:3px;box-shadow:0 5px 16px #091a1138}
+.board,.preview{box-sizing:border-box}
+.square.light,.preview .tile.light{background:var(--light)}
+.square.dark,.preview .tile.dark{background:var(--dark)}
+.square.last{background:#a7ad68;box-shadow:inset 0 0 0 2px #e6d78580}
+.square.selected{background:#d6bb63;box-shadow:inset 0 0 0 3px #f7e6a4}
+.square.in-check{background:#b96054;box-shadow:inset 0 0 0 3px #ffb6a1}
+.square.legal:after{width:24%;height:24%;background:#213d3578;z-index:2;pointer-events:none}
+.square.legal.occupied:after{width:91%;height:91%;border:4px solid #26483baa;background:transparent}
+.square .coord,.preview .coord{font-weight:750;font-size:clamp(9px,1.35cqw,14px);z-index:3;line-height:1;text-shadow:none}
+.square.light .coord,.preview .light .coord{color:#36594e}
+.square.dark .coord,.preview .dark .coord{color:#fff4d9}
+.piece,.preview .piece,.opening-mini .piece{position:absolute;inset:5%;width:90%;height:90%;display:grid;place-items:center;filter:drop-shadow(0 1px 1px #132e2760);font-size:0!important;line-height:0;text-shadow:none!important;-webkit-text-stroke:0!important}
+.piece svg{display:block;width:100%;height:100%;overflow:visible}
+.piece.w{--piece-fill:#fff7e2;--piece-edge:#34483f;--piece-detail:#d1c5a5}
+.piece.b{--piece-fill:#243a36;--piece-edge:#122722;--piece-detail:#789387}
+.boardwrap .board-arrows{inset:4px;width:calc(100% - 8px);height:calc(100% - 8px)}
+.ridder-feedback{grid-template-columns: minmax(100px,145px) minmax(0,1fr);gap:13px;border-radius:12px;padding:13px;background:linear-gradient(125deg,#24382f,#1e2d27);box-shadow:0 5px 16px #0002}
+.ridder-face.ridder-sprite{width:100%;height:auto;aspect-ratio:1;border-radius:12px;box-shadow:0 2px 12px #0005}
+.ridder-name{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.ridder-emotion{font-size:10px;font-weight:700;letter-spacing:.025em;text-transform:none;color:#f0d7a4;padding:2px 6px;border-radius:99px;background:#ffffff12;border:1px solid #ffffff20}
+.ridder-feedback[data-emotion="alert"],.ridder-feedback[data-emotion="concern"]{border-left-color:#e89b75}
+.ridder-feedback[data-emotion="impressed"],.ridder-feedback[data-emotion="win"],.ridder-feedback[data-emotion="relief"],.ridder-feedback[data-emotion="approve"]{border-left-color:#d6bf77}
+.ridder-feedback .ridder-words strong{margin-top:5px}
+.ridder-feedback[data-emotion="impressed"] .ridder-emotion,.ridder-feedback[data-emotion="gracious"] .ridder-emotion{background:#b9893329;color:#ffe1a0}
+.ridder-feedback[data-emotion="alert"] .ridder-emotion,.ridder-feedback[data-emotion="concern"] .ridder-emotion{background:#c96c482a;color:#ffc1a8}
+.ridder-feedback[data-emotion="win"] .ridder-face,.ridder-feedback[data-emotion="impressed"] .ridder-face,.ridder-feedback[data-emotion="alert"] .ridder-face,.ridder-feedback[data-emotion="gracious"] .ridder-face{animation:ridder-react .4s ease-out both}
+@keyframes ridder-react{0%{transform:scale(.92);opacity:.7}65%{transform:scale(1.035)}100%{transform:scale(1);opacity:1}}
+.mobile-ridder{display:none}
+@media(max-width:950px){.mobile-ridder{display:flex;align-items:center;gap:7px;min-width:0}.mobile-ridder .ridder-sprite{width:33px;height:33px;flex-shrink:0;border-radius:7px}.mobile-ridder small{font-size:11px;color:var(--muted);max-width:95px;line-height:1.2}.board-top:has(.mobile-ridder)>.subtext{display:none}.boardwrap{padding:2px}.boardwrap .board-arrows{inset:3px;width:calc(100% - 6px);height:calc(100% - 6px)}}
+@media(max-width:480px){.ridder-feedback{grid-template-columns:91px minmax(0,1fr);gap:10px;padding:10px}.ridder-face.ridder-sprite{width:91px}}
+@media(prefers-reduced-motion:reduce){.ridder-feedback .ridder-face{animation:none!important}}
 </style></head>
 <body><div class="layout">
 <aside class="sidebar">
@@ -1051,7 +1086,7 @@ function render(){nav();if(view==='home')home();else if(view==='duel')duelPage()
 function btn(id,label,cls='primary'){return '<button id="'+id+'" class="'+cls+'">'+label+'</button>'}
 function bind(id,fn){let e=document.getElementById(id);if(e)e.onclick=fn}
 function header(title,desc,ey=''){return '<div class="hero"><div>'+(ey?'<div class="eyebrow">'+esc(ey)+'</div>':'')+'<h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p></div></div>'}
-function previewBoard(s,marked=[],label='Voorbeeldstelling',flip=false,coords=false){let order=Array.from({length:64},(_,i)=>flip?63-i:i);return '<div class="preview" role="img" aria-label="'+esc(label)+'">'+order.map((i,j)=>{let p=s.b[i];return '<div aria-hidden="true" class="tile '+((i%8+Math.floor(i/8))%2?'dark':'light')+(marked.includes(i)?' mark':'')+'">'+(coords&&j%8===0?'<span class="coord rank">'+sq(i)[1]+'</span>':'')+(coords&&j>=56?'<span class="coord file">'+sq(i)[0]+'</span>':'')+(p?'<span class="piece '+color(p)+'">'+symbols[p]+'</span>':'')+'</div>'}).join('')+'</div>'}
+function previewBoard(s,marked=[],label='Voorbeeldstelling',flip=false,coords=false){let order=Array.from({length:64},(_,i)=>flip?63-i:i);return '<div class="preview" role="img" aria-label="'+esc(label)+'">'+order.map((i,j)=>{let p=s.b[i];return '<div aria-hidden="true" class="tile '+((i%8+Math.floor(i/8))%2?'dark':'light')+(marked.includes(i)?' mark':'')+'">'+(coords&&j%8===0?'<span class="coord rank">'+sq(i)[1]+'</span>':'')+(coords&&j>=56?'<span class="coord file">'+sq(i)[0]+'</span>':'')+(p?pieceMarkup(p):'')+'</div>'}).join('')+'</div>'}
 function previewOpening(g,n=5){let s=parse(START),last=[];for(const [a] of g.line.slice(0,n)){let m=move(s,a);if(!m)break;last=[m.f,m.t];s=play(s,m)}return previewBoard(s,last,g.title+' — openingsstelling')}
 
 
@@ -1102,7 +1137,7 @@ function ridderMood(f){
 
 function coachFeedback(f,test=false){
  if(test)return '<div class="feedback '+f.cls+'"><strong>'+esc(f.head)+'</strong>'+esc(f.body)+'</div>';
- return '<div class="feedback ridder-feedback '+f.cls+'" aria-live="polite">'+ridderPortrait(ridderMood(f))+'<div class="ridder-words"><span class="ridder-name">De Ridder</span><strong>'+esc(f.head)+'</strong>'+esc(f.body)+'</div></div>';
+ return '<div class="feedback ridder-feedback '+f.cls+'" data-emotion="'+ridderMood(f)+'" aria-live="polite">'+ridderPortrait(ridderMood(f))+'<div class="ridder-words"><span class="ridder-name">De Ridder <span class="ridder-emotion">'+esc(moodLabels[ridderMood(f)]||'')+'</span></span><strong>'+esc(f.head)+'</strong>'+esc(f.body)+'</div></div>';
 }
 function materialFor(s,c){return s.b.reduce((total,p)=>total+(p&&type(p)!=='K'?(color(p)===c?1:-1)*val[type(p)]:0),0)}
 /* Zetordening voor de oefenpartij. */
@@ -1198,7 +1233,7 @@ function duelUndo(d){
  let i=d.moves.length-1;while(i>=0&&d.moves[i].color!==d.human)i--;
  const snap=d.snapshots[i];if(!snap)return;
  d.token++;d.thinking=false;d.pos=snap.pos;d.last=snap.last.slice();d.halfmoves=snap.halfmoves;d.counts=new Map(snap.counts);d.over=null;
- d.moves.splice(i);d.snapshots.splice(i);d.praise=null;d.takeback=true;
+ d.moves.splice(i);d.snapshots.splice(i);d.praise=null;d.risk=false;d.takeback=true;
  playSfx('undo');duelPage();
 }
 
@@ -1213,7 +1248,7 @@ function duelApply(d,m){
  const capture=!!start.b[legalMove.t]||legalMove.ep, captured=legalMove.ep?'P':type(start.b[legalMove.t]);
  d.snapshots.push({pos:start,last:d.last.slice(),halfmoves:d.halfmoves,counts:new Map(d.counts)});
  const next=play(start,legalMove),humanMove=start.c===d.human;
- if(humanMove){d.takeback=false;d.praise=duelPraise(start,legalMove,next,d.moves.length)}
+ if(humanMove){d.takeback=false;d.praise=duelPraise(start,legalMove,next,d.moves.length);d.risk=legal(next).some(r=>materialFor(play(next,r),start.c)<materialFor(start,start.c))}
  d.halfmoves=type(start.b[legalMove.f])==='P'||capture?0:d.halfmoves+1;
  d.moves.push({color:start.c,text:describem(start,legalMove),code:code(legalMove),captured:captured||null});
  d.pos=next;d.last=[legalMove.f,legalMove.t];let key=duelKey(d.pos);d.counts.set(key,(d.counts.get(key)||0)+1);
@@ -1233,20 +1268,30 @@ function duelSchedule(d){
   try{const m=duelChoose(d.pos,d.level,d.counts);if(m)duelApply(d,m);else d.over=duelEnd(d,d.pos)}
   catch{d.over={winner:null,error:true,reason:'De Ridder kon de stelling niet verder berekenen.'}}
   d.thinking=false;if(duel===d&&view==='duel')duelPage();
- },380);
+ },630);
 }
 function duelFeedback(d){
  if(d.over){
-  if(d.over.winner===d.human)return {cls:'good',mood:'gracious',head:'Sterk gespeeld! Jij wint.',body:d.over.reason+' Nog een partijtje?'};
-  if(d.over.winner)return {cls:'bad',mood:'win',head:'Goed gevochten.',body:d.over.reason+' Probeer gerust opnieuw.'};
-  return {cls:'',mood:d.over.error?'concern':'draw',head:d.over.error?'Partij onderbroken':'Remise',body:d.over.reason};
+  if(d.over.winner===d.human)return {cls:'good',mood:'gracious',head:'Wauw. Jij hebt me verslagen!',body:d.over.reason+' Dat verdient een buiging. Nog een partij?'};
+  if(d.over.winner)return {cls:'bad',mood:'reassure',head:'Kop op, ridder in opleiding.',body:d.over.reason+' Eén partij bepaalt niet hoe goed je kunt worden.'};
+  return {cls:'',mood:d.over.error?'concern':'draw',head:d.over.error?'Partij onderbroken':'Een waardige remise.',body:d.over.reason};
  }
- if(d.takeback)return {cls:'',mood:'relief',head:'Nieuwe kans!',body:'Probeer eens een andere zet.'};
- if(d.pos.c!==d.human)return d.praise?{cls:'good',...d.praise}:{cls:'',mood:'think',head:'Ik denk na…',body:''};
+ if(d.takeback)return {cls:'',mood:'relief',head:'Oef, een nieuwe kans!',body:'Probeer eens een andere zet. Zo leren we.'};
+ const n=d.moves.length;
+ if(d.pos.c!==d.human){
+  if(inCheck(d.pos))return {cls:'good',mood:'alert',head:'Oei! Schaak!',body:'Even opletten. Mijn koning moet veilig.'};
+  if(d.praise)return {cls:'good',...d.praise};
+  if(d.risk)return {cls:'warning',mood:'skeptic',head:'Hmm… interessante keuze.',body:'Ik kijk of er een tactische kans is.'};
+  return {cls:'',mood:n%4===1?'think':'listen',head:n%4===1?'Even diep nadenken…':'Aha, laat me eens kijken.',body:''};
+ }
  const previous=d.moves.at(-1),check=inCheck(d.pos),lastMove=previous&&previous.color!==d.human?'Ik speelde '+previous.text+'.':'';
- if(check)return {cls:'warning',mood:'alert',head:'Je staat schaak!',body:lastMove};
+ if(check)return {cls:'warning',mood:'alert',head:'Pas op, schaak!',body:lastMove+' Bescherm eerst je koning.'};
+ if(previous?.captured&&previous.color!==d.human)return {cls:'warning',mood:'concern',head:'Ai, ik heb een stuk geslagen.',body:lastMove+' Kun je veilig terugslaan?'};
  if(d.praise)return {cls:'good',...d.praise,body:d.praise.body+(lastMove?' '+lastMove:'')};
- return {cls:'',mood:previous?.captured&&previous.color!==d.human?'concern':'rest',head:previous?'Jouw zet.':'Jij begint.',body:lastMove};
+ if(!n)return {cls:'',mood:'listen',head:'Ik ben benieuwd naar jouw eerste zet!',body:'Neem je tijd. We spelen samen.'};
+ if(d.risk)return {cls:'',mood:'reassure',head:'Geen paniek, kijk rustig verder.',body:lastMove+' Controleer welke stukken aangevallen staan.'};
+ const lines=[['listen','Wat is jouw plan?'],['think','Hmm, een boeiende stelling.'],['pleased','Dit wordt een fijne partij.'],['rest','Jouw beurt, neem je tijd.'],['skeptic','Waar zit hier een kans?'],['reassure','Rustig kijken, dan pas zetten.']];
+ const [mood,head]=lines[Math.floor(n/2)%lines.length];return {cls:'',mood,head,body:lastMove};
 }
 function duelPage(){
  if(!duel){
@@ -1449,8 +1494,21 @@ function visualLegend(){
 }
 function refreshVisuals(){refreshBoard();const el=$('#boardlegend');if(el)el.innerHTML=visualLegend();const toggle=$('#arrows-toggle');if(toggle){toggle.textContent=showArrows?'Verberg pijlen':'Toon pijlen';toggle.setAttribute('aria-pressed',String(showArrows));}}
 
-function boardHTML(s){let order=flipped?Array.from({length:64},(_,i)=>63-i):Array.from({length:64},(_,i)=>i),moves=selected<0?[]:legal(s).filter(m=>m.f===selected),q=session&&view==='train'?current():null,hs=q&&hint>0&&!solved?[idx(q.answers[0].slice(0,2)),...(hint>1?[idx(q.answers[0].slice(2,4))]:[])]:[];return '<div class="board" id="board" role="grid" aria-label="Interactief schaakbord">'+order.map((i,j)=>{let p=s.b[i],classes=['square',(i%8+Math.floor(i/8))%2?'dark':'light',i===selected?'selected':'',last.includes(i)?'last':'',moves.some(m=>m.t===i)?'legal':'',p?'occupied':'',q&&!solved&&q.target.includes(sq(i))?'target':'',hs.includes(i)?'hint':''].join(' ');return '<button role="gridcell" title="'+sq(i)+(p?' '+(color(p)==='w'?'wit ':'zwart ')+names[type(p)]:'')+'" class="'+classes+'" data-square="'+i+'">'+(j%8===0?'<span class="coord rank">'+(8-Math.floor(i/8))+'</span>':'')+(j>=56?'<span class="coord file">'+FILES[i%8]+'</span>':'')+(p?'<span class="piece '+color(p)+'">'+symbols[p]+'</span>':'')+'</button>'}).join('')+'</div>'+boardOverlay()}
-function boardPanel(){let q=session&&view==='train'?current():null,s=q?parse(q.fen):position;return '<div class="panel boardpanel"><div class="board-top"><span class="turnpill"><span class="dot '+(position.c==='b'?'black':'')+'"></span>'+(solved&&q?'Stelling na antwoord':position.c==='w'?'Wit aan zet':'Zwart aan zet')+'</span><span class="subtext">'+(q?'Oefenstelling':view==='duel'?'Oefenpartij':'Openingsbord')+'</span></div><div class="boardwrap" id="boardwrap">'+boardHTML(position)+'</div><div class="boardfoot"><span>'+ (q&&solved?'Bekijk de uitleg en ga verder.':'Kies een stuk en tik of klik op het doelveld.')+'</span>'+btn('flip','Draai bord','secondary')+'<button id="arrows-toggle" class="secondary" aria-pressed="'+showArrows+'">'+(showArrows?'Verberg pijlen':'Toon pijlen')+'</button>'+soundButton('soundBoard')+'</div><div id="boardlegend">'+visualLegend()+'</div></div>'}
+
+// Original, locally rendered silhouettes; no external artwork or font dependency.
+const pieceShapes={
+ P:'<circle cx="32" cy="17" r="8"/><path d="M25 25h14l4 15 7 9H14l7-9z"/>',
+ R:'<path d="M13 11h10v8h4v-8h10v8h4v-8h10v17l-7 6 2 12 5 5H13l5-5 2-12-7-6z"/><path d="M20 30h24" fill="none" stroke="var(--piece-detail)" stroke-width="1.7"/>',
+ N:'<path d="M14 48c0-11 6-17 15-24l-10 5-7-4 9-12 9-3 5-7 4 8c14 3 19 15 18 26l-3 12z"/><path d="M40 14c9 5 12 13 11 22M23 18l3-1" fill="none" stroke="var(--piece-detail)" stroke-width="1.7"/><circle cx="29" cy="16" r="1.7" fill="var(--piece-edge)" stroke="none"/>',
+ B:'<path d="M32 6c-4 8-15 13-15 23 0 6 4 10 9 12l-9 10h30l-9-10c5-2 9-6 9-12 0-10-11-15-15-23z"/><path d="m35 18-8 12M23 39h18" fill="none" stroke="var(--piece-detail)" stroke-width="1.7"/>',
+ Q:'<path d="m13 19 10 10 9-17 9 17 10-10-5 22 5 10H13l5-10z"/><circle cx="12" cy="15" r="4"/><circle cx="32" cy="8" r="4"/><circle cx="52" cy="15" r="4"/><path d="M19 41h26" fill="none" stroke="var(--piece-detail)" stroke-width="1.7"/>',
+ K:'<path d="M28 4h8v8h8v7h-8v7h-8v-7h-8v-7h8z"/><path d="M32 25c-8-12-24-10-23 2 0 7 6 11 10 15l-5 9h36l-5-9c4-4 10-8 10-15 1-12-15-14-23-2z"/><path d="M32 26v14M19 41h26" fill="none" stroke="var(--piece-detail)" stroke-width="1.7"/>'
+};
+function pieceMarkup(p){return '<span class="piece '+color(p)+'" aria-hidden="true"><svg viewBox="0 0 64 64" fill="var(--piece-fill)" stroke="var(--piece-edge)" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">'+pieceShapes[type(p)]+'<path d="M14 49h36l4 7H10z"/><path d="M15 54h34" fill="none" stroke="var(--piece-detail)" stroke-width="1.6"/></svg></span>'}
+const moodLabels={rest:'Rustig',listen:'Nieuwsgierig',pleased:'Blij',think:'In gedachten',reassure:'Bemoedigend',impressed:'Onder de indruk',approve:'Trots',alert:'Geschrokken',skeptic:'Twijfelend',win:'Tevreden',gracious:'Sportief',relief:'Opgelucht',concern:'Bezorgd',draw:'Respect'};
+
+function boardHTML(s){let order=flipped?Array.from({length:64},(_,i)=>63-i):Array.from({length:64},(_,i)=>i),moves=selected<0?[]:legal(s).filter(m=>m.f===selected),q=session&&view==='train'?current():null,hs=q&&hint>0&&!solved?[idx(q.answers[0].slice(0,2)),...(hint>1?[idx(q.answers[0].slice(2,4))]:[])]:[];return '<div class="board" id="board" role="grid" aria-label="Interactief schaakbord">'+order.map((i,j)=>{let p=s.b[i],classes=['square',(i%8+Math.floor(i/8))%2?'dark':'light',i===selected?'selected':'',p===(s.c==='w'?'K':'k')&&inCheck(s)?'in-check':'',last.includes(i)?'last':'',moves.some(m=>m.t===i)?'legal':'',p?'occupied':'',q&&!solved&&q.target.includes(sq(i))?'target':'',hs.includes(i)?'hint':''].join(' ');return '<button role="gridcell" title="'+sq(i)+(p?' '+(color(p)==='w'?'wit ':'zwart ')+names[type(p)]:'')+'" class="'+classes+'" data-square="'+i+'">'+(j%8===0?'<span class="coord rank">'+(8-Math.floor(i/8))+'</span>':'')+(j>=56?'<span class="coord file">'+FILES[i%8]+'</span>':'')+(p?pieceMarkup(p):'')+'</button>'}).join('')+'</div>'+boardOverlay()}
+function boardPanel(){let q=session&&view==='train'?current():null,s=q?parse(q.fen):position;return '<div class="panel boardpanel"><div class="board-top"><span class="turnpill"><span class="dot '+(position.c==='b'?'black':'')+'"></span>'+(solved&&q?'Stelling na antwoord':position.c==='w'?'Wit aan zet':'Zwart aan zet')+'</span>'+(view==='duel'&&duel?'<span class="mobile-ridder">'+ridderPortrait(ridderMood(duelFeedback(duel)))+'<small>De Ridder · '+esc(moodLabels[ridderMood(duelFeedback(duel))]||'')+'</small></span>':'')+'<span class="subtext">'+(q?'Oefenstelling':view==='duel'?'Oefenpartij':'Openingsbord')+'</span></div><div class="boardwrap" id="boardwrap">'+boardHTML(position)+'</div><div class="boardfoot"><span>'+ (q&&solved?'Bekijk de uitleg en ga verder.':'Kies een stuk en tik of klik op het doelveld.')+'</span>'+btn('flip','Draai bord','secondary')+'<button id="arrows-toggle" class="secondary" aria-pressed="'+showArrows+'">'+(showArrows?'Verberg pijlen':'Toon pijlen')+'</button>'+soundButton('soundBoard')+'</div><div id="boardlegend">'+visualLegend()+'</div></div>'}
 function bindBoard(){bindSoundToggles();document.querySelectorAll('[data-square]').forEach(e=>e.onclick=()=>clickSquare(+e.dataset.square));bind('flip',()=>{flipped=!flipped;refreshBoard()});bind('arrows-toggle',()=>{showArrows=!showArrows;refreshVisuals()})}
 function refreshBoard(){let w=$('#boardwrap');if(w){w.innerHTML=boardHTML(position);bindBoard();const l=$('#boardlegend');if(l)l.innerHTML=visualLegend()}}
 function clickSquare(i){if(view==='duel'&&(!duel||duel.over||duel.thinking||duel.pos.c!==duel.human))return;if(view==='train'&&(solved||demo))return;if(view==='guide'&&guideIndex>=guide.line.length)return;if(selected===i){selected=-1;refreshBoard();return}if(selected>=0){let a=legal(position).filter(m=>m.f===selected&&m.t===i);if(a.length>1){pending=a;let modal=document.createElement('div');modal.className='promomodal';modal.innerHTML='<div class="promobox"><strong>Promoveer tot</strong><div>'+a.map(m=>'<button data-promo="'+m.p+'">'+symbols[position.c==='w'?m.p:m.p.toLowerCase()]+'</button>').join('')+'</div>'+btn('cancelPromo','Annuleren','secondary')+'</div>';$('#boardwrap').appendChild(modal);modal.querySelectorAll('[data-promo]').forEach(e=>e.onclick=()=>{let m=pending.find(m=>m.p===e.dataset.promo);pending=null;modal.remove();submitMove(m)});bind('cancelPromo',()=>{pending=null;modal.remove()});return}if(a.length===1){submitMove(a[0]);return}}
