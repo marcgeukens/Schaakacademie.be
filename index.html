@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-tyKLFUpn7YFJKOyWnpmtBHkrrErO0sxmcpfJvxmIfyU='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-P2Mn/MkTBQE8fE7WeUkDPx12mSx/ByHL2QslHE+81Oc='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
 <style>
 
 :root{
@@ -1663,17 +1663,40 @@ function duelPV(start,pv,limit=4){
  let s=start;const line=[];for(const c of (pv||[]).slice(0,limit)){const m=move(s,c);if(!m)break;line.push({side:s.c==='w'?'Wit':'Zwart',text:describem(s,m),code:code(m)});s=play(s,m)}return line;
 }
 function duelScore(score){if(!score)return null;return score.kind==='mate'?(score.value>0?100000-Math.abs(score.value):score.value<0?-100000+Math.abs(score.value):-100000):score.value}
+/* Positive coaching is based on the move and the position, not on an unnamed alternative. */
+function duelPositiveCoach(start,m,next,full){
+ if(!m||!next)return 'Een degelijke zet. Ik zou er gerust mee verder spelen.';
+ const piece=type(start.b[m.f]),name=names[piece],own=start.c,captured=m.ep?'P':type(start.b[m.t]);
+ const before=attacks(start.b,m.f),after=attacks(next.b,m.t),center=[idx('d4'),idx('e4'),idx('d5'),idx('e5')];
+ if(mate(next))return 'Schaakmat! Daar valt niets meer tegen te doen.';
+ if(full?.cls==='warning')return 'Je keuze is verdedigbaar. Blijf wel aandachtig voor de dreigingen op het bord.';
+ if(m.castle)return 'Je brengt je koning weg uit het centrum en zet je toren tegelijk in het spel.';
+ if(m.p)return 'Je pion heeft de overkant bereikt en wordt een '+names[type(m.p)]+'.';
+ if(inCheck(next))return 'Je geeft schaak. Ik moet eerst mijn koning in veiligheid brengen.';
+ if(captured){
+  if(full?.cls==='good')return 'Mooi gezien. Je wint een '+names[captured]+' zonder die winst meteen weer uit handen te geven.';
+  return 'Je slaat een '+names[captured]+'. Hou bij een ruil ook rekening met wat je zelf opgeeft.';
+ }
+ if(attacked(start.b,m.f,opp(own))&&!attacked(next.b,m.t,opp(own)))return 'Je haalt je '+name+' uit de aanval.';
+ if(piece==='P'&&center.includes(m.t))return 'Met je pion op '+sq(m.t)+' neem je ruimte in het centrum.';
+ if(['N','B'].includes(piece)&&Math.floor(m.f/8)===(own==='w'?7:0)&&Math.floor(m.t/8)!==Math.floor(m.f/8))return 'Je brengt je '+name+' in het spel. Zo kunnen je stukken beter samenwerken.';
+ if(after.filter(i=>center.includes(i)).length>before.filter(i=>center.includes(i)).length)return 'Je '+name+' krijgt meer invloed op het centrum.';
+ const defended=(board,fields)=>fields.filter(i=>board[i]&&color(board[i])===own).length;
+ if(defended(next.b,after)>defended(start.b,before))return 'Je '+name+' helpt nu meer van je eigen stukken te beschermen.';
+ if(after.length>before.length)return 'Je '+name+' staat actiever: '+(piece==='N'?'het':'hij')+' bestrijkt nu meer velden.';
+ return 'Dit is een degelijke zet. Ik zie geen duidelijke fout.';
+}
 function duelJudgment(start,played,best,actual){
  const better=best.move&&move(start,best.move),a=duelScore(best.score),b=duelScore(actual.score);
  const same=best.move===played,stable=best.depth>=7&&actual.depth>=7&&Math.abs(best.depth-actual.depth)<=4&&a!==null&&b!==null;
  const loss=stable?Math.max(0,a-b):null;
- let head='Geen duidelijk betere zet',kind='',body='Ik kan nu niet met zekerheid zeggen of een andere zet beter was.';
+ let head='Moeilijke stelling',kind='',body='Ik geef hier liever nog geen oordeel.';
  const playedMove=move(start,played),after=playedMove?play(start,playedMove):null,playedFacts=playedMove&&after?duelMoveAnalysis(start,playedMove,after):null;
  const mateBest=best.score?.kind==='mate'?best.score.value:null,mateActual=actual.score?.kind==='mate'?actual.score.value:null;
  const sameMate=mateBest!==null&&mateActual!==null&&Math.sign(mateBest)===Math.sign(mateActual);
- if(same||(stable&&(loss<=30||sameMate))){head='Sterke zet!';kind='good';body=same?'Goed gezien! Dit is een sterke keuze.':'Je zet is goed. Met een andere zet kom je ongeveer even ver.';}
- else if(stable&&loss<85){head='Goede keuze';kind='good';body='Dat is een goede zet. Er was ook een andere mogelijkheid.';}
- else if(stable&&loss<160){head='Dit kan net beter';kind='';body='Je zet is niet slecht, maar een ander plan was iets beter.';}
+ if(same||(stable&&(loss<=30||sameMate))){head='Sterke zet!';kind='good';body=duelPositiveCoach(start,playedMove,after,playedFacts);}
+ else if(stable&&loss<85){head='Goede keuze';kind='good';body=duelPositiveCoach(start,playedMove,after,playedFacts);}
+ else if(stable&&loss<160){head='Niet slecht';kind='';body='Je keuze is begrijpelijk, maar ze is iets minder sterk dan nodig.';}
  else if(stable&&loss<300){head='Een kans gemist';kind='warning';body='Je liet een kans liggen om je stelling te verbeteren.';}
  else if(stable){head='Belangrijke fout';kind='warning';body='Met deze zet geef je je tegenstander een duidelijk voordeel.';}
  if(stable&&!same&&mateBest!==null&&mateBest>0&&!(mateActual!==null&&mateActual>0)){head='Een matkans gemist';kind='warning';body='Er was een weg naar schaakmat. Na jouw zet zie ik die niet meer.';}
@@ -1685,9 +1708,6 @@ function duelJudgment(start,played,best,actual){
   else if(theme.includes('materiaalrisico'))liveBody+=' Kijk of je stukken voldoende gedekt zijn.';
   else if(head==='Matgevaar'||head==='Een matkans gemist')liveBody+=' Bekijk eerst de veiligheid van de koning en alle mogelijke schaakzetten.';
   else liveBody+=' Controleer eerst schaak, slagzetten en dreigingen.';
- }else if(kind==='good'&&playedMove&&after){
-  const p=duelLiveMoveAnalysis(start,playedMove,after,playedFacts,true);
-  if(p.cls!=='warning'&&p.head!=='Zet gespeeld')liveBody+=' '+p.body;
  }
  const alternative=better?duelMoveAnalysis(start,better,play(start,better)):null;
  let consequence='';
