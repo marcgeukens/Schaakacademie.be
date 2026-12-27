@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-+yFRyU58ByvxFGcrseQHqDDfNsVByqf6CJVOSPXLGKI='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-/5eRJbmydRa1ufTTC+ICuwkV/uUWtl7CqDEmj4JmfD8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
 <style>
 
 :root{
@@ -1109,7 +1109,7 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 .duel-engine{border:1px solid var(--line);border-radius:8px;padding:12px;background:var(--surface);display:grid;gap:6px;min-width:0}
 .duel-engine.good{border-color:#5b8b72}.duel-engine.warning{border-color:#b89561}
 .duel-engine-label{font-size:12px;color:var(--accent);font-weight:650}.duel-engine h3{margin:0;font-size:16px}.duel-engine p{font-size:14px;color:var(--ink);line-height:1.45;margin:0;overflow-wrap:anywhere}.duel-engine small{font-size:11px;color:var(--muted)}
-.duel-engine-line{border-top:1px solid var(--line);padding-top:6px}.duel-engine-line summary{cursor:pointer;color:var(--accent);font-size:13px;font-weight:650}.duel-engine-line ol{margin:5px 0 2px;padding-left:20px;font-size:13px}.duel-engine-line li{margin:3px 0}.duel-engine-line li span{color:var(--muted);font-size:12px;margin-right:5px}
+.duel-engine-line{border-top:1px solid var(--line);padding-top:6px}.duel-engine-line summary{cursor:pointer;color:var(--accent);font-size:13px;font-weight:650}.duel-engine-line ol{margin:5px 0 2px;padding-left:20px;font-size:13px}.duel-engine-line li{margin:3px 0}.duel-postgame .duel-engine-line>p{margin-top:7px}.duel-postgame .duel-engine-line>details{margin-top:7px}.duel-engine-line li span{color:var(--muted);font-size:12px;margin-right:5px}
 #duelEngineReview:empty{display:none}
 </style>
 </head>
@@ -1558,6 +1558,21 @@ function duelMoveAnalysis(start,m,next){
  }
  return {head,body:notes.join(' '),cls,mood,move:describem(start,m),color:own};
 }
+/* During play, describe only what has already happened, not the next move. */
+function duelLiveMoveAnalysis(start,m,next,full,human){
+ const piece=type(start.b[m.f]),captured=m.ep?'P':type(start.b[m.t]),own=start.c,notes=[];
+ let head='Zet gespeeld',mood='listen',cls='';
+ if(m.castle){head='Rokade';notes.push('De koning is verplaatst en de toren is tegelijk geactiveerd.')}
+ else if(m.p){head='Promotie';notes.push('De pion is gepromoveerd tot '+names[type(m.p)]+'.')}
+ else if(captured){head='Slagzet';notes.push('Er is een '+names[captured]+' geslagen ('+val[captured]+' '+(val[captured]===1?'punt':'punten')+').')}
+ else if(['N','B'].includes(piece)&&Math.floor(m.f/8)===(own==='w'?7:0)&&Math.floor(m.t/8)!==Math.floor(m.f/8)){head='Ontwikkeling';notes.push((piece==='N'?'Het ':'De ')+names[piece]+' komt van de achterste rij in het spel.')}
+ else if(piece==='P'&&[idx('d4'),idx('e4'),idx('d5'),idx('e5')].includes(m.t)){head='Centrumcontrole';notes.push('De pion neemt een centraal veld in.')}
+ else{notes.push((piece==='N'?'Het ':'De ')+names[piece]+' heeft een nieuwe positie op het bord.')}
+ if(inCheck(next)){head='Schaak';notes.push('De koning staat schaak.');mood='alert'}
+ if(human&&full.cls==='warning'){head='Controleer je zet';cls='warning';mood='concern';notes.push('Controleer bij je volgende zet eerst de veiligheid van je stukken en mogelijke dreigingen.')}
+ else if(human&&full.cls==='good'){cls='good';mood='approve'}
+ return {head,body:notes.join(' '),mood,cls,move:full.move,color:own};
+}
 function duelCanUndo(d){return d.moves.some(m=>m.color===d.human)}
 function duelUndo(d){
  if(!d||!duelCanUndo(d))return;
@@ -1585,7 +1600,7 @@ function duelApply(d,m){
  d.moves.push({color:start.c,text:describem(start,legalMove),code:code(legalMove),captured:captured||null});
  d.pos=next;d.last=[legalMove.f,legalMove.t];let key=duelKey(d.pos);d.counts.set(key,(d.counts.get(key)||0)+1);
  d.over=duelEnd(d,d.pos);
- d.lastMoveFeedback=duelMoveAnalysis(start,legalMove,next);if(humanMove)d.lastHumanFeedback=d.lastMoveFeedback;
+ const full=duelMoveAnalysis(start,legalMove,next);d.moves.at(-1).explanation=full;d.lastMoveFeedback=duelLiveMoveAnalysis(start,legalMove,next,full,humanMove);if(humanMove)d.lastHumanFeedback=d.lastMoveFeedback;
  const cue=moveSfx(start,legalMove,next);playSfx(d.over?'end':cue!=='move'?cue:humanMove&&d.praise?'good':'move');return true;
 }
 function duelHumanMove(m){
@@ -1646,7 +1661,7 @@ function duelJudgment(start,played,best,actual){
  const better=best.move&&move(start,best.move),a=duelScore(best.score),b=duelScore(actual.score);
  const same=best.move===played,stable=best.depth>=7&&actual.depth>=7&&Math.abs(best.depth-actual.depth)<=4&&a!==null&&b!==null;
  const loss=stable?Math.max(0,a-b):null;
- let head='Een alternatief om te onderzoeken',kind='',body='Ik heb een korte variant gevonden. Bekijk vooral hoe je tegenstander kan antwoorden.';
+ let head='Nog geen duidelijk oordeel',kind='',body='De korte berekening laat geen betrouwbaar kwaliteitsverschil zien.';
  if(same){head='Sterke zet!';kind='good';body='Je koos de zet die Stockfish in deze korte analyse het best vond.';}
  else if(stable&&loss<65){head='Prima keuze';kind='good';body='Je zet en het gevonden alternatief zijn in deze korte analyse ongeveer even sterk.';}
  else if(stable&&loss>=250){head='Hier zit een belangrijke les';kind='warning';body='De berekening wijst op een duidelijk sterkere mogelijkheid. Kijk naar het antwoord van je tegenstander en reken de vervolgzet mee.';}
@@ -1661,8 +1676,8 @@ function duelJudgment(start,played,best,actual){
 function latestHumanEntry(d){return d.moves.slice().reverse().find(m=>m.color===d.human)}
 function reviewHumanMove(d,entry,snap){
  if(!entry||!snap)return;entry.review={state:'pending'};
- const valid=()=>duel===d&&d.moves.includes(entry)&&latestHumanEntry(d)===entry;
- const done=()=>{if(valid()&&view==='duel')refreshDuelEngineReview(d)};
+ const valid=()=>duel===d&&d.moves.includes(entry);
+ const done=()=>{if(valid()&&view==='duel'&&(d.over||latestHumanEntry(d)===entry))refreshDuelEngineReview(d)};
  (async()=>{
   try{
    const start=snap.pos,fenText=duelFullFen(start,snap.halfmoves,d.snapshots.indexOf(snap));
@@ -1674,37 +1689,51 @@ function reviewHumanMove(d,entry,snap){
   }catch{entry.review={state:'unavailable'}}finally{done()}
  })();
 }
-function duelEngineReviewHTML(d){
- const entry=latestHumanEntry(d),r=entry?.review;if(!r)return '';
- if(r.state==='pending')return '<section class="duel-engine pending"><div class="duel-engine-label">Stockfish · jouw zet</div><p>Ik vergelijk je zet met een alternatief…</p></section>';
- if(r.state==='unavailable')return '<section class="duel-engine"><div class="duel-engine-label">Zetanalyse</div><p>Stockfish is even niet beschikbaar. De uitleg op basis van de schaakregels blijft werken.</p></section>';
- const line=(pv)=>pv.map((x,i)=>'<li><span>'+esc(x.side)+'</span> '+esc(x.text)+'</li>').join('');
- const variant=r.pv?.length?'<details class="duel-engine-line"'+(d.pace==='manual'?' open':'')+'><summary>'+esc(r.same?'Mogelijk vervolg vanaf jouw zet':'Bereken het alternatief vanaf de vorige stelling')+'</summary><ol>'+line(r.pv)+'</ol></details>':'';
+function duelFullReviewHTML(entry){
+ const r=entry.review;
+ const explanation=entry.explanation?.body?'<p>'+esc(entry.explanation.body)+'</p>':'';
+ if(!r||r.state==='pending')return explanation+'<p>Stockfish-analyse wordt nog berekend…</p>';
+ if(r.state==='unavailable')return explanation+'<p>Stockfish was voor deze zet niet beschikbaar.</p>';
+ const line=pv=>pv.map(x=>'<li><span>'+esc(x.side)+'</span> '+esc(x.text)+'</li>').join('');
+ const variant=r.pv?.length?'<details class="duel-engine-line"><summary>'+esc(r.same?'Mogelijk vervolg vanaf jouw zet':'Variant vanaf de vorige stelling')+'</summary><ol>'+line(r.pv)+'</ol></details>':'';
  const actual=!r.same&&r.playedPV?.length?'<details class="duel-engine-line"><summary>Vergelijk met jouw gespeelde zet</summary><ol>'+line(r.playedPV)+'</ol></details>':'';
- return '<section class="duel-engine '+esc(r.kind)+'"><div class="duel-engine-label">Stockfish · '+esc(entry.text)+'</div><h3>'+esc(r.head)+'</h3><p>'+esc(r.body)+'</p>'+(r.consequence?'<p>'+esc(r.consequence)+'</p>':'')+(!r.same&&r.bestMove?'<p class="duel-engine-alternative"><strong>Probeer: '+esc(r.bestMove)+'</strong></p><p>'+esc(r.alternative)+'</p>':'')+variant+actual+'<small>Indicatieve korte analyse · diepte '+esc(String(r.depth))+'</small></section>';
+ return '<p>'+esc(r.body)+'</p>'+explanation+(r.consequence?'<p>'+esc(r.consequence)+'</p>':'')+(!r.same&&r.bestMove?'<p><strong>'+esc(r.kind==='warning'?'Sterker gevonden alternatief: ':'Ander gevonden alternatief: ')+esc(r.bestMove)+'</strong></p><p>'+esc(r.alternative)+'</p>':'')+variant+actual+'<small>Indicatieve korte analyse · diepte '+esc(String(r.depth))+'</small>';
+}
+function duelEngineReviewHTML(d){
+ if(d.over){
+  const entries=d.moves.map((entry,i)=>({entry,i})).filter(x=>x.entry.color===d.human);
+  if(!entries.length)return '';
+  return '<section class="duel-engine duel-postgame"><h3>Nabespreking van jouw partij</h3><p>Bekijk per zet de uitleg, alternatieven en mogelijke vervolgzetten. De analyse is indicatief.</p>'+entries.map(({entry,i})=>'<details class="duel-engine-line"><summary>'+esc(String(Math.floor(i/2)+1)+(entry.color==='w'?'. ':'… ')+entry.text+(entry.review?.head?' · '+entry.review.head:''))+'</summary>'+duelFullReviewHTML(entry)+'</details>').join('')+'</section>';
+ }
+ const entry=latestHumanEntry(d),r=entry?.review;if(!r)return '';
+ if(r.state==='pending')return d.pace==='manual'?'<section class="duel-engine pending"><div class="duel-engine-label">Stockfish · jouw zet</div><p>Ik beoordeel je vorige zet…</p></section>':'';
+ if(r.state==='unavailable')return d.pace==='manual'?'<section class="duel-engine"><p>Stockfish is even niet beschikbaar. De schaakregel-uitleg blijft werken.</p></section>':'';
+ if(d.pace!=='manual'&&!r.kind)return '';
+ const body=r.kind==='warning'?'Er was waarschijnlijk een betere keuze. Kijk bij je volgende beurt naar schaak, slagzetten en dreigingen.':r.body;
+ return '<section class="duel-engine '+esc(r.kind)+'"><div class="duel-engine-label">Stockfish · '+esc(entry.text)+'</div><h3>'+esc(r.head)+'</h3><p>'+esc(body)+'</p>'+(d.pace==='manual'?'<small>De concrete alternatieven volgen na de partij.</small>':'')+'</section>';
 }
 function refreshDuelEngineReview(d){const el=$('#duelEngineReview');if(el)el.innerHTML=duelEngineReviewHTML(d)}
 async function duelHintIdea(d){
  if(d.over||d.pos.c!==d.human||d.thinking||d.hintPending)return;
- const start=d.pos,hintId={};d.hintId=hintId;d.hintPending=true;d.hintFeedback={cls:'',mood:'think',head:'Even kijken…',body:'Ik zoek een concrete zet en een mogelijk vervolg.'};d.hintSource=null;duelPage();
+ const start=d.pos,hintId={};d.hintId=hintId;d.hintPending=true;d.hintFeedback={cls:'',mood:'think',head:'Even kijken…',body:'Ik zoek een zetidee.'};d.hintSource=null;duelPage();
  let m=null,result=null;try{result=await stockfish.search(duelFullFen(start,d.halfmoves,d.moves.length),{depth:12,movetime:400});if(result.move)m=move(start,result.move)}catch{}
  if(d.hintId!==hintId)return;if(duel!==d||view!=='duel'||d.over||d.pos!==start){d.hintPending=false;return}
  if(!m)m=duelChoose(start,2,d.counts);d.hintPending=false;if(!m)return;
- const next=play(start,m),f=duelMoveAnalysis(start,m,next),pv=result?.pv?duelPV(start,result.pv,3):[];
- d.hintFeedback={...f,head:'Een zet om te onderzoeken',body:describem(start,m)+'. '+f.body+(pv.length>1?' Mogelijk vervolg: '+pv.slice(1).map(x=>x.text).join('; ')+'.':'')+' Dit is een suggestie, geen gegarandeerd beste zet.'};d.hintSource=m.f;duelPage();
+ const next=play(start,m),full=duelMoveAnalysis(start,m,next),f=duelLiveMoveAnalysis(start,m,next,full,true);
+ d.hintFeedback={...f,head:'Een zet om te onderzoeken',body:describem(start,m)+'. '+f.body+' Dit is een suggestie, geen gegarandeerd beste zet.'};d.hintSource=m.f;duelPage();
 }
 function duelFeedbackInline(d){
  const current=d.hintFeedback||(d.over?duelFeedback(d):d.lastMoveFeedback||duelFeedback(d));
  const label=d.hintFeedback?'Zetidee':d.over?'Partij afgelopen':d.lastMoveFeedback?(d.lastMoveFeedback.color===d.human?'Jouw zet':'De zet van De Ridder'):'Voor je eerste zet';
  const currentMove=!d.hintFeedback&&!d.over&&d.lastMoveFeedback?'<div class="duel-inline-move">'+esc(d.lastMoveFeedback.move)+'</div>':'';
- const prior=d.lastHumanFeedback&&(d.hintFeedback||d.over||d.lastMoveFeedback?.color!==d.human)?'<details class="duel-inline-previous"'+(d.pace==='manual'&&!d.hintFeedback&&!d.over?' open':'')+'><summary>Uitleg bij jouw vorige zet</summary><p><strong>'+esc(d.lastHumanFeedback.move)+'</strong></p><p>'+esc(d.lastHumanFeedback.body)+'</p></details>':'';
- return '<section class="duel-inline-feedback '+esc(current.cls||'')+'" aria-live="polite"><div class="duel-inline-label">'+esc(label)+'</div>'+currentMove+'<h2>'+esc(current.head)+'</h2><p>'+esc(current.body)+'</p>'+prior+'</section>';
+ const prior=d.pace==='manual'&&d.lastHumanFeedback&&!d.over&&(d.hintFeedback||d.lastMoveFeedback?.color!==d.human)?'<details class="duel-inline-previous"'+(d.pace==='manual'&&!d.hintFeedback&&!d.over?' open':'')+'><summary>Uitleg bij jouw vorige zet</summary><p><strong>'+esc(d.lastHumanFeedback.move)+'</strong></p><p>'+esc(d.lastHumanFeedback.body)+'</p></details>':'';
+ return '<section class="duel-inline-feedback '+esc(current.cls||'')+'" aria-live="polite"><div class="duel-inline-label">'+esc(label)+'</div>'+currentMove+'<h2>'+esc(current.head)+'</h2>'+((d.pace==='manual'||d.hintFeedback||d.over||!d.lastMoveFeedback||current.cls==='warning')?'<p>'+esc(current.body)+'</p>':'')+prior+'</section>';
 }
 function duelPage(){
  if(!duel){
   stockfish.warmup().catch(()=>{});
   const rec=recommendedDuelLevel(),s=parse(START);
-  $('#main').innerHTML=header('Speel tegen De Ridder','Een oefenpartij op je eigen tempo.')+'<div class="gamegrid"><section class="panel boardpanel duel-board-preview"><div class="board-top"><strong>Beginstelling</strong><span>Vrije partij</span></div>'+previewBoard(s,[],'Beginstelling')+'</section><section class="panel taskpanel">'+coachFeedback({cls:'',mood:'listen',head:'Zin in een partijtje?',body:'Ik pas mijn speelsterkte aan je oefenniveau aan. Jij mag ook zelf kiezen.'})+'<div class="duel-config"><label>Mijn niveau<select id="duelLevel">'+duelLevels.map((l,i)=>'<option value="'+i+'"'+(i===rec?' selected':'')+'>'+esc(l.name)+(i===rec?' (aanbevolen)':'')+'</option>').join('')+'</select></label><label>Ik speel met<select id="duelColor"><option value="w">Wit</option><option value="b">Zwart</option></select></label><label class="duel-pace">Uitleg<select id="duelPace"><option value="manual" selected>Leerstand · uitgebreide uitleg</option><option value="auto">Korte uitleg</option></select></label></div><p id="duelLevelNote" class="duel-level-note">'+esc(duelLevels[rec].desc)+'</p>'+'<div class="controls">'+btn('duelStart','Start de partij')+soundButton('soundSetup')+'</div><p class="duel-status-note">De Ridder antwoordt automatisch in beide standen. Analyse met <a href="./vendor/stockfish/NOTICE.txt" target="_blank" rel="noopener noreferrer">Stockfish 19 (GPLv3)</a>. Speelsterktes zijn indicatief.</p></section></div>';
+  $('#main').innerHTML=header('Speel tegen De Ridder','Een oefenpartij op je eigen tempo.')+'<div class="gamegrid"><section class="panel boardpanel duel-board-preview"><div class="board-top"><strong>Beginstelling</strong><span>Vrije partij</span></div>'+previewBoard(s,[],'Beginstelling')+'</section><section class="panel taskpanel">'+coachFeedback({cls:'',mood:'listen',head:'Zin in een partijtje?',body:'Ik pas mijn speelsterkte aan je oefenniveau aan. Jij mag ook zelf kiezen.'})+'<div class="duel-config"><label>Mijn niveau<select id="duelLevel">'+duelLevels.map((l,i)=>'<option value="'+i+'"'+(i===rec?' selected':'')+'>'+esc(l.name)+(i===rec?' (aanbevolen)':'')+'</option>').join('')+'</select></label><label>Ik speel met<select id="duelColor"><option value="w">Wit</option><option value="b">Zwart</option></select></label><label class="duel-pace">Uitleg<select id="duelPace"><option value="manual" selected>Uitgebreide uitleg</option><option value="auto">Korte uitleg</option></select></label></div><p id="duelLevelNote" class="duel-level-note">'+esc(duelLevels[rec].desc)+'</p>'+'<div class="controls">'+btn('duelStart','Start de partij')+soundButton('soundSetup')+'</div><p class="duel-status-note">De Ridder antwoordt automatisch. Zetideeën krijg je alleen op verzoek; de volledige zetvarianten volgen na de partij. Analyse met <a href="./vendor/stockfish/NOTICE.txt" target="_blank" rel="noopener noreferrer">Stockfish 19 (GPLv3)</a>. Speelsterktes zijn indicatief.</p></section></div>';
   $('#duelLevel').onchange=e=>{$('#duelLevelNote').textContent=duelLevels[Number(e.target.value)].desc};
   bind('duelStart',()=>duelStart(Number($('#duelLevel').value),$('#duelColor').value,$('#duelPace').value));bindSoundToggles();return;
  }
