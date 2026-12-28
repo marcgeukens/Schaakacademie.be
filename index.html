@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-2lHWhulyarkXqBSTxuM6ETE5eE0R10qCoTQOZv5O6DQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-gJ1ATSKjKxfXmu0sxwHZpjzAyRvC56WhV02I18S9oEs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
 <style>
 
 :root{
@@ -132,7 +132,10 @@ main{width:100%;max-width:1510px;margin:0 auto;padding:32px 38px 44px;min-width:
 .arrow-legend{display:grid;gap:7px;padding:13px 3px 1px;font-size:13px;color:#c6d0d9}
 .legend-row{display:flex;align-items:flex-start;gap:9px;line-height:1.45}
 .legend-mark{display:inline-block;width:25px;height:7px;border-radius:4px;flex-shrink:0;margin-top:6px;background:#65a3e6;position:relative}
-.legend-mark.party{background:#f45b67}
+.legend-mark.party{background:repeating-linear-gradient(90deg,#f45b67 0 6px,transparent 6px 9px)}
+.lesson-comparison{display:grid;gap:12px}
+.lesson-comparison-row p{margin:4px 0 0}
+.lesson-comparison-label{display:flex;align-items:flex-start;gap:8px}
 .legend-mark.attack{background:#ed7856}.legend-mark.control{background:#62c38e}
 .legend-mark.next{background:repeating-linear-gradient(90deg,#65a3e6 0 5px,transparent 5px 7px)}
 .legend-mark.ring{background:none;border:2px solid #62c38e;width:13px;height:13px;border-radius:50%;margin:2px 6px 0}
@@ -2420,10 +2423,10 @@ function lessonPage(){
   bindLessonExit();return;
  }
  const s=parse(c.fen),best=move(s,c.best),mod=moduleFor(c.theme);
- const prompt=t.busy?'Ik vergelijk je zet met Stockfish…':t.hint===2?'Probeer het stuk op '+sq(best.f)+'.':t.hint===1?mod.tip:'Welke zet zou je nu spelen? Zoek eerst naar schaakzetten, slagzetten en dreigingen.';
+ const prompt=t.busy?'Ik bekijk je zet…':t.hint===2?'Probeer het stuk op '+sq(best.f)+'.':t.hint===1?mod.tip:'Welke zet zou je nu spelen? Zoek eerst naar schaakzetten, slagzetten en dreigingen.';
  const more=l.fromGame||readyPartyReviewCards().length>0;
  const nextLabel=l.fromGame?(l.i+1===l.cards.length?'Bekijk resultaat':'Volgende stelling'):'Nog een partijstelling';
- const answer=t.done?'<div class="lesson-box"><strong>Jouw zet in de partij · '+esc(describem(s,move(s,c.played)))+'</strong><p>'+esc(c.why)+' '+esc(c.reply)+'</p><strong>Mijn voorstel · '+esc(describem(s,best))+'</strong><p>'+esc(c.idea)+'</p><details><summary>Mogelijk vervolg</summary><p>'+esc(c.line)+'</p></details></div>':'';
+ const answer=t.done?lessonComparisonHTML(s,c,t):'';
  $('#main').innerHTML='<div class="gamegrid">'+boardPanel()+'<section class="panel taskpanel"><span class="pill">'+(l.fromGame?'Uit deze partij · '+(l.i+1)+' / '+l.cards.length:'Uit jouw eigen partij tegen De Ridder')+'</span><h2>Zet '+Math.ceil(c.ply/2)+' · '+mod.short+'</h2>'+
  coachFeedback({cls:t.done?'good':t.tries?'warning':'',head:t.done?t.revealed?'Bekijk de oplossing':'Goed gevonden!':s.c==='w'?'Jij speelt met wit':'Jij speelt met zwart',body:t.done?t.message:(t.busy?'':t.message+' ')+prompt},false,c.theme)+answer+
  '<div class="controls">'+(t.done?(more?btn('lessonNext',nextLabel):''):t.busy?'':(t.hint<2?btn('lessonHint',t.hint?'Toon het stuk':'Geef een hint','secondary'):'')+btn('lessonShow','Toon oplossing','ghost'))+'</div>'+lessonExit()+'</section></div>';
@@ -2431,6 +2434,16 @@ function lessonPage(){
  bind('lessonHint',()=>{t.hint++;if(t.hint===2){selected=best.f}lessonPage()});
  bind('lessonShow',()=>finishLesson(best,true));
  bind('lessonNext',l.fromGame?()=>{if(++l.i<l.cards.length)loadLesson();lessonPage();showTop()}:startPartyReview);
+}
+function lessonComparisonHTML(s,c,t){
+ const played=move(s,c.played);
+ const alternative=code(t.answer)!==c.best;
+ const explanation=alternative?duelMoveAnalysis(s,t.answer,position).body:c.idea;
+ const strongLabel=t.revealed?'Voorstel van De Ridder':'Jouw sterke oefenzet';
+ return '<div class="lesson-box lesson-comparison">'
+  +'<div class="lesson-comparison-row"><strong class="lesson-comparison-label"><span class="legend-mark party" aria-hidden="true"></span><span>Jouw partijzet · '+esc(describem(s,played))+'</span></strong><p>'+esc(c.why)+' '+esc(c.reply)+'</p></div>'
+  +'<div class="lesson-comparison-row"><strong class="lesson-comparison-label"><span class="legend-mark control" aria-hidden="true"></span><span>'+strongLabel+' · '+esc(describem(s,t.answer))+'</span></strong><p>'+esc(explanation)+'</p>'
+  +(!alternative&&c.line?'<details><summary>Mogelijk vervolg</summary><p>'+esc(c.line)+'</p></details>':'')+'</div></div>';
 }
 function lessonExit(){
  return (lessonBook().temporary?'<p>Opslaan lukt niet. Hou dit tabblad open.</p>':'')+'<div class="controls">'+(roundLesson.fromGame?btn('lessonBack','Terug naar partij','secondary'):btn('lessonHome','Naar mijn partijstellingen','ghost'))+'</div>';
@@ -2441,8 +2454,7 @@ function bindLessonExit(){
 function finishLesson(m,revealed){
  const l=roundLesson,c=l.cards[l.i],t=l.step;
  if(t.done)return;
- t.done=true;t.revealed=revealed;selected=-1;last=[m.f,m.t];position=play(position,m);
- beforeAnswer=true;
+ t.done=true;t.revealed=revealed;t.answer=m;selected=-1;last=[m.f,m.t];position=play(position,m);
  const clean=!revealed&&!t.hint&&!t.tries;
  if(clean)l.first++;
  const latest=history.partyLessons.find(card=>partyLessonKey(card)===partyLessonKey(c));
@@ -2454,7 +2466,7 @@ function finishLesson(m,revealed){
  c.seen++;
  const planned=now+PARTY_REVIEW_DAYS[c.streak]*DAY_MS;
  c.due=early&&clean?Math.max(c.due,now+PARTY_REVIEW_DAYS[0]*DAY_MS):planned;
- t.message=revealed?'Bekijk wat er verandert.':code(m)!==c.best?'Ook jouw zet is sterk volgens Stockfish.':'Dat is de zet die ik voorstelde.';
+ t.message=revealed?'Vergelijk beide zetten op het bord.':code(m)!==c.best?'Ook jouw zet is sterk volgens De Ridder.':'Je hebt de sterke zet gevonden.';
  storeLessons([c]);lessonPage();
 }
 async function lessonMove(m){
@@ -2631,7 +2643,7 @@ function picture(){
  const arrows=[],rings=[];
  const add=(a,b,k,label)=>{if(a>=0&&a<64&&b>=0&&b<64&&a!==b&&!arrows.some(x=>x.a===a&&x.b===b&&x.k===k))arrows.push({a,b,k,label})};
  const ring=(i,k,label)=>{if(i>=0&&i<64&&!rings.some(x=>x.i===i&&x.k===k))rings.push({i,k,label})};
- if(view==='lesson'&&last.length===2){add(last[0],last[1],'move','Oefenzet: '+sq(last[0])+' → '+sq(last[1]))}else if(view==='duel'&&duel&&last.length===2){add(last[0],last[1],'move',(duel.over?'Getoonde zet: '+duelReplayFrame(duel).text:'Laatste zet: '+duel.moves.at(-1)?.text)+'.')}else if(view==='guide'&&guide){
+ if(view==='duel'&&duel&&last.length===2){add(last[0],last[1],'move',(duel.over?'Getoonde zet: '+duelReplayFrame(duel).text:'Laatste zet: '+duel.moves.at(-1)?.text)+'.')}else if(view==='guide'&&guide){
   const step=guide.line[guideIndex];
   if(step&&(guideMode!=='practice'||guideReveal))add(idx(step[0].slice(0,2)),idx(step[0].slice(2,4)),'next','Volgende zet: '+describem(position,move(position,step[0]))+'.');
  }else if(view==='train'&&session){
@@ -2677,26 +2689,30 @@ function picture(){
 }
 const arrowColors={attack:'#c24c24',control:'#197443',next:'#2469b2',move:'#2469b2',party:'#c5293b'};
 function boardOverlay(marks){
- if(!showArrows)return '';
+ if(!showArrows&&!marks)return '';
  const {arrows,rings}=marks||picture();
  if(!arrows.length&&!rings.length)return '';
  const pt=i=>{const [x,y]=xy(flipped?63-i:i);return [x+.5,y+.5]};
  const defs=Object.entries(arrowColors).map(([k,col])=>'<marker id="arrow-'+k+'" markerUnits="userSpaceOnUse" markerWidth=".36" markerHeight=".42" refX=".33" refY=".21" orient="auto" viewBox="0 0 .36 .42"><path d="M .015 .02 L .34 .21 L .015 .40 Z" fill="'+col+'" stroke="#fff" stroke-width=".023" stroke-linejoin="round"/></marker>').join('');
  const lines=arrows.map(({a,b,k})=>{
   const [x,y]=pt(a),[u,v]=pt(b),d=Math.hypot(u-x,v-y),dx=(u-x)/d,dy=(v-y)/d;
-  // Offset arrows running in opposite directions, so both remain legible.
-  const reverse=arrows.some(z=>z.a===b&&z.b===a),o=reverse?.12:0;
+  // Keep the two lesson arrows apart when both moves follow the same line.
+  const collinear=marks&&arrows.some(z=>{
+   if(z.k===k)return false;
+   return [z.a,z.b].every(i=>{const [sx,sy]=pt(i);return Math.abs((sx-x)*dy-(sy-y)*dx)<.001});
+  });
+  const reverse=arrows.some(z=>z.a===b&&z.b===a);
+  const o=collinear&&!reverse?(k==='party'?-.13:.13):reverse?.12:0;
   let x1=x+dx*.23-dy*o,y1=y+dy*.23+dx*o,x2=u-dx*.16-dy*o,y2=v-dy*.16+dx*o;
   const line=' x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'"';
-  return '<line'+line+' stroke="#fffcf2" stroke-width=".17" stroke-linecap="round" opacity=".8"/><line'+line+' stroke="'+arrowColors[k]+'" stroke-width=".113" stroke-linecap="round" '+(k==='next'?'stroke-dasharray=".22 .08" ':'')+'marker-end="url(#arrow-'+k+')" opacity=".95"/>';
+  return '<line'+line+' stroke="#fffcf2" stroke-width=".17" stroke-linecap="round" opacity=".8"/><line'+line+' stroke="'+arrowColors[k]+'" stroke-width=".113" stroke-linecap="round" '+(['next','party'].includes(k)?'stroke-dasharray=".22 .08" ':'')+'marker-end="url(#arrow-'+k+')" opacity=".95"/>';
  }).join('');
  const circles=rings.map(({i,k})=>{let [x,y]=pt(i);return '<circle cx="'+x+'" cy="'+y+'" r=".42" fill="none" stroke="#fff" stroke-width=".105" opacity=".85"/><circle cx="'+x+'" cy="'+y+'" r=".42" fill="none" stroke="'+arrowColors[k]+'" stroke-width=".065" opacity=".98"/>'}).join('');
  return '<svg class="board-arrows" aria-hidden="true" viewBox="0 0 8 8" xmlns="http://www.w3.org/2000/svg"><defs>'+defs+'</defs>'+circles+lines+'</svg>';
 }
 function visualLegend(){
- const frame=boardReview()?.frame;
- if(frame&&!frame.marks)return '';
- const p=frame?.marks||picture(),lines=[...p.arrows,...p.rings].filter((x,i,a)=>a.findIndex(z=>z.label===x.label)===i);
+ if(lessonCompared()||boardReview()?.frame)return '';
+ const p=picture(),lines=[...p.arrows,...p.rings].filter((x,i,a)=>a.findIndex(z=>z.label===x.label)===i);
  if(!showArrows||!lines.length)return '';
  // Compact the related mate escape squares into a single readable line.
  const escape=lines.filter(x=>x.label.startsWith('Gedekt vluchtveld '));
@@ -2728,20 +2744,10 @@ function boardReview(){
    'Zet '+Math.ceil(step/2)+' · '+(step%2?'wit':'zwart'),
    frame:step<max?duelPlayedFrame(duel,step):null};
  }
- const exercise=view==='train'&&session&&solved?current():
-  view==='lesson'&&roundLesson?.step.done?roundLesson.cards[roundLesson.i]:null;
+ const exercise=view==='train'&&session&&solved?current():null;
  if(!exercise)return null;
- const partyLesson=view==='lesson';
- let frame=null;
- if(beforeAnswer){
-  const pos=parse(exercise.fen);
-  frame={pos,last:[]};
-  if(partyLesson){
-   const played=move(pos,exercise.played);
-   frame.marks={arrows:[{a:played.f,b:played.t,k:'party',label:'Jouw zet in de partij: '+describem(pos,played)+'.'}],rings:[]};
-  }
- }
- return {step:beforeAnswer?0:1,max:1,title:partyLesson?(beforeAnswer?'Jouw partijzet':'Na de oefenzet'):(beforeAnswer?'Vóór de zet':'Na de zet'),frame};
+ return {step:beforeAnswer?0:1,max:1,title:beforeAnswer?'Vóór de zet':'Na de zet',
+  frame:beforeAnswer?{pos:parse(exercise.fen),last:[]}:null};
 }
 function boardReviewControls(){
  const review=boardReview();
@@ -2775,12 +2781,20 @@ function updateBoardReview(){
  const turn=$('#reviewTurn');
  if(turn)turn.hidden=!!review.frame;
 }
+function lessonCompared(){
+ return view==='lesson'&&roundLesson?.step.done;
+}
 function currentBoardHTML(){
+ if(lessonCompared()){
+  const l=roundLesson,c=l.cards[l.i],pos=parse(c.fen),played=move(pos,c.played),answer=l.step.answer;
+  const marks={arrows:[{a:played.f,b:played.t,k:'party'},{a:answer.f,b:answer.t,k:'control'}],rings:[]};
+  return boardHTML(pos,{last:[],marks});
+ }
  const frame=boardReview()?.frame;
  return frame?boardHTML(frame.pos,frame):boardHTML(position);
 }
 function boardHTML(s,frame=null){let order=flipped?Array.from({length:64},(_,i)=>63-i):Array.from({length:64},(_,i)=>i),moves=frame||selected<0?[]:legal(s).filter(m=>m.f===selected),q=session&&view==='train'?current():null,hs=q&&hint>0&&!solved?[idx(q.answers[0].slice(0,2)),...(hint>1?[idx(q.answers[0].slice(2,4))]:[])]:[];return '<div class="board" id="board" role="grid" aria-label="Interactief schaakbord">'+order.map((i,j)=>{let p=s.b[i],classes=['square',(i%8+Math.floor(i/8))%2?'dark':'light',!frame&&i===selected?'selected':'',p===(s.c==='w'?'K':'k')&&inCheck(s)?'in-check':'',(frame?.last||last).includes(i)?'last':'',moves.some(m=>m.t===i)?'legal':'',p?'occupied':'',q&&!solved&&q.target.includes(sq(i))?'target':'',hs.includes(i)?'hint':''].join(' ');return '<button role="gridcell" title="'+sq(i)+(p?' '+(color(p)==='w'?'wit ':'zwart ')+names[type(p)]:'')+'" class="'+classes+'" data-square="'+i+'"'+(frame?' disabled':'')+'>'+(j%8===0?'<span class="coord rank">'+(8-Math.floor(i/8))+'</span>':'')+(j>=56?'<span class="coord file">'+FILES[i%8]+'</span>':'')+(p?pieceMarkup(p):'')+'</button>'}).join('')+'</div>'+(frame&&!frame.marks?'':boardOverlay(frame?.marks))}
-function boardPanel(replayControls=''){let q=session&&view==='train'?current():null,s=q?parse(q.fen):position;return '<div class="panel boardpanel"><div class="board-top"><span class="turnpill" id="reviewTurn"'+(boardReview()?.frame?' hidden':'')+'><span class="dot '+(position.c==='b'?'black':'')+'"></span>'+((solved&&q||view==='lesson'&&roundLesson.step.done)?'Stelling na antwoord':view==='duel'&&duel?.over&&!duelReplayInit(duel).branch&&duelReplayInit(duel).ply===duel.moves.length?'Partij afgelopen':position.c==='w'?'Wit aan zet':'Zwart aan zet')+'</span>'+'<span class="subtext">'+(q?'Oefenstelling':view==='duel'?(duel?.over?'Partijanalyse':'Oefenpartij'):view==='lesson'?'Jouw partij':'Openingsbord')+'</span></div><div class="boardwrap" id="boardwrap">'+currentBoardHTML()+'</div>'+(replayControls||boardReviewControls())+'<div class="boardfoot"><span>'+ ((q&&solved||view==='lesson'&&roundLesson.step.done)?'Bekijk de uitleg en ga verder.':duel?.over&&view==='duel'?'Blader door de zetten met de knoppen.':'Kies een stuk en tik of klik op het doelveld.')+'</span>'+btn('flip','Draai bord','secondary')+'<button id="arrows-toggle" class="secondary" aria-pressed="'+showArrows+'">'+(showArrows?'Verberg pijlen':'Toon pijlen')+'</button>'+soundButton('soundBoard')+'</div><div id="boardlegend">'+visualLegend()+'</div></div>'}
+function boardPanel(replayControls=''){let q=session&&view==='train'?current():null,s=q?parse(q.fen):position;return '<div class="panel boardpanel"><div class="board-top"><span class="turnpill" id="reviewTurn"'+(boardReview()?.frame?' hidden':'')+'><span class="dot '+(position.c==='b'?'black':'')+'"></span>'+(lessonCompared()?'Vergelijk de zetten':solved&&q?'Stelling na antwoord':view==='duel'&&duel?.over&&!duelReplayInit(duel).branch&&duelReplayInit(duel).ply===duel.moves.length?'Partij afgelopen':position.c==='w'?'Wit aan zet':'Zwart aan zet')+'</span>'+'<span class="subtext">'+(q?'Oefenstelling':view==='duel'?(duel?.over?'Partijanalyse':'Oefenpartij'):view==='lesson'?'Jouw partij':'Openingsbord')+'</span></div><div class="boardwrap" id="boardwrap">'+currentBoardHTML()+'</div>'+(replayControls||boardReviewControls())+'<div class="boardfoot"><span>'+ ((q&&solved||view==='lesson'&&roundLesson.step.done)?'Bekijk de uitleg en ga verder.':duel?.over&&view==='duel'?'Blader door de zetten met de knoppen.':'Kies een stuk en tik of klik op het doelveld.')+'</span>'+btn('flip','Draai bord','secondary')+(lessonCompared()?'':'<button id="arrows-toggle" class="secondary" aria-pressed="'+showArrows+'">'+(showArrows?'Verberg pijlen':'Toon pijlen')+'</button>')+soundButton('soundBoard')+'</div><div id="boardlegend">'+visualLegend()+'</div></div>'}
 function bindBoard(){
  bind('reviewPrev',()=>changeBoardReview(-1));
  bind('reviewNext',()=>changeBoardReview(1));
