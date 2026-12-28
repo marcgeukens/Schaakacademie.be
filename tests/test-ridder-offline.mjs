@@ -26,7 +26,7 @@ globalThis.location={search:'',pathname:'/',protocol:'file:'};
 const store=new Map();Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});
 globalThis.confirm=()=>true;
 globalThis.fetch=async()=>{throw Error('Network disabled for tests')};
-source+='\nexport {collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,mentorRecommendation,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view});';
+source+='\nexport {duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,mentorRecommendation,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view,assessment,reviewGame,roundLesson,duel});';
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
@@ -34,10 +34,12 @@ try{
  assert(node('#main').innerHTML.includes('Vraag het De Ridder'));
  assert(node('#main').innerHTML.indexOf('Speel met De Ridder')>=0);
  assert(node('#main').innerHTML.indexOf('Speel met De Ridder')<node('#main').innerHTML.indexOf('Naar trainingen'));
- assert(node('#nav').innerHTML.indexOf('Speel &amp; leer met je coach')<node('#nav').innerHTML.indexOf('Trainingen'));
+ assert(node('#nav').innerHTML.indexOf('Speel tegen De Ridder')<node('#nav').innerHTML.indexOf('Trainingen'));
  // The explanation setting updates the coach's own words without starting a game.
  app.go('duel');
  assert(node('#main').innerHTML.includes('Hoeveel uitleg wil je?'));
+ assert(!node('#main').innerHTML.includes('Oefen je eigen verbeterpunten'));
+ assert(node('#nav').innerHTML.includes('Partijen analyseren'));assert(node('#nav').innerHTML.includes('Stellingen beoordelen'));
  assert(node('#main').innerHTML.includes('Bij mijn zetten hou ik het kort'));
  node('#duelPace').value='auto';node('#duelPace').onchange();
  assert(node('#duelSetupExplanation').textContent.includes('Bij mijn zetten hou ik het kort'));
@@ -105,7 +107,7 @@ try{
  app.collectLessons(game);
  assert.equal(app.lessonBook().cards.length,1);
  await app.beginLessons(cards,false);
- const verified=app.lessonBook().cards[0];assert.equal(verified.quality,'party3-ready');assert(verified.depth>=11);assert(verified.playedLine.includes('h4'));
+ const verified=app.lessonBook().cards[0];assert.equal(verified.quality,'party4-ready');assert(verified.depth>=11);assert(verified.playedLine.includes('h4'));
  await app.lessonMove(app.move(s2,'g2g4'));
  assert.equal(cards[0].seen,0);
  await app.lessonMove(app.move(s2,verified.best));
@@ -120,11 +122,11 @@ try{
  const secondReview=app.lessonBook().cards[0];
  assert.equal(secondReview.streak,1);
  assert(secondReview.due>Date.now()+2*86400000);
- assert(node('#main').innerHTML.includes('Evaluatie:'));
+ assert(node('#main').innerHTML.includes('kan volgens Stockfish mat geven'));
  assert(node('#main').innerHTML.includes('Berekend vervolg:'));
  // The user's actual screenshot: both moves are winning, so don't drill the original as an error.
  const screenshotFen='4k3/3nn1Q1/3r4/r3pp1p/p2P3N/P7/P1R4P/3KR3 w - - 0 33';
- const screenshot={fen:screenshotFen,ply:65,played:'g7h8',best:'h4f5',theme:'vision',due:0,seen:2,streak:1,createdAt:Date.now(),updatedAt:0};
+ const screenshot={fen:screenshotFen,ply:65,played:'g7h8',best:'h4f5',theme:'vision',due:0,seen:2,streak:1,createdAt:Date.now(),updatedAt:0,quality:'party3-skip'};
  const pair=await app.stockfish.compareMoves(screenshotFen,screenshot.best,screenshot.played,{deep:true});
  assert(pair.reference.depth>=11);assert.equal(pair.reference.depth,pair.played.depth);
  assert(pair.reference.score.value>=400&&pair.played.score.value>=400);
@@ -133,11 +135,83 @@ try{
  app.state().history.partyLessons.push(screenshot);
  await app.beginLessons([screenshot],false);
  const filtered=app.lessonBook().cards.find(c=>c.fen===screenshotFen);
- assert.equal(filtered.quality,'party3-skip');assert.equal(filtered.seen,2);assert.equal(filtered.streak,1);
- assert(node('#main').innerHTML.includes('Geen zinvolle oefening gevonden'));
- assert(node('#main').innerHTML.includes('duidelijk verbeterpunt'));
+ assert.equal(filtered.quality,'party4-skip');assert.equal(filtered.seen,2);assert.equal(filtered.streak,1);
+ assert.equal(app.state().view,'analysis');
+ assert(node('#main').innerHTML.includes('Mijn gespeelde partijen'));
+ assert(node('#main').innerHTML.includes('Beoordeel een willekeurige stelling'));
+ assert(!node('#main').innerHTML.includes('Geen zinvolle oefening gevonden'));
  assert(!node('#main').innerHTML.includes('Goed gevonden!'));
  console.log('PASS real Stockfish regression: Dh8+ stays winning; legacy card retired without losing review history; clear mating error still trainable');
+ // Explicit evaluation wording, covering both sides and a defensive improvement.
+ assert.equal(app.partyScoreText({kind:'cp',value:-700},'w'),'Zwart heeft een voordeel van 7,0 punten.');
+ assert.equal(app.partyScoreText({kind:'cp',value:-300},'b'),'Wit heeft een voordeel van 3,0 punten.');
+ assert(app.partyImprovementText({kind:'cp',value:-300},{kind:'cp',value:-700},'w').includes('Verbetering: 4,0 punten'));
+ assert(app.partyImprovementText({kind:'cp',value:-300},{kind:'cp',value:-700},'w').includes('beperkt de schade'));
+ assert.equal(app.partyLessonSignificant({kind:'cp',value:-300},{kind:'cp',value:-700}),true);
+ // Four rejected legacy positions must not block a fifth worthwhile candidate.
+ const originalCards=app.state().history.partyLessons.slice(),rejects=[];
+ for(const [i,uci] of ['a2a3','b2b3','c2c3','d2d3'].entries()){
+  const pos=app.play(s0,app.move(s0,uci)),fen=app.fen(pos),legal=app.legal(pos);
+  rejects.push({fen,ply:2,played:app.code(legal[0]),best:app.code(legal[1]),theme:'vision',due:0,seen:0,streak:0,createdAt:Date.now()+i,updatedAt:0,weight:10000-i,quality:'party3-skip'});
+ }
+ const candidate={...verified,quality:'',due:0,seen:0,streak:0,updatedAt:0,weight:1};
+ app.state().history.partyLessons=[...rejects,candidate];
+ const engineSearch=app.stockfish.search.bind(app.stockfish);
+ app.stockfish.search=async(fen,opts)=>{const c=rejects.find(x=>x.fen===fen);return c?{move:c.played,depth:16,pv:[c.played],score:{kind:'cp',value:0}}:engineSearch(fen,opts)};
+ try{await app.startPartyReview()}finally{app.stockfish.search=engineSearch}
+ assert.equal(app.state().view,'lesson');assert.equal(app.state().roundLesson.cards[0].quality,'party4-ready');
+ assert(rejects.every(c=>app.lessonBook().cards.find(x=>x.fen===c.fen)?.quality==='party4-skip'));
+ app.state().history.partyLessons=originalCards;
+ console.log('PASS automatic filtering beyond three positions; human-readable evaluation and improvement');
+ // Archive a whole game and browse it without changing its final position.
+ const record={id:'test-game-1',human:'w',level:0,at:Date.now(),moves:['f2f3','e7e5','g2g4','d8h4'],over:{winner:'b',reason:'Schaakmat.'}};
+ const restored=app.restoreArchivedGame(record);assert(restored);assert(app.mate(restored.pos));
+ assert.equal(app.restoreArchivedGame({...record,moves:['a1a8']}),null);
+ app.saveCompletedGame(restored);assert(app.gameArchive().some(g=>g.id===record.id));
+ assert(JSON.parse(store.get('marc-schaakacademie-v1-partijen-v1')).some(g=>g.id===record.id));
+ app.go('analysis');assert(node('#main').innerHTML.includes('Verloren'));
+ app.openReplay(record.id);assert.equal(app.state().view,'replay');
+ assert(node('#main').innerHTML.includes('Gespeelde zetten'));assert(node('#main').innerHTML.includes('Naar mijn partijen'));
+ const review=app.state().reviewGame;const originalFen=app.fen(review.pos);
+ app.duelReplayPick(review,3);await app.analyzeReplayMove(review);
+ assert(review.moves[2].review.exactComparison);assert(node('#main').innerHTML.includes('gelijke zoekdiepte'));
+ assert(app.duelReplayOpen(review,'best'));assert.equal(app.fen(review.pos),originalFen);
+ app.go('duel');assert(node('#main').innerHTML.includes('Hoeveel uitleg wil je?'));
+ console.log('PASS archived game restoration, read-only replay and exact engine comparison');
+ // Finish a real legal sequence on the play page, then explicitly switch into replay.
+ app.duelStart(0,'w','auto');
+ for(const uci of record.moves){const d=app.state().duel;assert(app.duelApply(d,app.move(d.pos,uci)))}
+ app.duelPage();assert.equal(app.state().view,'duel');assert(node('#main').innerHTML.includes('Analyseer deze partij'));
+ const playedGame=app.state().duel;assert(app.gameArchive().some(g=>g.id===playedGame.id));
+ node('#finishAnalyze').onclick();assert.equal(app.state().view,'replay');assert.equal(app.state().reviewGame,playedGame);
+ app.go('duel');assert(node('#main').innerHTML.includes('Nieuwe partij'));node('#finishNew').onclick();assert.equal(app.state().duel,null);
+ console.log('PASS play completion stays on play screen; replay has a separate route and records persist');
+
+ // Assessment uses a separate pool, real engine and board workflow, without changing training progress.
+ const pool=app.assessmentPool();
+ const kinds=Object.fromEntries(['training','opening'].map(k=>[k,pool.filter(x=>x.kind===k).length]));
+ assert.equal(kinds.opening,24);assert(kinds.training>=130);
+ assert.equal(new Set(pool.map(q=>q.fen.split(' ').slice(0,4).join(' '))).size,pool.length);
+ assert(pool.every(q=>app.legal(app.parse(q.fen)).length>0));
+ assert.equal(app.assessmentCategory({kind:'cp',value:-300},'w'),'b');assert.equal(app.assessmentCategory({kind:'cp',value:-300},'b'),'w');assert.equal(app.assessmentCategory({kind:'cp',value:40},'w'),'equal');
+ const oldLog=app.state().history.log.length;
+ app.openAssessment();assert.equal(app.state().view,'assess');assert(node('#main').innerHTML.includes('Wie staat beter?'));
+ const firstFen=app.state().assessment.fen;
+ await app.assessmentEvaluate('equal');assert.equal(app.state().assessment.phase,'move');
+ const result=app.state().assessment.result;assert(result.depth>=11);
+ await app.assessmentMove(app.move(app.parse(firstFen),result.move));assert.equal(app.state().assessment.phase,'result');assert(app.state().assessment.good);
+ assert(node('#main').innerHTML.includes('Je vond een sterke zet'));
+ assert.equal(app.state().history.log.length,oldLog);
+ app.nextAssessment();assert.notEqual(app.state().assessment.fen,firstFen);
+ // Leaving during an engine request must not lock or later overwrite the assessment screen.
+ let resolveSearch;app.stockfish.search=()=>new Promise(resolve=>{resolveSearch=resolve});
+ try{
+  const checking=app.assessmentEvaluate('w');
+  app.go('analysis');app.go('assess');assert.equal(app.state().assessment.phase,'judge');
+  resolveSearch(result);await checking;assert.equal(app.state().assessment.phase,'judge');
+ }finally{app.stockfish.search=engineSearch}
+ console.log('PASS separate random assessment: '+pool.length+' positions ('+kinds.training+' training, '+kinds.opening+' opening), engine evaluation, move comparison and navigation cancellation');
+
  assert(app.weeklyGame(new Date('2026-12-28T01:00Z')).includes('Kasparov'));
  assert(app.weeklyGame(new Date('2027-01-03T23:00Z')).includes('Carlsen'));
  // Each badge is independent and counts distinct first-move solutions.
