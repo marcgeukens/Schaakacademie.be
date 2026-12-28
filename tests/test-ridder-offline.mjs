@@ -11,13 +11,13 @@ class Elem {
  setAttribute(k,v){this[k]=v} addEventListener(){} querySelector(){return null} querySelectorAll(){return []}
 }
 function node(k){if(!nodes.has(k))nodes.set(k,new Elem());return nodes.get(k)}
-globalThis.document={querySelector:k=>node(k),getElementById:k=>node('#'+k),querySelectorAll:()=>[],addEventListener(){}};
+globalThis.document={querySelector:k=>node(k),getElementById:k=>node('#'+k),querySelectorAll:k=>k==='input[name="duelPace"]'?[node("#duelPace")]:[],addEventListener(){}};
 globalThis.window={addEventListener(){},scrollTo(){},matchMedia:()=>({matches:false}),history:{replaceState(){}}};
 globalThis.location={search:'',pathname:'/',protocol:'file:'};
 const store=new Map();Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});
 globalThis.confirm=()=>true;
 globalThis.fetch=async()=>{throw Error('Network disabled for tests')};
-source+='\nexport {parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,mentorRecommendation,levelProfile,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view});';
+source+='\nexport {collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,mentorRecommendation,levelProfile,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view});';
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
@@ -27,11 +27,11 @@ try{
  assert(node('#nav').innerHTML.indexOf('Speel &amp; leer met je coach')<node('#nav').innerHTML.indexOf('Trainingen'));
  // The explanation setting updates the coach's own words without starting a game.
  app.go('duel');
- assert(node('#main').innerHTML.includes('Hoe wil je oefenen?'));
- assert(node('#main').innerHTML.includes('Ik geef feedback op jouw zetten én leg mijn eigen zetten uit.'));
- node('#duelPace').onchange({target:{value:'auto'}});
+ assert(node('#main').innerHTML.includes('Hoeveel uitleg wil je?'));
+ assert(node('#main').innerHTML.includes('Bij mijn zetten hou ik het kort'));
+ node('#duelPace').value='auto';node('#duelPace').onchange();
  assert(node('#duelSetupExplanation').textContent.includes('Bij mijn zetten hou ik het kort'));
- node('#duelPace').onchange({target:{value:'manual'}});
+ node('#duelPace').value='manual';node('#duelPace').onchange();
  assert(node('#duelSetupExplanation').textContent.includes('leg mijn eigen zetten uit'));
  node('#duelLevel').onchange({target:{value:'2'}});
  assert(node('#duelLevelNote').textContent.includes('hoger niveau'));
@@ -80,5 +80,35 @@ try{
  let castle=app.parse('r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1');assert(app.move(castle,'e1g1')&&app.move(castle,'e1c1'));
  let ep=app.parse('4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1');assert(app.move(ep,'e5d6')?.ep);
  let promotion=app.parse('4k3/P7/8/8/8/8/8/4K3 w - - 0 1');assert(app.move(promotion,'a7a8q')?.p==='Q');
+ // Two plies before fool's mate. Only a finished game with a reliable review qualifies.
+ const s0=app.parse(app.START),s1=app.play(s0,app.move(s0,'f2f3')),s2=app.play(s1,app.move(s1,'e7e5'));
+ const best={move:'e2e4',pv:['e2e4'],score:{kind:'cp',value:-50},depth:12};
+ const actual={move:'g2g4',pv:['g2g4','d8h4'],score:{kind:'mate',value:-1},depth:12};
+ const entry={code:'g2g4',color:'w',review:{state:'ready',...app.duelJudgment(s2,'g2g4',best,actual)}};
+ const game={lessonOwner:'',human:'w',moves:[{color:'w'},{color:'b'},entry],snapshots:[{},{},{pos:s2,halfmoves:0}]};
+ assert.equal(app.collectLessons(game).length,0);
+ game.over={reason:'Schaakmat'};
+ assert.equal(app.collectLessons({...game,lessonOwner:'account'}).length,0);
+ const cards=app.collectLessons(game);
+ assert.equal(cards[0].theme,'defense');
+ assert.equal(cards[0].ply,3);
+ app.collectLessons(game);
+ assert.equal(app.lessonBook().cards.length,1);
+ app.beginLessons(cards,false);
+ await app.lessonMove(app.move(s2,'g2g4'));
+ assert.equal(cards[0].seen,0);
+ await app.lessonMove(app.move(s2,'e2e4'));
+ assert.equal(cards[0].streak,0);
+ assert.equal(cards[0].seen,1);
+ assert.equal(JSON.parse(store.get('ridder-partij-v1-gast'))[0].due,cards[0].due);
+ assert.equal(app.fen(s2),app.fen(app.parse(cards[0].fen)));
+ cards[0].due=0;
+ app.beginLessons(cards,false);
+ await app.lessonMove(app.move(s2,'e2e4'));
+ assert.equal(cards[0].streak,1);
+ assert(cards[0].due>Date.now()+2*86400000);
+ assert(app.weeklyGame(new Date('2026-12-28T01:00Z')).includes('Kasparov'));
+ assert(app.weeklyGame(new Date('2027-01-03T23:00Z')).includes('Carlsen'));
+ console.log('PASS guest lessons, replay, review scheduling and weekly games');
  console.log('PASS '+families.length+' opening families, '+openingLessons.length+' lessons, '+moves+' legal half-moves; '+puzzleAnswers+' existing tactical answer moves legal; both guided and self-practice workflows; progress merge, local persistence, engine legality and special moves; home rendering and progressive reveal.');
 }finally{unlinkSync(new URL('../index-test-runtime.mjs',import.meta.url))}

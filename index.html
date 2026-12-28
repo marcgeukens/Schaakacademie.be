@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-RkY2OV/LseTlcT0L5G+l1yDaZElqPB3QdxxIY8CVHks='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-Qgeozv7JlxU8PniD+3yg3pEN0ZT/ApHe5vKvasWtiPc='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
 <style>
 
 :root{
@@ -897,6 +897,36 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 .square.last{background:#d7aa5c;box-shadow:inset 0 0 0 2px #ffe398a0}.square.selected,.preview .tile.mark{background:#e8bc5c;box-shadow:inset 0 0 0 3px #fff0b0}
 .brandmark.ridder-sprite{border-color:#d6a858;background-color:#252e42}
 
+
+.mentor-strip,.lesson-box{padding:16px;margin:12px 0 18px;border:1px solid #48627b;border-radius:14px;background:linear-gradient(115deg,#203753,#152337);color:#f2f6ff;overflow-wrap:anywhere}
+.mentor-strip{display:flex;align-items:center;gap:16px;border-left:4px solid #d5af6c}
+.mentor-strip strong,.lesson-box strong{color:#f6d69a}
+.mentor-strip p,.lesson-box p{margin:5px 0;line-height:1.45}
+.lesson-box button{margin-top:8px;max-width:100%;white-space:normal}
+.lesson-box small{display:block;color:#bccfe0;margin-top:8px}
+.lesson-box summary{cursor:pointer;color:#f6d69a}
+#main .mentor-strip .ridder-sprite[data-mood]{display:block;flex:none;width:clamp(64px,18vw,104px);height:auto;aspect-ratio:1;border-radius:14px}
+.news-tip details{margin:14px 0;cursor:pointer}
+.news-tip a{display:inline-block;margin:8px 0}
+
+.role-face{display:block;flex:none;width:clamp(72px,18vw,108px);aspect-ratio:1;border-radius:12px;background:#172538 url('assets/ridder-rollen.webp') 0 0/200% 200% no-repeat;border:1px solid #536578}
+.role-face.strategist{background-position:0 100%}
+.role-face.sports{background-position:100% 100%}
+.role-face.newsreader{background-position:100% 0;margin-top:12px}
+.topic-menu{border-top:1px solid #344b65;margin:10px 0;padding-top:10px}
+.topic-menu summary,.topic-fold summary{display:flex;align-items:center;gap:10px;font-weight:650;cursor:pointer;list-style:none}
+.topic-menu summary{padding:6px;font-size:14px}
+.topic-menu summary::-webkit-details-marker,.topic-fold summary::-webkit-details-marker{display:none}
+.topic-menu summary:after,.topic-fold summary:after{content:"+";margin-left:auto;color:var(--accent);font-size:20px}
+.topic-menu[open] summary:after,.topic-fold[open] summary:after{content:"−"}
+.topic-menu .role-face{width:38px;border-radius:50%}
+.topic-fold{margin-bottom:12px}
+.topic-list,.topic-fold .training-extra{margin-top:14px}
+.topic-list .topic-row{display:block;text-align:left;width:100%;padding:13px 6px;border:0;border-top:1px solid #3c5269;background:none;color:inherit;border-radius:0;white-space:normal}
+.topic-row span{display:block;font-weight:400;color:#bccfe0;margin-top:4px}
+.topic-list .topic-row:hover,.topic-fold summary:hover,.topic-menu summary:hover{color:var(--accent)}
+.mentor-strip button{margin-top:10px;white-space:normal}
+@media(max-width:720px){.topic-menu{display:none}.mentor-strip{gap:12px;padding:13px}.ridder-feedback .role-face{width:64px}}
 </style><link rel="stylesheet" href="beginner.css"><link rel="icon" type="image/png" sizes="96x96" href="assets/ridder-icon-blue.png">
 <style id="focus-layout">
 /* Oefenstand: het bord en de uitleg vormen samen de werkruimte. */
@@ -1186,14 +1216,16 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 <aside class="sidebar">
  <div class="brand brand-logo"><img src="assets/schaakacademie-domain-logo.webp" width="1000" height="213" alt="schaakacademie.be" fetchpriority="high"></div>
  <nav class="navlinks" id="nav" aria-label="Hoofdnavigatie"></nav>
- <div class="side-heading"><strong>Vaardigheden</strong></div>
- <div class="side-list" id="side"></div>
+ <details class="topic-menu">
+  <summary><span class="role-face strategist" aria-hidden="true"></span>Kies een thema</summary>
+  <div class="side-list" id="side"></div>
+ </details>
  <div class="sidefoot"><span id="profile-state"></span></div>
 </aside><main id="main"><section class="club-home"><h1>Leer gratis schaken met De Ridder</h1><p>Leer schaken in het Nederlands. Speel op je eigen niveau, oefen tactiek en ontdek stap voor stap hoe je beter wordt.</p><p><a href="./leren-schaken.html">Lees de schaakregels voor beginners</a>.</p></section></main></div>
 <script type="module">
 import {Cloud} from './cloud.mjs';
 import {StockfishClient,STOCKFISH_VERSION} from './stockfish-client.mjs?v=19.0.2-1';
-import {createBeginnerCourse} from './beginners.mjs?v=20261228-seo';
+import {createBeginnerCourse} from './beginners.mjs?v=partijles-1';
 import {families,openingLessons as guides,openingById,mergeOpeningProgress,nextOpening} from './openings.mjs?v=20261227-lessen';
 const FILES='abcdefgh', W='w', B='b';
 const opp=c=>c==='w'?'b':'w', color=p=>p&&(/[A-Z]/.test(p)?'w':'b'), type=p=>p?.toUpperCase(), xy=i=>[i%8,Math.floor(i/8)], at=(x,y)=>x>=0&&x<8&&y>=0&&y<8?y*8+x:-1, sq=i=>FILES[i%8]+(8-Math.floor(i/8)), idx=s=>at(FILES.indexOf(s[0]),8-Number(s[1]));
@@ -1303,12 +1335,12 @@ async function sync(){
  }catch(e){if(gen===generation)syncText=!cloud.session||e.status===401?'Opnieuw aanmelden':storage?'Lokaal · opnieuw proberen':'Opslaan mislukt'}
  finally{busy=false;status();if(again){again=false;sync()}}
 }
-function switchProfile(id){generation++;owner=id;history=readLocal();notice='';syncText='';go('home');if(owner)sync()}
+function switchProfile(id){duel=null;roundLesson=null;generation++;owner=id;history=readLocal();notice='';syncText='';go('home');if(owner)sync()}
 function account(){
  const logged=owner&&cloud.session?.user?.id===owner;
- $('#main').innerHTML=header('Mijn account','Je trainingsresultaten en je plaats in een oefenreeks.')+'<section class="panel account"><h2>'+(logged?esc(cloud.session.user.email||'Aangemeld'):'Voortgang meenemen')+'</h2><p id="syncInfo" aria-live="polite"></p>'+
+ $('#main').innerHTML=header('Mijn account','')+mentorStrip(logged?'Je gewone trainingen reizen met je mee. Partijlessen blijven in deze browser.':'Je kunt alles oefenen zonder account. Wil je gewone trainingen op een ander toestel voortzetten? Dan kun je je hier aanmelden.')+'<section class="panel account"><h2>'+(logged?esc(cloud.session.user.email||'Aangemeld'):'Voortgang meenemen')+'</h2><p id="syncInfo" aria-live="polite"></p>'+
  (logged?'<p>Je resultaten worden na elke opgave met je account gesynchroniseerd. Gebruik op je andere toestel hetzelfde account.</p><div class="controls">'+btn('retry','Nu synchroniseren')+btn('logout','Afmelden','secondary')+'</div><p><a id="analyticsLink" href="./statistieken.html" hidden>Bezoekersstatistieken</a></p>':
- '<p>Gebruik het e-mailadres en wachtwoord van de vroegere oefensite of maak een account aan. Zonder account kun je op deze browser oefenen.</p><form id="loginForm"><label>E-mailadres<input type="email" name="email" autocomplete="email" required></label><label>Wachtwoord<input name="password" type="password" autocomplete="current-password" required></label><div class="controls"><button class="primary" type="submit">Aanmelden</button><button class="secondary" type="submit" value="new">Account aanmaken</button></div><p><a href="./wachtwoord.html" class="forgot-password">Wachtwoord vergeten?</a></p></form>')+
+ '<p>Meld je aan of maak een account aan met je e-mailadres.</p><form id="loginForm"><label>E-mailadres<input type="email" name="email" autocomplete="email" required></label><label>Wachtwoord<input name="password" type="password" autocomplete="current-password" required></label><div class="controls"><button class="primary" type="submit">Aanmelden</button><button class="secondary" type="submit" value="new">Account aanmaken</button></div><p><a href="./wachtwoord.html" class="forgot-password">Wachtwoord vergeten?</a></p></form>')+
  '<p id="authNotice" role="status"></p></section><details class="panel lesson"><summary>Privacy en bezoekersstatistieken</summary><p>We tellen bezoeken en trainingsactiviteit zonder extra cookies, IP-adressen of gebruikers-ID’s in de statistiektabel. Alleen de beheerder ziet de telling. Do Not Track en Global Privacy Control worden gerespecteerd.</p></details>';
  status();
  if(logged){const link=$('#analyticsLink');analyticsAllowed().then(allowed=>{if(link&&allowed)link.hidden=false}).catch(()=>{})}
@@ -1424,12 +1456,14 @@ function compareSelf(){
  let c=candidates[0],a=c.rows.slice(0,5).filter(r=>r.correct).length,b=c.rows.slice(-5).filter(r=>r.correct).length,d=b-a;
  return '<section class="panel compare-card"><h2>Vergelijk jezelf</h2><p>'+esc(c.m.short)+' · zelfstandige oplossingen bij nieuwe stellingen</p><div class="compare-grid"><div class="compare-box"><div class="score-label">Bij het begin</div><div class="value">'+a+' van 5</div><div class="progressbar"><i style="width:'+pct(a,5)+'%"></i></div></div><div class="compare-box recent '+(d>0?'good':'')+'"><div class="score-label">Recent</div><div class="value">'+b+' van 5</div><div class="progressbar"><i style="width:'+pct(b,5)+'%"></i></div></div></div><div class="compare-change '+(d<=0?'neutral':'')+'">'+(d>0?'↗ '+d+' meer zelfstandig opgelost':d===0?'Je blijft op hetzelfde resultaat.':'Dit oefenthema verdient nog aandacht.')+'</div><p class="compare-note">Eerste vijf en recentste vijf nieuwe stellingen binnen hetzelfde thema. De opgaven kunnen in moeilijkheid verschillen.</p></section>';
 }
-function nav(){let links=[['home','Mijn Ridder','♞'],['duel','Speel &amp; leer met je coach','♚'],['training','Trainingen','◎'],['beginner','Leren schaken','♟'],['openings','Openingen','♝'],['news','Schaaknieuws','≡'],['progress','Voortgang','↗'],['account','Aanmelden','○']];const pageActive=v=>view===v||(v==='training'&&['module','train','results'].includes(view))||(v==='openings'&&view==='guide');$('#nav').innerHTML=links.map(([v,t,g])=>'<button class="'+(pageActive(v)?'active':'')+'"'+(pageActive(v)?' aria-current="page"':'')+' data-nav="'+v+'"><span class="nav-symbol" aria-hidden="true">'+g+'</span><span '+(v==='account'?'id="identity"':'')+'>'+t+'</span></button>').join('');
+function nav(){let links=[['home','Mijn Ridder','♞'],['duel','Speel &amp; leer met je coach','♚'],['training','Trainingen','◎'],['beginner','Leren schaken','♟'],['openings','Openingen','♝'],['news','Schaaknieuws','≡'],['progress','Voortgang','★'],['account','Aanmelden','○']];const pageActive=v=>view===v||(v==='training'&&['module','train','results'].includes(view))||(v==='openings'&&view==='guide');$('#nav').innerHTML=links.map(([v,t,g])=>'<button class="'+(pageActive(v)?'active':'')+'"'+(pageActive(v)?' aria-current="page"':'')+' data-nav="'+v+'"><span class="nav-symbol" aria-hidden="true">'+g+'</span><span '+(v==='account'?'id="identity"':'')+'>'+t+'</span></button>').join('');
+const bar=$('#nav'),tab=bar.querySelector('[aria-current="page"]');
+if(tab&&bar.scrollWidth>bar.clientWidth)bar.scrollLeft+=tab.getBoundingClientRect().left-bar.getBoundingClientRect().left-(bar.clientWidth-tab.offsetWidth)/2;
 $('#side').innerHTML=modules.map(m=>{let s=skillGoal(m.id);return '<button class="modulebtn '+(active===m.id?'active':'')+'" data-module="'+m.id+'"'+(active===m.id?' aria-current="page"':'')+'><span class="number" aria-hidden="true">'+(s.done?'✓':moduleGlyphs[m.id])+'</span><span class="modtitle">'+esc(m.short)+'</span></button>'}).join('');
 document.querySelectorAll('[data-nav]').forEach(x=>x.onclick=()=>{if(x.dataset.nav==='beginner')beginner.reset();go(x.dataset.nav)});status();document.querySelectorAll('[data-module]').forEach(x=>x.onclick=()=>showModule(x.dataset.module))}
 
 function go(v){session=null;active=null;view=v;guide=null;render();showTop()}
-function render(){trackSection();nav();$('#main').classList.toggle('duel-armour',view==='duel');if(view==='home')home();else if(view==='training')trainingPage();else if(view==='beginner')beginner.render();else if(view==='duel')duelPage();else if(view==='progress')progress();else if(view==='news')newsPage();else if(view==='about')about();else if(view==='module')modPage();else if(view==='train')trainPage();else if(view==='results')resultsPage();else if(view==='openings')openingsPage();else if(view==='guide')guidePage();else if(view==='account')account();status()}
+function render(){trackSection();nav();$('#main').classList.toggle('duel-armour',view==='duel');if(view==='lesson')lessonPage();else if(view==='home')home();else if(view==='training')trainingPage();else if(view==='beginner')beginner.render();else if(view==='duel')duelPage();else if(view==='progress')progress();else if(view==='news')newsPage();else if(view==='about')about();else if(view==='module')modPage();else if(view==='train')trainPage();else if(view==='results')resultsPage();else if(view==='openings')openingsPage();else if(view==='guide')guidePage();else if(view==='account')account();status()}
 function btn(id,label,cls='primary'){return '<button id="'+id+'" class="'+cls+'">'+label+'</button>'}
 function bind(id,fn){let e=document.getElementById(id);if(e)e.onclick=fn}
 function header(title,desc,ey=''){return '<div class="hero"><div>'+(ey?'<div class="eyebrow">'+esc(ey)+'</div>':'')+'<h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p></div></div>'}
@@ -1484,7 +1518,7 @@ function ridderMood(f){
 
 function coachFeedback(f,test=false){
  if(test)return '<div class="feedback '+f.cls+'"><strong>'+esc(f.head)+'</strong>'+esc(f.body)+'</div>';
- return '<div class="feedback ridder-feedback '+f.cls+'" data-emotion="'+ridderMood(f)+'" aria-live="polite">'+ridderPortrait(ridderMood(f))+'<div class="ridder-words"><span class="ridder-name">De Ridder <span class="ridder-emotion">'+esc(moodLabels[ridderMood(f)]||'')+'</span></span><strong>'+esc(f.head)+'</strong>'+(f.choiceHTML||'')+(f.bodyId?'<span id="'+esc(f.bodyId)+'">'+esc(f.body)+'</span>':esc(f.body))+'</div></div>';
+ return '<div class="feedback ridder-feedback '+f.cls+'" data-emotion="'+ridderMood(f)+'" aria-live="polite">'+(view==='openings'?roleFace('strategist'):view==='results'?roleFace('sports'):ridderPortrait(ridderMood(f)))+'<div class="ridder-words"><span class="ridder-name">De Ridder <span class="ridder-emotion">'+esc(moodLabels[ridderMood(f)]||'')+'</span></span><strong>'+esc(f.head)+'</strong>'+(f.choiceHTML||'')+(f.bodyId?'<span id="'+esc(f.bodyId)+'">'+esc(f.body)+'</span>':esc(f.body))+'</div></div>';
 }
 function materialFor(s,c){return s.b.reduce((total,p)=>total+(p&&type(p)!=='K'?(color(p)===c?1:-1)*val[type(p)]:0),0)}
 /* Zetordening voor de oefenpartij. */
@@ -1657,7 +1691,7 @@ function duelStart(level,human,pace='auto'){
  soundUnlock();
  level=Math.max(0,Math.min(duelLevels.length-1,Math.floor(Number(level)||0)));human=human==='b'?'b':'w';
  stockfish.warmup().catch(()=>{});
- const p=parse(START);duel={level,human,pace:['manual','off'].includes(pace)?pace:'auto',lastHumanFeedback:null,lastMoveFeedback:null,hintFeedback:null,hintSource:null,pos:p,last:[],flipped:human==='b',moves:[],snapshots:[],counts:new Map([[duelKey(p),1]]),halfmoves:0,thinking:false,over:null,token:0,praise:null,takeback:false};
+ const p=parse(START);duel={lessonOwner:owner,level,human,pace:['manual','off'].includes(pace)?pace:'auto',lastHumanFeedback:null,lastMoveFeedback:null,hintFeedback:null,hintSource:null,pos:p,last:[],flipped:human==='b',moves:[],snapshots:[],counts:new Map([[duelKey(p),1]]),halfmoves:0,thinking:false,over:null,token:0,praise:null,takeback:false};
  session=null;active=null;guide=null;view='duel';duelPage();showTop();
 }
 function duelApply(d,m){
@@ -1790,13 +1824,13 @@ function duelJudgment(start,played,best,actual){
  const reply=after&&actual.pv?.[0]===played&&actual.pv[1]?move(after,actual.pv[1]):null;
  if(kind==='warning'&&reply){const follow=duelMoveAnalysis(after,reply,play(after,reply));consequence='Na jouw zet is '+describem(after,reply)+' een mogelijke reactie. '+(follow.head!=='Wat verandert er?'?follow.body:'Kijk in de variant hoe de stelling verandert.');}
 
- return {head,kind,body,liveBody,consequence,alternative:alternative?.body||'',bestMove:better?describem(start,better):'',pv:duelPV(start,best.pv),playedPV:duelPV(start,actual.pv,3),same,depth:Math.min(best.depth||0,actual.depth||0)};
+ return {loss,engineMove:best.move,head,kind,body,liveBody,consequence,alternative:alternative?.body||'',bestMove:better?describem(start,better):'',pv:duelPV(start,best.pv),playedPV:duelPV(start,actual.pv,3),same,depth:Math.min(best.depth||0,actual.depth||0)};
 }
 function latestHumanEntry(d){return d.moves.slice().reverse().find(m=>m.color===d.human)}
 function reviewHumanMove(d,entry,snap){
  if(!entry||!snap)return;entry.review={state:'pending'};
  const valid=()=>duel===d&&d.moves.includes(entry);
- const done=()=>{if(valid()&&view==='duel'&&(d.over||latestHumanEntry(d)===entry))refreshDuelEngineReview(d)};
+ const done=()=>{if(valid()&&d.over){collectLessons(d);if(view==='home')home();if(view==='training')trainingPage()}if(valid()&&view==='duel'&&(d.over||latestHumanEntry(d)===entry))refreshDuelEngineReview(d)};
  (async()=>{
   try{
    const start=snap.pos,fenText=duelFullFen(start,snap.halfmoves,d.snapshots.indexOf(snap));
@@ -1868,10 +1902,16 @@ function duelReplayMoveList(d){
  return '<div class="duel-replay-list" id="replayMoves" aria-label="Gespeelde zetten">'+rows.join('')+'</div>';
 }
 function duelReplayPage(d){
+ const cards=collectLessons(d);
+ const own=d.moves.filter(e=>e.color===d.human);
+ const emptyNote=own.some(e=>e.review?.state==='pending')?'Ik bekijk je zetten nog…':
+  own.some(e=>e.review?.state==='unavailable'||e.review?.head==='Moeilijke stelling')?'Ik kon niet alle zetten beoordelen. Er staat geen nieuwe oefening klaar.':'Ik heb deze keer geen duidelijk verbeterpunt gevonden.';
+ const lessonIntro=cards.length?lessonBanner(cards,true):own.length&&!d.over.error?'<p class="subtext">'+emptyNote+'</p>':'';
  const f=duelReplayFrame(d);position=f.pos;last=f.last;flipped=d.flipped;selected=-1;pending=null;
  const result=duelFeedback(d);
- $('#main').innerHTML='<h1 class="duel-a11y-title">Partijanalyse</h1><div class="duel-active duel-replay"><div class="duel-live-actions"><div class="duel-live-ridder">'+ridderPortrait(ridderMood(result),'duel-live-portrait')+'<div><strong>'+esc(duelReplayResultTitle(d))+'</strong><span>'+esc(d.over.reason)+'</span></div></div></div><div class="gamegrid">'+boardPanel(duelReplayControls(d))+'<section class="panel taskpanel">'+duelReplayOverviewHTML(d)+'<div id="duelEngineReview" aria-live="polite">'+duelReplayDetailHTML(d)+'</div><h3 class="duel-moves-title">Gespeelde zetten</h3>'+duelReplayMoveList(d)+'<div class="controls duel-choices">'+btn('replayNew','Nieuwe partij')+(duelCanUndo(d)?btn('replayResume','Zet terug en speel verder','secondary'):'')+'</div></section></div><div class="footerline"><button class="ghost" id="duelHome">Terug naar trainen</button></div></div>';
+ $('#main').innerHTML='<h1 class="duel-a11y-title">Partijanalyse</h1><div class="duel-active duel-replay"><div class="duel-live-actions"><div class="duel-live-ridder">'+ridderPortrait(ridderMood(result),'duel-live-portrait')+'<div><strong>'+esc(duelReplayResultTitle(d))+'</strong><span>'+esc(d.over.reason)+'</span></div></div></div><div class="gamegrid">'+boardPanel(duelReplayControls(d))+'<section class="panel taskpanel">'+lessonIntro+duelReplayOverviewHTML(d)+'<div id="duelEngineReview" aria-live="polite">'+duelReplayDetailHTML(d)+'</div><h3 class="duel-moves-title">Gespeelde zetten</h3>'+duelReplayMoveList(d)+'<div class="controls duel-choices">'+btn('replayNew','Nieuwe partij')+(duelCanUndo(d)?btn('replayResume','Zet terug en speel verder','secondary'):'')+'</div></section></div><div class="footerline"><button class="ghost" id="duelHome">Terug naar trainen</button></div></div>';
  bindBoard();
+ bind('lessonStart',()=>beginLessons(cards,true));
  const update=fn=>{fn();duelReplayPage(d)};
  bind('replayFromStart',()=>update(()=>duelReplayPick(d,0)));bind('replayImprovement',()=>update(()=>duelReplayNextImprovement(d)));bind('replayFirst',()=>update(()=>duelReplaySeek(d,0)));bind('replayLast',()=>update(()=>duelReplaySeek(d,d.replay.branch?d.replay.branch.frames.length-1:d.moves.length)));
  bind('replayPrev',()=>update(()=>duelReplayStep(d,-1)));bind('replayNext',()=>update(()=>duelReplayStep(d,1)));
@@ -1977,6 +2017,158 @@ function fitMobileDuel(returnToTop=false){
  active.style.setProperty('--duel-feedback-height',mobileDuelLayout.feedbackHeight+'px');
 }
 window.addEventListener('resize',()=>fitMobileDuel());
+// Partijlessen staan los van de vaste oefenbank en de online statistieken.
+const lessonCache=new Map();
+let roundLesson=null;
+function lessonBook(){
+ const id='ridder-partij-v1-'+(owner||'gast');
+ if(!lessonCache.has(id)){
+  let cards=[];
+  try{
+   const stored=JSON.parse(localStorage.getItem(id)||'[]');
+   if(Array.isArray(stored)) cards=stored.filter(c=>{
+    try{return moduleFor(c.theme)&&Number.isFinite(c.due)&&Number.isInteger(c.ply)&&move(parse(c.fen),c.best)&&move(parse(c.fen),c.played)}catch{return false}
+   }).slice(0,60);
+  }catch{}
+  lessonCache.set(id,{id,cards,temporary:false});
+ }
+ return lessonCache.get(id);
+}
+function storeLessons(book){
+ try{localStorage.setItem(book.id,JSON.stringify(book.cards));book.temporary=false}
+ catch{book.temporary=true}
+}
+function lessonTheme(s,bad,good,r){
+ if(r.head==='Een matkans gemist')return 'mate';
+ const after=play(s,bad),reply=move(after,r.playedPV[1]?.code||'');
+ if(duelForcedKnightFork(s,good)||(reply&&duelForcedKnightFork(after,reply)))return 'fork';
+ if(r.head==='Matgevaar'||inCheck(s))return 'defense';
+ // Absolute penning: achter het aangevallen stuk staat de koning.
+ function pins(pos,m){
+  const next=play(pos,m),king=next.b.indexOf(next.c==='w'?'K':'k');
+  if(!['B','R','Q'].includes(type(next.b[m.t]))||inCheck(next))return false;
+  return attacks(next.b,m.t).some(i=>{
+   if(color(next.b[i])!==next.c)return false;
+   const board=next.b.slice();board[i]=null;
+   return attacks(board,m.t).includes(king);
+  });
+ }
+ if(pins(s,good)||(reply&&pins(after,reply)))return 'pin';
+ if(s.b.filter(Boolean).length<=7)return 'endgame';
+ if(s.b[good.t]||good.ep)return 'vision';
+ return 'defense';
+}
+function collectLessons(d){
+ if(!d.over||d.over.error||d.lessonOwner!==owner)return [];
+ const book=lessonBook(),items=[];
+ let changed=false;
+ d.moves.forEach((entry,i)=>{
+  const r=entry.review;
+  if(entry.color!==d.human||r?.state!=='ready'||!(r.kind==='warning'||r.head==='Kan beter'))return;
+  const snap=d.snapshots[i],s=snap.pos,best=r.pv[0]?.code;
+  if(!best||best===entry.code||best!==r.engineMove||!move(s,best))return;
+  const f=duelFullFen(s,snap.halfmoves,i);
+  let card=book.cards.find(c=>c.fen===f&&c.played===entry.code);
+  if(!card){
+   card={fen:f,ply:i+1,played:entry.code,best,theme:lessonTheme(s,move(s,entry.code),move(s,best),r),
+    why:r.body,reply:r.consequence,idea:r.alternative,line:r.pv.map(x=>x.text).join(' · '),
+    due:0,streak:0,seen:0,weight:r.loss||0};
+   book.cards.unshift(card);changed=true;
+  }
+  items.push(card);
+ });
+ items.sort((a,b)=>b.weight-a.weight);
+ if(changed){book.cards=book.cards.slice(0,60);storeLessons(book)}
+ return items.slice(0,5);
+}
+function lessonBanner(cards,finished=false){
+ if(!cards.length)return '';
+ const due=cards.filter(c=>c.due<=Date.now()).length;
+ const text=finished?'Speel je eigen zetten opnieuw. Ik heb de belangrijkste momenten voor je gekozen.':
+  due?due+' klaar om te oefenen. Begin met de stellingen die je nog lastig vond.':'Goed gewerkt! De volgende herhaling is op '+new Date(Math.min(...cards.map(c=>c.due))).toLocaleDateString('nl-BE')+'.';
+ return '<section class="lesson-box"><strong>♞ &nbsp; '+(finished?'Leer uit deze partij':'Mijn partijlessen')+'</strong><p>'+text+'</p>'+
+ btn('lessonStart',finished?'Oefen deze partij ('+cards.length+')':due?'Start herhaling':'Nog eens oefenen')+
+ '<small>'+(lessonBook().temporary?'Opslaan lukt niet. Deze lessen blijven alleen in dit tabblad.':'Op dit toestel · geen account nodig')+'</small></section>';
+}
+function lessonHome(){
+ const cards=lessonBook().cards;
+ return cards.length?lessonBanner(cards):'';
+}
+function beginLessons(cards,fromGame){
+ if(!cards.length)return;
+ roundLesson={cards,fromGame,i:0,first:0,book:lessonBook()};
+ loadLesson();go('lesson');
+}
+function loadLesson(){
+ const l=roundLesson,c=l.cards[l.i];
+ position=parse(c.fen);flipped=position.c==='b';selected=-1;pending=null;last=[];
+ l.step={hint:0,tries:0,done:false,busy:false,message:''};
+}
+function lessonPage(){
+ const l=roundLesson,c=l.cards[l.i],t=l.step;
+ if(!c){
+  const themes=[...new Set(l.cards.map(x=>x.theme))];
+  const nextDate=new Date(Math.min(...l.cards.map(c=>c.due))).toLocaleDateString('nl-BE');
+  $('#main').innerHTML='<section class="panel lesson"><h1>Partijles afgerond</h1>'+coachFeedback({cls:'good',head:l.first+' van '+l.cards.length+' meteen gevonden',body:'Je volgende herhaling staat klaar op '+nextDate+'. Hieronder kun je verder oefenen met dezelfde thema’s.'})+
+   '<h2>Probeer het in een andere stelling</h2>'+themes.map(id=>'<div class="lesson-box"><p>'+esc(moduleFor(id).tip)+'</p>'+btn('extra-'+id,moduleFor(id).short+' · 3 oefeningen')+'</div>').join('')+lessonExit()+'</section>';
+  for(const id of themes)bind('extra-'+id,()=>{active=id;start('practice',choose(id,3))});
+  bindLessonExit();return;
+ }
+ const s=parse(c.fen),best=move(s,c.best),mod=moduleFor(c.theme);
+ const prompt=t.busy?'Ik vergelijk je zet met Stockfish…':t.hint===2?'Probeer het stuk op '+sq(best.f)+'.':t.hint===1?mod.tip:'Welke zet zou je nu spelen? Zoek eerst naar schaakzetten, slagzetten en dreigingen.';
+ const answer=t.done?'<div class="lesson-box"><strong>In de partij · '+esc(describem(s,move(s,c.played)))+'</strong><p>'+esc(c.why)+' '+esc(c.reply)+'</p><strong>Mijn voorstel · '+esc(describem(s,best))+'</strong><p>'+esc(c.idea)+'</p><details><summary>Mogelijk vervolg</summary><p>'+esc(c.line)+'</p></details></div>':'';
+ $('#main').innerHTML='<div class="gamegrid">'+boardPanel()+'<section class="panel taskpanel"><span class="pill">Partijles '+(l.i+1)+' / '+l.cards.length+'</span><h2>Zet '+Math.ceil(c.ply/2)+' · '+mod.short+'</h2>'+
+ coachFeedback({cls:t.done?'good':t.tries?'warning':'',head:t.done?t.revealed?'Bekijk de oplossing':'Goed gevonden!':s.c==='w'?'Jij speelt met wit':'Jij speelt met zwart',body:t.done?t.message:(t.busy?'':t.message+' ')+prompt})+answer+
+ '<div class="controls">'+(t.done?btn('lessonNext',l.i+1===l.cards.length?'Bekijk resultaat':'Volgende stelling'):t.busy?'':(t.hint<2?btn('lessonHint',t.hint?'Toon het stuk':'Geef een hint','secondary'):'')+btn('lessonShow','Toon oplossing','ghost'))+'</div>'+lessonExit()+'</section></div>';
+ bindBoard();bindLessonExit();
+ bind('lessonHint',()=>{t.hint++;if(t.hint===2){selected=best.f}lessonPage()});
+ bind('lessonShow',()=>finishLesson(best,true));
+ bind('lessonNext',()=>{if(++l.i<l.cards.length)loadLesson();lessonPage();showTop()});
+}
+function lessonExit(){
+ return (lessonBook().temporary?'<p>Opslaan lukt niet. Hou dit tabblad open.</p>':'')+'<div class="controls">'+(roundLesson.fromGame?btn('lessonBack','Terug naar partij','secondary'):'')+btn('lessonHome','Mijn Ridder','ghost')+'</div>';
+}
+function bindLessonExit(){
+ bind('lessonBack',()=>go('duel'));bind('lessonHome',()=>go('home'));
+}
+function finishLesson(m,revealed){
+ const l=roundLesson,c=l.cards[l.i],t=l.step;
+ if(t.done)return;
+ t.done=true;t.revealed=revealed;selected=-1;last=[m.f,m.t];position=play(position,m);
+ const clean=!revealed&&!t.hint&&!t.tries;
+ if(clean)l.first++;
+ const now=Date.now(),early=c.due>now;
+ if(!clean)c.streak=0;
+ else if(c.due<=now)c.streak=Math.min(4,c.streak+1);
+ c.seen++;
+ if(!early||!clean)c.due=now+[1,3,7,14,30][c.streak]*86400000;
+ t.message=(revealed?'Bekijk wat er verandert. ':code(m)!==c.best?'Ook jouw zet is sterk volgens Stockfish. ':'Dat is de zet die ik voorstelde. ')+'Herhaling op '+new Date(c.due).toLocaleDateString('nl-BE')+'.';
+ storeLessons(l.book);lessonPage();
+}
+async function lessonMove(m){
+ const l=roundLesson,t=l.step,c=l.cards[l.i],a=code(m);
+ if(t.done||t.busy)return;
+ selected=-1;
+ if(a===c.best)return finishLesson(m,false);
+ if(a===c.played){t.tries++;t.message='Dit was je partijzet. '+c.why;lessonPage();return}
+ t.busy=true;lessonPage();
+ const currentStep=()=>view==='lesson'&&roundLesson?.step===t;
+ try{
+  const opts={depth:12,movetime:450};
+  const best=await stockfish.search(c.fen,opts);
+  if(!currentStep())return;
+  if(best.move===a)return finishLesson(m,false);
+  const actual=await stockfish.search(c.fen,{...opts,searchmove:a});
+  if(!currentStep())return;
+  if(actual.move!==a||!best.move)throw Error();
+  const r=duelJudgment(position,a,best,actual);
+  if(r.kind==='good')return finishLesson(m,false);
+  if(r.loss===null)throw Error();
+  t.tries++;t.message=r.body+' '+r.consequence;
+ }catch{t.message='Ik kon deze zet niet vergelijken. Hij telt niet als fout. Probeer een andere zet of vraag een hint.'}
+ finally{t.busy=false;if(currentStep()&&!t.done)lessonPage()}
+}
+
 function mentorRecommendation(){
  const r=suggest(),p=levelProfile(),e=experience(),paused=continuation(),errors=all.filter(q=>history.attempts[q.id]&&!history.attempts[q.id].last);
  if(paused)return {mood:'listen',head:'Welkom terug! We gaan verder.',body:'Je vorige training staat nog klaar. We nemen de draad weer op.',label:'Hervat mijn training',run:resume};
@@ -2001,22 +2193,40 @@ function bindCoach(){
 }
 
 
+function bindLessonHome(){bind('lessonStart',()=>{
+ const cards=lessonBook().cards.slice().sort((a,b)=>a.due-b.due||b.weight-a.weight);
+ const due=cards.filter(c=>c.due<=Date.now());
+ beginLessons((due.length?due:cards).slice(0,5),false);
+});}
 function home(){
- $('#main').innerHTML='<div class="club-home">'+coachHTML()+'<div class="panel home-train-entry"><div><h2>Trainingen</h2><p>Kies een thema, oefen tactiek of doe een niveautoets.</p></div>'+btn('toTrainings','Naar trainingen ›')+'</div>'+beginner.homeHTML()+'<section class="panel lesson"><h2>Mijn ontwikkeling</h2>'+xpCard(false)+'<div class="controls">'+btn('homeProgress','Bekijk mijn voortgang','secondary')+'</div></section>'+levelCard()+'</div>';
- beginner.bindHome();bindCoach();bind('ridderPlay',()=>go('duel'));bind('toTrainings',()=>go('training'));bind('homeProgress',()=>go('progress'));
+ $('#main').innerHTML='<div class="club-home">'+coachHTML()+lessonHome()+'<div class="panel home-train-entry"><div><h2>Trainingen</h2><p>Kies een thema, oefen tactiek of doe een niveautoets.</p></div>'+btn('toTrainings','Naar trainingen ›')+'</div>'+beginner.homeHTML()+'<section class="panel lesson"><h2>Mijn ontwikkeling</h2>'+xpCard(false)+'<div class="controls">'+btn('homeProgress','Bekijk mijn voortgang','secondary')+'</div></section>'+levelCard()+'</div>';
+ bindLessonHome();beginner.bindHome();bindCoach();bind('ridderPlay',()=>go('duel'));bind('toTrainings',()=>go('training'));bind('homeProgress',()=>go('progress'));
+}
+function roleFace(role){
+ return '<span class="role-face '+role+'" aria-hidden="true"></span>';
+}
+function mentorStrip(words,armour=false,action=''){
+ return '<div class="mentor-strip">'+(armour?ridderPortrait('approve','begin-ridder'):roleFace(view==='progress'?'sports':view==='module'?'strategist':'teacher'))+'<div><strong>De Ridder</strong><p>'+esc(words)+'</p>'+action+'</div></div>';
 }
 function trainingPage(){
  const r=suggest(),paused=continuation(),errors=all.filter(p=>history.attempts[p.id]&&!history.attempts[p.id].last).length;
- const cards=modules.map(m=>{const g=skillGoal(m.id);return '<article class="panel training-theme"><div class="training-theme-title"><span class="lesson-symbol" aria-hidden="true">'+moduleGlyphs[m.id]+'</span><h2>'+esc(m.title.replace(/^\d+\. /,''))+'</h2></div><p>'+esc(m.skill)+'</p><div class="training-theme-progress"><span>'+g.step+' / '+TARGET+' zelfstandig opgelost</span><div class="progressbar"><i style="width:'+g.pct+'%"></i></div></div><div class="controls"><button class="primary" data-practice="'+m.id+'">Oefen 5 stellingen</button><button class="secondary" data-open="'+m.id+'">Les &amp; opties</button></div></article>'}).join('');
- $('#main').innerHTML=header('Trainingen','Kies wat je wilt oefenen.')+'<section class="panel training-recommend"><div><h2>'+(paused?'Hervat je vorige training':'Aanbevolen voor jou: '+esc(r.m.short))+'</h2><p>'+(paused?'Ga verder waar je gebleven was.':esc(r.m.skill))+'</p></div><div class="controls">'+(paused?btn('resumeTraining','Hervat training'):btn('daily','Oefen 5 stellingen')+btn('longer','Oefen 10 stellingen','secondary'))+'</div></section><h2 class="training-heading">Kies een thema</h2><div class="training-grid">'+cards+'</div><h2 class="training-heading">Meer trainen</h2><div class="training-grid training-extra"><button class="secondary" id="diagnostic"><strong>Niveautoets</strong><small>Ontdek waar je best begint.</small></button><button class="secondary" id="review"><strong>Herhaal je fouten</strong><small>'+(errors?errors+' gemiste stellingen':'Nog geen gemiste stellingen')+'</small></button><button class="secondary" id="mixed"><strong>Gemengde tactiek</strong><small>Herken het patroon zelf.</small></button><button class="secondary" id="homeOpenings"><strong>Openingen</strong><small>Begrijp de eerste zetten.</small></button></div>';
- bind('resumeTraining',resume);bind('daily',()=>startPersonal(5));bind('longer',()=>startPersonal(10));bind('diagnostic',()=>start('diagnostic',modules.flatMap(m=>shuffle(getMod(m.id)).slice(0,2))));bind('mixed',startMixed);bind('review',review);bind('homeOpenings',()=>go('openings'));
+ const cards=modules.map(m=>'<button class="topic-row" data-open="'+m.id+'"><strong>'+esc(m.short)+'</strong><span>'+esc(m.skill)+'</span></button>').join('');
+ const words=paused?'Je training ligt nog klaar. Zullen we verdergaan?':'Vandaag oefenen we '+r.m.short.toLowerCase()+'. '+r.m.tip;
+ const action=paused?btn('resumeTraining','Hervat training'):btn('daily','Oefen 5 stellingen');
+ $('#main').innerHTML=header('Trainingen','')+mentorStrip(words,true,action)+lessonHome()+
+ '<details class="panel topic-fold"><summary>Kies een thema</summary><div class="topic-list">'+cards+'</div></details>'+
+ '<details class="panel topic-fold"><summary>Meer manieren om te oefenen</summary><div class="training-grid training-extra">'+
+ btn('longer','Oefen 10 stellingen','secondary')+btn('diagnostic','Niveautoets','secondary')+
+ btn('review','Herhaal je fouten ('+errors+')','secondary')+btn('mixed','Gemengde tactiek','secondary')+
+ btn('homeOpenings','Openingen','secondary')+'</div></details>';
+ bindLessonHome();bind('resumeTraining',resume);bind('daily',()=>startPersonal(5));bind('longer',()=>startPersonal(10));bind('diagnostic',()=>start('diagnostic',modules.flatMap(m=>shuffle(getMod(m.id)).slice(0,2))));bind('mixed',startMixed);bind('review',review);bind('homeOpenings',()=>go('openings'));
  document.querySelectorAll('[data-open]').forEach(x=>x.onclick=()=>showModule(x.dataset.open));
- document.querySelectorAll('[data-practice]').forEach(x=>x.onclick=()=>{active=x.dataset.practice;start('practice',personalSet(active,5))});
+
 }
 function showModule(id){view='module';active=id;session=null;render();showTop()}
 
 function modPage(){let m=moduleFor(active),s=stats(active),g=skillGoal(active);
- $('#main').innerHTML=header(m.title.replace(/^\d+\. /,''),m.skill)+'<div class="panel"><h2>Zo denk je</h2><ul>'+m.theory.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul><div class="feedback"><strong>Vuistregel</strong>'+esc(m.tip)+'</div><div class="lesson-actions controls">'+btn('example','Bekijk voorbeeld','secondary')+btn('practice','Oefen 5 stellingen')+btn('practiceLong','Oefen 10 stellingen','secondary')+btn('test','Toets zonder hints','secondary')+'</div><p class="smallnote">In een toets telt enkel de eerste zet.</p></div><div class="panel lesson"><h2>Jouw oefendoel</h2><div class="level-target"><strong>'+g.step+' van '+TARGET+' verschillende stellingen zelfstandig juist</strong><span class="muted">'+(g.done?'Doel behaald':'')+'</span></div><div class="progressbar"><i style="width:'+g.pct+'%"></i></div><p class="smallnote">'+(g.done?'Blijf oefenen om deze vaardigheid te onderhouden.':'Los de stellingen zelfstandig op, zonder hints of eerdere foute zetten.')+'</p><div class="statsgrid"><div class="stat"><div class="value">'+g.n+'</div><div class="small">ooit zelfstandig opgelost</div></div><div class="stat"><div class="value">'+(s.seen?s.rate+'%':'—')+'</div><div class="small">eerste poging juist</div></div><div class="stat"><div class="value">'+(s.recent?s.recentRate+'%':'—')+'</div><div class="small">recent zelfstandig juist</div></div></div></div>';
+ $('#main').innerHTML=header(m.title.replace(/^\d+\. /,''),m.skill)+'<div class="panel"><h2>Zo denk je</h2><ul>'+m.theory.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+mentorStrip(m.tip)+'<div class="lesson-actions controls">'+btn('example','Bekijk voorbeeld','secondary')+btn('practice','Oefen 5 stellingen')+btn('practiceLong','Oefen 10 stellingen','secondary')+btn('test','Toets zonder hints','secondary')+'</div><p class="smallnote">In een toets telt enkel de eerste zet.</p></div><div class="panel lesson"><h2>Jouw oefendoel</h2><div class="level-target"><strong>'+g.step+' van '+TARGET+' verschillende stellingen zelfstandig juist</strong><span class="muted">'+(g.done?'Doel behaald':'')+'</span></div><div class="progressbar"><i style="width:'+g.pct+'%"></i></div><p class="smallnote">'+(g.done?'Blijf oefenen om deze vaardigheid te onderhouden.':'Los de stellingen zelfstandig op, zonder hints of eerdere foute zetten.')+'</p><div class="statsgrid"><div class="stat"><div class="value">'+g.n+'</div><div class="small">ooit zelfstandig opgelost</div></div><div class="stat"><div class="value">'+(s.seen?s.rate+'%':'—')+'</div><div class="small">eerste poging juist</div></div><div class="stat"><div class="value">'+(s.recent?s.recentRate+'%':'—')+'</div><div class="small">recent zelfstandig juist</div></div></div></div>';
 
  bind('example',()=>start('example',[getMod(active)[0]]));bind('practice',()=>start('practice',personalSet(active,5)));bind('practiceLong',()=>start('practice',personalSet(active,10)));bind('test',()=>start('test',shuffle(getMod(active)).slice(0,10)))
 }
@@ -2076,7 +2286,7 @@ function picture(){
  const arrows=[],rings=[];
  const add=(a,b,k,label)=>{if(a>=0&&a<64&&b>=0&&b<64&&a!==b&&!arrows.some(x=>x.a===a&&x.b===b&&x.k===k))arrows.push({a,b,k,label})};
  const ring=(i,k,label)=>{if(i>=0&&i<64&&!rings.some(x=>x.i===i&&x.k===k))rings.push({i,k,label})};
- if(view==='duel'&&duel&&last.length===2){add(last[0],last[1],'move',(duel.over?'Getoonde zet: '+duelReplayFrame(duel).text:'Laatste zet: '+duel.moves.at(-1)?.text)+'.')}else if(view==='guide'&&guide){
+ if(view==='lesson'&&last.length===2){add(last[0],last[1],'move','Oefenzet: '+sq(last[0])+' → '+sq(last[1]))}else if(view==='duel'&&duel&&last.length===2){add(last[0],last[1],'move',(duel.over?'Getoonde zet: '+duelReplayFrame(duel).text:'Laatste zet: '+duel.moves.at(-1)?.text)+'.')}else if(view==='guide'&&guide){
   const step=guide.line[guideIndex];
   if(step&&(guideMode!=='practice'||guideReveal))add(idx(step[0].slice(0,2)),idx(step[0].slice(2,4)),'next','Volgende zet: '+describem(position,move(position,step[0]))+'.');
  }else if(view==='train'&&session){
@@ -2163,11 +2373,11 @@ function pieceMarkup(p){return '<span class="piece '+color(p)+'" aria-hidden="tr
 const moodLabels={rest:'Rustig',listen:'Nieuwsgierig',pleased:'Blij',think:'In gedachten',reassure:'Bemoedigend',impressed:'Onder de indruk',approve:'Trots',alert:'Geschrokken',skeptic:'Twijfelend',win:'Tevreden',gracious:'Sportief',relief:'Opgelucht',concern:'Bezorgd',draw:'Respect'};
 
 function boardHTML(s){let order=flipped?Array.from({length:64},(_,i)=>63-i):Array.from({length:64},(_,i)=>i),moves=selected<0?[]:legal(s).filter(m=>m.f===selected),q=session&&view==='train'?current():null,hs=q&&hint>0&&!solved?[idx(q.answers[0].slice(0,2)),...(hint>1?[idx(q.answers[0].slice(2,4))]:[])]:[];return '<div class="board" id="board" role="grid" aria-label="Interactief schaakbord">'+order.map((i,j)=>{let p=s.b[i],classes=['square',(i%8+Math.floor(i/8))%2?'dark':'light',i===selected?'selected':'',p===(s.c==='w'?'K':'k')&&inCheck(s)?'in-check':'',last.includes(i)?'last':'',moves.some(m=>m.t===i)?'legal':'',p?'occupied':'',q&&!solved&&q.target.includes(sq(i))?'target':'',hs.includes(i)?'hint':''].join(' ');return '<button role="gridcell" title="'+sq(i)+(p?' '+(color(p)==='w'?'wit ':'zwart ')+names[type(p)]:'')+'" class="'+classes+'" data-square="'+i+'">'+(j%8===0?'<span class="coord rank">'+(8-Math.floor(i/8))+'</span>':'')+(j>=56?'<span class="coord file">'+FILES[i%8]+'</span>':'')+(p?pieceMarkup(p):'')+'</button>'}).join('')+'</div>'+boardOverlay()}
-function boardPanel(replayControls=''){let q=session&&view==='train'?current():null,s=q?parse(q.fen):position;return '<div class="panel boardpanel"><div class="board-top"><span class="turnpill"><span class="dot '+(position.c==='b'?'black':'')+'"></span>'+(solved&&q?'Stelling na antwoord':view==='duel'&&duel?.over&&!duelReplayInit(duel).branch&&duelReplayInit(duel).ply===duel.moves.length?'Partij afgelopen':position.c==='w'?'Wit aan zet':'Zwart aan zet')+'</span>'+'<span class="subtext">'+(q?'Oefenstelling':view==='duel'?(duel?.over?'Partijanalyse':'Oefenpartij'):'Openingsbord')+'</span></div><div class="boardwrap" id="boardwrap">'+boardHTML(position)+'</div>'+replayControls+'<div class="boardfoot"><span>'+ (q&&solved?'Bekijk de uitleg en ga verder.':duel?.over&&view==='duel'?'Blader door de zetten met de knoppen.':'Kies een stuk en tik of klik op het doelveld.')+'</span>'+btn('flip','Draai bord','secondary')+'<button id="arrows-toggle" class="secondary" aria-pressed="'+showArrows+'">'+(showArrows?'Verberg pijlen':'Toon pijlen')+'</button>'+soundButton('soundBoard')+'</div><div id="boardlegend">'+visualLegend()+'</div></div>'}
+function boardPanel(replayControls=''){let q=session&&view==='train'?current():null,s=q?parse(q.fen):position;return '<div class="panel boardpanel"><div class="board-top"><span class="turnpill"><span class="dot '+(position.c==='b'?'black':'')+'"></span>'+((solved&&q||view==='lesson'&&roundLesson.step.done)?'Stelling na antwoord':view==='duel'&&duel?.over&&!duelReplayInit(duel).branch&&duelReplayInit(duel).ply===duel.moves.length?'Partij afgelopen':position.c==='w'?'Wit aan zet':'Zwart aan zet')+'</span>'+'<span class="subtext">'+(q?'Oefenstelling':view==='duel'?(duel?.over?'Partijanalyse':'Oefenpartij'):view==='lesson'?'Jouw partij':'Openingsbord')+'</span></div><div class="boardwrap" id="boardwrap">'+boardHTML(position)+'</div>'+replayControls+'<div class="boardfoot"><span>'+ ((q&&solved||view==='lesson'&&roundLesson.step.done)?'Bekijk de uitleg en ga verder.':duel?.over&&view==='duel'?'Blader door de zetten met de knoppen.':'Kies een stuk en tik of klik op het doelveld.')+'</span>'+btn('flip','Draai bord','secondary')+'<button id="arrows-toggle" class="secondary" aria-pressed="'+showArrows+'">'+(showArrows?'Verberg pijlen':'Toon pijlen')+'</button>'+soundButton('soundBoard')+'</div><div id="boardlegend">'+visualLegend()+'</div></div>'}
 function bindBoard(){bindSoundToggles();document.querySelectorAll('[data-square]').forEach(e=>e.onclick=()=>clickSquare(+e.dataset.square));bind('flip',()=>{flipped=!flipped;if(view==='duel'&&duel)duel.flipped=flipped;refreshBoard()});bind('arrows-toggle',()=>{showArrows=!showArrows;refreshVisuals()})}
 function refreshBoard(){let w=$('#boardwrap');if(w){w.innerHTML=boardHTML(position);bindBoard();const l=$('#boardlegend');if(l)l.innerHTML=visualLegend()}}
-function clickSquare(i){if(view==='duel'&&(!duel||duel.over||duel.thinking||duel.pos.c!==duel.human))return;if(view==='train'&&(solved||demo))return;if(view==='guide'&&guideIndex>=guide.line.length)return;if(selected===i){selected=-1;refreshBoard();return}if(selected>=0){let a=legal(position).filter(m=>m.f===selected&&m.t===i);if(a.length>1){pending=a;let modal=document.createElement('div');modal.className='promomodal';modal.innerHTML='<div class="promobox"><strong>Promoveer tot</strong><div>'+a.map(m=>'<button data-promo="'+m.p+'">'+symbols[position.c==='w'?m.p:m.p.toLowerCase()]+'</button>').join('')+'</div>'+btn('cancelPromo','Annuleren','secondary')+'</div>';$('#boardwrap').appendChild(modal);modal.querySelectorAll('[data-promo]').forEach(e=>e.onclick=()=>{let m=pending.find(m=>m.p===e.dataset.promo);pending=null;modal.remove();submitMove(m)});bind('cancelPromo',()=>{pending=null;modal.remove()});return}if(a.length===1){submitMove(a[0]);return}}
-if(color(position.b[i])===position.c){selected=i;refreshBoard()}else if(selected>=0){if(view==='duel'){selected=-1;refreshBoard();return}feedback={cls:'warning',head:'Geen legale zet',body:'Kies een legaal doelveld. Dit telt niet als poging.'};selected=-1;if(view==='guide'){guidePage();return}refreshBoard();refreshTask()}}
+function clickSquare(i){if(view==='lesson'&&(roundLesson.step.busy||roundLesson.step.done))return;if(view==='duel'&&(!duel||duel.over||duel.thinking||duel.pos.c!==duel.human))return;if(view==='train'&&(solved||demo))return;if(view==='guide'&&guideIndex>=guide.line.length)return;if(selected===i){selected=-1;refreshBoard();return}if(selected>=0){let a=legal(position).filter(m=>m.f===selected&&m.t===i);if(a.length>1){pending=a;let modal=document.createElement('div');modal.className='promomodal';modal.innerHTML='<div class="promobox"><strong>Promoveer tot</strong><div>'+a.map(m=>'<button data-promo="'+m.p+'">'+symbols[position.c==='w'?m.p:m.p.toLowerCase()]+'</button>').join('')+'</div>'+btn('cancelPromo','Annuleren','secondary')+'</div>';$('#boardwrap').appendChild(modal);modal.querySelectorAll('[data-promo]').forEach(e=>e.onclick=()=>{let m=pending.find(m=>m.p===e.dataset.promo);pending=null;modal.remove();submitMove(m)});bind('cancelPromo',()=>{pending=null;modal.remove()});return}if(a.length===1){submitMove(a[0]);return}}
+if(color(position.b[i])===position.c){selected=i;refreshBoard()}else if(selected>=0){if(view==='duel'||view==='lesson'){selected=-1;refreshBoard();return}feedback={cls:'warning',head:'Geen legale zet',body:'Kies een legaal doelveld. Dit telt niet als poging.'};selected=-1;if(view==='guide'){guidePage();return}refreshBoard();refreshTask()}}
 function whyWrong(q,s,m){
  const n=play(s,m),replies=legal(n),target=m.t,piece=type(s.b[m.f]),cap=s.b[m.t],kingIndex=n.b.indexOf(n.c==='w'?'K':'k');
  const recapture=replies.find(r=>r.t===target);
@@ -2203,7 +2413,7 @@ function whyWrong(q,s,m){
  }
  return 'Deze zet voldoet niet aan het concrete doel van de opgave.';
 }
-function submitMove(m){if(view==='duel'){duelHumanMove(m);return}if(view==='guide'){guideSubmit(m);return}let q=current(),a=code(m);selected=-1;if(q.answers.includes(a)){playSfx(inCheck(play(position,m))?'check':position.b[m.t]||m.ep?'capture':'good');solved=true;position=play(position,m);last=[m.f,m.t];feedback={cls:'good',head:'Juist'+(mistakes===0&&hint===0?' — zelfstandig!':'!'),body:(q.explanations?.[a]||q.explain)+(q.answers.length>1?' Er bestaat meer dan één juiste oplossing.':'')};record(mistakes===0&&hint===0,false);trainPage()}else{if(!isTest())playSfx('undo');mistakes++;if(!isTest())checkpoint();let why=whyWrong(q,position,m);if(isTest()){solved=true;reveal=true;record(false,true);feedback={cls:'bad',head:'Niet juist op de eerste poging',body:why+' Voorbeeldoplossing: '+q.explain};let good=move(position,q.answers[0]);playSfx(moveSfx(position,good));position=play(position,good);last=[good.f,good.t];trainPage()}else{feedback={cls:'bad',head:'Nog niet. Probeer opnieuw.',body:why};refreshBoard();refreshTask()}}}
+function submitMove(m){if(view==='lesson'){lessonMove(m);return}if(view==='duel'){duelHumanMove(m);return}if(view==='guide'){guideSubmit(m);return}let q=current(),a=code(m);selected=-1;if(q.answers.includes(a)){playSfx(inCheck(play(position,m))?'check':position.b[m.t]||m.ep?'capture':'good');solved=true;position=play(position,m);last=[m.f,m.t];feedback={cls:'good',head:'Juist'+(mistakes===0&&hint===0?' — zelfstandig!':'!'),body:(q.explanations?.[a]||q.explain)+(q.answers.length>1?' Er bestaat meer dan één juiste oplossing.':'')};record(mistakes===0&&hint===0,false);trainPage()}else{if(!isTest())playSfx('undo');mistakes++;if(!isTest())checkpoint();let why=whyWrong(q,position,m);if(isTest()){solved=true;reveal=true;record(false,true);feedback={cls:'bad',head:'Niet juist op de eerste poging',body:why+' Voorbeeldoplossing: '+q.explain};let good=move(position,q.answers[0]);playSfx(moveSfx(position,good));position=play(position,good);last=[good.f,good.t];trainPage()}else{feedback={cls:'bad',head:'Nog niet. Probeer opnieuw.',body:why};refreshBoard();refreshTask()}}}
 function record(correct,shown){if(demo)return;let q=current(),old=history.attempts[q.id];let row={uid:session.uid+'-'+session.i,id:q.id,mod:q.mod,correct,shown,mode:session.mode,ts:Date.now()};history.attempts[q.id]={first:old?old.first:correct,last:correct,count:(old?.count||0)+1};history.log.push(row);sessionResults.push(row);if(session.i===session.qs.length-1){history.sessions.push({uid:session.uid,mode:session.mode,total:sessionResults.length,correct:sessionResults.filter(r=>r.correct).length,ts:Date.now()});delete history.runs[session.uid];trackEvent('training_complete',false);save()}else checkpoint()}
 function showAnswer(){let q=current();if(solved)return;if(!demo&&isTest())return;let m=move(position,q.answers[0]);playSfx(moveSfx(position,m));position=play(position,m);last=[m.f,m.t];selected=-1;solved=true;reveal=true;feedback={cls:'warning',head:demo?'Zo werkt het':'Oplossing bekeken',body:(q.explanations?.[code(m)]||q.explain)+(q.answers.length>1?' Er bestaat meer dan één juiste oplossing.':'')};record(false,true);trainPage()}
 function nextPuzzle(){if(!solved)return;if(session.i+1<session.qs.length){session.i++;loadPuzzle();trainPage();showTop()}else{if(demo){showModule(active);return}view='results';render();showTop()}}
@@ -2225,7 +2435,7 @@ function resultsPage(){
 function progress(){
  let e=experience(),p=levelProfile(),goalRows=modules.map(m=>{let g=skillGoal(m.id);return '<div class="goal-row"><span class="lesson-symbol" aria-hidden="true">'+moduleGlyphs[m.id]+'</span><div class="goal-copy"><strong>'+esc(m.short)+'</strong><small>'+(g.done?'Oefendoel behaald':g.step+' van '+TARGET+' verschillende stellingen zelfstandig juist')+'</small><div class="progressbar"><i style="width:'+g.pct+'%"></i></div></div><span class="goal-value '+(g.done?'goal-done':'')+'">'+(g.done?'✓':'')+'</span><button class="secondary" data-reviewmod="'+m.id+'">Oefenen</button></div>'}).join('');
  let sessions=history.sessions.slice(-6).reverse().map(x=>'<div class="resultrow"><div class="n">'+x.correct+'/'+x.total+'</div><div class="rest"><strong>'+esc(({diagnostic:'Niveautoets',practice:'Gericht oefenen',test:'Moduletoets',mixed:'Gemengde training',review:'Fouten herhalen'})[x.mode]||x.mode)+'</strong><small>'+new Date(x.ts).toLocaleDateString('nl-BE')+'</small></div></div>').join('');
- $('#main').innerHTML=header('Mijn voortgang','Ervaringspunten, denkniveau en resultaten.')+'<div class="main-progress"><div>'+levelCard(true)+'</div>'+xpCard(false)+'</div>'+compareSelf()+'<section class="panel goal-card"><h2>Je vaardigheden</h2><p class="smallnote">Je oefendoel: vijf verschillende stellingen zelfstandig juist per vaardigheid.</p>'+goalRows+'</section><section class="panel lesson"><h2>Recente trainingen</h2><div class="results">'+(sessions||'<p>Hier verschijnen je voltooide trainingen.</p>')+'</div></section><section class="panel account-status"><div><h2>Jouw account</h2><p id="syncInfo" aria-live="polite"></p></div>'+btn('toAccount',owner?'Account beheren':'Aanmelden voor synchronisatie','secondary')+'</section>'
+ $('#main').innerHTML=header('Mijn voortgang','')+mentorStrip(history.log.length?'Je hebt al '+history.log.length+' pogingen gedaan. Kijk eens welke thema’s je al zelfstandig oplost.':'Zodra je een oefening maakt, zie je hier hoe het gaat. Begin gerust met vijf stellingen.')+'<div class="main-progress"><div>'+levelCard(true)+'</div>'+xpCard(false)+'</div>'+compareSelf()+'<section class="panel goal-card"><h2>Je vaardigheden</h2><p class="smallnote">Je oefendoel: vijf verschillende stellingen zelfstandig juist per vaardigheid.</p>'+goalRows+'</section><section class="panel lesson"><h2>Recente trainingen</h2><div class="results">'+(sessions||'<p>Hier verschijnen je voltooide trainingen.</p>')+'</div></section><section class="panel account-status"><div><h2>Jouw account</h2><p id="syncInfo" aria-live="polite"></p></div>'+btn('toAccount',owner?'Account beheren':'Aanmelden voor synchronisatie','secondary')+'</section>'
 +'<section class="panel lesson"><h2>Openingen</h2><p>'+guides.filter(l=>history.openingLessons?.[l.id]?.seen).length+' lessen bekeken · '+guides.filter(l=>history.openingLessons?.[l.id]?.mastered).length+' zelfstandig uitgevoerd.</p>'+btn('myOpenings','Verder met openingen','secondary')+'</section>'+'<div class="panel lesson"><h2>Gegevens</h2><p>'+ (owner?'Je kunt een reservekopie downloaden of eerdere resultaten samenvoegen.':storage?'Je resultaten staan in deze browser.':'Browseropslag is niet beschikbaar.')+'</p><div class="controls">'+btn('backup','Exporteer voortgang','secondary')+btn('restore','Importeer voortgang','secondary')+(owner?'':btn('reset','Wis lokale voortgang','secondary'))+'</div><input type="file" id="importfile" accept=".json,application/json" hidden></div><div class="footerline"><button class="ghost" id="learningMethod">Hoe werkt mijn training?</button></div>';bind('learningMethod',()=>go('about'));document.querySelectorAll('[data-reviewmod]').forEach(e=>e.onclick=()=>showModule(e.dataset.reviewmod));bind('toAccount',()=>go('account'));bind('myOpenings',()=>go('openings'));bind('backup',()=>{let a=document.createElement('a');let u=URL.createObjectURL(new Blob([JSON.stringify(history,null,2)],{type:'application/json'}));a.href=u;a.download='Marc_Schaakacademie_voortgang.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)});bind('restore',()=>$('#importfile').click());$('#importfile').onchange=async e=>{try{let h=JSON.parse(await e.target.files[0].text());if(!h.attempts||!Array.isArray(h.log)||!Array.isArray(h.sessions)||!Object.values(h.attempts).every(x=>typeof x.first==='boolean'&&typeof x.last==='boolean'&&Number.isFinite(x.count))||!h.log.every(x=>typeof x.correct==='boolean'&&byId(x.id))||!h.sessions.every(x=>Number.isFinite(x.total)&&Number.isFinite(x.correct)&&Number.isFinite(x.ts)))throw Error();history=merge(history,h);save();progress();status()}catch{alert('Dit is geen geldige voortgangsbackup.')}};bind('reset',()=>{if(confirm('Alle voortgang definitief wissen?')){history=empty();save();progress();status()}})}
 let openingMore=false,expandedFamilies=new Set(),guideMode='learn',guideHelp=false,guideMisses=0,guideReveal=false;
 function openingProgress(){return history.openingLessons||{}}
@@ -2297,11 +2507,116 @@ let newsData=defaultNews,newsLoaded=false,newsLoading=false;
 function safeNewsUrl(url){try{let u=new URL(url);return u.protocol==='https:'?u.href:''}catch{return ''}}
 function cleanNews(d){if(!d||!/^\d{4}-\d{2}-\d{2}$/.test(d.updated)||!Array.isArray(d.articles)||!d.articles.length)throw Error('Ongeldige nieuwseditie');return {updated:d.updated,articles:d.articles.filter(a=>a&&typeof a.title==='string'&&typeof a.summary==='string'&&typeof a.section==='string'&&typeof a.source==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(a.date)&&safeNewsUrl(a.url)).slice(0,20)}}
 function newsDate(d){return new Date(d+'T12:00:00').toLocaleDateString('nl-BE',{day:'numeric',month:'long',year:'numeric'})}
-function newsLink(url,label){let safe=safeNewsUrl(url);return safe?'<a href="'+esc(safe)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <span aria-hidden="true">↗</span></a>':''}
+function newsLink(url,label){let safe=safeNewsUrl(url);return safe?'<a href="'+esc(safe)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path d="M2 10L10 2M3 2H10V9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>':''}
 function newsArticle(a,lead=false){return '<article class="news-article '+(lead?'news-lead':'')+'"><div class="news-meta">'+esc(a.section)+' <span>·</span> '+esc(newsDate(a.date))+'</div><h2>'+esc(a.title)+'</h2><p>'+esc(a.summary)+'</p><div class="news-links">'+newsLink(a.url,a.source)+(a.extra?newsLink(a.extra.url,a.extra.label):'')+'</div></article>'}
+// Een nieuwe opgave elke maandag volgens de Belgische kalender.
+const masterGames=[
+ [
+  "Karpov – Kasparov",
+  "WK 1985 · ronde 16",
+  "https://lichess.org/study/b6q7gDGK/WErGXxUY",
+  "de zwarte zet 16",
+  "Op welk veld kan het zwarte paard diep in de witte stelling landen?",
+  "Pd3"
+ ],
+ [
+  "Carlsen – Anand",
+  "WK 2014 · ronde 2",
+  "https://lichess.org/study/nurfx2OL/pO3VsSUS",
+  "de witte zet 14",
+  "Welke toren kan via de derde rij meedoen aan de aanval?",
+  "Ta3"
+ ],
+ [
+  "Nakamura – Carlsen",
+  "Chess960 2018 · ronde 2",
+  "https://lichess.org/study/9hdiWME4/ciPXcFQK",
+  "de zwarte zet 14",
+  "Hoe geeft zwart schaak op de eerste rij?",
+  "Txd1+"
+ ],
+ [
+  "Kasparov – Karpov",
+  "WK 1985 · ronde 11",
+  "https://lichess.org/study/b6q7gDGK/lbnYXmOv",
+  "de witte zet 25",
+  "Hoe geeft wit schaak met een loper?",
+  "Le4+"
+ ],
+ [
+  "Carlsen – Anand",
+  "WK 2014 · ronde 6",
+  "https://lichess.org/study/nurfx2OL/bMrqJA0Z",
+  "de witte zet 9",
+  "Hoe kan wit de dames ruilen en zwart het recht op rokade afnemen?",
+  "Dxd8+"
+ ],
+ [
+  "Carlsen – Nakamura",
+  "Chess960 2018 · ronde 5",
+  "https://lichess.org/study/9hdiWME4/705ZtM9W",
+  "de witte zet 17",
+  "Welke torenzet geeft schaak op de achterste rij?",
+  "Td8+"
+ ],
+ [
+  "Karpov – Kasparov",
+  "WK 1985 · ronde 24",
+  "https://lichess.org/study/b6q7gDGK/hxxiv4PB",
+  "de zwarte zet 42",
+  "Waar geeft het zwarte paard schaak?",
+  "Pd4+"
+ ],
+ [
+  "Carlsen – Anand",
+  "WK 2014 · ronde 11",
+  "https://lichess.org/study/nurfx2OL/XdwtzYNz",
+  "de witte zet 6",
+  "Hoe kan wit de zwarte pionnenstructuur veranderen met een ruil?",
+  "Lxc6"
+ ],
+ [
+  "Nakamura – Carlsen",
+  "Chess960 2018 · ronde 6",
+  "https://lichess.org/study/9hdiWME4/QWZV4fyi",
+  "de zwarte zet 39",
+  "Met welke toren neemt zwart het paard terug?",
+  "Tfxf6"
+ ],
+ [
+  "Kasparov – Karpov",
+  "WK 1985 · ronde 19",
+  "https://lichess.org/study/b6q7gDGK/Epznr7jW",
+  "de witte zet 42",
+  "Waar kan de witte dame met schaak slaan?",
+  "Dxc7+"
+ ],
+ [
+  "Anand – Carlsen",
+  "WK 2014 · ronde 3",
+  "https://lichess.org/study/nurfx2OL/319OcmZy",
+  "de witte zet 13",
+  "Welke vrijpion kan wit verder naar de overkant sturen?",
+  "c6"
+ ],
+ [
+  "Carlsen – Nakamura",
+  "Chess960 2018 · ronde 4",
+  "https://lichess.org/study/9hdiWME4/9bKQIzOk",
+  "de witte zet 10",
+  "Op welk veld kan de witte loper met schaak slaan?",
+  "Lxf7+"
+ ]
+];
+function weeklyGame(now=new Date()){
+ const day=now.toLocaleDateString('sv-SE',{timeZone:'Europe/Brussels'});
+ const week=Math.floor((Date.parse(day)-Date.UTC(2026,11,28))/604800000);
+ const [players,event,url,turn,question,answer]=masterGames[(week%masterGames.length+masterGames.length)%masterGames.length];
+ return '<h2>Zelf aan zet</h2><p>Partij van de week</p><strong>'+esc(players)+'</strong><p>'+esc(event)+'</p>'+roleFace('newsreader')+'<p><strong>De Ridder</strong><br>Stop vlak vóór '+turn+'. '+esc(question)+'</p>'+newsLink(url,'Speel na op Lichess')+'<details><summary>Bekijk de gespeelde zet</summary><p>'+esc(answer)+'</p></details>';
+}
 function newsPage(){
  let d=newsData,articles=d.articles;
- $('#main').innerHTML='<div class="news-page"><header class="news-masthead"><h1>Schaaknieuws</h1><p>Bijgewerkt op '+esc(newsDate(d.updated))+'</p></header><div class="news-layout"><section class="news-feed">'+[['local','België'],['world','Internationaal']].map(([region,label])=>'<h2 class="news-region">'+label+'</h2>'+articles.filter(a=>(a.region==='local'?'local':'world')===region).map((a,i)=>newsArticle(a,i===0)).join('')).join('')+'</section><aside class="news-aside"><section><h2>Volg het schaken</h2><ul><li>'+newsLink('https://www.fide.com/news/','FIDE')+'</li><li>'+newsLink('https://www.chess.com/news','Chess.com')+'</li><li>'+newsLink('https://blog.frbe-kbsb-ksb.be/','Belgische Schaakbond')+'</li><li>'+newsLink('https://www.fefb.net/','Franstalige schaakfederatie')+'</li></ul></section><section class="news-tip"><h2>Zelf aan zet</h2><p>Kijk een grootmeesterpartij na en probeer vóór elke zet zelf een goede zet te vinden.</p><button id="newsTrain" class="secondary">Terug naar je eigen training</button></section></aside></div></div>';
+ $('#main').innerHTML='<div class="news-page"><header class="news-masthead"><h1>Schaaknieuws</h1><p>Bijgewerkt op '+esc(newsDate(d.updated))+'</p></header><div class="news-layout"><section class="news-feed">'+[['local','België'],['world','Internationaal']].map(([region,label])=>'<h2 class="news-region">'+label+'</h2>'+articles.filter(a=>(a.region==='local'?'local':'world')===region).map((a,i)=>newsArticle(a,i===0)).join('')).join('')+'</section><aside class="news-aside"><section><h2>Volg het schaken</h2><ul><li>'+newsLink('https://www.fide.com/news/','FIDE')+'</li><li>'+newsLink('https://www.chess.com/news','Chess.com')+'</li><li>'+newsLink('https://blog.frbe-kbsb-ksb.be/','Belgische Schaakbond')+'</li><li>'+newsLink('https://www.fefb.net/','Franstalige schaakfederatie')+'</li></ul></section><section class="news-tip">'+weeklyGame()+'<button id="newsTrain" class="secondary">Terug naar je eigen training</button></section></aside></div></div>';
  bind('newsTrain',()=>go('home'));
  if(!newsLoaded&&!newsLoading&&typeof location!=='undefined'&&location.protocol!=='file:'&&typeof fetch==='function'){
   newsLoading=true;fetch('./news.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{let validated=cleanNews(data);if(validated.articles.length)newsData=validated;}).catch(()=>{}).finally(()=>{newsLoaded=true;newsLoading=false;if(view==='news')newsPage()})
@@ -2309,7 +2624,7 @@ function newsPage(){
 }
 
 function about(){$('#main').innerHTML=header('De leermethode','Gebaseerd op progressieve vaardigheidstraining, niet op openingsvarianten uit het hoofd leren.')+'<div class="panel"><h2>Hoe je oefent</h2><ol><li><strong>Begrijp:</strong> lees de vuistregel en bekijk een uitgewerkt voorbeeld.</li><li><strong>Train:</strong> oefen dezelfde vaardigheid in verschillende stellingen. Eerst zonder hint, dan met hulp indien nodig.</li><li><strong>Toets:</strong> probeer tien oefeningen zonder hints. Alleen de eerste legale zet telt.</li><li><strong>Herhaal:</strong> herhaal gemiste stellingen en gemengde opgaven op verschillende dagen.</li><li><strong>Pas toe:</strong> controleer in je eigen partijen of je dezelfde patronen ziet.</li></ol><h2>Bronnen en ontwerp</h2><p>De opbouw is geïnspireerd door de openbare beschrijvingen van de officiële Stappenmethode van Brunia en Van Wijgerden: eerst bordzicht en basisvaardigheden, daarna tactiek en gemengde oefeningen. Daarnaast sluiten de toegankelijke uitleg en instructieve voorbeelden aan bij de opzet van algemene boeken als De Schaakbijbel en Winnen met schaken. De teksten, voorbeeldstellingen en oefeningen in deze app zijn eigen materiaal, niet overgenomen uit die boeken.</p><ul><li><a href="https://schaken.nl/over-schaken/schaken-leren/" target="_blank" rel="noopener">KNSB — Schaken leren</a></li><li><a href="https://www.stappenmethode.nl/lesmateriaal/stap1" target="_blank" rel="noopener">Stappenmethode — Stap 1</a></li><li><a href="https://www.stappenmethode.nl/lesmateriaal/stap2" target="_blank" rel="noopener">Stappenmethode — Stap 2</a></li><li><a href="https://www.stappenmethode.nl/lesmateriaal/stap2/werkboek-stap-2-mix" target="_blank" rel="noopener">Stap 2 mix</a></li></ul><h2>Ervaringspunten en denkniveaus</h2><p>Je krijgt vijf ervaringspunten als je een nieuwe stelling afrondt, vijftien extra wanneer je die voor het eerst zelfstandig oplost en vijf extra wanneer je een eerdere fout voor het eerst overwint. Je kunt daarnaast maximaal drie keer per stelling drie punten verdienen voor een zelfstandige herhaling na minstens 24 uur. Zo telt leren mee, maar eindeloos dezelfde stelling herhalen niet. De punten gaan nooit achteruit.</p><p style="margin-top:10px">Je denkniveau wordt bepaald door aantoonbare oefendoelen: Bordlezer vereist vijf verschillende zelfstandige oplossingen bij bordzicht en mat; Vooruitdenker daarnaast vijf bij verdediging, dubbele aanval en penning. De volgende denkniveaus krijgen later hun eigen lessen en toetsen. Punten en denkniveau zijn geen Elo.</p><h2>Wat meet deze app?</h2><p>Een correcte eerste legale zet zonder hint. Een fout antwoord of het bekijken van de oplossing telt niet als zelfstandig correct. De oefendoelen zijn lokaal gekozen leermijlpalen, geen officiële schaaknorm of Elo-voorspelling.</p><p style="margin-top:10px">De oefenstellingen zijn bewust samengestelde mini-opdrachten; sommige zijn gebaseerd op echte partijen. De antwoorden voldoen aan het concrete gestelde doel; dat is niet altijd de beste enginezet in een volledige partij. De eindspelmodule biedt alleen promotie en elementair mat in één, geen volledige eindspeltheorie. De Ridder geeft uitleg bij jouw gespeelde oefenzet. De vrije oefenpartij gebruikt een eenvoudige lokale schaakzoeker met drie moeilijkheidsniveaus; deze hebben geen officiële Elo-kalibratie. Er is geen live koppeling met Chess.com.</p></div><div class="panel lesson"><h2>Dagelijkse sessie</h2><ul><li>10 minuten: herhaal fouten.</li><li>15 minuten: gerichte module of toets.</li><li>Speel één rustige rapidpartij op <a href="https://www.chess.com/play/online" target="_blank" rel="noopener noreferrer">Chess.com</a> (bij voorkeur 15+10).</li><li><a href="https://www.chess.com/analysis" target="_blank" rel="noopener noreferrer">Analyseer je partij</a>: kies drie belangrijke momenten. Wat dreigde je tegenstander? Welke zet overwoog je? Wat was beter?</li></ul></div>'}
-const beginner=createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,go,showTop,mate});
+const beginner=createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,go,showTop,mate,mentorStrip});
 history=readLocal();
  trackEvent('visit');
  if(new URLSearchParams(location.search).get('beginner')==='1'){view='beginner';window.history.replaceState(null,'',location.pathname)}

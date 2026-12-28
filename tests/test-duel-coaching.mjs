@@ -3,7 +3,7 @@ const root=fileURLToPath(new URL('../',import.meta.url));const html=fs.readFileS
 class NodeWorker{constructor(){this.proc=spawn(process.execPath,[root+'/vendor/stockfish/stockfish-19-lite-single.js'],{stdio:['pipe','pipe','pipe']});readline.createInterface({input:this.proc.stdout}).on('line',line=>this.onmessage?.({data:line}));this.proc.stderr.on('data',d=>process.stderr.write(d));this.proc.on('error',()=>this.onerror?.())}postMessage(m){this.proc.stdin.write(m+'\n')}terminate(){this.proc.kill()}}
 class TestStockfish extends StockfishClient{constructor(){super({workerFactory:()=>new NodeWorker()})}}
 const run=new Function('StockfishClient','assert','realSleep',core+duel+`
-let view='duel',session=null,active=null,guide=null,queue=[],position=null,last=[],flipped=false,selected=-1,pending=null;
+let owner='',view='duel',session=null,active=null,guide=null,queue=[],position=null,last=[],flipped=false,selected=-1,pending=null;
 const soundUnlock=()=>{},playSfx=()=>{},moveSfx=()=>'move',showTop=()=>{},levelProfile=()=>({earned:0}),esc=x=>x,btn=(id,label)=>'<button>'+label+'</button>',$=()=>null,document={querySelector:()=>null};
 const setTimeout=(fn,ms)=>{queue.push({fn,ms})};
 function duelPage(){duelSchedule(duel)}
