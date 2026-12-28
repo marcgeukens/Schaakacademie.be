@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-2fJ5i+jfh7J3lyqE7VpvU863+Wmg4qeBlR0lT+Vsr8E='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-fbRJmVxn7qZAbkG2z/CC737jyPm9kxWuRF9Z9Hk4mHE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
 <style>
 
 :root{
@@ -1127,6 +1127,10 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 .duel-replay-list{max-height:250px;overflow:auto;position:relative;border:1px solid var(--line);border-radius:8px;padding:5px}.duel-replay-list .duel-move-row{display:grid;grid-template-columns:26px minmax(0,1fr) minmax(0,1fr);gap:4px;align-items:center}.duel-replay-move{font-size:12px;padding:7px 5px;text-align:left;overflow-wrap:anywhere;min-width:0}.duel-replay-move.active,.duel-variant-moves button.active{outline:2px solid var(--accent);outline-offset:-2px;background:var(--surface2)}.duel-replay-move.warning span{color:#e9b46c}.duel-replay-move.good span{color:#8fcca1}.duel-variant-moves{display:flex;gap:5px;flex-wrap:wrap}.duel-variant-moves button{font-size:13px;padding:6px 9px}.duel-review-card .controls{margin:5px 0;gap:6px;flex-wrap:wrap}.duel-review-card .controls button{font-size:13px}.duel-review-card p{overflow-wrap:anywhere}
 @media(min-width:860px){.duel-active.duel-replay .gamegrid>.boardpanel>.boardwrap{max-width:min(100%,max(215px,calc(100svh - 150px)))}}
 @media(max-width:699px){.duel-replay-controls{gap:4px}.duel-replay-controls button{min-width:38px;min-height:40px}.duel-replay-list{max-height:220px}.duel-variant-actions button{flex:1;min-width:125px}}
+/* Enkel het portret op het desktop-startscherm van de coach. */
+@media(min-width:951px){
+ .gamegrid.duel-setup-grid>.taskpanel .ridder-feedback{grid-template-columns:clamp(120px,10.5vw,150px) minmax(0,1fr);align-items:center}
+}
 </style>
 </head>
 <body><div class="layout">
@@ -1441,8 +1445,8 @@ const stockfish=new StockfishClient();
 const duelLevels=[
  {name:'Rustig beginnen',desc:'Ik zoek eenvoudige zetten en laat regelmatig een kans liggen.',depth:1},
  {name:'Een stap verder',desc:'Ik kijk ook naar je directe tegenzetten.',depth:2},
- {name:'Stevige uitdaging',desc:'Stockfish speelt op een gematigde sterkte. Verwacht een echte uitdaging.',depth:3,sfSkill:3},
- {name:'Expert',desc:'De Ridder kiest de sterkste gevonden zet binnen zijn rekentijd.',depth:3,sfSkill:20}
+ {name:'Stevige uitdaging',desc:'Ik speel op een hoger niveau. Je zult rekening moeten houden met mijn dreigingen.',depth:3,sfSkill:3},
+ {name:'Expert',desc:'Ik speel zo sterk mogelijk.',depth:3,sfSkill:20}
 ];
 function recommendedDuelLevel(){return Math.max(0,Math.min(2,levelProfile().earned+1))}
 function duelEval(s,root){
@@ -1858,7 +1862,7 @@ function duelPage(){
  if(!duel){
   stockfish.warmup().catch(()=>{});
   const rec=recommendedDuelLevel(),s=parse(START);
-  $('#main').innerHTML='<h1 class="duel-a11y-title">Speel en leer met je coach</h1><div class="gamegrid duel-setup-grid"><section class="panel boardpanel duel-board-preview"><div class="board-top"><strong>Beginstelling</strong><span>Vrije partij</span></div>'+previewBoard(s,[],'Beginstelling')+'</section><section class="panel taskpanel">'+coachFeedback({cls:'',mood:'listen',head:'Ik speel én coach je.',body:'Kies je speelsterkte. Je krijgt feedback op jouw zetten, een zetidee als je erom vraagt en een nabespreking op het bord.'})+'<div class="duel-config"><label>Mijn niveau<select id="duelLevel">'+duelLevels.map((l,i)=>'<option value="'+i+'"'+(i===rec?' selected':'')+'>'+esc(l.name)+(i===rec?' (aanbevolen)':'')+'</option>').join('')+'</select></label><label>Ik speel met<select id="duelColor"><option value="w">Wit</option><option value="b">Zwart</option></select></label><label class="duel-pace">Uitleg<select id="duelPace"><option value="manual" selected>Uitgebreide uitleg</option><option value="auto">Korte uitleg</option></select></label></div><p id="duelLevelNote" class="duel-level-note">'+esc(duelLevels[rec].desc)+'</p>'+'<div class="controls">'+btn('duelStart','Start de partij')+soundButton('soundSetup')+'</div><p class="duel-status-note">De Ridder antwoordt automatisch. Zetideeën krijg je alleen op verzoek; de volledige zetvarianten volgen na de partij. Technische credits: <a href="./vendor/stockfish/NOTICE.txt" target="_blank" rel="noopener noreferrer">Stockfish 19 (GPLv3)</a>. Speelsterktes zijn indicatief.</p></section></div>';
+  $('#main').innerHTML='<h1 class="duel-a11y-title">Speel en leer met je coach</h1><div class="gamegrid duel-setup-grid"><section class="panel boardpanel duel-board-preview"><div class="board-top"><strong>Beginstelling</strong><span>Vrije partij</span></div>'+previewBoard(s,[],'Beginstelling')+'</section><section class="panel taskpanel">'+coachFeedback({cls:'',mood:'listen',head:'Ik speel én coach je.',body:'Kies je speelsterkte. Je krijgt feedback op jouw zetten, een zetidee als je erom vraagt en een nabespreking op het bord.'})+'<div class="duel-config"><label>Mijn niveau<select id="duelLevel">'+duelLevels.map((l,i)=>'<option value="'+i+'"'+(i===rec?' selected':'')+'>'+esc(l.name)+(i===rec?' (aanbevolen)':'')+'</option>').join('')+'</select></label><label>Ik speel met<select id="duelColor"><option value="w">Wit</option><option value="b">Zwart</option></select></label><label class="duel-pace">Uitleg<select id="duelPace"><option value="manual" selected>Uitgebreide uitleg</option><option value="auto">Korte uitleg</option></select></label></div><p id="duelLevelNote" class="duel-level-note">'+esc(duelLevels[rec].desc)+'</p>'+'<div class="controls">'+btn('duelStart','Start de partij')+soundButton('soundSetup')+'</div><p class="duel-status-note">De Ridder antwoordt automatisch. Zetideeën krijg je alleen op verzoek; de volledige zetvarianten volgen na de partij. <a href="./vendor/stockfish/NOTICE.txt" target="_blank" rel="noopener noreferrer">Technische credits en licentie</a>. Speelsterktes zijn indicatief.</p></section></div>';
   $('#duelLevel').onchange=e=>{$('#duelLevelNote').textContent=duelLevels[Number(e.target.value)].desc};
   bind('duelStart',()=>duelStart(Number($('#duelLevel').value),$('#duelColor').value,$('#duelPace').value));bindSoundToggles();return;
  }
