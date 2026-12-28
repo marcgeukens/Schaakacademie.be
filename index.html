@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-kL/ANzm4VpMg4uL0/CPAXRWIxXHbmKgtKhjcLcK0k20='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-v9ync0TbW8+fNAPkDFZNdMzgfd0kyVjIWkg67sYJcoE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
 <style>
 
 :root{
@@ -929,6 +929,7 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 .begin-boardpanel{padding:10px;align-self:start}
 .begin-boardtip{font-size:12px;margin-top:5px}
 .duel-config .duel-pace{grid-column:1/-1}
+.duel-setup-grid .duel-config .duel-level-note{grid-column:1/-1;margin:0}
 .duel-pause{display:grid;gap:5px}
 .duel-pause button{min-height:44px;width:100%}
 .duel-pause small{color:var(--muted);font-size:12px;text-align:center;line-height:1.3}
@@ -1434,7 +1435,7 @@ function ridderMood(f){
 
 function coachFeedback(f,test=false){
  if(test)return '<div class="feedback '+f.cls+'"><strong>'+esc(f.head)+'</strong>'+esc(f.body)+'</div>';
- return '<div class="feedback ridder-feedback '+f.cls+'" data-emotion="'+ridderMood(f)+'" aria-live="polite">'+ridderPortrait(ridderMood(f))+'<div class="ridder-words"><span class="ridder-name">De Ridder <span class="ridder-emotion">'+esc(moodLabels[ridderMood(f)]||'')+'</span></span><strong>'+esc(f.head)+'</strong>'+esc(f.body)+'</div></div>';
+ return '<div class="feedback ridder-feedback '+f.cls+'" data-emotion="'+ridderMood(f)+'" aria-live="polite">'+ridderPortrait(ridderMood(f))+'<div class="ridder-words"><span class="ridder-name">De Ridder <span class="ridder-emotion">'+esc(moodLabels[ridderMood(f)]||'')+'</span></span><strong>'+esc(f.head)+'</strong>'+(f.bodyId?'<span id="'+esc(f.bodyId)+'">'+esc(f.body)+'</span>':esc(f.body))+'</div></div>';
 }
 function materialFor(s,c){return s.b.reduce((total,p)=>total+(p&&type(p)!=='K'?(color(p)===c?1:-1)*val[type(p)]:0),0)}
 /* Zetordening voor de oefenpartij. */
@@ -1858,12 +1859,18 @@ function duelFeedbackInline(d){
  const prior=d.pace==='manual'&&d.lastHumanFeedback&&!d.over&&(d.hintFeedback||d.lastMoveFeedback?.color!==d.human)?'<details class="duel-inline-previous"'+(d.pace==='manual'&&!d.hintFeedback&&!d.over&&!latestHumanEntry(d)?.review?' open':'')+'><summary>Uitleg bij jouw vorige zet</summary><p><strong>'+esc(d.lastHumanFeedback.move)+'</strong></p><p>'+esc(d.lastHumanFeedback.body)+'</p></details>':'';
  return '<section class="duel-inline-feedback '+esc(current.cls||'')+'" aria-live="polite"><div class="duel-inline-label">'+esc(label)+'</div>'+currentMove+'<h2>'+esc(current.head)+'</h2>'+((d.pace==='manual'||d.hintFeedback||d.over||!d.lastMoveFeedback||current.cls==='warning')?'<p>'+esc(current.body)+'</p>':'')+prior+'</section>';
 }
+function duelSetupExplanation(pace){
+ return pace==='auto'
+  ?'Ik geef feedback op jouw zetten. Bij mijn zetten hou ik het kort, behalve als er iets is waarvoor ik je wil waarschuwen.'
+  :'Ik geef feedback op jouw zetten én leg mijn eigen zetten uit. Je kunt ook de extra uitleg bij je vorige zet nog eens nalezen.';
+}
 function duelPage(){
  if(!duel){
   stockfish.warmup().catch(()=>{});
   const rec=recommendedDuelLevel(),s=parse(START);
-  $('#main').innerHTML='<h1 class="duel-a11y-title">Speel en leer met je coach</h1><div class="gamegrid duel-setup-grid"><section class="panel boardpanel duel-board-preview"><div class="board-top"><strong>Beginstelling</strong><span>Vrije partij</span></div>'+previewBoard(s,[],'Beginstelling')+'</section><section class="panel taskpanel">'+coachFeedback({cls:'',mood:'listen',head:'Ik speel én coach je.',body:'Kies je speelsterkte. Je krijgt feedback op jouw zetten, een zetidee als je erom vraagt en een nabespreking op het bord.'})+'<div class="duel-config"><label>Mijn niveau<select id="duelLevel">'+duelLevels.map((l,i)=>'<option value="'+i+'"'+(i===rec?' selected':'')+'>'+esc(l.name)+(i===rec?' (aanbevolen)':'')+'</option>').join('')+'</select></label><label>Ik speel met<select id="duelColor"><option value="w">Wit</option><option value="b">Zwart</option></select></label><label class="duel-pace">Uitleg<select id="duelPace"><option value="manual" selected>Uitgebreide uitleg</option><option value="auto">Korte uitleg</option></select></label></div><p id="duelLevelNote" class="duel-level-note">'+esc(duelLevels[rec].desc)+'</p>'+'<div class="controls">'+btn('duelStart','Start de partij')+soundButton('soundSetup')+'</div><p class="duel-status-note">De Ridder antwoordt automatisch. Zetideeën krijg je alleen op verzoek; de volledige zetvarianten volgen na de partij. De schaakengine is gebaseerd op Stockfish. <a href="./vendor/stockfish/NOTICE.txt" target="_blank" rel="noopener noreferrer">Technische credits en licentie</a>. Speelsterktes zijn indicatief.</p></section></div>';
+  $('#main').innerHTML='<h1 class="duel-a11y-title">Speel en leer met je coach</h1><div class="gamegrid duel-setup-grid"><section class="panel boardpanel duel-board-preview"><div class="board-top"><strong>Beginstelling</strong><span>Vrije partij</span></div>'+previewBoard(s,[],'Beginstelling')+'</section><section class="panel taskpanel">'+coachFeedback({cls:'',mood:'listen',head:'Hoe wil je oefenen?',body:duelSetupExplanation('manual'),bodyId:'duelSetupExplanation'})+'<div class="duel-config"><label>Mijn niveau<select id="duelLevel">'+duelLevels.map((l,i)=>'<option value="'+i+'"'+(i===rec?' selected':'')+'>'+esc(l.name)+(i===rec?' (aanbevolen)':'')+'</option>').join('')+'</select></label><label>Ik speel met<select id="duelColor"><option value="w">Wit</option><option value="b">Zwart</option></select></label><p id="duelLevelNote" class="duel-level-note">'+esc(duelLevels[rec].desc)+'</p><label class="duel-pace">Hoeveel uitleg wil je?<select id="duelPace" aria-describedby="duelSetupExplanation"><option value="manual" selected>Uitgebreide uitleg</option><option value="auto">Korte uitleg</option></select></label></div>'+'<div class="controls">'+btn('duelStart','Start de partij')+soundButton('soundSetup')+'</div><p class="duel-status-note">De Ridder antwoordt automatisch. Zetideeën krijg je alleen op verzoek; de volledige zetvarianten volgen na de partij. De schaakengine is gebaseerd op Stockfish. <a href="./vendor/stockfish/NOTICE.txt" target="_blank" rel="noopener noreferrer">Technische credits en licentie</a>. Speelsterktes zijn indicatief.</p></section></div>';
   $('#duelLevel').onchange=e=>{$('#duelLevelNote').textContent=duelLevels[Number(e.target.value)].desc};
+  $('#duelPace').onchange=e=>{$('#duelSetupExplanation').textContent=duelSetupExplanation(e.target.value)};
   bind('duelStart',()=>duelStart(Number($('#duelLevel').value),$('#duelColor').value,$('#duelPace').value));bindSoundToggles();return;
  }
  const d=duel;if(d.over){duelReplayPage(d);return}position=d.pos;last=d.last;flipped=d.flipped;selected=d.hintFeedback&&!d.over?(d.hintSource??-1):-1;pending=null;

@@ -25,6 +25,16 @@ try{
  assert(node('#main').innerHTML.includes('Vraag het De Ridder'));
  assert(node('#main').innerHTML.indexOf('Start een coachpartij')<node('#main').innerHTML.indexOf('Naar trainingen'));
  assert(node('#nav').innerHTML.indexOf('Speel &amp; leer met je coach')<node('#nav').innerHTML.indexOf('Trainingen'));
+ // The explanation setting updates the coach's own words without starting a game.
+ app.go('duel');
+ assert(node('#main').innerHTML.includes('Hoe wil je oefenen?'));
+ assert(node('#main').innerHTML.includes('Ik geef feedback op jouw zetten én leg mijn eigen zetten uit.'));
+ node('#duelPace').onchange({target:{value:'auto'}});
+ assert(node('#duelSetupExplanation').textContent.includes('Bij mijn zetten hou ik het kort'));
+ node('#duelPace').onchange({target:{value:'manual'}});
+ assert(node('#duelSetupExplanation').textContent.includes('leg mijn eigen zetten uit'));
+ node('#duelLevel').onchange({target:{value:'2'}});
+ assert(node('#duelLevelNote').textContent.includes('hoger niveau'));
  assert.equal(nextOpening({}).id,'italian-1');
  app.go('openings');
  assert.equal((node('#main').innerHTML.match(/class="panel opening-family"/g)||[]).length,4);
