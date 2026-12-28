@@ -40,10 +40,11 @@ export class StockfishClient {
       }catch(e){if(!this.failed)this._fail(e);throw e}
     })();return this.ready;
   }
-  search(fen,{depth=11,movetime=350,skill=20,searchmove=null}={}){
+  search(fen,{depth=11,movetime=350,skill=20,searchmove=null,recover=false}={}){
     if(typeof fen!=='string'||/[\r\n]/.test(fen)||searchmove!==null&&!uciMove.test(searchmove))return Promise.reject(Error('Ongeldige stelling.'));
     const task=this.tail.catch(()=>{}).then(async()=>{
-      await this.warmup();depth=Math.max(1,Math.min(18,Math.round(Number(depth)||11)));movetime=Math.max(100,Math.min(1000,Math.round(Number(movetime)||350)));skill=Math.max(0,Math.min(20,Math.round(Number(skill)||0)));
+      if(recover&&this.failed&&!this.disposed){this.failed=false;this.ready=null}
+      await this.warmup();depth=Math.max(1,Math.min(18,Math.round(Number(depth)||11)));movetime=Math.max(100,Math.min(2000,Math.round(Number(movetime)||350)));skill=Math.max(0,Math.min(20,Math.round(Number(skill)||0)));
       this._send('setoption name Skill Level value '+skill);this._send('setoption name MultiPV value 1');this._send('position fen '+fen);
       let bestInfo=null;
       return this._wait('go depth '+depth+' movetime '+movetime+(searchmove?' searchmoves '+searchmove:''),line=>{
@@ -52,18 +53,19 @@ export class StockfishClient {
       },this.searchTimeout);
     });this.tail=task.catch(()=>{});return task;
   }
-  compareMoves(fen,referenceMove,playedMove){
+  compareMoves(fen,referenceMove,playedMove,{deep=false}={}){
     if(typeof fen!=='string'||/[\r\n]/.test(fen)||![referenceMove,playedMove].every(move=>uciMove.test(move))||referenceMove===playedMove)
       return Promise.reject(Error('Ongeldige zetten voor vergelijking.'));
     const task=this.tail.catch(()=>{}).then(async()=>{
-      for(const movetime of [650,1000]){
+      const times=deep?[1200,2000]:[650,1000];
+      for(const movetime of times){
         if(this.disposed)return null;
         if(this.failed){this.failed=false;this.ready=null}
         try{
-          const comparison=await this._compareAtSameDepth(fen,referenceMove,playedMove,movetime);
+          const comparison=await this._compareAtSameDepth(fen,referenceMove,playedMove,movetime,deep);
           if(comparison)return comparison;
         }catch(e){
-          if(movetime===1000)throw e;
+          if(movetime===times.at(-1))throw e;
         }
       }
       return null;
@@ -71,17 +73,17 @@ export class StockfishClient {
     this.tail=task.catch(()=>{});
     return task;
   }
-  async _compareAtSameDepth(fen,referenceMove,playedMove,movetime){
+  async _compareAtSameDepth(fen,referenceMove,playedMove,movetime,deep=false){
     await this.warmup();
     this._send('setoption name Skill Level value 20');
     this._send('setoption name MultiPV value 2');
     this._send('position fen '+fen);
     const byDepth=new Map();
     let complete=null;
-    return this._wait('go depth 11 movetime '+movetime+' searchmoves '+referenceMove+' '+playedMove,line=>{
+    return this._wait('go depth '+(deep?16:11)+' movetime '+movetime+' searchmoves '+referenceMove+' '+playedMove,line=>{
       if(line.startsWith('bestmove '))return complete;
       const info=readSearchInfo(line),move=info?.pv[0];
-      if(!info||info.depth<7||(move!==referenceMove&&move!==playedMove))return;
+      if(!info||info.depth<(deep?11:7)||(move!==referenceMove&&move!==playedMove))return;
       if(!byDepth.has(info.depth))byDepth.set(info.depth,new Map());
       const scores=byDepth.get(info.depth);
       scores.set(move,{move,...info});
@@ -91,3 +93,4 @@ export class StockfishClient {
   }
   dispose(){this.disposed=true;this._fail(Error('Stockfish gestopt.'))}
 }
+

@@ -1,6 +1,15 @@
 import assert from 'node:assert/strict';
 import {readFileSync,writeFileSync,unlinkSync} from 'node:fs';
 import {createHash} from 'node:crypto';
+import {spawn} from 'node:child_process';
+import readline from 'node:readline';
+import {fileURLToPath} from 'node:url';
+const workers=new Set();
+globalThis.Worker=class{
+ constructor(url){this.proc=spawn(process.execPath,[fileURLToPath(url)],{stdio:['pipe','pipe','pipe']});workers.add(this);readline.createInterface({input:this.proc.stdout}).on('line',data=>this.onmessage?.({data}));this.proc.stderr.on('data',d=>process.stderr.write(d));this.proc.on('error',()=>this.onerror?.())}
+ postMessage(m){this.proc.stdin.write(m+'\n')}
+ terminate(){workers.delete(this);this.proc.kill()}
+};
 import {families,openingLessons,mergeOpeningProgress,nextOpening} from '../openings.mjs';
 let html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 let source=html.match(/<script type="module">([\s\S]*?)<\/script>/)[1];
@@ -17,7 +26,7 @@ globalThis.location={search:'',pathname:'/',protocol:'file:'};
 const store=new Map();Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});
 globalThis.confirm=()=>true;
 globalThis.fetch=async()=>{throw Error('Network disabled for tests')};
-source+='\nexport {collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,mentorRecommendation,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view});';
+source+='\nexport {collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,mentorRecommendation,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view});';
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
@@ -95,21 +104,40 @@ try{
  assert.equal(cards[0].ply,3);
  app.collectLessons(game);
  assert.equal(app.lessonBook().cards.length,1);
- app.beginLessons(cards,false);
+ await app.beginLessons(cards,false);
+ const verified=app.lessonBook().cards[0];assert.equal(verified.quality,'party3-ready');assert(verified.depth>=11);assert(verified.playedLine.includes('h4'));
  await app.lessonMove(app.move(s2,'g2g4'));
  assert.equal(cards[0].seen,0);
- await app.lessonMove(app.move(s2,'e2e4'));
+ await app.lessonMove(app.move(s2,verified.best));
  const firstReview=app.lessonBook().cards[0];
  assert.equal(firstReview.streak,0);
  assert.equal(firstReview.seen,1);
  assert.equal(JSON.parse(store.get('marc-schaakacademie-v1')).partyLessons[0].due,firstReview.due);
  assert.equal(app.fen(s2),app.fen(app.parse(firstReview.fen)));
  firstReview.due=0;
- app.beginLessons([firstReview],false);
- await app.lessonMove(app.move(s2,'e2e4'));
+ await app.beginLessons([firstReview],false);
+ await app.lessonMove(app.move(s2,verified.best));
  const secondReview=app.lessonBook().cards[0];
  assert.equal(secondReview.streak,1);
  assert(secondReview.due>Date.now()+2*86400000);
+ assert(node('#main').innerHTML.includes('Evaluatie:'));
+ assert(node('#main').innerHTML.includes('Berekend vervolg:'));
+ // The user's actual screenshot: both moves are winning, so don't drill the original as an error.
+ const screenshotFen='4k3/3nn1Q1/3r4/r3pp1p/p2P3N/P7/P1R4P/3KR3 w - - 0 33';
+ const screenshot={fen:screenshotFen,ply:65,played:'g7h8',best:'h4f5',theme:'vision',due:0,seen:2,streak:1,createdAt:Date.now(),updatedAt:0};
+ const pair=await app.stockfish.compareMoves(screenshotFen,screenshot.best,screenshot.played,{deep:true});
+ assert(pair.reference.depth>=11);assert.equal(pair.reference.depth,pair.played.depth);
+ assert(pair.reference.score.value>=400&&pair.played.score.value>=400);
+ assert.equal(app.partyLessonSignificant(pair.reference.score,pair.played.score),false);
+ assert.equal(app.duelJudgment(app.parse(screenshotFen),screenshot.played,pair.reference,pair.played).kind,'good');
+ app.state().history.partyLessons.push(screenshot);
+ await app.beginLessons([screenshot],false);
+ const filtered=app.lessonBook().cards.find(c=>c.fen===screenshotFen);
+ assert.equal(filtered.quality,'party3-skip');assert.equal(filtered.seen,2);assert.equal(filtered.streak,1);
+ assert(node('#main').innerHTML.includes('Geen zinvolle oefening gevonden'));
+ assert(node('#main').innerHTML.includes('duidelijk verbeterpunt'));
+ assert(!node('#main').innerHTML.includes('Goed gevonden!'));
+ console.log('PASS real Stockfish regression: Dh8+ stays winning; legacy card retired without losing review history; clear mating error still trainable');
  assert(app.weeklyGame(new Date('2026-12-28T01:00Z')).includes('Kasparov'));
  assert(app.weeklyGame(new Date('2027-01-03T23:00Z')).includes('Carlsen'));
  // Each badge is independent and counts distinct first-move solutions.
@@ -138,4 +166,5 @@ try{
  assert.doesNotMatch(progress,/Ervaringspunten|Bordlezer/);
  console.log('PASS guest lessons, replay, review scheduling and weekly games');
  console.log('PASS '+families.length+' opening families, '+openingLessons.length+' lessons, '+moves+' legal half-moves; '+puzzleAnswers+' existing tactical answer moves legal; both guided and self-practice workflows; progress merge, local persistence, engine legality and special moves; home rendering and progressive reveal.');
-}finally{unlinkSync(new URL('../index-test-runtime.mjs',import.meta.url))}
+}finally{for(const w of workers)w.terminate();unlinkSync(new URL('../index-test-runtime.mjs',import.meta.url))}
+
