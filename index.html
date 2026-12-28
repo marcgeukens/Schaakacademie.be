@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-aZXAZDm39QI1oj5lJT4VYqvzfocvE32gNamROXyOFG0='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-pw7m8j1b0pwv1AGEugQl1G/8Hd6XaJhwEXfnJOSyd3o='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
 <style>
 
 :root{
@@ -272,9 +272,23 @@ main{width:100%;max-width:1510px;margin:0 auto;padding:32px 38px 44px;min-width:
 
 /* Personal training journey */
 :root{--growth:#8bd5a6;--growth-deep:#264636;--warm:#d9af72}
-.progress-next .goal-row{justify-content:space-between}
-.progress-next .goal-row span{color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
-.progress-next .controls{margin-top:16px}
+.progress-next{padding:clamp(16px,3vw,32px);border-color:color-mix(in srgb,var(--accent) 32%,var(--line));background:linear-gradient(135deg,var(--surface2),var(--surface))}
+.progress-goal-heading{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px 24px}
+.progress-goal-heading h2{margin:0;font-size:clamp(22px,3vw,30px)}
+.progress-achieved{margin:7px 0 0;color:var(--growth);font-weight:650}
+.progress-total{margin:0;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.progress-total strong{display:block;color:var(--accent);font-size:clamp(24px,4vw,36px);line-height:1.15}
+.progress-goals{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}
+.progress-goal{padding:13px 15px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.progress-goal-label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.progress-goal-count{color:var(--muted);white-space:nowrap;font-size:13px;font-variant-numeric:tabular-nums}
+.progress-goal-done .progress-goal-count{color:var(--growth);font-weight:650}
+.progress-goal .skill-ticks{justify-content:stretch;gap:5px;margin-top:10px}
+.progress-goal .skill-ticks i{flex:1;width:auto;height:8px;border-radius:3px}
+.progress-goal-done .skill-ticks i.on{background:var(--growth)}
+.progress-next .controls{margin-top:18px}
+.progress-next .controls button{flex:0 1 auto}
+@media(max-width:550px){.progress-next .controls button{flex:1}}
 .progress-details{margin-top:16px}
 .progress-details>summary{width:fit-content;max-width:100%;min-height:44px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);color:var(--ink);cursor:pointer;font-weight:650}
 .progress-details>summary:hover{border-color:var(--accent)}
@@ -2702,14 +2716,22 @@ function resultsPage(){
 function progress(showDetails=false){
  const profile=levelProfile(),paused=continuation(),recommended=suggest().m;
  const nextGoal=profile.available?profile.next:null;
- const heading=nextGoal?'Op weg naar '+nextGoal.name:levels[profile.earned].name+' behaald';
- const goals=nextGoal?nextGoal.skills.map(id=>'<div class="goal-row"><strong>'+esc(moduleFor(id).short)+'</strong><span>'+skillGoal(id).step+' van '+TARGET+' opgelost</span></div>').join('')
-  :'<p>Je hebt de beschikbare denkniveaus behaald. Je kunt verder oefenen.</p>';
+ const earned=levels[profile.earned];
+ const heading=nextGoal?'Op weg naar '+nextGoal.name:earned.name+' behaald';
+ const milestone=earned&&nextGoal?'<p class="progress-achieved"><span aria-hidden="true">✓ </span>'+esc(earned.name)+' behaald</p>':'';
+ const total=nextGoal?'<p class="progress-total"><strong>'+profile.completed+' van '+profile.target+'</strong>zelfstandig opgelost</p>':'';
+ const goals=nextGoal?'<ul class="progress-goals">'+nextGoal.skills.map(id=>{
+  const goal=skillGoal(id);
+  const ticks=Array.from({length:TARGET},(_,i)=>i<goal.step?'<i class="on"></i>':'<i></i>').join('');
+  return '<li class="progress-goal'+(goal.done?' progress-goal-done':'')+'"><div class="progress-goal-label"><strong>'+esc(moduleFor(id).short)+'</strong>'
+   +'<span class="progress-goal-count">'+(goal.done?'<span aria-hidden="true">✓ </span>Behaald':goal.step+' van '+TARGET+' opgelost')+'</span></div>'
+   +'<div class="skill-ticks" aria-hidden="true">'+ticks+'</div></li>';
+ }).join('')+'</ul>':'<p>Je hebt de beschikbare denkniveaus behaald. Je kunt verder oefenen.</p>';
  const next=btn('progressPractice',paused?'Hervat mijn training':'Oefen '+esc(recommended.short.toLowerCase()));
  const goalRows=modules.map(m=>{let g=skillGoal(m.id);return '<div class="goal-row"><span class="lesson-symbol" aria-hidden="true">'+moduleGlyphs[m.id]+'</span><div class="goal-copy"><strong>'+esc(m.short)+'</strong><small>'+(g.done?'Oefendoel behaald':g.step+' van '+TARGET+' verschillende stellingen zelfstandig juist')+'</small><div class="progressbar"><i style="width:'+g.pct+'%"></i></div></div><span class="goal-value '+(g.done?'goal-done':'')+'">'+(g.done?'✓':'')+'</span><button class="secondary" data-reviewmod="'+m.id+'">Oefenen</button></div>'}).join('');
  const sessions=history.sessions.slice(-6).reverse().map(x=>'<div class="resultrow"><div class="n">'+x.correct+'/'+x.total+'</div><div class="rest"><strong>'+esc(({diagnostic:'Niveautoets',practice:'Gericht oefenen',test:'Moduletoets',mixed:'Gemengde training',review:'Oefeningen opnieuw proberen'})[x.mode]||x.mode)+'</strong><small>'+new Date(x.ts).toLocaleDateString('nl-BE')+'</small></div></div>').join('');
  $('#main').innerHTML=header('Mijn voortgang','')
-  +'<section class="panel progress-next"><h2>'+esc(heading)+'</h2>'+goals+'<div class="controls">'+next+'</div></section>'
+  +'<section class="panel progress-next"><div class="progress-goal-heading"><div><h2>'+esc(heading)+'</h2>'+milestone+'</div>'+total+'</div>'+goals+'<div class="controls">'+next+'</div></section>'
   +'<details class="progress-details"'+(showDetails?' open':'')+'><summary>Bekijk statistieken</summary>'
   +'<div class="main-progress"><div>'+levelCard(true)+'</div>'+xpCard(false)+'</div>'+compareSelf()
   +'<section class="panel goal-card"><h2>Je vaardigheden</h2><p class="smallnote">Per thema tellen vijf verschillende stellingen mee die je bij je eerste zet en zonder hint oplost.</p>'+goalRows+'</section>'
