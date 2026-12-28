@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-HvYp56Wre7078Z6uTe5Ej1HllSCv4n7YNt911Tzw6Jw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-p33RH1TO6+Fx+T/JY+Lk/wdnU1VGSuUXchXO7L8DKuM='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
 <style>
 
 :root{
@@ -1063,6 +1063,11 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 .retry-card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:0}
 .retry-card small{color:#bdcfe1}
 .retry-card button{margin-top:auto;white-space:normal}
+.party-review{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 16px;padding:13px 15px;border:1px solid var(--line);border-radius:8px;background:var(--surface2)}
+.party-review h2{margin:0;font-size:16px}
+.party-review p,.party-review small{display:block;margin:3px 0 0;color:var(--muted);font-size:13px;line-height:1.4}
+.party-review button{min-height:44px;white-space:normal}
+@media(max-width:560px){.party-review button{width:100%}}
 .theme-practice{margin-bottom:16px}
 .theme-practice .controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0}
 .theme-practice button{min-height:44px;white-space:normal}
@@ -2164,7 +2169,7 @@ function duelPage(){
  if(!duel){
   stockfish.warmup().catch(()=>{});
   const rec=recommendedDuelLevel(),s=parse(START);
-  $('#main').innerHTML='<h1 class="duel-a11y-title">Speel en leer met je coach</h1><div class="gamegrid duel-setup-grid"><section class="panel boardpanel duel-board-preview"><div class="board-top"><strong>Beginstelling</strong><span>Vrije partij</span></div>'+previewBoard(s,[],'Beginstelling')+'</section><section class="panel taskpanel">'+coachFeedback({cls:'',mood:'listen',head:'Hoeveel uitleg wil je?',body:'',choiceHTML:duelSetupChoices()+duelSetupNote('duelSetupExplanation',duelSetupExplanation('auto'),['auto','manual','off'].map(duelSetupExplanation))})+'<div class="duel-config"><label>Mijn niveau<select id="duelLevel">'+duelLevels.map((l,i)=>'<option value="'+i+'"'+(i===rec?' selected':'')+'>'+esc(l.name)+(i===rec?' (aanbevolen)':'')+'</option>').join('')+'</select></label><label>Ik speel met<select id="duelColor"><option value="w">Wit</option><option value="b">Zwart</option></select></label>'+duelSetupNote('duelLevelNote',duelLevels[rec].desc,duelLevels.map(level=>level.desc),'duel-level-note')+'</div>'+'<div class="controls">'+btn('duelStart','Start de partij')+soundButton('soundSetup')+'</div><p class="duel-status-note">De Ridder speelt automatisch. De analyse volgt na de partij. De schaakengine is gebaseerd op Stockfish. <a href="./vendor/stockfish/NOTICE.txt" target="_blank" rel="noopener noreferrer">Technische credits en licentie</a>. Speelsterktes zijn indicatief.</p></section></div>'+partyReviewHTML();
+  $('#main').innerHTML='<h1 class="duel-a11y-title">Speel en leer met je coach</h1><div class="gamegrid duel-setup-grid"><section class="panel boardpanel duel-board-preview"><div class="board-top"><strong>Beginstelling</strong><span>Vrije partij</span></div>'+previewBoard(s,[],'Beginstelling')+'</section><section class="panel taskpanel">'+coachFeedback({cls:'',mood:'listen',head:'Hoeveel uitleg wil je?',body:'',choiceHTML:duelSetupChoices()+duelSetupNote('duelSetupExplanation',duelSetupExplanation('auto'),['auto','manual','off'].map(duelSetupExplanation))})+'<div class="duel-config"><label>Mijn niveau<select id="duelLevel">'+duelLevels.map((l,i)=>'<option value="'+i+'"'+(i===rec?' selected':'')+'>'+esc(l.name)+(i===rec?' (aanbevolen)':'')+'</option>').join('')+'</select></label><label>Ik speel met<select id="duelColor"><option value="w">Wit</option><option value="b">Zwart</option></select></label>'+duelSetupNote('duelLevelNote',duelLevels[rec].desc,duelLevels.map(level=>level.desc),'duel-level-note')+'</div>'+'<div class="controls">'+btn('duelStart','Start de partij')+soundButton('soundSetup')+'</div>'+partyReviewHTML()+'<p class="duel-status-note">De Ridder speelt automatisch. De analyse volgt na de partij. De schaakengine is gebaseerd op Stockfish. <a href="./vendor/stockfish/NOTICE.txt" target="_blank" rel="noopener noreferrer">Technische credits en licentie</a>. Speelsterktes zijn indicatief.</p></section></div>';
   bind('partyReviewStart',startPartyReview);
   $('#duelLevel').onchange=e=>{$('#duelLevelNote').textContent=duelLevels[Number(e.target.value)].desc};
   document.querySelectorAll('input[name="duelPace"]').forEach(input=>input.onchange=()=>{$('#duelSetupExplanation').textContent=duelSetupExplanation(input.value)});
@@ -2316,7 +2321,7 @@ function collectLessons(d){
 function lessonBanner(cards){
  if(!cards.length)return '';
  return '<section class="lesson-box"><strong>Leer uit deze partij</strong>'
-  +'<p>Speel de belangrijkste momenten opnieuw. Je vindt ze later terug onder ‘Uit mijn partijen’.</p>'
+  +'<p>Speel de belangrijkste momenten opnieuw. Je vindt ze later terug onder ‘Leer uit je partijen’.</p>'
   +btn('lessonStart','Oefen deze partij ('+cards.length+')')
   +(lessonBook().temporary?'<small>Opslaan lukt niet. Deze lessen blijven alleen in dit tabblad.</small>':'')+'</section>';
 }
@@ -2331,17 +2336,24 @@ function openPartyReview(){
  go('duel');
  $('#partyReviewHeading')?.focus();
 }
+const partyReviewPosition=card=>card.fen.split(' ').slice(0,4).join(' ');
+const recentPartyReviews=new Map();
+function partyReviewCards(){
+ const byPosition=new Map();
+ for(const card of lessonBook().cards){
+  const positionKey=partyReviewPosition(card),other=byPosition.get(positionKey);
+  if(!other||card.due<other.due)byPosition.set(positionKey,card);
+ }
+ return [...byPosition.values()];
+}
 function partyReviewHTML(){
- const book=lessonBook(),cards=book.cards;
- const due=cards.filter(c=>c.due<=Date.now()).length;
- const nextDate=cards.length?new Date(Math.min(...cards.map(c=>c.due))).toLocaleDateString('nl-BE'):'';
- const status=due?due+' klaar om te herhalen':cards.length?'Volgende herhaling op '+nextDate:'';
- return '<section class="retry-training" id="partyReviewSection" aria-labelledby="partyReviewHeading"><h2 id="partyReviewHeading" tabindex="-1">Uit mijn partijen</h2>'
-  +'<div class="panel retry-card"><p>'+(cards.length?'Speel stellingen uit je eigen coachpartijen opnieuw.':'Na een coachpartij vind je hier de stellingen die De Ridder voor je uitkiest.')+'</p>'
-  +(status?'<small>'+esc(status)+'</small>':'')
-  +(book.temporary?'<small>Alleen beschikbaar in dit tabblad.</small>':'')
-  +(cards.length?btn('partyReviewStart',due?'Oefen partijstellingen':'Oefen alvast','secondary'):'')
-  +'</div></section>';
+ const count=partyReviewCards().length;
+ const summary=count?(count===1?'1 stelling':count+' stellingen')+' uit jouw eigen partijen tegen De Ridder.'
+  :'Als De Ridder een verbeterpunt vindt, zet hij hier een stelling uit jouw eigen partij klaar.';
+ return '<section class="party-review" id="partyReviewSection" aria-labelledby="partyReviewHeading">'
+  +'<div><h2 id="partyReviewHeading" tabindex="-1">Leer uit je partijen</h2><p>'+esc(summary)+'</p>'
+  +(lessonBook().temporary?'<small>Alleen beschikbaar in dit tabblad.</small>':'')+'</div>'
+  +(count?btn('partyReviewStart','Oefen een partijstelling','secondary'):'')+'</section>';
 }
 function retryTrainingHTML(){
  const missed=missedExercises().length;
@@ -2352,9 +2364,28 @@ function retryTrainingHTML(){
   +'</div></section>';
 }
 function startPartyReview(){
- const cards=lessonBook().cards.slice().sort((a,b)=>a.due-b.due||b.weight-a.weight);
- const due=cards.filter(c=>c.due<=Date.now());
- beginLessons((due.length?due:cards).slice(0,5),false);
+ const cards=partyReviewCards();
+ if(!cards.length)return;
+ const reviewKey=key()+'-recent-party-reviews';
+ let seen=recentPartyReviews.get(reviewKey);
+ if(!seen){
+  try{seen=JSON.parse(localStorage.getItem(reviewKey)||'[]')}catch{}
+  if(!Array.isArray(seen))seen=[];
+ }
+ const keys=new Set(cards.map(partyReviewPosition));
+ seen=seen.filter(positionKey=>keys.has(positionKey));
+ let candidates=cards.filter(card=>!seen.includes(partyReviewPosition(card)));
+ if(!candidates.length){
+  const lastSeen=seen.at(-1);
+  candidates=cards.length>1?cards.filter(card=>partyReviewPosition(card)!==lastSeen):cards;
+  seen=[];
+ }
+ const due=candidates.filter(card=>card.due<=Date.now());
+ const card=shuffle(due.length?due:candidates)[0];
+ const nextSeen=[...seen,partyReviewPosition(card)];
+ recentPartyReviews.set(reviewKey,nextSeen);
+ try{localStorage.setItem(reviewKey,JSON.stringify(nextSeen))}catch{}
+ beginLessons([card],false);
 }
 function beginLessons(cards,fromGame){
  if(!cards.length)return;
@@ -2379,14 +2410,16 @@ function lessonPage(){
  }
  const s=parse(c.fen),best=move(s,c.best),mod=moduleFor(c.theme);
  const prompt=t.busy?'Ik vergelijk je zet met Stockfish…':t.hint===2?'Probeer het stuk op '+sq(best.f)+'.':t.hint===1?mod.tip:'Welke zet zou je nu spelen? Zoek eerst naar schaakzetten, slagzetten en dreigingen.';
+ const more=l.fromGame||partyReviewCards().length>1;
+ const nextLabel=l.fromGame?(l.i+1===l.cards.length?'Bekijk resultaat':'Volgende stelling'):'Nog een partijstelling';
  const answer=t.done?'<div class="lesson-box"><strong>In de partij · '+esc(describem(s,move(s,c.played)))+'</strong><p>'+esc(c.why)+' '+esc(c.reply)+'</p><strong>Mijn voorstel · '+esc(describem(s,best))+'</strong><p>'+esc(c.idea)+'</p><details><summary>Mogelijk vervolg</summary><p>'+esc(c.line)+'</p></details></div>':'';
- $('#main').innerHTML='<div class="gamegrid">'+boardPanel()+'<section class="panel taskpanel"><span class="pill">Uit mijn partijen · '+(l.i+1)+' / '+l.cards.length+'</span><h2>Zet '+Math.ceil(c.ply/2)+' · '+mod.short+'</h2>'+
+ $('#main').innerHTML='<div class="gamegrid">'+boardPanel()+'<section class="panel taskpanel"><span class="pill">'+(l.fromGame?'Uit deze partij · '+(l.i+1)+' / '+l.cards.length:'Uit jouw eigen partij tegen De Ridder')+'</span><h2>Zet '+Math.ceil(c.ply/2)+' · '+mod.short+'</h2>'+
  coachFeedback({cls:t.done?'good':t.tries?'warning':'',head:t.done?t.revealed?'Bekijk de oplossing':'Goed gevonden!':s.c==='w'?'Jij speelt met wit':'Jij speelt met zwart',body:t.done?t.message:(t.busy?'':t.message+' ')+prompt},false,c.theme)+answer+
- '<div class="controls">'+(t.done?btn('lessonNext',l.i+1===l.cards.length?'Bekijk resultaat':'Volgende stelling'):t.busy?'':(t.hint<2?btn('lessonHint',t.hint?'Toon het stuk':'Geef een hint','secondary'):'')+btn('lessonShow','Toon oplossing','ghost'))+'</div>'+lessonExit()+'</section></div>';
+ '<div class="controls">'+(t.done?(more?btn('lessonNext',nextLabel):''):t.busy?'':(t.hint<2?btn('lessonHint',t.hint?'Toon het stuk':'Geef een hint','secondary'):'')+btn('lessonShow','Toon oplossing','ghost'))+'</div>'+lessonExit()+'</section></div>';
  bindBoard();bindLessonExit();
  bind('lessonHint',()=>{t.hint++;if(t.hint===2){selected=best.f}lessonPage()});
  bind('lessonShow',()=>finishLesson(best,true));
- bind('lessonNext',()=>{if(++l.i<l.cards.length)loadLesson();lessonPage();showTop()});
+ bind('lessonNext',l.fromGame?()=>{if(++l.i<l.cards.length)loadLesson();lessonPage();showTop()}:startPartyReview);
 }
 function lessonExit(){
  return (lessonBook().temporary?'<p>Opslaan lukt niet. Hou dit tabblad open.</p>':'')+'<div class="controls">'+(roundLesson.fromGame?btn('lessonBack','Terug naar partij','secondary'):btn('lessonHome','Naar mijn partijstellingen','ghost'))+'</div>';
