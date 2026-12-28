@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-kMYWE/W0ibka30NtlM6kOjO4aaDO2shdXUNRqrfN3Sk='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-H0dvV7CTylqFDN0ryQn8xJ1zYXCMKYzXf8GLRaJ3Vjc='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
 <style>
 
 :root{
@@ -287,8 +287,14 @@ button.progress-goal-card:hover{border-color:var(--accent);background:var(--surf
 .progress-goal-done .progress-goal-card,.progress-goal-card.progress-goal-done{border-color:color-mix(in srgb,var(--growth) 52%,var(--line))}
 .badge-title{display:flex;align-items:center;gap:11px;min-width:0}
 .badge-name{display:block;color:var(--muted);font-size:13px}
-.badge-icon{display:inline-grid;place-items:center;flex:none;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface2);color:var(--muted);font:26px/1 system-ui,sans-serif;font-variant-emoji:text}
-.badge-icon.earned{background:var(--accent);border-color:var(--accent);color:#182436}
+.badge-icon{display:inline-block;flex:none;width:58px;aspect-ratio:1;background:url('assets/schaakkentekens.webp') var(--badge-position,0%) 50%/600% 100% no-repeat;filter:grayscale(1) brightness(.77) contrast(.86)}
+.badge-icon.earned{filter:drop-shadow(0 2px 6px #f4ce7942)}
+.badge-icon[data-badge="defense"]{--badge-position:20%}
+.badge-icon[data-badge="fork"]{--badge-position:40%}
+.badge-icon[data-badge="pin"]{--badge-position:60%}
+.badge-icon[data-badge="mate"]{--badge-position:80%}
+.badge-icon[data-badge="endgame"]{--badge-position:100%}
+.progress-module-badge .badge-icon,.badge-won .badge-icon{width:68px}
 .progress-goal .progress-goal-label,.progress-goal-card .progress-goal-label{margin-top:12px}
 .progress-goal-card .skill-ticks{justify-content:stretch;gap:4px;margin-top:8px}
 .progress-goal-card .skill-ticks i{flex:1;width:auto;height:8px;border-radius:3px}
@@ -1545,12 +1551,12 @@ function shuffle(a){let b=a.slice();for(let i=b.length-1;i>0;i--){let j=Math.flo
 const moduleGlyphs={vision:'♜',defense:'♚',fork:'♞',pin:'♝',mate:'♛',endgame:'♟'};
 const TARGET=10;
 const badges={
- vision:{name:'Speurdersoog',icon:'◉'},
- defense:{name:'Schild',icon:'🛡︎'},
- fork:{name:'Zwaard',icon:'⚔︎'},
- pin:{name:'Slot',icon:'🔒︎'},
- mate:{name:'Kroon',icon:'♛'},
- endgame:{name:'Vlag',icon:'⚑'}
+ vision:{name:'Speurdersoog'},
+ defense:{name:'Schild'},
+ fork:{name:'Zwaard'},
+ pin:{name:'Slot'},
+ mate:{name:'Kroon'},
+ endgame:{name:'Vlag'}
 };
 const ordered=(rows=history.log)=>rows.slice().sort((a,b)=>a.ts-b.ts||String(a.uid).localeCompare(String(b.uid)));
 function proven(id){return new Set(history.log.filter(r=>r.correct&&r.mod===id).map(r=>r.id)).size}
@@ -1560,7 +1566,7 @@ function skillGoal(id){
 }
 function earnedBadgeCount(){return modules.filter(m=>skillGoal(m.id).done).length}
 function badgeIcon(id,earned){
- return '<span class="badge-icon'+(earned?' earned':'')+'" aria-hidden="true">'+badges[id].icon+'</span>';
+ return '<span class="badge-icon'+(earned?' earned':'')+'" data-badge="'+id+'" aria-hidden="true"></span>';
 }
 function badgeProgress(id,goal){
  const ticks=Array.from({length:TARGET},(_,i)=>i<goal.step?'<i class="on"></i>':'<i></i>').join('');
