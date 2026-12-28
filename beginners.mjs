@@ -93,7 +93,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  const lessonCount=x=>x.items.filter((_,i)=>progress.done[x.id+'-'+i]).length;
  const independent=()=>lessons.reduce((a,x)=>a+x.items.filter((_,i)=>progress.done[x.id+'-'+i]==='self').length,0);
  const pathButtons=(home=false)=>'<div class="begin-paths">'+paths.map((p,i)=>'<button class="begin-path" data-bpath="'+i+'"><span class="begin-icon" aria-hidden="true">'+p.icon+'</span><span><strong>'+esc(p.title)+'</strong><small>'+esc(p.desc)+'</small></span><span aria-hidden="true">›</span></button>').join('')+'</div>';
- function homeHTML(){return '<section class="begin-entry"><div class="begin-intro"><div><h2>Nieuw met schaken?</h2><p>Kies waar je wilt beginnen.</p></div><button id="beginOverview" class="secondary">Leren schaken ›</button></div>'+pathButtons(true)+'</section>'}
+ function homeHTML(){return '<section class="begin-entry"><div class="begin-intro"><div><h2>Nieuw met schaken?</h2><p>Kies waar je wilt beginnen. <a href="./leren-schaken.html">Lees de schaakregels.</a></p></div><button id="beginOverview" class="secondary">Leren schaken ›</button></div>'+pathButtons(true)+'</section>'}
  function bindHome(){document.querySelectorAll('[data-bpath]').forEach(x=>x.onclick=()=>openPath(+x.dataset.bpath));document.getElementById('beginOverview')?.addEventListener('click',()=>{l=null;go('beginner')})}
  function openPath(i){const p=paths[i];if(!p)return; l=p.start;j=0;load();go('beginner')}
  function overview(){l=null;render();showTop()}
