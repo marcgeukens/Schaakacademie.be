@@ -1,8 +1,16 @@
 /* The GPL engine runs as a separate same-origin Worker using UCI. */
 export const STOCKFISH_VERSION='Stockfish 19 lite';
+const uciMove=/^[a-h][1-8][a-h][1-8][qrbn]?$/;
+function readSearchInfo(line){
+  if(!line.startsWith('info ')||/\b(?:lowerbound|upperbound)\b/.test(line))return null;
+  const depth=line.match(/\bdepth (\d+)/),score=line.match(/\bscore (cp|mate) (-?\d+)/),pv=line.match(/\bpv ((?:[a-h][1-8][a-h][1-8][qrbn]? ?)+)/);
+  if(!depth||!score||!pv)return null;
+  return {depth:+depth[1],score:{kind:score[1],value:+score[2]},pv:pv[1].trim().split(/\s+/)};
+}
+
 export class StockfishClient {
   constructor({workerFactory=()=>new Worker(new URL('./vendor/stockfish/stockfish-19-lite-single.js',import.meta.url)),initTimeout=12000,searchTimeout=3500}={}){
-    this.workerFactory=workerFactory;this.initTimeout=initTimeout;this.searchTimeout=searchTimeout;this.worker=null;this.ready=null;this.waiter=null;this.tail=Promise.resolve();this.failed=false;
+    this.workerFactory=workerFactory;this.initTimeout=initTimeout;this.searchTimeout=searchTimeout;this.worker=null;this.ready=null;this.waiter=null;this.tail=Promise.resolve();this.failed=false;this.disposed=false;
   }
   _fail(err){
     const w=this.waiter;this.waiter=null;if(w){clearTimeout(w.timer);w.reject(err)}
@@ -23,7 +31,9 @@ export class StockfishClient {
     if(this.ready)return this.ready;
     this.ready=(async()=>{
       try{
-        this.worker=this.workerFactory();this.worker.onmessage=e=>this._line(e.data);this.worker.onerror=()=>this._fail(Error('Stockfish kon niet starten.'));
+        const worker=this.worker=this.workerFactory();
+        worker.onmessage=e=>{if(this.worker===worker)this._line(e.data)};
+        worker.onerror=()=>{if(this.worker===worker)this._fail(Error('Stockfish kon niet starten.'))};
         await this._wait('uci',l=>l==='uciok'?true:undefined,this.initTimeout);
         this._send('setoption name Hash value 16');this._send('setoption name MultiPV value 1');this._send('setoption name Skill Level value 20');
         await this._wait('isready',l=>l==='readyok'?true:undefined,this.initTimeout);return true;
@@ -31,19 +41,53 @@ export class StockfishClient {
     })();return this.ready;
   }
   search(fen,{depth=11,movetime=350,skill=20,searchmove=null}={}){
-    if(typeof fen!=='string'||/[\r\n]/.test(fen)||searchmove!==null&&!/^[a-h][1-8][a-h][1-8][qrbn]?$/.test(searchmove))return Promise.reject(Error('Ongeldige stelling.'));
+    if(typeof fen!=='string'||/[\r\n]/.test(fen)||searchmove!==null&&!uciMove.test(searchmove))return Promise.reject(Error('Ongeldige stelling.'));
     const task=this.tail.catch(()=>{}).then(async()=>{
       await this.warmup();depth=Math.max(1,Math.min(18,Math.round(Number(depth)||11)));movetime=Math.max(100,Math.min(1000,Math.round(Number(movetime)||350)));skill=Math.max(0,Math.min(20,Math.round(Number(skill)||0)));
       this._send('setoption name Skill Level value '+skill);this._send('setoption name MultiPV value 1');this._send('position fen '+fen);
       let bestInfo=null;
       return this._wait('go depth '+depth+' movetime '+movetime+(searchmove?' searchmoves '+searchmove:''),line=>{
-        if(line.startsWith('info ')&&!/\b(?:lowerbound|upperbound)\b/.test(line)){
-          const d=line.match(/\bdepth (\d+)/),score=line.match(/\bscore (cp|mate) (-?\d+)/),pv=line.match(/\bpv ((?:[a-h][1-8][a-h][1-8][qrbn]? ?)+)/);
-          if(d&&score&&pv)bestInfo={depth:+d[1],score:{kind:score[1],value:+score[2]},pv:pv[1].trim().split(/\s+/)};
-        }
-        if(line.startsWith('bestmove ')){const move=line.split(/\s+/)[1];return {move:/^[a-h][1-8][a-h][1-8][qrbn]?$/.test(move)?move:null,...bestInfo}}
+        bestInfo=readSearchInfo(line)||bestInfo;
+        if(line.startsWith('bestmove ')){const move=line.split(/\s+/)[1];return {move:uciMove.test(move)?move:null,...bestInfo}}
       },this.searchTimeout);
     });this.tail=task.catch(()=>{});return task;
   }
-  dispose(){this._fail(Error('Stockfish gestopt.'))}
+  compareMoves(fen,referenceMove,playedMove){
+    if(typeof fen!=='string'||/[\r\n]/.test(fen)||![referenceMove,playedMove].every(move=>uciMove.test(move))||referenceMove===playedMove)
+      return Promise.reject(Error('Ongeldige zetten voor vergelijking.'));
+    const task=this.tail.catch(()=>{}).then(async()=>{
+      for(const movetime of [650,1000]){
+        if(this.disposed)return null;
+        if(this.failed){this.failed=false;this.ready=null}
+        try{
+          const comparison=await this._compareAtSameDepth(fen,referenceMove,playedMove,movetime);
+          if(comparison)return comparison;
+        }catch(e){
+          if(movetime===1000)throw e;
+        }
+      }
+      return null;
+    });
+    this.tail=task.catch(()=>{});
+    return task;
+  }
+  async _compareAtSameDepth(fen,referenceMove,playedMove,movetime){
+    await this.warmup();
+    this._send('setoption name Skill Level value 20');
+    this._send('setoption name MultiPV value 2');
+    this._send('position fen '+fen);
+    const byDepth=new Map();
+    let complete=null;
+    return this._wait('go depth 11 movetime '+movetime+' searchmoves '+referenceMove+' '+playedMove,line=>{
+      if(line.startsWith('bestmove '))return complete;
+      const info=readSearchInfo(line),move=info?.pv[0];
+      if(!info||info.depth<7||(move!==referenceMove&&move!==playedMove))return;
+      if(!byDepth.has(info.depth))byDepth.set(info.depth,new Map());
+      const scores=byDepth.get(info.depth);
+      scores.set(move,{move,...info});
+      if(scores.size===2&&(!complete||info.depth>=complete.reference.depth))
+        complete={reference:scores.get(referenceMove),played:scores.get(playedMove)};
+    },this.searchTimeout);
+  }
+  dispose(){this.disposed=true;this._fail(Error('Stockfish gestopt.'))}
 }

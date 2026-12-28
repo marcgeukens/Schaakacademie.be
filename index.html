@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-gJ1ATSKjKxfXmu0sxwHZpjzAyRvC56WhV02I18S9oEs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-m7E7sF7r0lkAoeKZZskb/Wf38g2bsYScQVadDOFrEqE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
 <style>
 
 :root{
@@ -1384,7 +1384,7 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 </aside><main id="main"><section class="club-home"><h1>Leer gratis schaken met De Ridder</h1><p>Leer schaken in het Nederlands. Speel op je eigen niveau, oefen tactiek en ontdek stap voor stap hoe je beter wordt.</p><p><a href="./leren-schaken.html">Lees de schaakregels voor beginners</a>.</p></section></main></div>
 <script type="module">
 import {Cloud} from './cloud.mjs';
-import {StockfishClient,STOCKFISH_VERSION} from './stockfish-client.mjs?v=19.0.2-1';
+import {StockfishClient,STOCKFISH_VERSION} from './stockfish-client.mjs?v=19.0.2-2';
 import {createBeginnerCourse} from './beginners.mjs?v=home-lesinstap-1';
 import {families,openingLessons as guides,openingById,mergeOpeningProgress,nextOpening} from './openings.mjs?v=20261227-lessen';
 const FILES='abcdefgh', W='w', B='b';
@@ -2428,8 +2428,8 @@ function lessonPage(){
  const nextLabel=l.fromGame?(l.i+1===l.cards.length?'Bekijk resultaat':'Volgende stelling'):'Nog een partijstelling';
  const answer=t.done?lessonComparisonHTML(s,c,t):'';
  $('#main').innerHTML='<div class="gamegrid">'+boardPanel()+'<section class="panel taskpanel"><span class="pill">'+(l.fromGame?'Uit deze partij · '+(l.i+1)+' / '+l.cards.length:'Uit jouw eigen partij tegen De Ridder')+'</span><h2>Zet '+Math.ceil(c.ply/2)+' · '+mod.short+'</h2>'+
- coachFeedback({cls:t.done?'good':t.tries?'warning':'',head:t.done?t.revealed?'Bekijk de oplossing':'Goed gevonden!':s.c==='w'?'Jij speelt met wit':'Jij speelt met zwart',body:t.done?t.message:(t.busy?'':t.message+' ')+prompt},false,c.theme)+answer+
- '<div class="controls">'+(t.done?(more?btn('lessonNext',nextLabel):''):t.busy?'':(t.hint<2?btn('lessonHint',t.hint?'Toon het stuk':'Geef een hint','secondary'):'')+btn('lessonShow','Toon oplossing','ghost'))+'</div>'+lessonExit()+'</section></div>';
+ coachFeedback({cls:t.done?'good':t.unavailable?'':t.tries?'warning':'',head:t.done?t.revealed?'Bekijk de oplossing':'Goed gevonden!':t.unavailable?'Ik kan je zet nu niet beoordelen':t.tries?'Probeer een andere zet':s.c==='w'?'Jij speelt met wit':'Jij speelt met zwart',body:t.done?t.message:t.unavailable?'Deze zet telt niet als fout. Je kunt mijn voorstel bekijken.':(t.busy?'':t.message+' ')+prompt},false,c.theme)+answer+
+ '<div class="controls">'+(t.done?(more?btn('lessonNext',nextLabel):''):t.busy?'':(t.hint<2?btn('lessonHint',t.hint?'Toon het stuk':'Geef een hint','secondary'):'')+btn('lessonShow',t.unavailable?'Bekijk mijn voorstel':'Toon oplossing',t.unavailable?'primary':'ghost'))+'</div>'+lessonExit()+'</section></div>';
  bindBoard();bindLessonExit();
  bind('lessonHint',()=>{t.hint++;if(t.hint===2){selected=best.f}lessonPage()});
  bind('lessonShow',()=>finishLesson(best,true));
@@ -2474,22 +2474,21 @@ async function lessonMove(m){
  if(t.done||t.busy)return;
  selected=-1;
  if(a===c.best)return finishLesson(m,false);
- if(a===c.played){t.tries++;t.message='Dit was je partijzet. '+c.why;lessonPage();return}
- t.busy=true;lessonPage();
+ if(a===c.played){t.unavailable=false;t.tries++;t.message='Dit was je partijzet. '+c.why;lessonPage();return}
+ t.busy=true;t.unavailable=false;lessonPage();
  const currentStep=()=>view==='lesson'&&roundLesson?.step===t;
  try{
-  const opts={depth:12,movetime:450};
-  const best=await stockfish.search(c.fen,opts);
+  const comparison=await stockfish.compareMoves(c.fen,c.best,a);
   if(!currentStep())return;
-  if(best.move===a)return finishLesson(m,false);
-  const actual=await stockfish.search(c.fen,{...opts,searchmove:a});
-  if(!currentStep())return;
-  if(actual.move!==a||!best.move)throw Error();
-  const r=duelJudgment(position,a,best,actual);
+  if(!comparison){t.unavailable=true;return}
+  const {reference,played}=comparison;
+  const r=duelJudgment(position,a,reference,played);
   if(r.kind==='good')return finishLesson(m,false);
-  if(r.loss===null)throw Error();
-  t.tries++;t.message=r.body+' '+r.consequence;
- }catch{t.message='Ik kon deze zet niet vergelijken. Hij telt niet als fout. Probeer een andere zet of vraag een hint.'}
+  if(r.loss===null){t.unavailable=true;return}
+  const next=play(position,m),reply=move(next,played.pv[1]||'');
+  t.tries++;
+  t.message=r.body+(r.consequence?' '+r.consequence:reply?' De tegenstander kan antwoorden met '+describem(next,reply)+'.':'');
+ }catch{t.unavailable=true}
  finally{t.busy=false;if(currentStep()&&!t.done)lessonPage()}
 }
 
