@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Coachpartij – layoutregressie</title>
+<style>body{margin:18px;font:15px system-ui;background:#172333;color:#eef2f5}button{padding:10px 14px;cursor:pointer}pre{white-space:pre-wrap;line-height:1.55;background:#20354b;padding:12px;border-radius:6px}iframe{display:block;border:1px solid #6c8499;max-width:none;background:#172333}#status{font-weight:bold}.pass{color:#8ed6a4}.fail{color:#ffb6a8}</style></head>
+<body><h1>Coachpartij – layoutregressie</h1><p>Test de echte speelpagina in vaste schermformaten. De testbezoeken worden niet meegeteld.</p><button id="run">Voer regressietests uit</button> <span id="status">Niet gestart</span><pre id="results"></pre><iframe title="Testweergave Schaakacademie" id="app" width="393" height="680" hidden></iframe>
+<script>
+const frame=document.getElementById('app'),status=document.getElementById('status'),log=document.getElementById('results'),button=document.getElementById('run');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function check(ok,msg){if(!ok)throw new Error(msg)}
+async function waitFor(fn,timeout=14000){const end=Date.now()+timeout;while(Date.now()<end){const v=fn();if(v)return v;await sleep(50)}throw Error('Wachttijd verstreken')}
+function q(doc,sel){const e=doc.querySelector(sel);check(e,'Ontbrekend element: '+sel);return e}
+function rect(e){const r=e.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height,bottom:r.bottom}}
+function sample(doc){const board=q(doc,'#boardwrap');return rect(board)}
+const same=(a,b)=>['x','y','w','h'].every(k=>Math.abs(a[k]-b[k])<=.75);
+const cases=[
+ {name:'Desktop · uitgebreid',w:1280,h:800,pace:'manual',desktop:true},
+ {name:'Kleine smartphone · uitgebreid',w:360,h:600,pace:'manual',stress:true},
+ {name:'Smartphone · uitgebreid',w:393,h:680,pace:'manual',stress:true,two:true,resize:true},
+ {name:'Grote smartphone · uitgebreid als zwart',w:430,h:760,pace:'manual',black:true},
+ {name:'Smartphone · korte uitleg',w:393,h:680,pace:'auto'},
+ {name:'Smartphone · zonder coaching',w:393,h:680,pace:'off',replay:true}
+];
+async function scenario(c){
+ frame.width=c.w;frame.height=c.h;frame.hidden=false;
+ const loaded=new Promise(r=>frame.addEventListener('load',r,{once:true}));
+ frame.src='../index.html?layout-test=1&case='+encodeURIComponent(c.name);
+ await loaded;const doc=frame.contentDocument,win=frame.contentWindow;
+ await waitFor(()=>doc.querySelector('[data-nav="duel"]'));
+ q(doc,'[data-nav="duel"]').click();
+ const radio=q(doc,'input[name="duelPace"][value="'+c.pace+'"]');radio.click();
+ q(doc,'#duelLevel').value='0';if(c.black)q(doc,'#duelColor').value='b';
+ q(doc,'#duelStart').click();
+ await waitFor(()=>doc.querySelector('#boardwrap'));
+ const first=sample(doc), samples=[], errors=[];
+ const monitor=setInterval(()=>{try{if(doc.querySelector('.duel-active:not(.duel-replay) #boardwrap'))samples.push(sample(doc))}catch(e){errors.push(e.message)}},25);
+ const stable=message=>{const now=sample(doc);check(same(first,now),message+': '+JSON.stringify(first)+' → '+JSON.stringify(now));check(doc.querySelectorAll('#boardwrap [data-square]').length===64,'Niet 64 velden');if(!c.desktop)check(now.bottom<=win.innerHeight+1,'Bord niet volledig binnen scherm: '+now.bottom+' / '+win.innerHeight)};
+ const humanTurn=()=>doc.querySelector('.duel-live-ridder [role="status"]')?.textContent==='Jij bent aan zet';
+ const play=(from,to)=>{q(doc,'[data-square="'+from+'"]').click();q(doc,'[data-square="'+to+'"]').click()};
+ try{
+  stable('Beginstelling');
+  const box=q(doc,'.duel-live-feedback');
+  if(c.pace==='off'){check(win.getComputedStyle(box).display==='none','Coachvak zichtbaar');check(!doc.querySelector('#duelHint'),'Zetidee zichtbaar zonder coaching')}
+  else if(c.desktop)check(rect(q(doc,'.duel-inline-feedback')).x>first.x+first.w-1,'Desktopuitleg niet naast bord');
+  else check(rect(box).bottom<=first.y+1,'Uitleg niet boven bord');
+  await waitFor(humanTurn);stable('Na openingszet Ridder');
+  play(c.black?12:51,c.black?28:35);
+  await waitFor(()=>humanTurn()&&doc.querySelector('#duelMoves .duel-move-row'));stable('Na menselijke zet en automatisch antwoord');
+  if(c.pace==='manual'){
+   await waitFor(()=>!doc.querySelector('#duelEngineReview .pending'),18000);stable('Na enginefeedback');
+   check(!!doc.querySelector('.duel-inline-feedback'),'Uitgebreide feedback ontbreekt');
+  }
+  if(c.two){play(62,45);await waitFor(()=>humanTurn()&&doc.querySelectorAll('#duelMoves .duel-move-row').length>=2);stable('Na tweede zet')}
+  if(c.stress){
+   const details=doc.querySelector('.duel-inline-previous');if(details){details.open=true;await sleep(120);stable('Uitgeklapte vorige uitleg');details.open=false}
+   const currentBox=q(doc,'.duel-live-feedback');const node=doc.createElement('p');node.textContent='Extra lange uitleg. '.repeat(130);currentBox.appendChild(node);
+   await sleep(120);stable('Zeer lange uitleg');check(currentBox.scrollHeight>currentBox.clientHeight,'Uitlegvak scrollt niet');node.remove();
+   const hint=q(doc,'#duelHint');hint.click();await sleep(100);stable('Zetidee in behandeling');
+   await waitFor(()=>!doc.querySelector('.duel-inline-feedback h2')?.textContent.includes('Even kijken'),16000);stable('Zetidee ontvangen');
+   q(doc,'#duelUndo').click();await sleep(100);stable('Zet teruggenomen');
+  }
+  if(c.resize){frame.height=c.h+60;await sleep(180);check(same(first,sample(doc)),'Bord verschuift bij veranderende schermhoogte');frame.height=c.h;await sleep(180);stable('Schermhoogte hersteld')}
+  if(c.pace==='off'){check(!doc.querySelector('.duel-inline-feedback'),'Live feedback zonder coaching');check(!doc.querySelector('#duelEngineReview')?.textContent.trim(),'Enginefeedback zonder coaching')}
+  check(!errors.length,'Meetfout: '+errors.join('; '));check(samples.every(r=>same(first,r)),'Bord versprong tijdens automatisch antwoorden: '+JSON.stringify(samples.find(r=>!same(first,r))));
+  if(c.replay){win.confirm=()=>true;q(doc,'#duelResign').click();await waitFor(()=>doc.querySelector('.duel-replay'));check(!!doc.querySelector('#duelEngineReview'),'Analyse achteraf ontbreekt');q(doc,'#replayNew').click();await waitFor(()=>doc.querySelector('#duelStart'));check(!!doc.querySelector('input[value="off"]'),'Optie verdwenen na partij')}
+  return 'bord '+first.w.toFixed(1)+' × '+first.h.toFixed(1)+' px; '+samples.length+' stabiele metingen';
+ }finally{clearInterval(monitor)}
+}
+button.addEventListener('click',async()=>{button.disabled=true;log.textContent='';let failed=0;for(let i=0;i<cases.length;i++){const c=cases[i];status.textContent='Test '+(i+1)+'/'+cases.length+': '+c.name;try{const result=await scenario(c);log.textContent+='PASS – '+c.name+' – '+result+'\n'}catch(e){failed++;log.textContent+='FAIL – '+c.name+' – '+e.message+'\n'}}status.textContent=failed?'Mislukt: '+failed+'/'+cases.length:'Alle '+cases.length+' tests geslaagd';status.className=failed?'fail':'pass';button.disabled=false});
+</script></body></html>
