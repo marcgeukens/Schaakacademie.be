@@ -9,8 +9,10 @@ function check(ok,msg){if(!ok)throw new Error(msg)}
 async function waitFor(fn,timeout=14000){const end=Date.now()+timeout;while(Date.now()<end){const v=fn();if(v)return v;await sleep(50)}throw Error('Wachttijd verstreken')}
 function q(doc,sel){const e=doc.querySelector(sel);check(e,'Ontbrekend element: '+sel);return e}
 function rect(e){const r=e.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height,bottom:r.bottom}}
-function sample(doc){const board=q(doc,'#boardwrap');return rect(board)}
+function sample(doc){const board=q(doc,'#boardwrap');return {...rect(board),viewportWidth:doc.documentElement.clientWidth}}
 const same=(a,b)=>['x','y','w','h'].every(k=>Math.abs(a[k]-b[k])<=.75);
+// Desktop houdt zijn bestaande responsieve layout: een klassieke OS-scrollbalk kan de werkbreedte verkleinen. Mobiel moet exact gelijk blijven.
+const desktopSame=(a,b)=>same(a,b)||(a.viewportWidth!==b.viewportWidth&&Math.abs(a.y-b.y)<=.75&&Math.abs(a.x-b.x)<=Math.abs(a.viewportWidth-b.viewportWidth)+.75&&Math.abs(a.w-b.w)<=Math.abs(a.viewportWidth-b.viewportWidth)+.75&&Math.abs(b.w-b.h)<=.75);
 const cases=[
  {name:'Desktop · uitgebreid',w:1280,h:800,pace:'manual',desktop:true},
  {name:'Kleine smartphone · uitgebreid',w:360,h:600,pace:'manual',stress:true},
@@ -30,9 +32,9 @@ async function scenario(c){
  q(doc,'#duelLevel').value='0';if(c.black)q(doc,'#duelColor').value='b';
  q(doc,'#duelStart').click();
  await waitFor(()=>doc.querySelector('#boardwrap'));
- const first=sample(doc), samples=[], errors=[];
+ const first=sample(doc), samples=[], errors=[], matches=c.desktop?desktopSame:same;
  const monitor=setInterval(()=>{try{if(doc.querySelector('.duel-active:not(.duel-replay) #boardwrap'))samples.push(sample(doc))}catch(e){errors.push(e.message)}},25);
- const stable=message=>{const now=sample(doc);check(same(first,now),message+': '+JSON.stringify(first)+' → '+JSON.stringify(now));check(doc.querySelectorAll('#boardwrap [data-square]').length===64,'Niet 64 velden');if(!c.desktop)check(now.bottom<=win.innerHeight+1,'Bord niet volledig binnen scherm: '+now.bottom+' / '+win.innerHeight)};
+ const stable=message=>{const now=sample(doc);check(matches(first,now),message+': '+JSON.stringify(first)+' → '+JSON.stringify(now));check(doc.querySelectorAll('#boardwrap [data-square]').length===64,'Niet 64 velden');if(!c.desktop)check(now.bottom<=win.innerHeight+1,'Bord niet volledig binnen scherm: '+now.bottom+' / '+win.innerHeight);else if(c.pace!=='off')check(rect(q(doc,'.duel-inline-feedback')).x>now.x+now.w-1,'Desktopuitleg niet naast bord')};
  const humanTurn=()=>doc.querySelector('.duel-live-ridder [role="status"]')?.textContent==='Jij bent aan zet';
  const play=(from,to)=>{q(doc,'[data-square="'+from+'"]').click();q(doc,'[data-square="'+to+'"]').click()};
  try{
@@ -59,9 +61,9 @@ async function scenario(c){
   }
   if(c.resize){frame.height=c.h+60;await sleep(180);check(same(first,sample(doc)),'Bord verschuift bij veranderende schermhoogte');frame.height=c.h;await sleep(180);stable('Schermhoogte hersteld')}
   if(c.pace==='off'){check(!doc.querySelector('.duel-inline-feedback'),'Live feedback zonder coaching');check(!doc.querySelector('#duelEngineReview')?.textContent.trim(),'Enginefeedback zonder coaching')}
-  check(!errors.length,'Meetfout: '+errors.join('; '));check(samples.every(r=>same(first,r)),'Bord versprong tijdens automatisch antwoorden: '+JSON.stringify(samples.find(r=>!same(first,r))));
+  check(!errors.length,'Meetfout: '+errors.join('; '));check(samples.every(r=>matches(first,r)),'Bord versprong tijdens automatisch antwoorden: '+JSON.stringify(samples.find(r=>!matches(first,r))));
   if(c.replay){win.confirm=()=>true;q(doc,'#duelResign').click();await waitFor(()=>doc.querySelector('.duel-replay'));check(!!doc.querySelector('#duelEngineReview'),'Analyse achteraf ontbreekt');q(doc,'#replayNew').click();await waitFor(()=>doc.querySelector('#duelStart'));check(!!doc.querySelector('input[value="off"]'),'Optie verdwenen na partij')}
-  return 'bord '+first.w.toFixed(1)+' × '+first.h.toFixed(1)+' px; '+samples.length+' stabiele metingen';
+  return 'bord '+first.w.toFixed(1)+' × '+first.h.toFixed(1)+' px; '+samples.length+(c.desktop?' metingen (desktop responsief)':' stabiele metingen');
  }finally{clearInterval(monitor)}
 }
 button.addEventListener('click',async()=>{button.disabled=true;log.textContent='';let failed=0;for(let i=0;i<cases.length;i++){const c=cases[i];status.textContent='Test '+(i+1)+'/'+cases.length+': '+c.name;try{const result=await scenario(c);log.textContent+='PASS – '+c.name+' – '+result+'\n'}catch(e){failed++;log.textContent+='FAIL – '+c.name+' – '+e.message+'\n'}}status.textContent=failed?'Mislukt: '+failed+'/'+cases.length:'Alle '+cases.length+' tests geslaagd';status.className=failed?'fail':'pass';button.disabled=false});
