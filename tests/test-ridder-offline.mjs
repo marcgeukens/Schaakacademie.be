@@ -17,7 +17,7 @@ globalThis.location={search:'',pathname:'/',protocol:'file:'};
 const store=new Map();Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});
 globalThis.confirm=()=>true;
 globalThis.fetch=async()=>{throw Error('Network disabled for tests')};
-source+='\nexport {collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,mentorRecommendation,levelProfile,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view});';
+source+='\nexport {collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,mentorRecommendation,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view});';
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
@@ -112,6 +112,30 @@ try{
  assert(secondReview.due>Date.now()+2*86400000);
  assert(app.weeklyGame(new Date('2026-12-28T01:00Z')).includes('Kasparov'));
  assert(app.weeklyGame(new Date('2027-01-03T23:00Z')).includes('Carlsen'));
+ // Each badge is independent and counts distinct first-move solutions.
+ const defense=app.DATA.all.filter(q=>q.mod==='defense').slice(0,10);
+ const attack=app.DATA.all.filter(q=>q.mod==='fork').slice(0,10);
+ const row=(q,i,correct=true)=>({uid:'badge-test-'+i,id:q.id,mod:q.mod,ts:1700000000000+i,correct,mode:'practice'});
+ const log=app.state().history.log;
+ log.push(...defense.slice(0,9).map((q,i)=>row(q,i)));
+ log.push(row(defense[0],10),row(defense[9],11,false));
+ assert.equal(app.skillGoal('defense').step,9);
+ assert.equal(app.earnedBadgeCount(),0);
+ const shield=row(defense[9],12);
+ const sword=attack.map((q,i)=>row(q,i+20));
+ log.push(shield,...sword,row(defense[9],40));
+ assert.deepEqual(app.sessionAchievements([shield,...sword]),{first:11,recovered:1,badgesWon:['defense','fork']});
+ assert.deepEqual(app.sessionAchievements([log.at(-1)]),{first:0,recovered:0,badgesWon:[]});
+ assert.equal(app.earnedBadgeCount(),2);
+ assert.equal(app.skillGoal('vision').step,0);
+ assert.equal(app.skillGoal('mate').step,0);
+ app.go('progress');
+ const progress=node('#main').innerHTML;
+ assert.equal((progress.match(/data-goal-theme=/g)||[]).length,6);
+ assert.match(progress,/<strong>2 van 6<\/strong>kentekens behaald/);
+ assert.match(progress,/Schild/);
+ assert.match(progress,/Zwaard/);
+ assert.doesNotMatch(progress,/Ervaringspunten|Bordlezer/);
  console.log('PASS guest lessons, replay, review scheduling and weekly games');
  console.log('PASS '+families.length+' opening families, '+openingLessons.length+' lessons, '+moves+' legal half-moves; '+puzzleAnswers+' existing tactical answer moves legal; both guided and self-practice workflows; progress merge, local persistence, engine legality and special moves; home rendering and progressive reveal.');
 }finally{unlinkSync(new URL('../index-test-runtime.mjs',import.meta.url))}

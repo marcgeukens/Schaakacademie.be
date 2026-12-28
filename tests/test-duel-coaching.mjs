@@ -4,7 +4,7 @@ class NodeWorker{constructor(){this.proc=spawn(process.execPath,[root+'/vendor/s
 class TestStockfish extends StockfishClient{constructor(){super({workerFactory:()=>new NodeWorker()})}}
 const run=new Function('StockfishClient','assert','realSleep',core+duel+`
 let owner='',view='duel',session=null,active=null,guide=null,queue=[],position=null,last=[],flipped=false,selected=-1,pending=null;
-const soundUnlock=()=>{},playSfx=()=>{},moveSfx=()=>'move',showTop=()=>{},levelProfile=()=>({earned:0}),esc=x=>x,btn=(id,label)=>'<button>'+label+'</button>',$=()=>null,document={querySelector:()=>null};
+const soundUnlock=()=>{},playSfx=()=>{},moveSfx=()=>'move',showTop=()=>{},earnedBadgeCount=()=>0,esc=x=>x,btn=(id,label)=>'<button>'+label+'</button>',$=()=>null,document={querySelector:()=>null};
 const setTimeout=(fn,ms)=>{queue.push({fn,ms})};
 function duelPage(){duelSchedule(duel)}
 async function flush(){const x=queue.shift();if(x)await x.fn();return x?.ms}
