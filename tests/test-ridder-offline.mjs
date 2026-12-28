@@ -23,7 +23,8 @@ try{
  const app=await import('../index-test-runtime.mjs?test=1');
  assert(node('#main').innerHTML.includes('Jouw schaakcoach'));
  assert(node('#main').innerHTML.includes('Vraag het De Ridder'));
- assert(node('#main').innerHTML.indexOf('Start een coachpartij')<node('#main').innerHTML.indexOf('Naar trainingen'));
+ assert(node('#main').innerHTML.indexOf('Speel met De Ridder')>=0);
+ assert(node('#main').innerHTML.indexOf('Speel met De Ridder')<node('#main').innerHTML.indexOf('Naar trainingen'));
  assert(node('#nav').innerHTML.indexOf('Speel &amp; leer met je coach')<node('#nav').innerHTML.indexOf('Trainingen'));
  // The explanation setting updates the coach's own words without starting a game.
  app.go('duel');

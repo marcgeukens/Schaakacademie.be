@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-LckJQ7qaFfjjrtPGIGEILVdQwNQWfUig7sWofnQPr+g='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-H9rH+mvU7TGXycOP2bi6fIrB7JK9wtkIQ7Ocw7jMai0='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
 <style>
 
 :root{
@@ -2348,7 +2348,7 @@ async function lessonMove(m){
 
 function mentorRecommendation(){
  const r=suggest(),p=levelProfile(),e=experience(),paused=continuation(),errors=all.filter(q=>history.attempts[q.id]&&!history.attempts[q.id].last);
- if(paused)return {mood:'listen',head:'Welkom terug! We gaan verder.',body:'Je vorige training staat nog klaar. We nemen de draad weer op.',label:'Hervat mijn training',run:resume};
+ if(paused)return {mood:'listen',head:'Welkom terug! We gaan verder.',body:'Je vorige training staat nog klaar. We nemen de draad weer op.',label:'Verder oefenen',run:resume};
  if(errors.length>=2)return {mood:'reassure',head:'Fouten horen erbij.',body:'Je hebt '+errors.length+' stellingen die je nog eens kunt bekijken. Ik help je het patroon te herkennen.',label:'Nog eens proberen',run:openRetryTraining};
  if(e.today>0)return {mood:'pleased',head:'Kijk eens hoe je vooruitgaat!',body:'Vandaag heb je '+fmt(e.today)+' ervaringspunten verdiend. Wil je verder bouwen? Dan kiezen we '+r.m.short.toLowerCase()+'.',label:'Oefen 5 stellingen',run:()=>startPersonal(5)};
  return {mood:'rest',head:history.log.length?'Welkom terug, schaakvriend.':'Welkom, schaakvriend!',body:history.log.length?'We werken vandaag aan '+r.m.short.toLowerCase()+'. '+r.m.tip:'Ik ben De Ridder. Samen leren we schaken, zet voor zet. Vijf kleine oefeningen zijn een prima begin.',label:'Train met mij',run:()=>startPersonal(5)};
@@ -2356,21 +2356,18 @@ function mentorRecommendation(){
 function coachHTML(){
  const rec=mentorRecommendation();
  const paused=continuation();
- const returning=history.log.length||paused;
- const actions=paused
-  ?btn('mentorNext',esc(rec.label))+btn('firstLesson','Leer schaken','secondary')
-  :btn('firstLesson','Leer schaken')+btn('ridderPlay','Start een coachpartij','secondary');
- const dockAction=paused
-  ?'<button id="ridderPlay" class="mentor-tile"><span class="mentor-icon" aria-hidden="true">♚</span><span><strong>Start een coachpartij</strong><small>Speel op je eigen niveau</small></span><span aria-hidden="true">›</span></button>'
+ const actions=btn('ridderPlay','Speel met De Ridder')+btn('firstLesson','Leer schaken','secondary');
+ const dockAction=paused?''
   :'<button id="mentorNext" class="mentor-tile"><span class="mentor-icon" aria-hidden="true">◎</span><span><strong>Train met mij</strong><small>5 stellingen op jouw niveau</small></span><span aria-hidden="true">›</span></button>';
  return `<section class="mentor-room">
  <div class="welcome">
   <div class="welcome-copy">
    <div class="welcome-name">De Ridder <span>·</span> Jouw schaakcoach</div>
    <h1>Klaar voor je <em>volgende zet?</em></h1>
-   <p>${returning?esc(rec.body):'Ik leer je schaken, stap voor stap. Ken je de regels al? Speel dan een partij tegen mij.'}</p>
+   <p>Speel op jouw niveau tegen De Ridder. Hij legt zetten uit en geeft je na de partij oefeningen op basis van je eigen zetten.</p>
    <div class="welcome-actions">${actions}</div>
    <nav class="welcome-links" aria-label="Train en leer">
+    ${paused?btn('mentorNext',esc(rec.label),'ghost'):''}
     <button id="toTrainings" class="ghost">Naar trainingen <span aria-hidden="true">›</span></button>
     <button id="mentorOpening" class="ghost">Openingen leren <span aria-hidden="true">›</span></button>
    </nav>
