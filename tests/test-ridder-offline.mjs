@@ -33,13 +33,16 @@ try{
  assert(node('#main').innerHTML.includes('Jouw schaakcoach'));
  assert(node('#main').innerHTML.includes('Vraag het De Ridder'));
  assert(node('#main').innerHTML.indexOf('Speel met De Ridder')>=0);
- assert(node('#main').innerHTML.indexOf('Speel met De Ridder')<node('#main').innerHTML.indexOf('Naar trainingen'));
- assert(node('#nav').innerHTML.indexOf('Speel tegen De Ridder')<node('#nav').innerHTML.indexOf('Trainingen'));
+ assert(node('#main').innerHTML.indexOf('Speel met De Ridder')<node('#main').innerHTML.indexOf('Naar thematraining'));
+ assert(node('#nav').innerHTML.indexOf('Speel tegen De Ridder')<node('#nav').innerHTML.indexOf('Thematraining'));
  // The explanation setting updates the coach's own words without starting a game.
  app.go('duel');
  assert(node('#main').innerHTML.includes('Hoeveel uitleg wil je?'));
- assert(!node('#main').innerHTML.includes('Oefen je eigen verbeterpunten'));
- assert(node('#nav').innerHTML.includes('Partijen analyseren'));assert(node('#nav').innerHTML.includes('Stellingen beoordelen'));
+ assert(node('#main').innerHTML.includes('Oefen je eigen verbeterpunten'));
+ assert(node('#main').innerHTML.includes('Mijn gespeelde partijen'));
+ assert(node('#main').innerHTML.includes('game-archive'));
+ assert(node('#main').innerHTML.indexOf('Start de partij')<node('#main').innerHTML.indexOf('Mijn gespeelde partijen'));
+ assert(!node('#nav').innerHTML.includes('Partijen analyseren'));assert(node('#nav').innerHTML.includes('Stellingen beoordelen'));
  assert(node('#main').innerHTML.includes('Bij mijn zetten hou ik het kort'));
  node('#duelPace').value='auto';node('#duelPace').onchange();
  assert(node('#duelSetupExplanation').textContent.includes('Bij mijn zetten hou ik het kort'));
@@ -48,6 +51,7 @@ try{
  node('#duelLevel').onchange({target:{value:'2'}});
  assert(node('#duelLevelNote').textContent.includes('hoger niveau'));
  assert.equal(nextOpening({}).id,'italian-1');
+ app.go('training');assert(node('#main').innerHTML.includes('Thematraining'));assert(node('#main').innerHTML.includes('Oefen per thema'));
  app.go('openings');
  assert.equal((node('#main').innerHTML.match(/class="panel opening-family"/g)||[]).length,4);
  assert.equal((node('#main').innerHTML.match(/class="opening-lesson"/g)||[]).length,4);
@@ -136,9 +140,10 @@ try{
  await app.beginLessons([screenshot],false);
  const filtered=app.lessonBook().cards.find(c=>c.fen===screenshotFen);
  assert.equal(filtered.quality,'party4-skip');assert.equal(filtered.seen,2);assert.equal(filtered.streak,1);
- assert.equal(app.state().view,'analysis');
+ assert.equal(app.state().view,'duel');
  assert(node('#main').innerHTML.includes('Mijn gespeelde partijen'));
- assert(node('#main').innerHTML.includes('Beoordeel een willekeurige stelling'));
+ assert(node('#main').innerHTML.includes('Oefen je eigen verbeterpunten'));
+ assert(node('#main').innerHTML.includes('duelHistoryNotice'));
  assert(!node('#main').innerHTML.includes('Geen zinvolle oefening gevonden'));
  assert(!node('#main').innerHTML.includes('Goed gevonden!'));
  console.log('PASS real Stockfish regression: Dh8+ stays winning; legacy card retired without losing review history; clear mating error still trainable');
@@ -169,9 +174,9 @@ try{
  assert.equal(app.restoreArchivedGame({...record,moves:['a1a8']}),null);
  app.saveCompletedGame(restored);assert(app.gameArchive().some(g=>g.id===record.id));
  assert(JSON.parse(store.get('marc-schaakacademie-v1-partijen-v1')).some(g=>g.id===record.id));
- app.go('analysis');assert(node('#main').innerHTML.includes('Verloren'));
+ app.go('analysis');assert.equal(app.state().view,'duel');assert(node('#main').innerHTML.includes('Verloren'));
  app.openReplay(record.id);assert.equal(app.state().view,'replay');
- assert(node('#main').innerHTML.includes('Gespeelde zetten'));assert(node('#main').innerHTML.includes('Naar mijn partijen'));
+ assert(node('#main').innerHTML.includes('Gespeelde zetten'));assert(node('#main').innerHTML.includes('Naar mijn partijen'));assert.match(node('#nav').innerHTML,/class="active" aria-current="page" data-nav="duel"/);
  const review=app.state().reviewGame;const originalFen=app.fen(review.pos);
  app.duelReplayPick(review,3);await app.analyzeReplayMove(review);
  assert(review.moves[2].review.exactComparison);assert(node('#main').innerHTML.includes('gelijke zoekdiepte'));
@@ -180,12 +185,13 @@ try{
  console.log('PASS archived game restoration, read-only replay and exact engine comparison');
  // Finish a real legal sequence on the play page, then explicitly switch into replay.
  app.duelStart(0,'w','auto');
+ const live=app.state().duel;app.go('analysis');assert.equal(app.state().duel,live);assert.equal(app.state().view,'analysis');assert(node('#main').innerHTML.includes('Verder spelen'));node('#resumeDuel').onclick();assert.equal(app.state().duel,live);assert.equal(app.state().view,'duel');
  for(const uci of record.moves){const d=app.state().duel;assert(app.duelApply(d,app.move(d.pos,uci)))}
- app.duelPage();assert.equal(app.state().view,'duel');assert(node('#main').innerHTML.includes('Analyseer deze partij'));
+ app.duelPage();assert.equal(app.state().view,'duel');assert(node('#main').innerHTML.includes('Analyseer deze partij'));assert(node('#main').innerHTML.includes('Mijn gespeelde partijen'));
  const playedGame=app.state().duel;assert(app.gameArchive().some(g=>g.id===playedGame.id));
  node('#finishAnalyze').onclick();assert.equal(app.state().view,'replay');assert.equal(app.state().reviewGame,playedGame);
  app.go('duel');assert(node('#main').innerHTML.includes('Nieuwe partij'));node('#finishNew').onclick();assert.equal(app.state().duel,null);
- console.log('PASS play completion stays on play screen; replay has a separate route and records persist');
+ console.log('PASS play completion stays on play screen; replay remains within the De Ridder navigation section and records persist');
 
  // Assessment uses a separate pool, real engine and board workflow, without changing training progress.
  const pool=app.assessmentPool();
