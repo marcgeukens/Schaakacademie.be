@@ -92,10 +92,34 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  const count=()=>lessons.reduce((a,x)=>a+x.items.filter((q,i)=>progress.done[x.id+'-'+i]).length,0);
  const lessonCount=x=>x.items.filter((_,i)=>progress.done[x.id+'-'+i]).length;
  const independent=()=>lessons.reduce((a,x)=>a+x.items.filter((_,i)=>progress.done[x.id+'-'+i]==='self').length,0);
- const pathButtons=(home=false)=>'<div class="begin-paths">'+paths.map((p,i)=>'<button class="begin-path" data-bpath="'+i+'"><span class="begin-icon" aria-hidden="true">'+p.icon+'</span><span><strong>'+esc(p.title)+'</strong><small>'+esc(p.desc)+'</small></span><span aria-hidden="true">›</span></button>').join('')+'</div>';
- function homeHTML(){return '<section class="begin-entry"><div class="begin-intro"><div><h2>Nieuw met schaken?</h2><p>Kies waar je wilt beginnen. <a href="./leren-schaken.html">Lees de schaakregels.</a></p></div><button id="beginOverview" class="secondary">Leren schaken ›</button></div>'+pathButtons(true)+'</section>'}
- function bindHome(){document.querySelectorAll('[data-bpath]').forEach(x=>x.onclick=()=>openPath(+x.dataset.bpath));document.getElementById('beginOverview')?.addEventListener('click',()=>{l=null;go('beginner')})}
- function openPath(i){const p=paths[i];if(!p)return; l=p.start;j=0;load();go('beginner')}
+ const pathButtons=()=>'<div class="begin-paths">'+paths.map((p,i)=>'<button class="begin-path" data-bpath="'+i+'"><span class="begin-icon" aria-hidden="true">'+p.icon+'</span><span><strong>'+esc(p.title)+'</strong><small>'+esc(p.desc)+'</small></span><span aria-hidden="true">›</span></button>').join('')+'</div>';
+ function resumePoint(){
+  const last=progress.last;
+  if(Number.isInteger(last?.l)&&Number.isInteger(last.j)&&lessons[last.l]?.items[last.j])return last;
+  const lessonIndex=lessons.findIndex(x=>lessonCount(x)<x.items.length);
+  if(lessonIndex<0)return null;
+  const lesson=lessons[lessonIndex];
+  return {l:lessonIndex,j:lesson.items.findIndex((_,i)=>!progress.done[lesson.id+'-'+i])};
+ }
+ function homeHTML(){
+  const finished=count()===total;
+  const started=progress.last||count()>0;
+  const heading=finished?'De basis afgerond?':started?'Verder met leren schaken?':'Nieuw met schaken?';
+  const label=finished?'Bekijk alle lessen':started?'Ga verder met je les':'Start les 1';
+  const intro=finished?'Kies een les om opnieuw te oefenen.':started?'Pak de draad weer op in je beginnerslessen.':'Leer het bord en de stukken kennen met De Ridder.';
+  return `<section class="begin-entry"><div class="begin-intro"><div><h2>${heading}</h2><p>${intro} <a href="./leren-schaken.html">Lees de schaakregels.</a></p></div><button id="beginLesson" class="primary">${label}</button></div></section>`;
+ }
+ function bindHome(){
+  document.querySelectorAll('[data-bpath]').forEach(x=>x.onclick=()=>openPath(+x.dataset.bpath));
+  document.getElementById('beginLesson')?.addEventListener('click',startOrResume);
+ }
+ function startOrResume(){
+  const point=resumePoint();
+  if(count()===total||!point){l=null;go('beginner');return}
+  enterLesson(point.l,point.j);
+ }
+ function openPath(i){const p=paths[i];if(p)enterLesson(p.start)}
+ function enterLesson(lessonIndex,itemIndex=0){l=lessonIndex;j=itemIndex;load();go('beginner')}
  function overview(){l=null;render();showTop()}
  function openLesson(i,n=0){l=i;j=n;load();render();showTop()}
  function load(){position=null;selected=-1;hint=0;solved=false;assisted=j===0;theoryOpen=j===0;feedback=null;lastMove=null;chosen=null;const q=lessons[l].items[j];if(q.fen)position=parse(q.fen);progress.last={l,j};save()}
@@ -142,5 +166,5 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  el.innerHTML='<div class="begin-course"><div class="begin-topline"><button id="boverview" class="ghost">‹ Alle beginnerslessen</button><span>Les '+(l+1)+' van '+lessons.length+'</span></div><div class="begin-lessonhead"><h1>'+esc(lesson.title)+'</h1><div class="begin-lessonsteps">'+lesson.items.map((_,i)=>'<span class="'+(i===j?'current':progress.done[lesson.id+'-'+i]?'complete':'')+'">'+(i===0?'Voorbeeld':'Oefening '+i)+'</span>').join('')+'</div></div><section class="panel begin-theory"><span class="begin-ridder ridder-sprite" data-mood="'+(f.kind==='good'?'approve':f.kind==='warning'?'reassure':'listen')+'" role="img" aria-label="De Ridder in harnas"></span><div class="begin-theory-copy">'+(j>0?'<button id="btheoryToggle" type="button" class="secondary" aria-expanded="'+String(theoryOpen)+'" aria-controls="btheoryText">'+(theoryOpen?'Verberg uitleg':'Bekijk uitleg')+'</button>':'')+'<div id="btheoryText" '+(theoryOpen?'':'hidden')+'><p>'+esc(lesson.intro)+'</p><div class="begin-rule"><strong>Onthoud:</strong> '+esc(lesson.rule)+'</div></div></div></section><div class="begin-exercise '+(!position?'no-board':'')+'">'+(position?'<section class="panel begin-boardpanel"><h2 class="begin-mobileprompt">'+esc(q.prompt)+'</h2>'+board(q)+'</section>':'')+'<section class="panel begin-task"><div class="eyebrow">'+(j===0?'Begeleid voorbeeld':'Oefening '+j+' van '+(lesson.items.length-1))+'</div><h2>'+esc(q.prompt)+'</h2>'+(q.kind==='quiz'?'<div class="begin-quiz">'+q.choices.map((v,i)=>'<button class="secondary '+(solved&&i===q.correct?'correct':chosen===i?'incorrect':'')+'" data-bchoice="'+i+'" '+(solved?'disabled':'')+'>'+esc(v)+'</button>').join('')+'</div>':'')+'<div class="feedback '+f.kind+' begin-feedback" role="status" aria-live="polite"><strong>'+esc(f.heading)+'</strong>'+esc(f.body)+'</div><div class="begin-actions">'+(solved?'<button id="bnext" class="primary">'+(j+1===lesson.items.length?(l+1===lessons.length?'Naar het overzicht':'Volgende les ›'):'Volgende oefening ›')+'</button><button id="bretry" class="secondary">Nog eens doen</button>':'<button id="bhint" class="secondary">Geef me een tip</button><button id="bsolution" class="ghost">Toon oplossing</button>')+'</div>'+(solved&&j>0?'<p class="begin-note">'+(assisted?'Opgelost met hulp.':'Zelfstandig opgelost.')+'</p>':'')+'</section></div></div>';
  el.querySelector('#boverview').onclick=overview;el.querySelector('#btheoryToggle')?.addEventListener('click',()=>{theoryOpen=!theoryOpen;if(theoryOpen&&!solved)assisted=true;const toggle=el.querySelector('#btheoryToggle');toggle.setAttribute('aria-expanded',String(theoryOpen));toggle.textContent=theoryOpen?'Verberg uitleg':'Bekijk uitleg';el.querySelector('#btheoryText').hidden=!theoryOpen;});el.querySelectorAll('[data-bs]').forEach(x=>x.onclick=()=>squareClick(+x.dataset.bs));el.querySelectorAll('[data-bchoice]').forEach(x=>x.onclick=()=>choose(+x.dataset.bchoice));el.querySelector('#bhint')?.addEventListener('click',help);el.querySelector('#bsolution')?.addEventListener('click',solution);el.querySelector('#bnext')?.addEventListener('click',next);el.querySelector('#bretry')?.addEventListener('click',()=>{load();render(false)});if(top)showTop();
  }
- return {render,homeHTML,bindHome,reset:()=>{l=null},pathButtons,openPath};
+ return {render,homeHTML,bindHome,startOrResume,reset:()=>{l=null},pathButtons,openPath};
 }
