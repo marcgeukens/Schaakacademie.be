@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-Nxzmow8KgdaL1FXLQRNj00zner7IhDgGeLQ/zId+2YA='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#162336"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-TztsBr8QhQ285iRgW3NzqDIEATIcv44ekyvxPhMSs+M='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>schaakacademie.be — Leren en trainen</title>
 <style>
 
 :root{
@@ -1147,9 +1147,10 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
  .duel-active:not(.duel-replay)>.gamegrid>.taskpanel>*{order:3;min-width:0}
  .duel-active:not(.duel-replay)>.gamegrid>.taskpanel>.duel-live-feedback{
   display:flex;flex-direction:column;gap:4px;order:0;min-width:0;
-  max-height:min(210px,30svh,max(78px,calc(100svh - 365px)));
+  height:clamp(86px,20svh,146px);min-height:0;
   overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin
  }
+ .duel-active:not(.duel-replay) .duel-live-feedback>*{flex:none}
  .duel-active:not(.duel-replay) .duel-live-feedback .duel-engine,
  .duel-active:not(.duel-replay) .duel-live-feedback .duel-inline-feedback{
   display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:8px;row-gap:2px;
@@ -1883,7 +1884,7 @@ function duelEngineReviewHTML(d){
  const body=r.liveBody||r.body;
  return '<section class="duel-engine duel-coach-primary '+esc(r.kind)+'"><div class="duel-engine-label">Jouw zet</div><div class="duel-coach-move">'+esc(entry.text)+'</div><h3>'+esc(r.head)+'</h3><p>'+esc(body)+'</p></section>';
 }
-function refreshDuelEngineReview(d){if(d.over){duelReplayPage(d);return}const el=$('#duelEngineReview');if(el){el.innerHTML=duelEngineReviewHTML(d);fitMobileDuel()}}
+function refreshDuelEngineReview(d){if(d.over){duelReplayPage(d);return}const el=$('#duelEngineReview');if(el)el.innerHTML=duelEngineReviewHTML(d)}
 async function duelHintIdea(d){
  if(d.over||d.pos.c!==d.human||d.thinking||d.hintPending)return;
  const start=d.pos,hintId={};d.hintId=hintId;d.hintPending=true;d.hintFeedback={cls:'',mood:'think',head:'Even kijken…',body:'Ik zoek een zetidee.'};d.hintSource=null;duelPage();
@@ -1932,24 +1933,25 @@ function duelPage(){
  fitMobileDuel(true);duelSchedule(d);
 }
 
-/* Meet de werkelijke vrije hoogte (ook als de browserbalk verandert). */
+/* Vaste uitlegzone: bordmaat gebruikt de stabiele kleine viewport, niet de lengte van de tekst. */
+let mobileDuelLayout=null;
 function fitMobileDuel(returnToTop=false){
  const active=document.querySelector('#main>.duel-active:not(.duel-replay)');
  if(!active)return;
  const board=active.querySelector('#boardwrap'),feedback=active.querySelector('.duel-live-feedback');
  if(!board||!feedback)return;
  const mobile=window.matchMedia('(max-width:859px) and (orientation:portrait),(max-width:699px)').matches;
- if(!mobile){board.style.removeProperty('--duel-mobile-board');feedback.removeAttribute('tabindex');return}
+ if(!mobile){mobileDuelLayout=null;board.style.removeProperty('--duel-mobile-board');feedback.removeAttribute('tabindex');return}
  feedback.tabIndex=0;
  if(returnToTop)showTop();
- const viewport=window.visualViewport;
- const height=viewport&&viewport.scale===1?viewport.height:window.innerHeight;
- const top=board.getBoundingClientRect().top+window.scrollY;
- board.style.setProperty('--duel-mobile-board',Math.max(160,Math.floor(height-top-6))+'px');
+ const width=document.documentElement.clientWidth,portrait=window.matchMedia('(orientation:portrait)').matches;
+ if(!mobileDuelLayout||mobileDuelLayout.game!==duel||mobileDuelLayout.width!==width||mobileDuelLayout.portrait!==portrait){
+  const top=Math.max(0,Math.ceil(board.getBoundingClientRect().top+window.scrollY));
+  mobileDuelLayout={game:duel,width,portrait,offset:top+6};
+ }
+ board.style.setProperty('--duel-mobile-board','max(160px, calc(100svh - '+mobileDuelLayout.offset+'px))');
 }
 window.addEventListener('resize',()=>fitMobileDuel());
-window.visualViewport?.addEventListener('resize',()=>fitMobileDuel());
-document.addEventListener('toggle',e=>{if(e.target.closest?.('.duel-live-feedback'))fitMobileDuel()},true);
 function mentorRecommendation(){
  const r=suggest(),p=levelProfile(),e=experience(),paused=continuation(),errors=all.filter(q=>history.attempts[q.id]&&!history.attempts[q.id].last);
  if(paused)return {mood:'listen',head:'Welkom terug! We gaan verder.',body:'Je vorige training staat nog klaar. We nemen de draad weer op.',label:'Hervat mijn training',run:resume};
