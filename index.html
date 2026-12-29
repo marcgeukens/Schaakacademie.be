@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-rd9KMGnDZHol6aMMlmKFMb50kd8TSTa8dqeebYTh514='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-7D0QVw7SWKsOlEOERZZ4xlBOvOwJzjD8GYHHmuKRUpo='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
 <style>
 
 :root{
@@ -1088,6 +1088,15 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
  .training-topic .training-topic-description,.training-topic .training-chevron{display:none}
  .training-tool{padding:10px 12px}
 }
+
+.duel-mate-warning{margin:0;padding:12px;border:1px solid #d5aa62;border-radius:10px;background:#302a22;color:#fff4dc}
+.duel-mate-warning h2{font-size:17px;margin:0 0 5px}
+.duel-mate-warning p{margin:0;line-height:1.4}
+.duel-mate-warning .controls{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 0}
+.duel-mate-warning button{min-height:44px}
+@media(max-width:859px) and (orientation:portrait),(max-width:699px){
+ .duel-active:not(.duel-replay)>.gamegrid>.taskpanel>.duel-mate-warning{order:0}
+}
 </style><link rel="stylesheet" href="beginner.css"><link rel="icon" type="image/png" sizes="96x96" href="assets/ridder-icon-blue.png">
 <style id="focus-layout">
 /* Oefenstand: het bord en de uitleg vormen samen de werkruimte. */
@@ -1812,7 +1821,7 @@ function analysisPage(){
 
 const stockfish=new StockfishClient();
 const duelLevels=[
- {name:'Rustig beginnen',desc:'Ik zoek eenvoudige zetten en laat regelmatig een kans liggen.',depth:1},
+ {name:'Rustig beginnen',desc:'Ik speel eenvoudige zetten. Met coaching pauzeer ik als ik je meteen mat kan zetten.',depth:1},
  {name:'Een stap verder',desc:'Ik kijk ook naar je directe tegenzetten.',depth:2},
  {name:'Stevige uitdaging',desc:'Ik speel op een hoger niveau. Je zult rekening moeten houden met mijn dreigingen.',depth:3,sfSkill:3},
  {name:'Expert',desc:'Ik speel zo sterk mogelijk.',depth:3,sfSkill:20}
@@ -1971,7 +1980,7 @@ function duelUndo(d){
  let i=d.moves.length-1;while(i>=0&&d.moves[i].color!==d.human)i--;
  const snap=d.snapshots[i];if(!snap)return;
  if(d.over&&d.id){saveGameArchive(gameArchive().filter(g=>g.id!==d.id));d.finishedAt=null;d.archivedSignature=null;}
- d.token++;d.thinking=false;d.replay=null;d.livePly=null;d.pos=snap.pos;d.last=snap.last.slice();d.halfmoves=snap.halfmoves;d.counts=new Map(snap.counts);d.over=null;
+ d.token++;d.thinking=false;d.matePause=false;d.replay=null;d.livePly=null;d.pos=snap.pos;d.last=snap.last.slice();d.halfmoves=snap.halfmoves;d.counts=new Map(snap.counts);d.over=null;
  d.moves.splice(i);d.snapshots.splice(i);d.praise=null;d.risk=false;d.takeback=true;d.lastHumanFeedback=null;d.lastMoveFeedback=null;d.hintFeedback=null;d.hintSource=null;d.hintPending=false;d.hintId=null;
  playSfx('undo');duelPage();
 }
@@ -1997,11 +2006,34 @@ function duelApply(d,m){
  const cue=moveSfx(start,legalMove,next);playSfx(d.over?'end':cue!=='move'?cue:humanMove&&d.praise?'good':'move');return true;
 }
 function duelHumanMove(m){
- const d=duel;if(!d||d.over||d.thinking||d.pos.c!==d.human)return;
- if(duelApply(d,m)){const entry=d.moves.at(-1),snap=d.snapshots.at(-1);reviewHumanMove(d,entry,snap);duelPage();}
+ const d=duel;
+ if(!d||d.over||d.thinking||d.pos.c!==d.human||!duelApply(d,m))return;
+ const entry=d.moves.at(-1),snap=d.snapshots.at(-1);
+ if(d.level===0&&d.pace!=='off'&&!d.over)checkBeginnerMove(d,snap.pos,entry);
+ reviewHumanMove(d,entry,snap);
+ duelPage();
+}
+function checkBeginnerMove(d,start,entry){
+ // This warning uses the legal board position, even while Stockfish is still analysing.
+ if(legal(d.pos).some(reply=>mate(play(d.pos,reply)))){
+  d.matePause=true;
+  return;
+ }
+ const pawn=d.human==='w'?'f2':'f7',king=d.human==='w'?'e1':'e8';
+ if(d.moves.length<=4&&entry.code.startsWith(pawn)&&start.b[idx(king)]===(d.human==='w'?'K':'k')){
+  Object.assign(d.lastMoveFeedback,{
+   head:'Let op je koning',cls:'warning',mood:'concern',kingTip:true,
+   body:'Je f-pion maakt een diagonaal naar je koning vrij. Kijk of de dame of loper van de tegenstander die lijn kan gebruiken.'
+  });
+ }
+}
+function continueAfterMateWarning(d){
+ if(duel!==d||d.over||!d.matePause)return;
+ d.matePause=false;
+ duelPage();
 }
 function duelSchedule(d){
- if(d.over||d.pos.c===d.human||d.thinking)return;
+ if(d.over||d.matePause||d.pos.c===d.human||d.thinking)return;
  const afterHuman=d.moves.at(-1)?.color===d.human,level=duelLevels[d.level],start=d.pos;
  d.thinking=true;const token=++d.token;
  const status=document.querySelector('.duel-live-ridder [role="status"]');if(status)status.textContent='De Ridder denkt na…';
@@ -2290,7 +2322,7 @@ function duelReplayPage(d){
 }
 function duelEngineReviewHTML(d){
  if(d.over)return duelReplayDetailHTML(d);
- if(d.takeback||d.pace==='off')return '';
+ if(d.takeback||d.matePause||d.pace==='off'||d.lastMoveFeedback?.kingTip)return '';
  const entry=latestHumanEntry(d),r=entry?.review;if(!r)return '';
  if(r.state==='pending')return d.pace==='manual'?'<section class="duel-engine duel-coach-primary pending"><div class="duel-engine-label">Jouw zet</div><div class="duel-coach-move">'+esc(entry.text)+'</div><p>Ik kijk nog even naar je zet…</p></section>':'';
  if(r.state==='unavailable')return d.pace==='manual'?'<section class="duel-engine"><p>Ik kan je zet nu niet helemaal beoordelen. De gewone uitleg blijft wel beschikbaar.</p></section>':'';
@@ -2338,6 +2370,13 @@ function duelFinishedPage(d){
   (duelCanUndo(d)?btn('finishUndo','Zet terug en speel verder','ghost'):'')+'</div></section></div>'+duelHistoryHTML();
  bindDuelHistory();bindBoard();bind('finishAnalyze',()=>{reviewGame=d;go('replay')});bind('finishNew',()=>{duel=null;duelPage()});bind('finishUndo',()=>duelUndo(d));
 }
+function duelMateWarningHTML(d){
+ const side=d.human==='w'?'Zwart':'Wit';
+ return '<aside class="duel-mate-warning" aria-labelledby="duelMateTitle">'
+  +'<h2 id="duelMateTitle">Matgevaar</h2>'
+  +'<p>'+side+' kan je meteen schaakmat zetten. Wil je je zet terugnemen?</p>'
+  +'<div class="controls">'+btn('mateUndo','Zet terugnemen')+btn('mateContinue','Verder spelen','secondary')+'</div></aside>';
+}
 function duelPage(){
  if(!duel){
   stockfish.warmup().catch(()=>{});
@@ -2349,11 +2388,14 @@ function duelPage(){
  }
  const d=duel;if(d.over){duelFinishedPage(d);return}position=d.pos;last=d.last;flipped=d.flipped;selected=d.hintFeedback&&!d.over?(d.hintSource??-1):-1;pending=null;
  const afterHuman=duelIsAfterHuman(d);
- const boardStatus=d.over?'Partij afgelopen':d.thinking?'De Ridder denkt na…':d.pos.c!==d.human?'De Ridder is aan zet':'Jij bent aan zet';
+ const boardStatus=d.matePause?'Matgevaar · kies hoe je verdergaat':d.thinking?'De Ridder denkt na…':d.pos.c!==d.human?'De Ridder is aan zet':'Jij bent aan zet';
  const rows=[];for(let i=0;i<d.moves.length;i+=2){rows.push('<div class="duel-move-row"><span>'+(i/2+1)+'.</span><span>'+esc(d.moves[i].text)+'</span><span>'+esc(d.moves[i+1]?.text||'')+'</span></div>')}
- $('#main').innerHTML='<h1 class="duel-a11y-title">Speel en leer met je coach</h1><div class="duel-active'+(d.pace==='off'?' duel-uncoached':'')+'"'+duelMobileStyle(d)+'><div class="duel-live-actions"><div class="duel-live-ridder">'+ridderPortrait(d.pace==='off'?'rest':ridderMood(d.hintFeedback||(d.over?duelFeedback(d):d.lastMoveFeedback||duelFeedback(d))),'duel-live-portrait')+'<div><strong>De Ridder</strong><span role="status">'+esc(boardStatus)+'</span></div></div></div><div class="gamegrid">'+boardPanel()+'<section class="panel taskpanel"><div class="duel-match-meta"><span><strong>Jij: '+(d.human==='w'?'wit':'zwart')+'</strong></span><span>'+esc(duelLevels[d.level].name)+'</span></div>'+'<div class="duel-live-feedback">'+(d.hintFeedback?duelFeedbackInline(d):'')+'<div id="duelEngineReview" aria-live="polite">'+duelEngineReviewHTML(d)+'</div>'+(!d.hintFeedback?duelFeedbackInline(d):'')+'</div><div class="controls duel-choices">'+(d.pace!=='off'&&!d.over&&d.pos.c===d.human&&!d.thinking?btn('duelHint','Vraag een zetidee','secondary'):'')+'<button id="duelUndo" class="secondary" '+(duelCanUndo(d)?'':'disabled')+'>↶ Zet terug</button>'+(d.over?btn('duelAgain','Nieuwe partij'):btn('duelResign','Geef op','secondary')+btn('duelAgain','Nieuwe partij','secondary'))+'</div>'+(rows.length?'<h3 class="duel-moves-title">Gespeelde zetten</h3><div class="duel-moves" id="duelMoves">'+rows.join('')+'</div>':'')+'<p class="duel-status-note">Remise na driemaal dezelfde stelling of vijftig zetten wordt hier automatisch toegepast.</p></section></div><div class="footerline"><button class="ghost" id="duelHome">Terug naar trainen</button></div></div>';
+ $('#main').innerHTML='<h1 class="duel-a11y-title">Speel en leer met je coach</h1><div class="duel-active'+(d.pace==='off'?' duel-uncoached':'')+'"'+duelMobileStyle(d)+'><div class="duel-live-actions"><div class="duel-live-ridder">'+ridderPortrait(d.pace==='off'?'rest':ridderMood(d.hintFeedback||(d.over?duelFeedback(d):d.lastMoveFeedback||duelFeedback(d))),'duel-live-portrait')+'<div><strong>De Ridder</strong><span role="status">'+esc(boardStatus)+'</span></div></div></div><div class="gamegrid">'+boardPanel()+'<section class="panel taskpanel"><div class="duel-match-meta"><span><strong>Jij: '+(d.human==='w'?'wit':'zwart')+'</strong></span><span>'+esc(duelLevels[d.level].name)+'</span></div>'+(d.matePause?duelMateWarningHTML(d):'<div class="duel-live-feedback">'+(d.hintFeedback?duelFeedbackInline(d):'')+'<div id="duelEngineReview" aria-live="polite">'+duelEngineReviewHTML(d)+'</div>'+(!d.hintFeedback?duelFeedbackInline(d):'')+'</div>')+'<div class="controls duel-choices">'+(d.pace!=='off'&&!d.over&&d.pos.c===d.human&&!d.thinking?btn('duelHint','Vraag een zetidee','secondary'):'')+(d.matePause?'':'<button id="duelUndo" class="secondary" '+(duelCanUndo(d)?'':'disabled')+'>↶ Zet terug</button>')+(d.over?btn('duelAgain','Nieuwe partij'):btn('duelResign','Geef op','secondary')+btn('duelAgain','Nieuwe partij','secondary'))+'</div>'+(rows.length?'<h3 class="duel-moves-title">Gespeelde zetten</h3><div class="duel-moves" id="duelMoves">'+rows.join('')+'</div>':'')+'<p class="duel-status-note">Remise na driemaal dezelfde stelling of vijftig zetten wordt hier automatisch toegepast.</p></section></div><div class="footerline"><button class="ghost" id="duelHome">Terug naar trainen</button></div></div>';
  bindBoard();bind('flip',()=>{flipped=!flipped;d.flipped=flipped;refreshBoard()});
  bind('duelUndo',()=>duelUndo(d));
+ bind('mateUndo',()=>duelUndo(d));
+ bind('mateContinue',()=>continueAfterMateWarning(d));
+ if(d.matePause)$('#mateUndo')?.focus({preventScroll:true});
  bind('duelHint',()=>duelHintIdea(d));
  bind('duelAgain',()=>{if(d.over||confirm('Wil je deze partij beëindigen en opnieuw beginnen?')){duel=null;duelPage()}});
  bind('duelResign',()=>{if(!d.over&&confirm('Wil je deze partij opgeven?')){d.over={winner:opp(d.human),reason:'Je hebt opgegeven.'};d.hintFeedback=null;playSfx('end');duelPage()}});
