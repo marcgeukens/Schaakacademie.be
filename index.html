@@ -979,12 +979,14 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 @media(max-width:720px){.mentor-strip{gap:12px;padding:13px}.ridder-feedback .role-face{width:64px}}
 
 /* Eerste rij: de beginnerscoach. De andere rijen volgen de zes lessen. */
-.role-face.adventure,#main .begin-course .begin-ridder.ridder-sprite{
+.role-face.adventure{
  background-image:url('assets/ridder-avontuur.webp');background-size:300% 300%;background-position:0 0;
  border:1px solid #d6aa59;border-radius:16%;box-shadow:0 3px 10px #08121e55
 }
-#main .begin-course .begin-ridder.ridder-sprite[data-mood="approve"]{background-position:50% 0}
-#main .begin-course .begin-ridder.ridder-sprite:is([data-mood="listen"],[data-mood="reassure"]){background-position:100% 0}
+/* In de lessen dezelfde Ridder in harnas als op de startpagina en in de partijen. */
+#main .begin-course .begin-ridder.ridder-sprite[data-mood="approve"]{background-position:100% 0}
+#main .begin-course .begin-ridder.ridder-sprite[data-mood="listen"]{background-position:100% 100%}
+#main .begin-course .begin-ridder.ridder-sprite[data-mood="reassure"]{background-position:50% 100%}
 .adventure.vision{background-position:0 50%}
 .adventure.defense{background-position:50% 50%}
 .adventure.fork{background-position:100% 50%}
