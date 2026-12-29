@@ -26,7 +26,7 @@ globalThis.location={search:'',pathname:'/',protocol:'file:'};
 const store=new Map();Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});
 globalThis.confirm=()=>true;
 globalThis.fetch=async()=>{throw Error('Network disabled for tests')};
-source+='\nexport {duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,mentorRecommendation,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view,assessment,reviewGame,roundLesson,duel});';
+source+='\nexport {duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,mentorRecommendation,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view,assessment,reviewGame,roundLesson,duel});';
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
@@ -181,6 +181,17 @@ try{
  app.duelReplayPick(review,3);await app.analyzeReplayMove(review);
  assert(review.moves[2].review.exactComparison);assert(node('#main').innerHTML.includes('gelijke zoekdiepte'));
  assert(app.duelReplayOpen(review,'best'));assert.equal(app.fen(review.pos),originalFen);
+ // A matching engine choice shows only one verdict, explanation and continuation.
+ app.duelReplayPick(review,1);
+ const firstMove=review.moves[0];
+ const matchingResult={move:firstMove.code,pv:[firstMove.code],depth:16,score:{kind:'cp',value:20}};
+ firstMove.review={state:'ready',...app.duelJudgment(review.snapshots[0].pos,firstMove.code,matchingResult,matchingResult),exactComparison:true};
+ firstMove.explanation={body:'Tweede uitleg over dezelfde zet.'};
+ const replaySummary=app.duelReplayDetailHTML(review);
+ assert(replaySummary.includes('Bekijk vervolg op bord'));
+ assert(!replaySummary.includes('replayPlayed'));
+ assert(!replaySummary.includes('Tweede uitleg over dezelfde zet.'));
+
  app.go('duel');assert(node('#main').innerHTML.includes('Hoeveel uitleg wil je?'));
  console.log('PASS archived game restoration, read-only replay and exact engine comparison');
  // Finish a real legal sequence on the play page, then explicitly switch into replay.
@@ -207,6 +218,23 @@ try{
  const result=app.state().assessment.result;assert(result.depth>=11);
  await app.assessmentMove(app.move(app.parse(firstFen),result.move));assert.equal(app.state().assessment.phase,'result');assert(app.state().assessment.good);
  assert(node('#main').innerHTML.includes('Je vond een sterke zet'));
+ let assessmentHTML=node('#main').innerHTML;
+ assert.equal((assessmentHTML.match(/class="lesson-comparison-row"/g)||[]).length,1);
+ assert.equal(assessmentHTML.split(app.partyScoreText(result.score,app.parse(firstFen).c)).length,2);
+ assert(assessmentHTML.includes('id="assessLineReference"'));
+ assert(!assessmentHTML.includes('id="assessLineActual"'));
+ node('#assessLineReference').onclick();
+ assert(node('#main').innerHTML.includes('Vervolg na jouw zet'));
+ node('#assessLineClose').onclick();
+ const differentMove=app.legal(app.parse(firstFen)).map(app.code).find(uci=>uci!==result.move);
+ assert(differentMove);
+ app.state().assessment.actual={...result,move:differentMove,pv:[differentMove]};
+ app.assessmentPage();
+ assessmentHTML=node('#main').innerHTML;
+ assert.equal((assessmentHTML.match(/class="lesson-comparison-row"/g)||[]).length,2);
+ assert(assessmentHTML.includes('id="assessLineActual"'));
+ assert(assessmentHTML.includes('id="assessLineReference"'));
+
  assert.equal(app.state().history.log.length,oldLog);
  app.nextAssessment();assert.notEqual(app.state().assessment.fen,firstFen);
  // Leaving during an engine request must not lock or later overwrite the assessment screen.
