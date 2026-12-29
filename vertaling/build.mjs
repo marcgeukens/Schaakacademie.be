@@ -83,16 +83,21 @@ function build(){
  const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
  let top=h.slice(0,m.index),end=h.slice(m.index+m[0].length);
  top=top.replace(/'sha256-[^']+'/,"'"+hash+"'").replace('<html lang="nl">','<html lang="en">')
-  .replace(/Gratis leren schaken in het Nederlands \| Schaakacademie\.be/g,'Learn chess for free with Sir Chessmate | Schaakacademie.be')
-  .replace(/Leer gratis schaken in het Nederlands\. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder\./g,'Learn chess for free. Interactive lessons for beginners and kids, tactics training, a medieval tournament and your own chess coach, Sir Chessmate.')
+  .replace(/Gratis leren schaken in het Nederlands \| Schaakacademie\.be/g,'Chesselot | Learn chess for free with Sir Chesselot')
+  .replace(/Leer gratis schaken in het Nederlands\. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder\./g,'Enter Chesselot, the castle where you learn chess for free. Lessons for beginners and kids, tactics training, a grand tournament and your own coach: Sir Chesselot.')
   .replace('<link rel="canonical" href="https://schaakacademie.be/">','<link rel="canonical" href="https://schaakacademie.be/en/">')
   .replace('content="https://schaakacademie.be/"','content="https://schaakacademie.be/en/"').replace('content="nl_BE"','content="en_GB"').replace('"inLanguage":"nl"','"inLanguage":"en"').replace('"url":"https://schaakacademie.be/"','"url":"https://schaakacademie.be/en/"')
   .replace(/<link rel="manifest"[^>]*>/,'').replace(/url\((['"]?)assets\//g,'url($1../assets/').replace(/(href|src)="assets\//g,'$1="../assets/').replace(/href="beginner\.css"/,'href="../beginner.css"').replace(/href="\.\/site-info\.css"/g,'href="../site-info.css"')
   .replace('aria-label="Hoofdnavigatie"','aria-label="Main navigation"').replace('data-nav="account">Aanmelden<','data-nav="account">Sign in<')
-  .replace('Leer gratis schaken met De Ridder</h1>','Learn chess for free with Sir Chessmate</h1>').replace('Leer schaken in het Nederlands. Speel op je eigen niveau, oefen tactiek en ontdek stap voor stap hoe je beter wordt.','Play at your own level, practise tactics and discover step by step how to get better.')
+  .replace('Leer gratis schaken met De Ridder</h1>','Learn chess for free with Sir Chesselot</h1>').replace('Leer schaken in het Nederlands. Speel op je eigen niveau, oefen tactiek en ontdek stap voor stap hoe je beter wordt.','Play at your own level, practise tactics and discover step by step how to get better.')
   .replace('./leren-schaken.html','./learn-chess.html').replace('Lees de schaakregels voor beginners','Read the rules of chess for beginners')
   .replace('./over.html','./about.html').replace('Over deze site','About this site')
   .replace(/<a class="lang-switch"[^>]*>[^<]*<\/a>/,'<a class="lang-switch" href="../" hreflang="nl" lang="nl">Nederlands</a>');
+ top=top.replace('content="Schaakacademie.be"','content="Chesselot"').replace('"name":"Schaakacademie.be"','"name":"Chesselot"').replace('content="Schaakacademie"','content="Chesselot"')
+  .replace('src="../assets/schaakacademie-wapen.webp" width="1000" height="131" alt="schaakacademie.be"','src="../assets/chesselot-logo.webp" width="760" height="180" alt="Chesselot"')
+  .replace('</head>','<style id="chesselot">'+fs.readFileSync(R+'vertaling/chesselot.css','utf8')+'</style>\n</head>');
+ s=s.replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chesselot</p>');
+ const h2='sha256-'+crypto.createHash('sha256').update(s).digest('base64');top=top.replace(hash,h2);
  fs.writeFileSync(R+'en/index.html',top+'<script type="module">'+s+'</script>'+end);
 }
 build();
