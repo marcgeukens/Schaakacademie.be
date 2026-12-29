@@ -321,10 +321,15 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  if(isGame(q))bindGame(el,q);
  el.querySelector('#boverview').onclick=overview;el.querySelector('#btheoryToggle')?.addEventListener('click',()=>{theoryOpen=!theoryOpen;if(theoryOpen&&!solved)assisted=true;const toggle=el.querySelector('#btheoryToggle');toggle.setAttribute('aria-expanded',String(theoryOpen));toggle.textContent=theoryOpen?'Verberg uitleg':'Bekijk uitleg';el.querySelector('#btheoryText').hidden=!theoryOpen;});if(!isGame(q))el.querySelectorAll('[data-bs]').forEach(x=>x.onclick=()=>squareClick(+x.dataset.bs));el.querySelectorAll('[data-bchoice]').forEach(x=>x.onclick=()=>choose(+x.dataset.bchoice));el.querySelector('#bhint')?.addEventListener('click',help);el.querySelector('#bsolution')?.addEventListener('click',solution);el.querySelector('#bnext')?.addEventListener('click',next);el.querySelector('#bretry')?.addEventListener('click',()=>{load();render(false)});if(top)showTop();
  }
- /* De losse lessen staan als naslag onder het traject. */
- function lessonsHTML(){return '<div class="begin-lessons">'+lessons.map((x,i)=>'<button class="begin-lesson" data-blesson="'+i+'"><span class="begin-icon" aria-hidden="true">'+x.icon+'</span><span><strong>'+esc(x.title)+'</strong><small>'+lessonCount(x)+' / '+x.items.length+' afgerond'+(progress.crowns?.[x.id]?' · ♛ '+progress.crowns[x.id]+' / '+x.items.at(-1).rounds*3:'')+'</small></span><span class="begin-check">'+(lessonCount(x)===x.items.length?'✓':'›')+'</span></button>').join('')+'</div>'}
- function openOne(i,finish){l=i;j=0;range={list:[i],at:0,finish};load();go('beginner')}
+ /* De speelhoek onder de weg: elk spelletje met zijn gastheer en je beste kroontjes. */
+ function gamesHTML(){
+  const games=lessons.map((x,i)=>({x,i,q:x.items.at(-1)})),max=games.reduce((n,g)=>n+(g.q.rounds||0)*3,0),won=games.reduce((n,g)=>n+(progress.crowns?.[g.x.id]||0),0);
+  return '<div class="games-head"><h2 id="gamesTitle">Speelhoek</h2><span>♛ '+won+' van '+max+' kroontjes</span></div><p class="games-intro">Hoe minder zetten of fouten, hoe meer kroontjes.</p><div class="games-grid">'
+   +games.map(({x,i,q})=>{const n=progress.crowns?.[x.id]||0,top=(q.rounds||0)*3,done=!!progress.done[x.id+'-'+(x.items.length-1)],full=top?n===top:done;
+    return '<button type="button" class="game-card'+(full?' full':'')+'" data-game="'+i+'"><img src="assets/bots/'+guests[x.id][0]+(full?'-blij':'')+'.svg" alt="" width="200" height="200" loading="lazy"><span><strong>'+esc(q.title)+'</strong><small>'+(top?'♛ '+n+' / '+top:done?'✓ gespeeld':'nog niet gespeeld')+'</small></span></button>'}).join('')+'</div>';
+ }
+ function playGame(i,finish){l=i;j=lessons[l].items.length-1;range={list:[l],at:0,finish};load();go('beginner')}
  /* Een willekeurig spelletje, liefst een dat nog geen kroontjes heeft. */
- function openGame(finish){const list=lessons.map((x,i)=>i).filter(i=>['hunt','series'].includes(lessons[i].items.at(-1).kind)),fresh=list.filter(i=>!progress.crowns?.[lessons[i].id]),pool=fresh.length?fresh.slice(0,4):list;l=pool[Math.floor(Math.random()*pool.length)];j=lessons[l].items.length-1;range={list:[l],at:0,finish};load();go('beginner')}
- return {openGame,lessonsHTML,openOne,render,startOrResume,reset:()=>{l=null;range=null},erase(){progress={done:{},last:null};l=null;range=null;save()},rangeProgress,openRange,pathButtons,openPath};
+ function openGame(finish){const list=lessons.map((x,i)=>i).filter(i=>['hunt','series'].includes(lessons[i].items.at(-1).kind)),fresh=list.filter(i=>!progress.crowns?.[lessons[i].id]),pool=fresh.length?fresh.slice(0,4):list;playGame(pool[Math.floor(Math.random()*pool.length)],finish)}
+ return {openGame,playGame,gamesHTML,render,startOrResume,reset:()=>{l=null;range=null},erase(){progress={done:{},last:null};l=null;range=null;save()},rangeProgress,openRange,pathButtons,openPath};
 }
