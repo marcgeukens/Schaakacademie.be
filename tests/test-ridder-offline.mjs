@@ -26,14 +26,14 @@ globalThis.location={search:'',pathname:'/',protocol:'file:'};
 const store=new Map();Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});
 globalThis.confirm=()=>true;
 globalThis.fetch=async()=>{throw Error('Network disabled for tests')};
-source+='\nexport {startLevelTest,levelNext,levelResult,tierOf,bots,coachTalk,duelOpponentPick,duelHumanMove,duelUndo,journeyOpen,journeyState,journeyChoose,journeyPage,journeyBook,duelEnd,duelPlanTip,duelReport,duelBigMistake,continueAfterMateWarning,startDaily,getMod,duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,session,position,history,view,assessment,reviewGame,roundLesson,duel});';
+source+='\nexport {knightMode,startJoust,record,joustRecord,startLevelTest,levelNext,levelResult,tierOf,bots,coachTalk,duelOpponentPick,duelHumanMove,duelUndo,journeyOpen,journeyState,journeyChoose,journeyPage,journeyBook,duelEnd,duelPlanTip,duelReport,duelBigMistake,continueAfterMateWarning,startDaily,getMod,duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,session,position,history,view,assessment,reviewGame,roundLesson,duel});';
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
  assert(node('#main').innerHTML.includes('Jouw schaakcoach'));
  assert(node('#main').innerHTML.includes('Vraag het De Ridder'));
  const home=node('#main').innerHTML;
- assert(home.includes('Ik wil leren schaken')&&home.includes('Ik speel al')&&home.includes('Training van vandaag'));
+ assert(home.includes('Ik wil leren schaken')&&home.includes('Ik ben al tot ridder geslagen')&&home.includes('Training van vandaag'));
  for(const label of ['Mijn gespeelde partijen','Stellingen beoordelen','Naar thematraining','Openingen leren'])assert(!home.includes(label));
  assert.deepEqual([...node('#nav').innerHTML.matchAll(/data-nav="([^"]+)"/g)].map(match=>match[1]),['home','duel','beginner','training','news','progress']);
  // De weg naar ridder vertrekt van de bestaande voortgang en verandert die niet.
@@ -313,7 +313,8 @@ try{
  app.journeyChoose('basis');
 
  // Zeven bots: eigen stem, De Ridder coacht, en winst wordt per bot bewaard zonder de ridderproef te behalen.
- const ids=Object.keys(app.bots);assert.equal(ids.length,7);assert.deepEqual(ids.map(id=>app.bots[id].stars),[1,2,3,4,5,6,7]);
+ const ids=Object.keys(app.bots);assert.equal(ids.length,14);assert.deepEqual(ids.map(id=>app.bots[id].stars),[1,2,3,4,5,6,7,1,2,3,4,5,6,7]);
+ for(let i=0;i<7;i++)for(const k of ['level','wild','miss','slip','missMate','sfSkill','style'])assert.equal(app.bots[ids[i]][k],app.bots[ids[i+7]][k],ids[i+7]+' '+k);
  for(const id of ids){
   assert(readFileSync(new URL('../assets/bots/'+id+'.svg',import.meta.url),'utf8').includes('<svg'));
   for(const kind of ['hello','take','lost','check','checked','idle','win','lose','draw','big','ouch','castle','crown','youcrown','undo','ahead','behind','poke'])assert(app.bots[id][kind].length,id+' '+kind);
@@ -358,5 +359,10 @@ try{
  assert.doesNotMatch(progress,/Ervaringspunten|Bordlezer/);
  console.log('PASS guest lessons, replay, review scheduling and weekly games');
  console.log('PASS '+families.length+' opening families, '+openingLessons.length+' lessons, '+moves+' legal half-moves; '+puzzleAnswers+' existing tactical answer moves legal; both guided and self-practice workflows; progress merge, local persistence, engine legality and special moves; home rendering and progressive reveal.');
+ // Ridderzaal: eigen startscherm, en het steekspel stopt na drie missers.
+ app.knightMode(true);assert(node('#main').innerHTML.includes('Het riddertoernooi')&&!node('#main').innerHTML.includes('Speel een spelletje'));
+ app.startJoust();for(let i=0;i<5;i++){app.record(i<2,false);if(i<4)app.state().session.i++}
+ assert.equal(app.state().session.qs.length,5);assert.equal(app.joustRecord(),2);
+ app.knightMode(false);assert(node('#main').innerHTML.includes('Wie durf jij aan?'));
 }finally{for(const w of workers)w.terminate();unlinkSync(new URL('../index-test-runtime.mjs',import.meta.url))}
 

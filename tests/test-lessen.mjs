@@ -11,7 +11,7 @@ for(const [id,[mode,list]] of Object.entries(huntLevels))for(let r=0;r<list.leng
  assert(mode==='eat'?s.left===0:s.left.length===0);assert.equal(best.path.length,best.n);rounds++;
 }
 for(const x of lessons){const [bot,ask,answer]=guests[x.id];assert(ask&&answer);assert(existsSync(new URL('../assets/bots/'+bot+'.svg',import.meta.url)))}
-for(const bot of ['blub','piep','kwak','bliep','vonk','oehoe','kosma'])for(const mood of ['','-blij','-sip','-schrik','-denk','-stoer'])assert(existsSync(new URL('../assets/bots/'+bot+mood+'.svg',import.meta.url)),bot+mood);
+for(const bot of ['blub','piep','kwak','bliep','vonk','oehoe','kosma','joris','anselmus','fabiaan','machteld','roderik','isabeau','zwart'])for(const mood of ['','-blij','-sip','-schrik','-denk','-stoer'])assert(existsSync(new URL('../assets/bots/'+bot+mood+'.svg',import.meta.url)),bot+mood);
 // Reeksen: elke zet is toegestaan, en in de matreeks is het echt mat.
 const html=readFileSync(new URL('../index.html',import.meta.url),'utf8'),core=html.slice(html.indexOf('const FILES='),html.indexOf('const DATA='));
 const {parse,legal,play,code,mate}=new Function(core+';return {parse,legal,play,code,mate}')();
