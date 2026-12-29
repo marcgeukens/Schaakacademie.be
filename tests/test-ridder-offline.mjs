@@ -197,7 +197,7 @@ try{
  const pool=app.assessmentPool();
  const kinds=Object.fromEntries(['training','opening'].map(k=>[k,pool.filter(x=>x.kind===k).length]));
  assert.equal(kinds.opening,24);assert(kinds.training>=130);
- assert.equal(new Set(pool.map(q=>q.fen.split(' ').slice(0,4).join(' '))).size,pool.length);
+ assert.equal(new Set(pool.map(q=>q.fen.split(' ')[0])).size,pool.length);
  assert(pool.every(q=>app.legal(app.parse(q.fen)).length>0));
  assert.equal(app.assessmentCategory({kind:'cp',value:-300},'w'),'b');assert.equal(app.assessmentCategory({kind:'cp',value:-300},'b'),'w');assert.equal(app.assessmentCategory({kind:'cp',value:40},'w'),'equal');
  const oldLog=app.state().history.log.length;
@@ -216,6 +216,22 @@ try{
   app.go('analysis');app.go('assess');assert.equal(app.state().assessment.phase,'judge');
   resolveSearch(result);await checking;assert.equal(app.state().assessment.phase,'judge');
  }finally{app.stockfish.search=engineSearch}
+ // Saved draws are respected when opening the activity again, including after a full pass.
+ const positionHistoryKey='marc-schaakacademie-v1-stellingen-v1';
+ const positionKeys=pool.map(entry=>entry.key);
+ store.set(positionHistoryKey,JSON.stringify(positionKeys.slice(0,-1)));
+ app.openAssessment();
+ assert.equal(app.state().assessment.fen,pool.at(-1).fen);
+ assert.deepEqual(JSON.parse(store.get(positionHistoryKey)),positionKeys);
+ app.nextAssessment();
+ assert(positionKeys.slice(0,12).includes(app.state().assessment.fen.split(' ')[0]));
+
+ // Among unseen positions, prefer a clearly different board if possible.
+ const first=pool[0];
+ store.set(positionHistoryKey,JSON.stringify([first.key]));
+ app.openAssessment();
+ const different=app.parse(app.state().assessment.fen).b;
+ assert(different.filter((piece,square)=>piece!==first.board[square]).length>6);
  console.log('PASS separate random assessment: '+pool.length+' positions ('+kinds.training+' training, '+kinds.opening+' opening), engine evaluation, move comparison and navigation cancellation');
 
  assert(app.weeklyGame(new Date('2026-12-28T01:00Z')).includes('Kasparov'));

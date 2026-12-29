@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-Y4WJZm+N9V2QWKYwYT7iJx9iP/6u5If22276oNH26o4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-9fwXV4G9bPpRZk3amp1zQo0O9MpobK7BthDaiavbiio='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
 <style>
 
 :root{
@@ -1525,7 +1525,7 @@ async function sync(){
  }catch(e){if(gen===generation)syncText=!cloud.session||e.status===401?'Opnieuw aanmelden':storage?'Lokaal · opnieuw proberen':'Opslaan mislukt'}
  finally{busy=false;status();if(again){again=false;sync()}}
 }
-function switchProfile(id){duel=null;roundLesson=null;reviewGame=null;assessment=null;analysisNotice='';assessmentSeen.clear();generation++;owner=id;history=readLocal();notice='';syncText='';go('home');if(owner)sync()}
+function switchProfile(id){duel=null;roundLesson=null;reviewGame=null;assessment=null;analysisNotice='';generation++;owner=id;history=readLocal();notice='';syncText='';go('home');if(owner)sync()}
 function account(){
  const logged=owner&&cloud.session?.user?.id===owner;
  $('#main').innerHTML=header('Mijn account','')+mentorStrip(logged?'Je oefeningen en partijlessen worden gesynchroniseerd met je account.':'Je kunt alles oefenen zonder account. Wil je oefeningen op een ander toestel voortzetten? Dan kun je je hier aanmelden.')+'<section class="panel account"><h2>'+(logged?esc(cloud.session.user.email||'Aangemeld'):'Voortgang meenemen')+'</h2><p id="syncInfo" aria-live="polite"></p>'+
@@ -1740,7 +1740,7 @@ function materialFor(s,c){return s.b.reduce((total,p)=>total+(p&&type(p)!=='K'?(
 function ridderOrder(s,m){return (m.p?val[m.p]*10:0)+(m.ep?10:(val[type(s.b[m.t])]||0)*10)-(val[type(s.b[m.f])]||0)*.05}
 /* Vrije oefenpartij. Staat los van score, toets en voortgang. */
 let duel=null,reviewGame=null,analysisNotice='',assessment=null;
-const archivedGamesMemory=new Map(),assessmentSeen=new Set();
+const archivedGamesMemory=new Map(),assessmentHistoryMemory=new Map();
 function gameArchiveKey(){return key()+'-partijen-v1'}
 function gameArchive(){
  const k=gameArchiveKey();
@@ -2793,10 +2793,10 @@ function assessmentPool(){
  if(assessmentPoolCache)return assessmentPoolCache;
  const entries=[],used=new Set();
  const add=(f,kind)=>{
-  const pos=parse(f),k=f.split(' ').slice(0,4).join(' ');
+  const pos=parse(f),k=f.split(' ')[0];
   if(used.has(k)||pos.b.length!==64||pos.b.filter(x=>x==='K').length!==1||pos.b.filter(x=>x==='k').length!==1||
     inCheck(pos,opp(pos.c))||!legal(pos).length)return false;
-  used.add(k);entries.push({fen:f,kind});return true;
+  used.add(k);entries.push({fen:f,kind,key:k,board:pos.b});return true;
  };
  for(const q of all)add(q.fen,'training');
  const openingCandidates=[];
@@ -2816,14 +2816,37 @@ function assessmentPool(){
  }
  return assessmentPoolCache=entries;
 }
+function assessmentHistory(storageKey,positions){
+ let stored;
+ try{stored=JSON.parse(localStorage.getItem(storageKey))}
+ catch{}
+ const history=assessmentHistoryMemory.get(storageKey)||stored;
+ if(!Array.isArray(history))return [];
+ return [...new Set(history.filter(k=>positions.has(k)))];
+}
+function differentAssessmentBoard(a,b){
+ let changed=0;
+ for(let square=0;square<64;square++){
+  if(a[square]!==b[square]&&++changed>6)return true;
+ }
+ return false;
+}
 function makeAssessment(note=''){
- const pool=assessmentPool();
- let remaining=pool.filter(x=>!assessmentSeen.has(x.fen));
- if(!remaining.length){assessmentSeen.clear();remaining=pool.slice()}
- // Regularly challenge the player with non-tactical opening positions as well.
- const wantOpening=assessmentSeen.size%3===0,preferred=remaining.filter(x=>x.kind===(wantOpening?'opening':'training'));
- const chosen=shuffle(preferred.length?preferred:remaining)[0];
- assessmentSeen.add(chosen.fen);
+ const pool=assessmentPool(),positions=new Map(pool.map(entry=>[entry.key,entry]));
+ const storageKey=key()+'-stellingen-v1',history=assessmentHistory(storageKey,positions);
+ const seen=new Set(history);
+ const unseen=pool.filter(entry=>!seen.has(entry.key));
+ // Once the pool is exhausted, choose among the least recently shown positions.
+ const remaining=unseen.length?unseen:history.slice(0,12).map(k=>positions.get(k));
+ const recent=history.slice(-6).map(k=>positions.get(k).board);
+ const varied=remaining.filter(entry=>recent.every(board=>differentAssessmentBoard(entry.board,board)));
+ const choices=varied.length?varied:remaining;
+ const chosen=choices[Math.floor(Math.random()*choices.length)];
+ const updated=history.filter(k=>k!==chosen.key).concat(chosen.key);
+ try{
+  localStorage.setItem(storageKey,JSON.stringify(updated));
+  assessmentHistoryMemory.delete(storageKey);
+ }catch{assessmentHistoryMemory.set(storageKey,updated)}
  return {fen:chosen.fen,phase:'judge',flipped:parse(chosen.fen).c==='b',note,choice:null};
 }
 function openAssessment(note=''){assessment=makeAssessment(note);go('assess')}
