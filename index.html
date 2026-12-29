@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-ohEgQIUJJMhTUV8KLDthyU4PG05q9JnCqywlmtFpks4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="/assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Schaakacademie"><meta name="apple-mobile-web-app-capable" content="yes"><script defer src="/pwa-install.js"></script><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-MPoGjA0vcIsI2IN3hLkKX55P/pLaMYvTyBhtw46L2gk='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Gratis leren schaken in het Nederlands | Schaakacademie.be</title><meta name="description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><link rel="canonical" href="https://schaakacademie.be/"><meta property="og:type" content="website"><meta property="og:site_name" content="Schaakacademie.be"><meta property="og:locale" content="nl_BE"><meta property="og:title" content="Gratis leren schaken in het Nederlands | Schaakacademie.be"><meta property="og:description" content="Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."><meta property="og:url" content="https://schaakacademie.be/"><meta property="og:image" content="https://schaakacademie.be/assets/schaakacademie-domain-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Schaakacademie.be","url":"https://schaakacademie.be/","inLanguage":"nl","description":"Leer gratis schaken in het Nederlands. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder."}</script>
 <style>
 
 :root{
@@ -2858,8 +2858,21 @@ async function assessmentMove(m){
   a.reference=reference;a.actual=actual;a.phase='result';
  }catch{if(current()){a.moveError=true;a.phase='move'}}finally{if(current())assessmentPage()}
 }
+function assessmentOpenLine(kind){
+ const a=assessment, result=kind==='actual'?a?.actual:a?.reference;
+ if(!a||a.phase!=='result'||!result?.pv?.length)return;
+ let pos=parse(a.fen);const frames=[{pos,last:[],text:'Beginstelling'}];
+ for(const uci of result.pv.slice(0,8)){const m=move(pos,uci);if(!m)break;const text=describem(pos,m);pos=play(pos,m);frames.push({pos,last:[m.f,m.t],text})}
+ if(frames.length<2)return;
+ a.branch={kind,frames,step:1};assessmentPage();
+}
+function assessmentSeekLine(n){const b=assessment?.branch;if(!b)return;b.step=Math.max(0,Math.min(b.frames.length-1,n));assessmentPage()}
+function assessmentLineHTML(a){
+ const b=a.branch;if(!b)return '';
+ return '<section class="lesson-box"><strong>'+esc(b.kind==='actual'?'Vervolg na jouw zet':'Vervolg na het voorstel')+'</strong><p>'+esc(b.frames[b.step].text)+'</p><div class="controls">'+b.frames.map((f,i)=>'<button class="secondary" data-assessment-step="'+i+'" aria-pressed="'+(b.step===i)+'">'+esc(i===0?'Beginstelling':f.text)+'</button>').join('')+'</div>'+btn('assessLineClose','Terug naar de oorspronkelijke stelling','secondary')+'</section>';
+}
 function assessmentMarks(a){
- if(a.phase!=='result')return {arrows:[],rings:[]};
+ if(a.phase!=='result'||a.branch)return {arrows:[],rings:[]};
  const pos=parse(a.fen),ref=move(pos,a.reference?.move||''),actual=move(pos,a.actual?.move||'');
  const arrows=[];
  if(actual&&ref&&code(actual)!==code(ref))arrows.push({a:actual.f,b:actual.t,k:a.good?'move':'party',label:'Jouw zet'});
@@ -2868,7 +2881,7 @@ function assessmentMarks(a){
 }
 function assessmentPage(){
  if(!assessment)assessment=makeAssessment();
- const a=assessment,s=parse(a.fen);position=s;flipped=a.flipped;selected=-1;pending=null;last=[];
+ const a=assessment,s=parse(a.fen);position=a.branch?a.branch.frames[a.branch.step].pos:s;flipped=a.flipped;selected=-1;pending=null;last=a.branch?a.branch.frames[a.branch.step].last:[];
  let feedback,actions='',comparison='';
  if(a.phase==='judge'||a.phase==='judging'||a.phase==='error'){
   feedback={cls:'',head:a.phase==='judging'?'Ik bekijk de stelling…':a.phase==='error'?'Stockfish kon de stelling niet beoordelen':'Wie staat beter?',body:a.phase==='judging'?'Ik vergelijk de kansen voor wit en zwart.':a.phase==='error'?'Deze beoordeling telt niet mee. Probeer opnieuw of kies een andere stelling.':'Kijk naar het materiaal, de veiligheid van de koningen en de activiteit van de stukken. Kies daarna je beoordeling.'};
@@ -2887,13 +2900,14 @@ function assessmentPage(){
     (actMove?'<div class="lesson-comparison-row"><strong class="lesson-comparison-label"><span class="legend-mark '+(a.good?'move':'party')+'"></span>Jouw zet · '+esc(describem(s,actMove))+'</strong><p>'+esc(partyScoreText(act.score,s.c))+'</p></div>':'')+
     (refMove?'<div class="lesson-comparison-row"><strong class="lesson-comparison-label"><span class="legend-mark control"></span>Voorstel · '+esc(describem(s,refMove))+'</strong><p>'+esc(partyScoreText(ref.score,s.c))+'</p></div>':'')+
     (act&&!a.good?'<p class="lesson-improvement"><strong>'+esc(partyImprovementText(ref.score,act.score,s.c))+'</strong></p>':'')+
-    '<details><summary>Bekijk het berekende vervolg</summary>'+(pAct?'<p>Na jouw zet: '+esc(pAct.text.join(' · '))+'</p>':'')+(pRef?'<p>Na het voorstel: '+esc(pRef.text.join(' · '))+'</p>':'')+'</details><small>Stockfish · diepte '+esc(ref.depth)+'</small></div>';
+    '<div class="controls">'+(pAct?btn('assessLineActual','Bekijk vervolg van jouw zet','secondary'):'')+(pRef?btn('assessLineReference','Bekijk vervolg van het voorstel','secondary'):'')+'</div>'+assessmentLineHTML(a)+'<small>Stockfish · diepte '+esc(ref.depth)+'</small></div>';
   }
  }
  $('#main').innerHTML='<h1 class="duel-a11y-title">Stellingen beoordelen</h1><div class="gamegrid assessment-grid">'+boardPanel()+
   '<section class="panel taskpanel"><h2>Stellingen beoordelen</h2>'+(a.note?'<p class="subtext">'+esc(a.note)+'</p>':'')+
   coachFeedback(feedback)+comparison+actions+'<div class="controls assessment-actions">'+btn('assessNext','Volgende stelling',a.phase==='result'?'primary':'secondary')+btn('assessAnalysis','Naar mijn partijen','ghost')+'</div></section></div>';
  bindBoard();bind('assessWhite',()=>assessmentEvaluate('w'));bind('assessEqual',()=>assessmentEvaluate('equal'));bind('assessBlack',()=>assessmentEvaluate('b'));
+ bind('assessLineActual',()=>assessmentOpenLine('actual'));bind('assessLineReference',()=>assessmentOpenLine('reference'));bind('assessLineClose',()=>{a.branch=null;assessmentPage()});document.querySelectorAll('[data-assessment-step]').forEach(x=>x.onclick=()=>assessmentSeekLine(+x.dataset.assessmentStep));
  bind('assessRetry',()=>assessmentEvaluate(a.choice));bind('assessReveal',assessmentReveal);bind('assessNext',nextAssessment);bind('assessAnalysis',()=>openDuelHistory());
 }
 
@@ -3192,7 +3206,7 @@ function lessonCompared(){
 }
 function currentBoardHTML(){
  if(view==='replay'||view==='duel'&&duel?.over)return boardHTML(position,{last,marks:showArrows?picture():undefined});
- if(view==='assess'&&assessment?.phase!=='move')return boardHTML(position,{last:[],marks:showArrows&&assessment?assessmentMarks(assessment):undefined});
+ if(view==='assess'&&assessment?.phase!=='move')return boardHTML(position,{last:assessment?.branch?last:[],marks:showArrows&&assessment?assessmentMarks(assessment):undefined});
  if(lessonCompared()){
   const l=roundLesson,c=l.cards[l.i],pos=parse(c.fen),played=move(pos,c.played),answer=l.step.answer;
   const marks={arrows:[{a:played.f,b:played.t,k:'party'},{a:answer.f,b:answer.t,k:'control'}],rings:[]};
