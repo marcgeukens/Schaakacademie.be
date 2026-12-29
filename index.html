@@ -1100,6 +1100,9 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
  .duel-active:not(.duel-replay)>.gamegrid>.taskpanel>.duel-mate-warning{order:0}
 }
 .duel-setup-grid .duel-config [hidden]{display:none!important}
+.gamegrid.duel-setup-grid:has(>.opponent-picker){gap:16px;align-items:start}
+@media(min-width:860px){.gamegrid.duel-setup-grid:has(>.opponent-picker){grid-template-columns:minmax(0,1.08fr) minmax(0,1fr)}}
+@media(min-width:860px) and (max-width:1240px){.gamegrid.duel-setup-grid>.taskpanel .ridder-feedback{grid-template-columns:72px minmax(0,1fr)!important;align-items:start}#main .duel-setup-grid>.taskpanel .ridder-feedback .ridder-sprite{width:72px;height:72px;min-width:0}}
 .bot-face{display:block;border-radius:12px;object-fit:cover}
 .opponent-picker{display:grid;gap:12px;align-content:start}
 .opponent-picker h2{margin:0;font-size:20px}
