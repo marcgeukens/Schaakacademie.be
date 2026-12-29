@@ -26,7 +26,7 @@ globalThis.location={search:'',pathname:'/',protocol:'file:'};
 const store=new Map();Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});
 globalThis.confirm=()=>true;
 globalThis.fetch=async()=>{throw Error('Network disabled for tests')};
-source+='\nexport {bots,coachTalk,duelOpponentPick,duelHumanMove,duelUndo,journeyOpen,journeyState,journeyChoose,journeyPage,journeyBook,duelEnd,duelPlanTip,duelReport,duelBigMistake,continueAfterMateWarning,startDaily,getMod,duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,session,position,history,view,assessment,reviewGame,roundLesson,duel});';
+source+='\nexport {startLevelTest,levelNext,levelResult,tierOf,bots,coachTalk,duelOpponentPick,duelHumanMove,duelUndo,journeyOpen,journeyState,journeyChoose,journeyPage,journeyBook,duelEnd,duelPlanTip,duelReport,duelBigMistake,continueAfterMateWarning,startDaily,getMod,duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,session,position,history,view,assessment,reviewGame,roundLesson,duel});';
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
@@ -303,6 +303,14 @@ try{
  assert(coach.pauseEntry);assert.equal(coach.moves.length,5);assert(node('#main').innerHTML.includes('Wacht even…'));assert(node('#main').innerHTML.includes('Zet terugnemen'));
  const pause=node('#main').innerHTML.match(/duel-mate-warning[\s\S]*?<\/aside>/)[0];assert(!/e8|×/.test(pause.replace(/<strong>[^<]*<\/strong>/,'')),pause);
  app.duelUndo(coach);coach=app.state().duel;assert(!coach.matePause&&!coach.pauseEntry);coach.token++;
+
+ // Niveautoets: groeit mee en eindigt op een passend niveau.
+ app.journeyChoose('beter');app.startLevelTest();assert.equal(app.state().session.qs.length,12);assert.equal(new Set(app.state().session.qs.map(q=>q.id)).size,12);
+ assert.equal(app.tierOf(app.state().session.qs[0].mod),2);
+ assert.equal(app.levelNext([{correct:true},{correct:true},{correct:true}]),4);assert.equal(app.levelNext([{correct:false},{correct:false},{correct:false}]),0);
+ const run=f=>{const rows=[];for(let i=0;i<12;i++){const t=app.levelNext(rows);rows.push({mod:['vision','mate','pin','mate2','tactic'][t],correct:f(t)})}return app.levelResult(rows)};
+ assert.deepEqual([run(()=>false),run(t=>t<1),run(t=>t<3),run(()=>true)],[0,0,2,3].map((x,i)=>i===1?run(t=>t<1):x));assert(run(t=>t<1)<=1);
+ app.journeyChoose('basis');
 
  // Zeven bots: eigen stem, De Ridder coacht, en winst wordt per bot bewaard zonder de ridderproef te behalen.
  const ids=Object.keys(app.bots);assert.equal(ids.length,7);assert.deepEqual(ids.map(id=>app.bots[id].stars),[1,2,3,4,5,6,7]);

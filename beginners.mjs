@@ -104,7 +104,26 @@ const huntTexts={
 };
 lessons[0].items.push({kind:'coords',n:5,title:'Laat Blub landen',prompt:'Tik het veld aan waar de ufo van Blub moet landen.'});
 for(const x of lessons)if(huntLevels[x.id])x.items.push({kind:'hunt',mode:huntLevels[x.id][0],rounds:huntLevels[x.id][1].length,title:huntTexts[x.id][0],prompt:huntTexts[x.id][1]});
-export const isGame=q=>q.kind==='hunt'||q.kind==='coords';
+/* Een reeks stellingen na elkaar: [fen, goede zetten, tip, waarom]. */
+const series={
+ mat:['Matmeester','Zet vier keer schaakmat in één zet.',[
+  ['5k2/8/r5p1/6P1/P5q1/7p/7K/8 b - - 0 1',['g4g2'],'De pion op h3 beschermt een veld vlak naast de koning.','De dame geeft mat, beschermd door de pion op h3.'],
+  ['8/2r2kp1/1q1P4/8/3p4/8/K6P/8 b - - 0 1',['c7a7'],'De dame bewaakt de b-lijn. Welk stuk kan er schaak geven op de a-lijn?','De toren geeft schaak en de dame neemt alle vluchtvelden af.'],
+  ['8/3B4/k7/1p2P1p1/1P6/P1N1B1P1/2PR1P2/2K5 w - - 0 1',['d7c8'],'Zoek een schaakzet met je loper.','De loper geeft schaak en de koning kan nergens meer heen.'],
+  ['r1b1k1nr/1p3p1p/4pb2/pN6/5p2/BP3NP1/P7/2KR3R w - - 0 1',['b5c7'],'Je paard springt over alles heen. Vanwaar valt het de koning aan?','Het paard geeft mat: alle vluchtvelden zijn bezet of bewaakt.']]],
+ beginstelling:['Bouw je leger op','Speel de eerste vier zetten van een goede partij. Zwart antwoordt telkens.',[
+  ['rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1',['e2e4'],'Zet de pion voor je koning twee velden vooruit.','Je neemt het midden en geeft je loper en dame ruimte.'],
+  ['rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2',['g1f3'],'Welk paard kan de pion op e5 aanvallen?','Je paard doet mee en valt meteen iets aan.'],
+  ['r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3',['f1c4','f1b5'],'Nu je loper. Breng hem naar een actief veld, op rij 4 of 5.','Je loper staat actief en je koning kan straks rokeren.'],
+  ['r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4',['e1g1'],'Breng je koning in veiligheid: twee velden naar rechts.','Je koning staat veilig en je toren doet mee. Zo begint een sterke partij!']]],
+ bijzonder:['Trucjes van de ridders','Doe vier bijzondere zetten.',[
+  ['4k3/8/8/8/8/8/8/R3K3 w Q - 0 1',['e1c1'],'Rokeer naar de andere kant: de koning gaat twee velden naar links.','Dit is de lange rokade: de toren komt op d1, naast de koning.'],
+  ['1n5k/P7/8/8/8/8/8/K7 w - - 0 1',['a7b8q'],'Een pion mag ook al slaand de overkant bereiken.','Je slaat het paard én krijgt een nieuwe dame.'],
+  ['7k/8/8/6Pp/8/8/8/K7 w - h6 0 1',['g5h6'],'Zwart speelde net h7 naar h5. Sla die pion alsof hij op h6 staat.','En passant: dat mag alleen meteen na de sprong van twee velden.'],
+  ['4k2r/8/8/8/8/8/8/4K3 b k - 0 1',['e8g8'],'Nu ben jij zwart. Ook de zwarte koning mag rokeren.','Korte rokade voor zwart: de koning naar g8, de toren naar f8.']]]
+};
+for(const x of lessons)if(series[x.id])x.items.push({kind:'series',rounds:series[x.id][2].length,title:series[x.id][0],prompt:series[x.id][1],list:series[x.id][2]});
+export const isGame=q=>['hunt','coords','series'].includes(q.kind);
 // Use the actual chess rules in the main academy. All move examples are verified in tests.
 const paths=[
  {title:'Ik ben een echte beginner',desc:'Ik leer het bord, de stukken en de spelregels.',start:0,tag:'Begin vanaf nul',icon:'♟'},
@@ -170,10 +189,28 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  /* ---- minispellen ---- */
  function newGame(q){
   if(q.kind==='coords'){const t=[];while(t.length<q.n){const i=Math.floor(Math.random()*64);if(!t.includes(i))t.push(i)}game={targets:t,at:0,wrong:0,ufo:-1,mood:'rest',say:'Blub! Ik zoek veld '+sq(t[0])+'.'};return}
-  game={round:0,crowns:[],helped:false};newRound();
+  game={round:0,crowns:[],helped:false};if(q.kind==='series')newSeries();else newRound();
  }
  function newRound(){const id=lessons[l].id,s=huntStart(id,game.round);Object.assign(game,{s,moves:0,done:false,busy:false,hint:-1,caught:-1,mood:'rest',par:par(s,huntLevels[id][0]).n,say:guestLine('start')})}
+ function newSeries(){const r=lessons[l].items[j].list[game.round];position=parse(r[0]);selected=-1;lastMove=null;Object.assign(game,{done:false,wrong:0,tip:0,note:'',mood:'rest',say:guestLine('start')})}
+ function seriesTap(i){
+  if(solved||game.done)return;const [,answers,tip,why]=lessons[l].items[j].list[game.round],p=position.b[i],own=p&&(p===p.toUpperCase()?'w':'b')===position.c;
+  if(own&&!legal(position).some(m=>m.f===selected&&m.t===i)){selected=selected===i?-1:i;render(false);return}
+  if(selected<0)return;
+  const options=legal(position).filter(m=>m.f===selected&&m.t===i),m=options.find(m=>answers.includes(code(m)))||options[0];
+  if(!m){game.note='Dat stuk kan daar niet heen.';game.mood='denk';render(false);return}
+  if(!answers.includes(code(m))){game.wrong++;game.mood='schrik';game.say=guestLine('oops');game.note=tip;selected=-1;render(false);return}
+  seriesDone(m,why);
+ }
+ function seriesDone(m,why,shown=false){
+  lastMove=[m.f,m.t];position=play(position,m);selected=-1;game.done=true;game.mood='blij';game.say=guestLine('good');game.note='';game.why=why;sfx('move');
+  game.crowns[game.round]=shown?0:Math.max(1,3-game.wrong-game.tip);
+  if(game.round+1===lessons[l].items[j].rounds){assisted=game.helped;game.say=guestLine('win');solvedNow(lessons[l].items[j]);const sum=game.crowns.reduce((a,b)=>a+b,0);progress.crowns??={};progress.crowns[lessons[l].id]=Math.max(sum,progress.crowns[lessons[l].id]||0);save();if(!assisted)party()}
+  render(false);slide(m.f,m.t);
+ }
+ function seriesShow(){const [,answers,,why]=lessons[l].items[j].list[game.round],m=legal(position).find(m=>answers.includes(code(m)));if(m){game.helped=true;seriesDone(m,why,true)}}
  const cheers={
+  oops:{blub:'Blub? Net niet.',piep:'Oei… bijna.',kwak:'Kwek, misgesprongen!',bliep:'Bliep. Andere zet nodig.',vonk:'Grr! Nog eens!',oehoe:'Bijna, waarde leerling.',kosma:'Nee. Probeer het koninklijker.'},
   start:{blub:'Blub, zoef er maar op los!',piep:'Zachtjes doen, hè?',kwak:'Hop hop, klaar voor de start!',bliep:'Bliep. Spel geladen.',vonk:'AANVALLEN!',oehoe:'Eerst kijken, waarde leerling.',kosma:'Verras ons, aardling.'},
   good:{blub:'Blub, hebbes!',piep:'Piep, knap!',kwak:'Kwaak! Lekker!',bliep:'Bliep. Doel bereikt.',vonk:'HA! Nog een!',oehoe:'Zeer goed.',kosma:'Niet onaardig.'},
   caught:{blub:'Oei blub, betrapt!',piep:'Iiiep! Hij zag je!',kwak:'Kwek! Snel terug!',bliep:'Alarm. Veld bewaakt.',vonk:'AU! Dat brandt!',oehoe:'Ach, een wachter.',kosma:'Tut tut. Bewaakt gebied.'},
@@ -207,6 +244,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
   const step=()=>{if(game!==g||!g.busy||!document.querySelector('.hunt-board'))return;huntTap(path[k++],true);if(k<path.length)setTimeout(step,750)};setTimeout(step,500);
  }
  function gameBoard(q){
+  if(q.kind==='series')return seriesBoard(q);
   const hunt=q.kind==='hunt',s=game.s,dots=hunt&&!game.done&&!game.busy?huntMoves(s.b,s.at).filter(i=>!(q.mode==='sneak'&&s.b[i])):[];
   return '<div class="begin-boardarea"><div class="board begin-board'+(hunt?' hunt-board':'')+'">'+Array.from({length:64},(_,i)=>{
    const p=hunt?s.b[i]:'',star=hunt&&Array.isArray(s.left)&&s.left.includes(i);
@@ -220,23 +258,30 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
   const [bot,ask,answer]=guests[lessons[l].id];
   return '<section class="panel lesson-talk"><div class="lesson-guest"><img src="assets/bots/'+bot+(solved?'-blij':'-denk')+'.svg" alt="" width="200" height="200"><q class="bot-say">'+esc(ask)+'</q></div><div class="lesson-guest answer"><q class="bot-say">'+esc(answer)+'</q><span class="begin-ridder ridder-sprite" data-mood="approve" aria-hidden="true"></span></div></section>';
  }
+ function seriesBoard(){
+  const flip=position.c==='b'&&!game.done||game.done&&position.c==='w',to=selected<0?[]:legal(position).filter(m=>m.f===selected).map(m=>m.t);
+  return '<div class="begin-boardarea"><div class="board begin-board">'+Array.from({length:64},(_,k)=>{
+   const i=flip?63-k:k,p=position.b[i],cls=[(i%8+Math.floor(i/8))%2?'dark':'light',i===selected?'selected':'',to.includes(i)?'legal':'',p?'occupied':'',game.done&&lastMove?.includes(i)?'begin-success':''].filter(Boolean).join(' ');
+   return '<button type="button" class="square '+cls+'" data-bs="'+i+'" aria-label="'+esc(sq(i)+(p?' '+(p===p.toUpperCase()?'witte ':'zwarte ')+pieceNames[p.toUpperCase()]:' leeg'))+'"'+(solved||game.done?' disabled':'')+'>'+(k%8===0?'<span class="coord rank">'+sq(i)[1]+'</span>':'')+(k>=56?'<span class="coord file">'+sq(i)[0]+'</span>':'')+(p?pieceMarkup(p):'')+'</button>';
+  }).join('')+'</div><p class="begin-boardtip">'+(game.done?'':position.c==='w'?'Jij speelt met wit.':'Jij speelt met zwart.')+'</p></div>';
+ }
  const crownRow=n=>'<span class="crowns" role="img" aria-label="'+n+' van 3 kroontjes">'+[1,2,3].map(k=>'<i class="'+(k<=n?'on':'')+'">♛</i>').join('')+'</span>';
  function gameHTML(q){
-  const hunt=q.kind==='hunt',bot=guests[lessons[l].id][0],f=feedback;
+  const ser=q.kind==='series',hunt=q.kind==='hunt'||ser,bot=guests[lessons[l].id][0],f=feedback;
   return '<div class="begin-exercise"><section class="panel begin-boardpanel">'+gameBoard(q)+'</section><section class="panel begin-task"><div class="eyebrow">Spel'+(hunt?' · ronde '+(game.round+1)+' van '+q.rounds:' · '+game.at+' van '+q.n)+'</div><h2>'+esc(q.title)+'</h2><p class="begin-goal">'+esc(q.prompt)+'</p>'
    +'<div class="lesson-guest"><img src="assets/bots/'+bot+(game.mood==='rest'?'':'-'+game.mood)+'.svg" alt="" width="200" height="200"><q class="bot-say" aria-live="polite">'+esc(game.say||'Hmm…')+'</q></div>'
-   +(hunt?'<p class="hunt-count"><strong>'+game.moves+'</strong> '+(game.moves===1?'zet':'zetten')+' · het kan in <strong>'+game.par+'</strong></p>':'')
-   +(solved?'<div class="feedback good begin-feedback" role="status"><strong>'+(hunt&&!assisted?'Spel uitgespeeld!':esc(f.heading))+'</strong>'+esc(hunt?'Je kroontjes per ronde:':f.body)+(hunt?'<div class="hunt-crowns">'+game.crowns.map(crownRow).join('')+'</div>':'')+'</div>'
-     :hunt&&game.done?'<div class="feedback good begin-feedback" role="status"><strong>Ronde gewonnen!</strong><div class="hunt-crowns">'+crownRow(game.crowns[game.round])+'</div>'+(game.crowns[game.round]===3?'Korter kan niet!':game.crowns[game.round]?'Kan het ook in '+game.par+' zetten?':'Probeer het nu eens zelf.')+'</div>'
+   +(hunt&&!ser?'<p class="hunt-count"><strong>'+game.moves+'</strong> '+(game.moves===1?'zet':'zetten')+' · het kan in <strong>'+game.par+'</strong></p>':'')
+   +(solved?'<div class="feedback good begin-feedback" role="status"><strong>'+(hunt&&!assisted?'Spel uitgespeeld!':esc(f.heading))+'</strong>'+esc(hunt?(ser?game.why+' ':'')+'Je kroontjes per ronde:':f.body)+(hunt?'<div class="hunt-crowns">'+game.crowns.map(crownRow).join('')+'</div>':'')+'</div>'
+     :hunt&&game.done?'<div class="feedback good begin-feedback" role="status"><strong>Ronde gewonnen!</strong><div class="hunt-crowns">'+crownRow(game.crowns[game.round])+'</div>'+(ser?esc(game.why):game.crowns[game.round]===3?'Korter kan niet!':game.crowns[game.round]?'Kan het ook in '+game.par+' zetten?':'Probeer het nu eens zelf.')+'</div>'
      :game.note?'<div class="feedback begin-feedback '+(game.caught>=0?'warning':'')+'" role="status">'+esc(game.note)+'</div>':'')
-   +'<div class="begin-actions">'+(solved?'<button id="bnext" class="primary">'+(rangeEnd()?'Verder op mijn weg ›':'Volgende les ›')+'</button><button id="bretry" class="secondary">Nog eens spelen</button>'
-     :hunt&&game.done?'<button id="hnext" class="primary">Volgende ronde ›</button><button id="hagain" class="secondary">Opnieuw</button>'
-     :hunt?'<button id="hhint" class="secondary">Geef me een tip</button><button id="hagain" class="secondary">Opnieuw</button><button id="hshow" class="ghost">Doe het eens voor</button>':'')+'</div></section></div>';
+   +'<div class="begin-actions">'+(solved?'<button id="bnext" class="primary">'+(rangeEnd()?'Klaar ›':'Volgende les ›')+'</button><button id="bretry" class="secondary">Nog eens spelen</button>'
+     :hunt&&game.done?'<button id="hnext" class="primary">Volgende ronde ›</button>'+(ser?'':'<button id="hagain" class="secondary">Opnieuw</button>')
+     :hunt?'<button id="hhint" class="secondary">Geef me een tip</button>'+(ser?'':'<button id="hagain" class="secondary">Opnieuw</button>')+'<button id="hshow" class="ghost">Doe het eens voor</button>':'')+'</div></section></div>';
  }
  function bindGame(el,q){
-  el.querySelectorAll('[data-bs]').forEach(x=>x.onclick=()=>q.kind==='hunt'?huntTap(+x.dataset.bs):coordsTap(+x.dataset.bs));
+  el.querySelectorAll('[data-bs]').forEach(x=>x.onclick=()=>q.kind==='hunt'?huntTap(+x.dataset.bs):q.kind==='series'?seriesTap(+x.dataset.bs):coordsTap(+x.dataset.bs));
   const on=(id,fn)=>el.querySelector('#'+id)?.addEventListener('click',fn);
-  on('hnext',()=>{game.round++;newRound();render(false)});on('hagain',()=>{newRound();render(false)});on('hhint',huntHint);on('hshow',huntShow);
+  on('hnext',()=>{game.round++;q.kind==='series'?newSeries():newRound();render(false)});on('hagain',()=>{newRound();render(false)});if(q.kind==='series'){on('hhint',()=>{game.tip=1;game.helped=game.helped||false;game.note=q.list[game.round][2];game.mood='denk';render(false)});on('hshow',seriesShow)}else{on('hhint',huntHint);on('hshow',huntShow)}
  }
  function board(q){
   if(!position)return '';
@@ -277,7 +322,9 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  el.querySelector('#boverview').onclick=overview;el.querySelector('#btheoryToggle')?.addEventListener('click',()=>{theoryOpen=!theoryOpen;if(theoryOpen&&!solved)assisted=true;const toggle=el.querySelector('#btheoryToggle');toggle.setAttribute('aria-expanded',String(theoryOpen));toggle.textContent=theoryOpen?'Verberg uitleg':'Bekijk uitleg';el.querySelector('#btheoryText').hidden=!theoryOpen;});if(!isGame(q))el.querySelectorAll('[data-bs]').forEach(x=>x.onclick=()=>squareClick(+x.dataset.bs));el.querySelectorAll('[data-bchoice]').forEach(x=>x.onclick=()=>choose(+x.dataset.bchoice));el.querySelector('#bhint')?.addEventListener('click',help);el.querySelector('#bsolution')?.addEventListener('click',solution);el.querySelector('#bnext')?.addEventListener('click',next);el.querySelector('#bretry')?.addEventListener('click',()=>{load();render(false)});if(top)showTop();
  }
  /* De losse lessen staan als naslag onder het traject. */
- function lessonsHTML(){return '<div class="begin-lessons">'+lessons.map((x,i)=>'<button class="begin-lesson" data-blesson="'+i+'"><span class="begin-icon" aria-hidden="true">'+x.icon+'</span><span><strong>'+esc(x.title)+'</strong><small>'+lessonCount(x)+' / '+x.items.length+' afgerond'+(progress.crowns?.[x.id]?' · ♛ '+progress.crowns[x.id]+' / '+huntLevels[x.id][1].length*3:'')+'</small></span><span class="begin-check">'+(lessonCount(x)===x.items.length?'✓':'›')+'</span></button>').join('')+'</div>'}
+ function lessonsHTML(){return '<div class="begin-lessons">'+lessons.map((x,i)=>'<button class="begin-lesson" data-blesson="'+i+'"><span class="begin-icon" aria-hidden="true">'+x.icon+'</span><span><strong>'+esc(x.title)+'</strong><small>'+lessonCount(x)+' / '+x.items.length+' afgerond'+(progress.crowns?.[x.id]?' · ♛ '+progress.crowns[x.id]+' / '+x.items.at(-1).rounds*3:'')+'</small></span><span class="begin-check">'+(lessonCount(x)===x.items.length?'✓':'›')+'</span></button>').join('')+'</div>'}
  function openOne(i,finish){l=i;j=0;range={list:[i],at:0,finish};load();go('beginner')}
- return {lessonsHTML,openOne,render,startOrResume,reset:()=>{l=null;range=null},erase(){progress={done:{},last:null};l=null;range=null;save()},rangeProgress,openRange,pathButtons,openPath};
+ /* Een willekeurig spelletje, liefst een dat nog geen kroontjes heeft. */
+ function openGame(finish){const list=lessons.map((x,i)=>i).filter(i=>['hunt','series'].includes(lessons[i].items.at(-1).kind)),fresh=list.filter(i=>!progress.crowns?.[lessons[i].id]),pool=fresh.length?fresh.slice(0,4):list;l=pool[Math.floor(Math.random()*pool.length)];j=lessons[l].items.length-1;range={list:[l],at:0,finish};load();go('beginner')}
+ return {openGame,lessonsHTML,openOne,render,startOrResume,reset:()=>{l=null;range=null},erase(){progress={done:{},last:null};l=null;range=null;save()},rangeProgress,openRange,pathButtons,openPath};
 }
