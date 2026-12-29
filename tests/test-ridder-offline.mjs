@@ -26,7 +26,7 @@ globalThis.location={search:'',pathname:'/',protocol:'file:'};
 const store=new Map();Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});
 globalThis.confirm=()=>true;
 globalThis.fetch=async()=>{throw Error('Network disabled for tests')};
-source+='\nexport {duelHumanMove,duelUndo,journeyOpen,journeyState,journeyChoose,journeyPage,journeyBook,duelEnd,duelPlanTip,duelReport,duelBigMistake,continueAfterMateWarning,startDaily,getMod,duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,session,position,history,view,assessment,reviewGame,roundLesson,duel});';
+source+='\nexport {bots,coachTalk,duelOpponentPick,duelHumanMove,duelUndo,journeyOpen,journeyState,journeyChoose,journeyPage,journeyBook,duelEnd,duelPlanTip,duelReport,duelBigMistake,continueAfterMateWarning,startDaily,getMod,duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,session,position,history,view,assessment,reviewGame,roundLesson,duel});';
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
@@ -303,6 +303,21 @@ try{
  assert(coach.pauseEntry);assert.equal(coach.moves.length,5);assert(node('#main').innerHTML.includes('Wacht even…'));assert(node('#main').innerHTML.includes('Zet terugnemen'));
  const pause=node('#main').innerHTML.match(/duel-mate-warning[\s\S]*?<\/aside>/)[0];assert(!/e8|×/.test(pause.replace(/<strong>[^<]*<\/strong>/,'')),pause);
  app.duelUndo(coach);coach=app.state().duel;assert(!coach.matePause&&!coach.pauseEntry);coach.token++;
+
+ // Zeven bots: eigen stem, De Ridder coacht, en winst wordt per bot bewaard zonder de ridderproef te behalen.
+ const ids=Object.keys(app.bots);assert.equal(ids.length,7);assert.deepEqual(ids.map(id=>app.bots[id].stars),[1,2,3,4,5,6,7]);
+ for(const id of ids){
+  assert(readFileSync(new URL('../assets/bots/'+id+'.svg',import.meta.url),'utf8').includes('<svg'));
+  for(const kind of ['hello','take','lost','check','checked','idle','win','lose','draw'])assert(app.bots[id][kind].length,id+' '+kind);
+  app.duelStart(3,'w','auto','',id);const d=app.state().duel;assert.equal(d.level,app.bots[id].level);
+  assert(node('#main').innerHTML.includes(app.bots[id].name)&&node('#main').innerHTML.includes('Jouw coach'));d.token++;d.thinking=false;
+  if(app.bots[id].sfSkill===undefined)for(let i=0;i<6;i++){const m=app.duelChoose(d.pos,d.level,new Map(),{bot:app.bots[id]});assert(m&&app.legal(d.pos).some(x=>app.code(x)===app.code(m)));app.duelApply(d,m)}
+ }
+ assert.equal(app.coachTalk({bot:'vonk'},'Je geeft schaak. Ik moet eerst mijn koning in veiligheid brengen.'),'Je geeft schaak. Vonk moet eerst zijn koning in veiligheid brengen.');
+ assert.equal(app.coachTalk({},'Ik schuif een pion op'),'Ik schuif een pion op');
+ delete app.journeyBook().steps.win3;
+ app.saveCompletedGame({id:'botwin',bot:'kosma',human:'w',level:4,lessonOwner:'',finishedAt:Date.now(),moves:[{code:'e2e4'}],over:{winner:'w',reason:'Schaakmat.'},pace:'auto'});
+ assert(app.journeyBook().steps.botkosma>0);assert.equal(app.gameArchive()[0].bot,'kosma');assert.equal(app.restoreArchivedGame(app.gameArchive()[0]).bot,'kosma');
  app.startDaily();assert.equal(app.state().session.qs.length,5);assert.equal(new Set(app.state().session.qs.map(q=>q.id)).size,5);
  assert.equal(app.getMod('mate2').length,60);assert.equal(app.getMod('tactic').length,60);
  console.log('PASS trajecten, blijvende stappen, varianten, live coach en training van vandaag');
