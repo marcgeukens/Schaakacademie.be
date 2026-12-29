@@ -92,7 +92,7 @@ function build(){
   .replace('Leer gratis schaken met De Ridder</h1>','Learn chess for free with Sir Chesselot</h1>').replace('Leer schaken in het Nederlands. Speel op je eigen niveau, oefen tactiek en ontdek stap voor stap hoe je beter wordt.','Play at your own level, practise tactics and discover step by step how to get better.')
   .replace('./leren-schaken.html','./learn-chess.html').replace('Lees de schaakregels voor beginners','Read the rules of chess for beginners')
   .replace('./over.html','./about.html').replace('Over deze site','About this site')
-  .replace(/<a class="lang-switch"[^>]*>[^<]*<\/a>/,'<a class="lang-switch" href="../" hreflang="nl" lang="nl">Nederlands</a>');
+  .replace(/<a class="lang-switch"[\s\S]*?<\/a>/,'<a class="lang-switch" href="../" hreflang="nl" lang="nl" aria-label="Nederlands"><span>Nederlands</span><b>NL</b></a>');
  top=top.replace('content="Schaakacademie.be"','content="Chesselot"').replace('"name":"Schaakacademie.be"','"name":"Chesselot"').replace('content="Schaakacademie"','content="Chesselot"')
   .replace('src="../assets/schaakacademie-wapen.webp" width="1000" height="131" alt="schaakacademie.be"','src="../assets/chesselot-logo.webp" width="760" height="180" alt="Chesselot"')
   .replace('</head>','<style id="chesselot">'+fs.readFileSync(R+'vertaling/chesselot.css','utf8')+'</style>\n</head>');
