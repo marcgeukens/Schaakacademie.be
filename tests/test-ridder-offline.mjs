@@ -17,7 +17,7 @@ assert(html.includes('sha256-'+createHash('sha256').update(source).digest('base6
 const nodes=new Map();
 class Elem {
  constructor(){this.innerHTML='';this.textContent='';this.hidden=true;this.dataset={};this.style={};this.classList={toggle(){},add(){},remove(){}};}
- setAttribute(k,v){this[k]=v} addEventListener(){} querySelector(){return null} querySelectorAll(){return []}
+ focus(){} setAttribute(k,v){this[k]=v} addEventListener(){} querySelector(){return null} querySelectorAll(){return []}
 }
 function node(k){if(!nodes.has(k))nodes.set(k,new Elem());return nodes.get(k)}
 globalThis.document={querySelector:k=>node(k),getElementById:k=>node('#'+k),querySelectorAll:k=>k==='input[name="duelPace"]'?[node("#duelPace")]:[],addEventListener(){}};
@@ -26,22 +26,22 @@ globalThis.location={search:'',pathname:'/',protocol:'file:'};
 const store=new Map();Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});
 globalThis.confirm=()=>true;
 globalThis.fetch=async()=>{throw Error('Network disabled for tests')};
-source+='\nexport {duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view,assessment,reviewGame,roundLesson,duel});';
+source+='\nexport {duelHumanMove,duelUndo,journeyOpen,journeyState,journeyChoose,journeyPage,journeyBook,duelEnd,duelPlanTip,duelReport,duelBigMistake,continueAfterMateWarning,startDaily,getMod,duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,session,position,history,view,assessment,reviewGame,roundLesson,duel});';
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
  assert(node('#main').innerHTML.includes('Jouw schaakcoach'));
  assert(node('#main').innerHTML.includes('Vraag het De Ridder'));
  const home=node('#main').innerHTML;
- assert(home.includes('Begin je weg naar ridder')&&home.includes('Speel met De Ridder'));
- assert(home.indexOf('Begin je weg naar ridder')<home.indexOf('Speel met De Ridder'));
+ assert(home.includes('Ik wil leren schaken')&&home.includes('Ik speel al')&&home.includes('Training van vandaag'));
  for(const label of ['Mijn gespeelde partijen','Stellingen beoordelen','Naar thematraining','Openingen leren'])assert(!home.includes(label));
  assert.deepEqual([...node('#nav').innerHTML.matchAll(/data-nav="([^"]+)"/g)].map(match=>match[1]),['home','duel','beginner','training','news','progress']);
  // De weg naar ridder vertrekt van de bestaande voortgang en verandert die niet.
  app.go('journey');
- assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,16);
- assert(node('#main').innerHTML.includes('0 van 16 stappen gezet'));
+ assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,19);
+ assert(node('#main').innerHTML.includes('0 van 19 stappen gezet'));
  assert(node('#main').innerHTML.includes('ook zonder account'));
+ app.journeyChoose('beter');assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,13);app.journeyChoose('basis');
  app.go('news');
  assert(node('#main').innerHTML.includes('Partij van de week'));
  assert(node('#main').innerHTML.includes('Clubs in België'));
@@ -274,6 +274,38 @@ try{
  const different=app.parse(app.state().assessment.fen).b;
  assert(different.filter((piece,square)=>piece!==first.board[square]).length>6);
  console.log('PASS separate random assessment: '+pool.length+' positions ('+kinds.training+' training, '+kinds.opening+' opening), engine evaluation, move comparison and navigation cancellation');
+
+
+ // Trajecten: pionnenspel, blijvende stappen en de ridderproef.
+ const step=id=>[...app.journeyState('basis').steps,...app.journeyState('beter').steps].find(s=>s.id===id);
+ assert.equal(step('pions').done,false);
+ app.duelStart(0,'w','off','pions');let pawns=app.state().duel;
+ assert.equal(app.fen(pawns.pos).split(' ')[0],'4k3/pppppppp/8/8/8/8/PPPPPPPP/4K3');
+ assert.deepEqual(app.duelEnd(pawns,app.parse('4k2Q/8/8/8/8/8/8/4K3 b - - 0 1')).winner,'w');
+ const archived=app.gameArchive().length;pawns.token++;pawns.over={winner:'b',reason:'Een pion heeft de overkant bereikt!'};pawns.moves=[{code:'e2e4',color:'w'}];app.saveCompletedGame(pawns);
+ assert.equal(app.gameArchive().length,archived);assert.equal(step('pions').done,true);
+ const wins=()=>step('proof')||step('proef');
+ assert.equal(wins().done,false);
+ for(const [id,level] of [['w1',0],['w2',4]]){app.saveCompletedGame({id,human:'w',level,lessonOwner:'',finishedAt:Date.now(),moves:[{code:'e2e4'}],over:{winner:'w',reason:'Schaakmat.'},pace:'auto'})}
+ assert.equal(wins().done,true);assert.equal(step('win3').done,true);
+ delete app.journeyBook().games.w1;delete app.journeyBook().games.w2;assert.equal(wins().done,true,'behaald blijft behaald');
+ assert(JSON.parse(store.get('marc-schaakacademie-v1')).journey.proef>0);
+ assert.deepEqual(app.merge({journey:{proef:5}},{journey:{proef:3,mat:9}}).journey,{proef:3,mat:9});
+ app.duelStart(0,'b','off','queenless');assert.equal(app.fen(app.state().duel.pos).split(' ')[0],'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNB1KBNR');app.state().duel.token++;
+ app.duelStart(0,'w','off','queenless');assert.equal(app.fen(app.state().duel.pos).split(' ')[0],'rnb1kbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR');app.state().duel.token++;
+ // Live coach: pauzeert vóór hij een grote fout afstraft en verklapt zijn antwoord niet.
+ app.duelStart(1,'w','manual');let coach=app.state().duel;
+ const until=async f=>{for(let i=0;i<400&&!f();i++)await new Promise(r=>setTimeout(r,50));assert(f())};
+ const human=uci=>{const d=app.state().duel;assert(app.duelApply(d,app.move(d.pos,uci)))};
+ for(const [w,b] of [['e2e4','e7e5'],['d1h5','b8c6']]){human(w);coach.token++;coach.thinking=false;human(b);coach.token++;coach.thinking=false}
+ app.duelHumanMove(app.move(coach.pos,'h5f7'));assert.equal(coach.thinking!==undefined,true);
+ await until(()=>coach.matePause);
+ assert(coach.pauseEntry);assert.equal(coach.moves.length,5);assert(node('#main').innerHTML.includes('Wacht even…'));assert(node('#main').innerHTML.includes('Zet terugnemen'));
+ const pause=node('#main').innerHTML.match(/duel-mate-warning[\s\S]*?<\/aside>/)[0];assert(!/e8|×/.test(pause.replace(/<strong>[^<]*<\/strong>/,'')),pause);
+ app.duelUndo(coach);coach=app.state().duel;assert(!coach.matePause&&!coach.pauseEntry);coach.token++;
+ app.startDaily();assert.equal(app.state().session.qs.length,5);assert.equal(new Set(app.state().session.qs.map(q=>q.id)).size,5);
+ assert.equal(app.getMod('mate2').length,60);assert.equal(app.getMod('tactic').length,60);
+ console.log('PASS trajecten, blijvende stappen, varianten, live coach en training van vandaag');
 
  assert(app.weeklyGame(new Date('2026-12-28T01:00Z')).includes('Kasparov'));
  assert(app.weeklyGame(new Date('2027-01-03T23:00Z')).includes('Carlsen'));

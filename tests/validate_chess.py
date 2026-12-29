@@ -115,6 +115,30 @@ def solutions(q,strict=False):
   elif kind=='promotie':valid=a==target and p=='q' and safe and (bool(replies) or check(new,e))
   if valid:candidates.append(m)
  return candidates
+def mates_in_one(b,c):return any(mate(after(b,m),enemy(c)) for m in legal(b,c))
+def forces_mate(b,c,m):
+ nb=after(b,m);rs=legal(nb,enemy(c))
+ return bool(rs) and all(mates_in_one(after(nb,r),c) for r in rs)
+def audit_extra(q):
+ # Mat in twee: volledig uitgerekend. Combinaties: het getoonde vervolg moet legaal zijn en materiaal winnen.
+ b,c=parse(q['fen']);probs=[]
+ if not is_valid(b,c):probs.append('invalid position')
+ if mates_in_one(b,c):probs.append('mate in one available')
+ moves=[m for m in legal(b,c) if code(m) in q['answers']]
+ if len(moves)!=1:probs.append('answer not legal')
+ if q['mod']=='mate2':
+  if [m for m in legal(b,c) if forces_mate(b,c,m)]!=moves:probs.append('mate in two not unique')
+ else:
+  steps=[q['explain'].split(' is de sterkste')[0].lower()]+q['explain'].split('vervolg: ')[1].split('. Zo win')[0].split(', ')[1:]
+  pos,turn=b,c;start=material(b,c)
+  for s in steps:
+   squares=re.findall(r'[a-h][1-8]',s);promo='q' if '= dame' in s else None
+   hit=[m for m in legal(pos,turn) if name(m[0])==squares[0] and name(m[1])==squares[1] and (promo is None or m[2]==promo)]
+   if not hit:probs.append('illegal line '+s);break
+   pos=after(pos,hit[0]);turn=enemy(turn)
+  gain=int(re.search(r'win je (\d+) punten',q['explain']).group(1))
+  if not probs and material(pos,c)-start!=gain:probs.append('gain differs')
+ return probs
 def audit(q):
  b,c=parse(q['fen']); ans=[code(m) for m in solutions(q)]
  old=q['answers']; probs=[]
@@ -154,8 +178,9 @@ def quality(q,sol=None):
 if __name__=='__main__':
     errors=[]
     for q in data["all"]:
-        probs,ans=audit(q)
-        if not quality(q):probs.append("didactic quality check")
+        extra=q["mod"] in ("mate2","tactic")
+        probs=audit_extra(q) if extra else audit(q)[0]
+        if not extra and not quality(q):probs.append("didactic quality check")
         if set(q.get("explanations",{}))!=set(q["answers"]):probs.append("missing per-move explanation")
         if probs:errors.append((q["id"],probs))
     assert not errors,errors
