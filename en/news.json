@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-29",
+ "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-28",
+   "section": "World Rapid",
+   "title": "Pranav (20) finishes ahead of Magnus Carlsen",
+   "summary": "Nobody could beat him: 20-year-old Pranav Venkatesh from India scored 10 points from 13 games to become World Rapid Champion. And he had started only 45th on the list. Magnus Carlsen finished half a point short.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-28",
+   "section": "World Rapid",
+   "title": "Lost the first, won the title",
+   "summary": "Lei Tingjie lost her first game but didn't give up. She won her last four games in a row. In the deciding game Kateryna Lagno ran out of time, and so Lei took the women's world title.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-10",
+   "section": "World Champion",
+   "title": "Sindarov (21) is the new World Champion",
+   "summary": "21-year-old Javokhir Sindarov beat Gukesh 7½–5½. Play through the last game and look for a moment where you would have done something different.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
+   "extra": {
+    "label": "Play through game 13",
+    "url": "https://worldchampionship.fide.com/game13"
+   }
+  }
+ ]
+}

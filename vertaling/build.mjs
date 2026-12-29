@@ -1,0 +1,99 @@
+/* Bouwt de Engelse site in /en uit de Nederlandse bronbestanden.
+   Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build.mjs
+   Nieuwe Nederlandse zinnen zonder vertaling worden op het einde gemeld: zet ze in nl-en.json en bouw opnieuw. */
+import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';
+const R=new URL('../',import.meta.url).pathname,D=JSON.parse(fs.readFileSync(R+'vertaling/nl-en.json','utf8')),missing=new Map();
+const EN={pion:'pawn',paard:'knight',loper:'bishop',toren:'rook',dame:'queen',koning:'king'};
+const cap=t=>t[0].toUpperCase()+t.slice(1),piece=p=>p[0]<'a'?cap(EN[p.toLowerCase()]):EN[p];
+const sentence=u=>{ // één zin of tekstdeel zonder spaties rond
+ let m;
+ if(m=/^Een mogelijk vervolg: (.*)$/.exec(u))return 'One possible line: '+m[1].replace(/\b(pion|paard|loper|toren|dame|koning)\b/g,x=>EN[x]);
+ if(m=/^Zo win je (\d+) punten aan materiaal\.$/.exec(u))return 'That wins '+m[1]+' points of material.';
+ const [k,q,p]=tplP(u);if(D[k]===undefined&&q.length&&p.length&&!/[a-zà-ÿ]{2,}/i.test(k))D[k]=k;if(D[k]===undefined)return null;
+ let qi=0,pi=0;return D[k]==='∅'?'':D[k].replace(/§/g,()=>q[qi++]).replace(/([ωΩ])(\d?)/g,(_,c,n)=>{const x=p[n?n-1:pi++];return c==='Ω'?cap(EN[x.toLowerCase()]):EN[x.toLowerCase()]});
+};
+const around=(t,f)=>{const a=/^\s*/.exec(t)[0],b=/\s*$/.exec(t.slice(a.length))[0],u=t.slice(a.length,t.length-b.length);if(!u)return t;const r=f(u);if(r===null)return null;return (r===''||/^[.,;:!?]/.test(r)?'':a)+r+(r===''?'':b)};
+/* Losse woorden: enkel op plaatsen waar het echt om tekst gaat. */
+const WORD={pion:'pawn',paard:'knight',loper:'bishop',toren:'rook',dame:'queen',koning:'king','E-mailadres':'Email address',pogingen:'attempts',van:'of',opgelost:'solved',voortgang:'progress',ontwikkelt:'develops',slaat:'captures',valt:'attacks',kan:'can play',op:'on',een:'a',legale:'legal',zet:'move',zetten:'moves',de:'the',het:'the',punt:'point',punten:'points',naar:'to',en:'and',mogelijk:':',hij:'he',ze:'she',mijn:'my',wit:'White',zwart:'Black',wint:'wins',schaakmat:'checkmate',aan:'',uit:'',was:'was',waren:'were',stelling:'position',stellingen:'positions',stappen:'steps',juist:'correct',lessen:'lessons',behaald:'earned',verslagen:'beaten',bij:'at',vergissingen:'mistakes',witte:'white',zwarte:'black',ster:'star',leeg:'empty',kroontjes:'crowns',levens:'lives',zijn:'his',haar:'her',zelfstandig:'on your own',paardvork:'knight fork',bekeken:'viewed',diepte:'depth'};
+const KEY=/(\bid:|lesson\(|game\(|puzzles\(|recap\(|\[true,|\[false,|opening:|bot:|:\[|img|"kind":|"mod":)\s*$/;
+function tr(l,s,data){
+ const parts=segs(l.v);let out='',i=0,ch=false;
+ for(const [a,b] of parts){const t=l.v.slice(a,b),u=t.trim();let r=null;out+=l.v.slice(i,a);i=b;
+  if(u&&!/\s/.test(u)&&u in WORD&&!data){
+   const before=s.slice(Math.max(0,l.a-46),l.a),after=s.slice(l.b,l.b+30);
+   if(!(KEY.test(before)&&l.v===u)){
+    let w=WORD[u];
+    if(u==='van'&&/article\(piece\)\+$/.test(before))w='from';
+    if(u==='zijn'&&/\]\):$/.test(before))w='are';
+    if(u==='het'&&l.v==='het')w='it';
+    r=around(t,()=>w);
+   }
+  }
+  if(r===null&&u){r=data?sent(t).map(x=>around(x,sentence)??x).join(''):around(t,sentence);
+   if(r===null){if(/[a-zà-ÿ]{2,} [a-zà-ÿ]+/i.test(u)&&!/[{}=;]|^\W|px|^(setoption|position|go) |^M |^\w+-/.test(u)||/^[A-Z][a-zà-ÿ]{3,}[.!?]?$/.test(u))missing.set(u,l.a)}}
+  if(r!==null&&r!==t){ch=true;out+=r}else out+=t}
+ out+=l.v.slice(i);return ch?out:null;
+}
+const q=v=>"'"+v.replace(/\\/g,'\\\\').replace(/'/g,"\\'").replace(/\n/g,'\\n')+"'";
+function code(s){
+ const D0=s.indexOf('const DATA='),D1=D0<0?-1:s.indexOf('\n',D0);let o='',i=0;
+ for(const l of literals(s)){const pt=l.p?.type;if(pt==='MemberExpression'||pt==='ImportDeclaration'||pt==='ExportNamedDeclaration'||(pt==='Property'&&l.p.key.start===l.a))continue;
+  const data=l.a>D0&&l.a<D1,r=tr(l,s,data);if(r===null)continue;
+  o+=s.slice(i,l.a)+(l.t?r.replace(/\\/g,'\\\\').replace(/`/g,'\\`').replace(/\$\{/g,'\\${'):data?JSON.stringify(r):q(r));i=l.b}
+ return o+s.slice(i);
+}
+/* Plaatsen waar het Engels een andere zinsbouw of taalinstelling nodig heeft. */
+function patch(s,list,f){for(const [a,b] of list){const n=typeof a==='string'?s.split(a).length-1:(s.match(a)||[]).length;if(!n)throw Error(f+': niet gevonden: '+a);s=typeof a==='string'?s.split(a).join(b):s.replace(a,b)}return s}
+const coachEN=`function coachTalk(d,text){
+ const bot=botOf(d);if(!bot||!text)return text;
+ const n=foeShort(d),verbs={castle:'castles',take:'takes',bring:'brings',push:'pushes',move:'moves',played:'played',must:'must',can:'can',might:'might',have:'has',am:'is'};
+ return text
+  .replace('My pawn has made it across',n+"'s pawn has made it across")
+  .replace(/\\bMy (pawn|knight|bishop|rook|queen|king) on/g,(_,p)=>n+"'s "+p+' on')
+  .replace(/\\bmy (last move|reply)\\b/g,(_,x)=>n+"'s "+x)
+  .replace(/\\bone of my pieces\\b/g,'one of '+n+"'s pieces").replace('None of my pawns','None of '+n+"'s pawns")
+  .replace('gives me','gives '+n).replace('have I ','has '+n+' ')
+  .replace(/\\bI (castle|take|bring|push|move|played|must|can now|might|have a bit|have to|am attacking)\\b/g,(_,v)=>{const [a,...r]=v.split(' ');return [n,verbs[a],...r].join(' ')})
+  .replace(/\\bmy\\b/g,bot.his);
+}
+`;
+const head=(t,d,url,nl)=>({t,d,url,nl});
+function build(){
+ fs.mkdirSync(R+'en',{recursive:true});
+ for(const f of ['beginners.mjs','openings.mjs','ridders.mjs','cloud.mjs','stockfish-client.mjs']){
+  let s=fs.readFileSync(R+f,'utf8');
+  if(f==='beginners.mjs')s=patch(s,[["'assets/bots/","'../assets/bots/"],['"assets/bots/','"../assets/bots/']].filter(([a])=>s.includes(a)),f);
+  s=code(s).replace(/(from\s*')\.\/((?:config|engine|lesspellen)\.mjs)/g,'$1../$2').replace("new URL('./vendor/","new URL('../vendor/");
+  fs.writeFileSync(R+'en/'+f,'// Automatisch gebouwd met vertaling/build.mjs. Pas het Nederlandse bestand of nl-en.json aan.\n'+s);
+ }
+ let h=fs.readFileSync(R+'index.html','utf8');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
+ const a=s.indexOf('function coachTalk(d,text){'),b=s.indexOf('function coachTalkAll(',a);
+ s=patch(s,[
+  ["(names[captured]==='paard'?'het':'de')+' '+names[captured]","names[captured]"],
+  ["(names[captured]==='paard'?'Dat ':'Die ')","'That '"],
+  ["(good.text[2]?'is '+good.text[2]","(good.text[2]?good.text[2]"],
+  [".toFixed(1).replace('.',',')",".toFixed(1)"],["points==='1,0'","points==='1.0'"],
+  [/\/\^nl\[-_\]BE\/i/g,'/^en[-_]GB/i'],[/\/\^nl\/i/g,'/^en/i'],["'nl-BE'","'en-GB'"],
+  ["if(piece==='N')text=text.replace(/\\b([Dd])e paard/g,(_,c)=>c==='D'?'Het paard':'het paard').replace(/\\b([Dd])ie paard/g,'$1at paard').replace(/\\b(trouw|klein|onbewaakt|echt)e paard/g,'$1 paard');",""],
+  ["'assets/bots/'","'../assets/bots/'"]
+ ].filter(([x])=>x!=="'nl-BE'"||s.includes(x)),'index.html');
+ const a2=s.indexOf('function coachTalk(d,text){'),b2=s.indexOf('function coachTalkAll(',a2);s=s.slice(0,a2)+'/*COACH*/'+s.slice(b2);
+ s=code(s).replace('/*COACH*/',()=>coachEN);
+ s=s.replace(/(src=\\?"|src="|url\()assets\//g,'$1../assets/').replace(/\.\/vendor\/stockfish\/NOTICE/g,'../vendor/stockfish/NOTICE').replace(/\.\/leren-schaken\.html/g,'./learn-chess.html').replace(/\.\/statistieken\.html/g,'../statistieken.html').replace(/\.\/wachtwoord\.html/g,'../wachtwoord.html');
+ const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
+ let top=h.slice(0,m.index),end=h.slice(m.index+m[0].length);
+ top=top.replace(/'sha256-[^']+'/,"'"+hash+"'").replace('<html lang="nl">','<html lang="en">')
+  .replace(/Gratis leren schaken in het Nederlands \| Schaakacademie\.be/g,'Learn chess for free with Sir Chessmate | Schaakacademie.be')
+  .replace(/Leer gratis schaken in het Nederlands\. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder\./g,'Learn chess for free. Interactive lessons for beginners and kids, tactics training, a medieval tournament and your own chess coach, Sir Chessmate.')
+  .replace('<link rel="canonical" href="https://schaakacademie.be/">','<link rel="canonical" href="https://schaakacademie.be/en/">')
+  .replace('content="https://schaakacademie.be/"','content="https://schaakacademie.be/en/"').replace('content="nl_BE"','content="en_GB"').replace('"inLanguage":"nl"','"inLanguage":"en"').replace('"url":"https://schaakacademie.be/"','"url":"https://schaakacademie.be/en/"')
+  .replace(/<link rel="manifest"[^>]*>/,'').replace(/url\((['"]?)assets\//g,'url($1../assets/').replace(/(href|src)="assets\//g,'$1="../assets/').replace(/href="beginner\.css"/,'href="../beginner.css"').replace(/href="\.\/site-info\.css"/g,'href="../site-info.css"')
+  .replace('aria-label="Hoofdnavigatie"','aria-label="Main navigation"').replace('data-nav="account">Aanmelden<','data-nav="account">Sign in<')
+  .replace('Leer gratis schaken met De Ridder</h1>','Learn chess for free with Sir Chessmate</h1>').replace('Leer schaken in het Nederlands. Speel op je eigen niveau, oefen tactiek en ontdek stap voor stap hoe je beter wordt.','Play at your own level, practise tactics and discover step by step how to get better.')
+  .replace('./leren-schaken.html','./learn-chess.html').replace('Lees de schaakregels voor beginners','Read the rules of chess for beginners')
+  .replace('./over.html','./about.html').replace('Over deze site','About this site')
+  .replace(/<a class="lang-switch"[^>]*>[^<]*<\/a>/,'<a class="lang-switch" href="../" hreflang="nl" lang="nl">Nederlands</a>');
+ fs.writeFileSync(R+'en/index.html',top+'<script type="module">'+s+'</script>'+end);
+}
+build();
+console.log('Klaar.',missing.size,'teksten zonder vertaling');for(const [k,a] of missing)console.log('  -',a,JSON.stringify(k));
