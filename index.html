@@ -1137,6 +1137,8 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 .duel-match-meta{margin-bottom:0}
 @media(min-width:860px),(min-width:700px) and (orientation:landscape){
  .gamegrid:has(>.boardpanel){grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:16px;align-items:start}
+ /* Houd het bord naast lange uitleg in beeld op brede schermen. */
+ .gamegrid>.boardpanel:has(>.boardwrap),.begin-course:has(.begin-exercise:not(.no-board)) .begin-boardpanel{position:sticky;top:10px;align-self:start}
  .gamegrid>.mobile-task-intro{display:none}
  .gamegrid #task .taskmeta,.gamegrid #task>h2,.gamegrid #task>.tasktext{display:revert}
  .gamegrid #task .taskmeta{display:flex}
