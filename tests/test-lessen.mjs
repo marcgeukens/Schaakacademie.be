@@ -1,0 +1,14 @@
+// Controleert de minispelletjes: elk niveau is oplosbaar, het getoonde minimum klopt en elke les heeft een gast.
+import assert from 'node:assert/strict';
+import {existsSync} from 'node:fs';
+import {huntLevels,huntStart,huntStep,par} from '../lesspellen.mjs';
+import {lessons,guests,isGame} from '../beginners.mjs';
+let rounds=0;
+for(const [id,[mode,list]] of Object.entries(huntLevels))for(let r=0;r<list.length;r++){
+ let s=huntStart(id,r);const best=par(s,mode);assert(best,id+' ronde '+(r+1)+' is onoplosbaar');
+ for(const to of best.path){s=huntStep(s,to,mode);assert(s&&!s.caught,id)}
+ assert(mode==='eat'?s.left===0:s.left.length===0);assert.equal(best.path.length,best.n);rounds++;
+}
+for(const x of lessons){const [bot,ask,answer]=guests[x.id];assert(ask&&answer);assert(existsSync(new URL('../assets/bots/'+bot+'.svg',import.meta.url)))}
+for(const bot of ['blub','piep','kwak','bliep','vonk','oehoe','kosma'])for(const mood of ['','-blij','-sip','-schrik','-denk','-stoer'])assert(existsSync(new URL('../assets/bots/'+bot+mood+'.svg',import.meta.url)),bot+mood);
+console.log('PASS '+rounds+' spelrondes oplosbaar, '+lessons.filter(x=>x.items.some(isGame)).length+' lessen met een spel, 42 gezichten aanwezig');

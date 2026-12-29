@@ -308,7 +308,7 @@ try{
  const ids=Object.keys(app.bots);assert.equal(ids.length,7);assert.deepEqual(ids.map(id=>app.bots[id].stars),[1,2,3,4,5,6,7]);
  for(const id of ids){
   assert(readFileSync(new URL('../assets/bots/'+id+'.svg',import.meta.url),'utf8').includes('<svg'));
-  for(const kind of ['hello','take','lost','check','checked','idle','win','lose','draw'])assert(app.bots[id][kind].length,id+' '+kind);
+  for(const kind of ['hello','take','lost','check','checked','idle','win','lose','draw','big','ouch','castle','crown','youcrown','undo','ahead','behind','poke'])assert(app.bots[id][kind].length,id+' '+kind);
   app.duelStart(3,'w','auto','',id);const d=app.state().duel;assert.equal(d.level,app.bots[id].level);
   assert(node('#main').innerHTML.includes(app.bots[id].name)&&node('#main').innerHTML.includes('Jouw coach'));d.token++;d.thinking=false;
   if(app.bots[id].sfSkill===undefined)for(let i=0;i<6;i++){const m=app.duelChoose(d.pos,d.level,new Map(),{bot:app.bots[id]});assert(m&&app.legal(d.pos).some(x=>app.code(x)===app.code(m)));app.duelApply(d,m)}

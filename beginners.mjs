@@ -1,4 +1,5 @@
 /* Schaakacademie.be — rustige, originele basislessen. Geen effecten op XP of toetsen. */
+import {huntLevels,huntMoves,huntStart,huntStep,danger,par} from './lesspellen.mjs?v=1';
 const P=(pieces,turn='w',rights='-')=>{
   const b=Array(64).fill(''); for(const [a,p] of Object.entries(pieces)) b[(8-Number(a[1]))*8+'abcdefgh'.indexOf(a[0])]=p;
   return Array.from({length:8},(_,r)=>b.slice(r*8,r*8+8).map(x=>x||'1').join('').replace(/1+/g,x=>x.length)).join('/')+' '+turn+' '+rights+' - 0 1';
@@ -74,6 +75,36 @@ export const lessons=[
  quiz('Waarom is een dubbele aanval handig?',['De tegenstander kan vaak maar één doel redden','Je mag twee stukken tegelijk slaan','Je mag de koning slaan'],0,'Elke speler mag maar één zet doen.','De tegenstander kan vaak maar één stuk redden. Daardoor kun jij soms het andere stuk slaan.'),
  move(P({b1:'K',b5:'N',e8:'k',a8:'r'}),'Zet je paard zo dat het tegelijk de zwarte koning en toren aanvalt.','b5c7','Vanaf c7 kan het paard zowel a8 als e8 bereiken.','Je paard op c7 geeft schaak aan de zwarte koning en valt ook de toren aan. Zo’n dubbele aanval met een paard noemen we een paardenvork.') ]}
 ];
+/* Elke les heeft een gast die de vraag stelt die veel beginners hebben. */
+export const guests={
+ bord:['blub','Blub! Wat een mooi tegelvloertje. Waar mag mijn ufo landen?','Elk vakje heeft een naam, Blub: een letter en een cijfer. Wie die kent, vindt altijd zijn landingsplaats.'],
+ toren:['bliep','Bliep. Vraag: kan de toren een hoekje afsnijden?','Nee, Bliep. Een toren rijdt als een trein: rechtdoor of opzij. Een bocht nemen kost een nieuwe zet.'],
+ loper:['vonk','GRRR! Waarom mag die loper niet gewoon RECHTDOOR?','Omdat schuin zijn kracht is, Vonk. En weet je wat grappig is? Hij komt zijn hele leven nooit op de andere kleur.'],
+ dame:['kosma','Wij vermoeden dat de dame alles mag. Zij is tenslotte bijna een koningin.','Bijna alles, Majesteit. Recht én schuin, zo ver ze wil. Maar springen kan ze niet.'],
+ paard:['kwak','Kwaaak! Eindelijk een stuk dat kan springen! Hoe ver springt het?','Altijd even ver, Kwak: twee velden recht en één opzij. Zie je de letter L?'],
+ koning:['piep','Waarom doet de koning maar één stapje? Is hij ook een beetje bang?','Hij is vooral voorzichtig, Piep. Raakt hij gevangen, dan is het spel voorbij. Daarom kijkt hij goed waar hij loopt.'],
+ pion:['blub','Zo klein! Doet een pion eigenlijk wel iets, blub?','Kleine pion, grote dromen, Blub. Haalt hij de overkant, dan mag hij een dame worden.'],
+ materiaal:['bliep','Berekening: drie pionnen zijn mooier dan één toren. Klopt dat?','Tel de punten, Bliep: drie pionnen zijn 3 punten, een toren is er 5. Jij kunt toch zo goed rekenen?'],
+ dreiging:['piep','Hoe weet ik of er iets engs aankomt?','Goede vraag, Piep. Kijk na elke zet van de ander: welk stuk van mij kan hij nu slaan?'],
+ veilig:['vonk','Ik sla ALTIJD! ALLES! Dat is toch slim?','Alleen als niemand terugslaat, Vonk. Eerst kijken, dan happen.'],
+ verdedigen:['piep','Als ze mijn paard aanvallen, loop ik het liefst hard weg. Mag dat?','Zeker, Piep. Weglopen mag. Maar je kunt ook terugslaan, of er iets tussen zetten.'],
+ schaak:['oehoe','Een klassieke vraag, collega: op hoeveel manieren ontsnapt men aan schaak?','Drie, professor: weglopen, slaan of ertussen zetten. Meer zijn er niet.'],
+ mat:['kosma','Wij willen de koning van de ander. Mogen wij hem slaan?','Dat hoeft niet, Majesteit. Kan hij nergens meer heen, dan heeft u al gewonnen. Dat heet schaakmat.'],
+ beginstelling:['oehoe','Mijn leerlingen beginnen graag met de randpion. Wat raadt u aan?','Het midden, professor. En dan de paarden en lopers erbij. Een leger dat slaapt, wint niet.'],
+ bijzonder:['blub','Blub?! De koning en de toren zetten tegelijk? Is dat geen valsspelen?','Het mag echt, Blub. Eén keer per partij, en alleen als de weg vrij en veilig is. Dat is de rokade.'],
+ vork:['kwak','Kwak! Kan mijn paard twee hapjes tegelijk aanvallen?','Dat kan, Kwak. En de ander mag er maar één redden. Daarom noemen we het een vork!']
+};
+const huntTexts={
+ toren:['Sterrenjacht met de toren','Pak alle sterren. Lukt het in zo weinig mogelijk zetten?'],loper:['Schuine sterrenjacht','Pak alle sterren met je loper. Soms is een omweg de kortste weg.'],
+ dame:['Koninklijke sterrenjacht','Pak alle sterren met je dame. Welke pak je eerst?'],paard:['Springen naar de sterren','Pak alle sterren met je paard. Tel telkens je L-sprong.'],
+ koning:['Langs de wachters','Loop met je koning naar de ster. Blijf weg van velden die aangevallen worden!'],pion:['Naar de overkant','Eet alle zwarte stukken op met je pion. Hij slaat alleen schuin vooruit.'],
+ materiaal:['Alles opeten','Sla alle zwarte stukken in zo weinig mogelijk zetten.'],dreiging:['Sluip langs de wachters','Pak de sterren, maar land nooit op een aangevallen veld.'],
+ veilig:['Eerst kijken, dan happen','Sla alles op. Let op: sommige stukken worden bewaakt. Wie sla je eerst?'],verdedigen:['Het paard ontsnapt','Breng je paard langs de wachters naar de sterren.'],
+ schaak:['De koning op de vlucht','Loop met je koning naar de ster zonder ooit schaak te staan.'],vork:['Hongerig paard','Sla alle zwarte stukken met je paard. Kies je sprongen goed.']
+};
+lessons[0].items.push({kind:'coords',n:5,title:'Laat Blub landen',prompt:'Tik het veld aan waar de ufo van Blub moet landen.'});
+for(const x of lessons)if(huntLevels[x.id])x.items.push({kind:'hunt',mode:huntLevels[x.id][0],rounds:huntLevels[x.id][1].length,title:huntTexts[x.id][0],prompt:huntTexts[x.id][1]});
+export const isGame=q=>q.kind==='hunt'||q.kind==='coords';
 // Use the actual chess rules in the main academy. All move examples are verified in tests.
 const paths=[
  {title:'Ik ben een echte beginner',desc:'Ik leer het bord, de stukken en de spelregels.',start:0,tag:'Begin vanaf nul',icon:'♟'},
@@ -84,7 +115,8 @@ export const beginnerPaths=paths;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const key='schaakacademie-beginners-v1';
 const pieceNames={K:'koning',Q:'dame',R:'toren',B:'loper',N:'paard',P:'pion'};
-export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,go,showTop,mate,mentorStrip}){
+export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,go,showTop,mate,mentorStrip,sfx=()=>{},party=()=>{}}){
+ let game=null;
  let progress={done:{},last:null},l=null,j=0,selected=-1,hint=0,solved=false,assisted=false,feedback=null,position=null,lastMove=null,chosen=null,theoryOpen=true,storage=true;
  try{const p=JSON.parse(localStorage.getItem(key)||'null');if(p&&typeof p.done==='object'&&p.done)progress=p;}catch{storage=false;}
  function save(){try{localStorage.setItem(key,JSON.stringify(progress));storage=true}catch{storage=false}}
@@ -124,10 +156,88 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  const rangeEnd=()=>!!range&&range.at===range.list.length-1&&j+1===lessons[l].items.length;
  function overview(){const finish=range?.finish;range=null;if(finish){l=null;finish();return}l=null;render();showTop()}
  function openLesson(i,n=0){l=i;j=n;load();render();showTop()}
- function load(){position=null;selected=-1;hint=0;solved=false;assisted=j===0;theoryOpen=j===0;feedback=null;lastMove=null;chosen=null;const q=lessons[l].items[j];if(q.fen)position=parse(q.fen);progress.last={l,j};save()}
+ function load(){position=null;selected=-1;hint=0;solved=false;assisted=j===0;theoryOpen=j===0;feedback=null;lastMove=null;chosen=null;game=null;const q=lessons[l].items[j];if(isGame(q)){theoryOpen=false;newGame(q)}if(q.fen)position=parse(q.fen);progress.last={l,j};save()}
  function mark(help){const id=lessons[l].id+'-'+j;if(progress.done[id]!=='self')progress.done[id]=help?'help':'self';progress.last=j+1<lessons[l].items.length?{l,j:j+1}:l+1<lessons.length?{l:l+1,j:0}:{l,j};save()}
- function solvedNow(q,help=false){solved=true;assisted=assisted||help;mark(assisted);feedback={kind:'good',heading:help?'Zo werkt het':j===0?'Mooi, dat is het!':'Goed gedaan!',body:q.why};}
+ function solvedNow(q,help=false){solved=true;sfx('good');assisted=assisted||help;mark(assisted);feedback={kind:'good',heading:help?'Zo werkt het':j===0?'Mooi, dat is het!':['Goed gedaan!','Knap gevonden!','Precies!','Helemaal juist!'][(l+j)%4],body:q.why||''};}
  function focusSquare(i){document.querySelector('[data-bs="'+i+'"]')?.focus({preventScroll:true})}
+ /* Laat een stuk zichtbaar naar zijn nieuwe veld glijden. */
+ function slide(from,to){
+  const a=document.querySelector('[data-bs="'+from+'"]'),z=document.querySelector('[data-bs="'+to+'"]'),piece=z?.querySelector?.('.piece,svg');
+  if(!a||!piece?.animate||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const x=a.getBoundingClientRect(),y=z.getBoundingClientRect();
+  piece.animate([{transform:'translate('+(x.left-y.left)+'px,'+(x.top-y.top)+'px)',zIndex:5},{transform:'none',zIndex:5}],{duration:260,easing:'cubic-bezier(.3,.7,.3,1)'});
+ }
+ /* ---- minispellen ---- */
+ function newGame(q){
+  if(q.kind==='coords'){const t=[];while(t.length<q.n){const i=Math.floor(Math.random()*64);if(!t.includes(i))t.push(i)}game={targets:t,at:0,wrong:0,ufo:-1,mood:'rest',say:'Blub! Ik zoek veld '+sq(t[0])+'.'};return}
+  game={round:0,crowns:[],helped:false};newRound();
+ }
+ function newRound(){const id=lessons[l].id,s=huntStart(id,game.round);Object.assign(game,{s,moves:0,done:false,busy:false,hint:-1,caught:-1,mood:'rest',par:par(s,huntLevels[id][0]).n,say:guestLine('start')})}
+ const cheers={
+  start:{blub:'Blub, zoef er maar op los!',piep:'Zachtjes doen, hè?',kwak:'Hop hop, klaar voor de start!',bliep:'Bliep. Spel geladen.',vonk:'AANVALLEN!',oehoe:'Eerst kijken, waarde leerling.',kosma:'Verras ons, aardling.'},
+  good:{blub:'Blub, hebbes!',piep:'Piep, knap!',kwak:'Kwaak! Lekker!',bliep:'Bliep. Doel bereikt.',vonk:'HA! Nog een!',oehoe:'Zeer goed.',kosma:'Niet onaardig.'},
+  caught:{blub:'Oei blub, betrapt!',piep:'Iiiep! Hij zag je!',kwak:'Kwek! Snel terug!',bliep:'Alarm. Veld bewaakt.',vonk:'AU! Dat brandt!',oehoe:'Ach, een wachter.',kosma:'Tut tut. Bewaakt gebied.'},
+  win:{blub:'Blub blub hoera!',piep:'Piep piep, joepie!',kwak:'Kwaaak! Salto!',bliep:'Bliep! Confetti!',vonk:'ROAAAR! JAAA!',oehoe:'Uitstekend werk!',kosma:'Wij applaudisseren. Zachtjes.'}};
+ function guestLine(k){return cheers[k][guests[lessons[l].id][0]]}
+ function coordsTap(i){
+  if(solved)return;const q=lessons[l].items[j];game.ufo=i;
+  if(i!==game.targets[game.at]){game.wrong++;game.mood='schrik';game.say='Oeps, dit is '+sq(i)+'. Ik zoek '+sq(game.targets[game.at])+'!';render(false);return}
+  game.at++;game.mood='blij';sfx('move');
+  if(game.at===q.n){assisted=game.wrong>2;solvedNow(q);game.say=cheers.win.blub;feedback.body=game.wrong?'Blub is geland. Alle vijf de velden gevonden!':'Vijf keer raak zonder één fout. Je bent een echte luchtverkeersleider!';render(false);party();return}
+  game.say='Geland! Nu naar '+sq(game.targets[game.at])+'.';render(false);
+ }
+ function huntTap(i,auto=false){
+  if(solved||game.done||game.busy&&!auto)return;
+  const mode=lessons[l].items[j].mode,from=game.s.at;if(i===from)return;
+  if(!huntMoves(game.s.b,from).includes(i)||mode==='sneak'&&game.s.b[i]){game.mood='denk';game.say='';game.note='Daar kan je '+pieceNames[game.s.b[from]]+' niet heen. De stipjes tonen waar je wel mag.';render(false);return}
+  const x=huntStep(game.s,i,mode);game.moves++;game.hint=-1;game.note='';
+  if(x.caught){game.caught=i;game.mood='schrik';game.say=guestLine('caught');game.note='Op '+sq(i)+' kun je geslagen worden. Welk zwart stuk bewaakt dat veld?';sfx('check');render(false);return}
+  const gained=mode==='eat'?x.left<game.s.left:x.left.length<game.s.left.length;game.s=x;game.caught=-1;sfx(gained?'capture':'move');
+  if(gained){game.mood='blij';game.say=guestLine('good')}else game.mood='rest';
+  if(mode==='eat'?x.left===0:!x.left.length){
+   game.done=true;game.busy=false;game.mood='blij';game.say=guestLine('win');game.crowns[game.round]=auto?0:game.moves<=game.par?3:game.moves<=game.par+2?2:1;
+   if(game.round+1===lessons[l].items[j].rounds){assisted=game.helped;solvedNow(lessons[l].items[j]);const sum=game.crowns.reduce((a,b)=>a+b,0);progress.crowns??={};progress.crowns[lessons[l].id]=Math.max(sum,progress.crowns[lessons[l].id]||0);save();if(!assisted)party()}
+  }else if(!par(x,mode)){game.note='Van hieruit lukt het niet meer. Begin deze ronde gerust opnieuw.'}
+  render(false);slide(from,i);
+ }
+ function huntHint(){const r=par(game.s,lessons[l].items[j].mode);game.helped=true;if(r){game.hint=r.path[0];game.note='Kijk eens naar het gemarkeerde veld.'}else game.note='Begin deze ronde opnieuw, dan lukt het wel.';render(false)}
+ function huntShow(){
+  const id=lessons[l].id,g=game;game.helped=true;const s=huntStart(id,game.round);Object.assign(game,{s,moves:0,hint:-1,caught:-1,note:'',busy:true});render(false);
+  const path=par(s,huntLevels[id][0]).path;let k=0;
+  const step=()=>{if(game!==g||!g.busy||!document.querySelector('.hunt-board'))return;huntTap(path[k++],true);if(k<path.length)setTimeout(step,750)};setTimeout(step,500);
+ }
+ function gameBoard(q){
+  const hunt=q.kind==='hunt',s=game.s,dots=hunt&&!game.done&&!game.busy?huntMoves(s.b,s.at).filter(i=>!(q.mode==='sneak'&&s.b[i])):[];
+  return '<div class="begin-boardarea"><div class="board begin-board'+(hunt?' hunt-board':'')+'">'+Array.from({length:64},(_,i)=>{
+   const p=hunt?s.b[i]:'',star=hunt&&Array.isArray(s.left)&&s.left.includes(i);
+   const cls=[(i%8+Math.floor(i/8))%2?'dark':'light',dots.includes(i)?'legal':'',p||star?'occupied':'',hunt&&i===s.at?'selected':'',hunt&&game.hint===i?'begin-target':'',hunt&&game.caught===i?'hunt-caught':'',!hunt&&game.ufo===i?(game.mood==='blij'?'begin-success':'hunt-caught'):''].filter(Boolean).join(' ');
+   const label=sq(i)+(p?' '+(p===p.toUpperCase()?'witte ':'zwarte ')+pieceNames[p.toUpperCase()]:star?' ster':'');
+   return '<button type="button" class="square '+cls+'" data-bs="'+i+'" aria-label="'+esc(hunt?label:sq(i))+'"'+(solved||game.done?' disabled':'')+'>'+(i%8===0?'<span class="coord rank">'+sq(i)[1]+'</span>':'')+(i>=56?'<span class="coord file">'+sq(i)[0]+'</span>':'')+(p?pieceMarkup(p):star?'<span class="hunt-star" aria-hidden="true">★</span>':!hunt&&game.ufo===i?'<span class="hunt-ufo" aria-hidden="true">🛸</span>':'')+'</button>';
+  }).join('')+'</div></div>';
+ }
+ function guestHTML(){
+  if(j!==0)return '';
+  const [bot,ask,answer]=guests[lessons[l].id];
+  return '<section class="panel lesson-talk"><div class="lesson-guest"><img src="assets/bots/'+bot+(solved?'-blij':'-denk')+'.svg" alt="" width="200" height="200"><q class="bot-say">'+esc(ask)+'</q></div><div class="lesson-guest answer"><q class="bot-say">'+esc(answer)+'</q><span class="begin-ridder ridder-sprite" data-mood="approve" aria-hidden="true"></span></div></section>';
+ }
+ const crownRow=n=>'<span class="crowns" role="img" aria-label="'+n+' van 3 kroontjes">'+[1,2,3].map(k=>'<i class="'+(k<=n?'on':'')+'">♛</i>').join('')+'</span>';
+ function gameHTML(q){
+  const hunt=q.kind==='hunt',bot=guests[lessons[l].id][0],f=feedback;
+  return '<div class="begin-exercise"><section class="panel begin-boardpanel">'+gameBoard(q)+'</section><section class="panel begin-task"><div class="eyebrow">Spel'+(hunt?' · ronde '+(game.round+1)+' van '+q.rounds:' · '+game.at+' van '+q.n)+'</div><h2>'+esc(q.title)+'</h2><p class="begin-goal">'+esc(q.prompt)+'</p>'
+   +'<div class="lesson-guest"><img src="assets/bots/'+bot+(game.mood==='rest'?'':'-'+game.mood)+'.svg" alt="" width="200" height="200"><q class="bot-say" aria-live="polite">'+esc(game.say||'Hmm…')+'</q></div>'
+   +(hunt?'<p class="hunt-count"><strong>'+game.moves+'</strong> '+(game.moves===1?'zet':'zetten')+' · het kan in <strong>'+game.par+'</strong></p>':'')
+   +(solved?'<div class="feedback good begin-feedback" role="status"><strong>'+(hunt&&!assisted?'Spel uitgespeeld!':esc(f.heading))+'</strong>'+esc(hunt?'Je kroontjes per ronde:':f.body)+(hunt?'<div class="hunt-crowns">'+game.crowns.map(crownRow).join('')+'</div>':'')+'</div>'
+     :hunt&&game.done?'<div class="feedback good begin-feedback" role="status"><strong>Ronde gewonnen!</strong><div class="hunt-crowns">'+crownRow(game.crowns[game.round])+'</div>'+(game.crowns[game.round]===3?'Korter kan niet!':game.crowns[game.round]?'Kan het ook in '+game.par+' zetten?':'Probeer het nu eens zelf.')+'</div>'
+     :game.note?'<div class="feedback begin-feedback '+(game.caught>=0?'warning':'')+'" role="status">'+esc(game.note)+'</div>':'')
+   +'<div class="begin-actions">'+(solved?'<button id="bnext" class="primary">'+(rangeEnd()?'Verder op mijn weg ›':'Volgende les ›')+'</button><button id="bretry" class="secondary">Nog eens spelen</button>'
+     :hunt&&game.done?'<button id="hnext" class="primary">Volgende ronde ›</button><button id="hagain" class="secondary">Opnieuw</button>'
+     :hunt?'<button id="hhint" class="secondary">Geef me een tip</button><button id="hagain" class="secondary">Opnieuw</button><button id="hshow" class="ghost">Doe het eens voor</button>':'')+'</div></section></div>';
+ }
+ function bindGame(el,q){
+  el.querySelectorAll('[data-bs]').forEach(x=>x.onclick=()=>q.kind==='hunt'?huntTap(+x.dataset.bs):coordsTap(+x.dataset.bs));
+  const on=(id,fn)=>el.querySelector('#'+id)?.addEventListener('click',fn);
+  on('hnext',()=>{game.round++;newRound();render(false)});on('hagain',()=>{newRound();render(false)});on('hhint',huntHint);on('hshow',huntShow);
+ }
  function board(q){
   if(!position)return '';
   const isExample=j===0,show=hint>0||isExample;
@@ -150,23 +260,24 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
   if(!possible.length){assisted=true;showFeedback('warning','Die zet mag niet.',''+q.hint);focusSquare(i);return}
   const m=possible.find(m=>q.answer.includes(code(m)))||possible.find(m=>!m.p||m.p==='Q')||possible[0];
   if(!q.answer.includes(code(m))){assisted=true;showFeedback('warning','Die zet mag, maar is niet de oplossing.',q.hint);focusSquare(i);return}
-  lastMove=[m.f,m.t];position=play(position,m);selected=-1;solvedNow(q);render(false);
+  lastMove=[m.f,m.t];position=play(position,m);selected=-1;solvedNow(q);render(false);slide(m.f,m.t);
  }
  function choose(i){if(solved)return;const q=lessons[l].items[j];chosen=i;if(i===q.correct){solvedNow(q);render(false)}else{assisted=true;showFeedback('warning','Probeer het nog eens',q.hint)}}
  function help(){if(solved)return;assisted=true;hint=Math.min(2,hint+1);const q=lessons[l].items[j];showFeedback('','Tip',q.hint+(q.kind==='move'&&hint===2?' Het doelveld is nu gemarkeerd.':''))}
- function solution(){if(solved)return;const q=lessons[l].items[j];if(q.kind==='move'){const m=legal(position).find(m=>q.answer.includes(code(m)));if(m){lastMove=[m.f,m.t];position=play(position,m)}}else if(q.kind==='quiz')chosen=q.correct;selected=-1;solvedNow(q,true);render(false)}
+ function solution(){if(solved)return;const q=lessons[l].items[j];if(q.kind==='move'){const m=legal(position).find(m=>q.answer.includes(code(m)));if(m){lastMove=[m.f,m.t];position=play(position,m)}}else if(q.kind==='quiz')chosen=q.correct;selected=-1;solvedNow(q,true);render(false);if(lastMove)slide(...lastMove)}
  function next(){if(!solved)return;if(rangeEnd()){overview();return}if(range&&j+1===lessons[l].items.length){range.at++;l=range.list[range.at];j=0;load();render();showTop();return}if(j+1<lessons[l].items.length){j++;load();render();showTop()}else if(l+1<lessons.length){l++;j=0;load();render();showTop()}else{overview()}}
  function render(top=false){
  const el=document.getElementById('main');if(!el)return;
  if(l===null){
-  const valid=progress.last&&lessons[progress.last.l]?.items[progress.last.j];
-  const pct=Math.round(count()/total*100);
-  el.innerHTML='<div class="begin-course"><div class="hero"><div><div class="eyebrow">Leren schaken</div><h1>Schaken vanaf het begin</h1><p><a href="./leren-schaken.html">Lees de schaakregels</a></p></div></div>'+mentorStrip(count()===total?'Je kent de basis! Kies een les om nog eens te oefenen.':count()?'Welkom terug! We oefenen verder waar je gebleven was.':'Welkom! Ik laat eerst zien hoe het werkt. Daarna mag jij het zelf proberen.')+'<section class="panel begin-summary"><div><strong>Jouw basiskennis</strong><p>'+count()+' van '+total+' opdrachten afgerond · '+independent()+' zelfstandig</p><div class="progressbar"><i style="width:'+pct+'%"></i></div></div>'+(valid?'<button id="bresume" class="primary">Verder oefenen ›</button>':'')+'</section><h2 class="begin-h2">Waar wil je beginnen?</h2>'+pathButtons()+'<h2 class="begin-h2">Alle lessen</h2><div class="begin-lessons">'+lessons.map((x,i)=>'<button class="begin-lesson" data-blesson="'+i+'"><span class="begin-icon" aria-hidden="true">'+x.icon+'</span><span><strong>'+esc(x.title)+'</strong><small>'+lessonCount(x)+' / '+x.items.length+' afgerond</small></span><span class="begin-check">'+(lessonCount(x)===x.items.length?'✓':'›')+'</span></button>').join('')+'</div><p class="begin-note">Je mag elke les opnieuw doen of overslaan. Je beginnersvoortgang blijft op dit toestel, apart van je gewone academievoortgang.'+(storage?'':' Browseropslag is niet beschikbaar.')+'</p><button id="bhome" class="secondary">Naar gewone training</button></div>';
-  el.querySelectorAll('[data-bpath]').forEach(x=>x.onclick=()=>openPath(+x.dataset.bpath));el.querySelectorAll('[data-blesson]').forEach(x=>x.onclick=()=>openLesson(+x.dataset.blesson));el.querySelector('#bresume')?.addEventListener('click',()=>openLesson(progress.last.l,progress.last.j));el.querySelector('#bhome').onclick=()=>go('training');return;
+  go('journey');return;
  }
  const lesson=lessons[l],q=lesson.items[j],f=feedback||{kind:'',heading:j===0?'Samen oefenen':'Jij bent aan de beurt',body:j===0?'Bekijk de uitleg en volg de gemarkeerde velden.':'Kies je antwoord of speel een zet.'}; 
- el.innerHTML='<div class="begin-course"><div class="begin-topline"><button id="boverview" class="ghost">'+(range?'‹ Mijn weg':'‹ Alle beginnerslessen')+'</button><span>'+(range?'Deel '+(range.at+1)+' van '+range.list.length:'Les '+(l+1)+' van '+lessons.length)+'</span></div><div class="begin-lessonhead"><h1>'+esc(lesson.title)+'</h1><div class="begin-lessonsteps">'+lesson.items.map((_,i)=>'<span class="'+(i===j?'current':progress.done[lesson.id+'-'+i]?'complete':'')+'">'+(i===0?'Voorbeeld':'Oefening '+i)+'</span>').join('')+'</div></div><section class="panel begin-theory"><span class="begin-ridder ridder-sprite" data-mood="'+(f.kind==='good'?'approve':f.kind==='warning'?'reassure':'listen')+'" role="img" aria-label="De Ridder in harnas"></span><div class="begin-theory-copy">'+(j>0?'<button id="btheoryToggle" type="button" class="secondary" aria-expanded="'+String(theoryOpen)+'" aria-controls="btheoryText">'+(theoryOpen?'Verberg uitleg':'Bekijk uitleg')+'</button>':'')+'<div id="btheoryText" '+(theoryOpen?'':'hidden')+'><p>'+esc(lesson.intro)+'</p><div class="begin-rule"><strong>Onthoud:</strong> '+esc(lesson.rule)+'</div></div></div></section><div class="begin-exercise '+(!position?'no-board':'')+'">'+(position?'<section class="panel begin-boardpanel"><h2 class="begin-mobileprompt">'+esc(q.prompt)+'</h2>'+board(q)+'</section>':'')+'<section class="panel begin-task"><div class="eyebrow">'+(j===0?'Begeleid voorbeeld':'Oefening '+j+' van '+(lesson.items.length-1))+'</div><h2>'+esc(q.prompt)+'</h2>'+(q.kind==='quiz'?'<div class="begin-quiz">'+q.choices.map((v,i)=>'<button class="secondary '+(solved&&i===q.correct?'correct':chosen===i?'incorrect':'')+'" data-bchoice="'+i+'" '+(solved?'disabled':'')+'>'+esc(v)+'</button>').join('')+'</div>':'')+'<div class="feedback '+f.kind+' begin-feedback" role="status" aria-live="polite"><strong>'+esc(f.heading)+'</strong>'+esc(f.body)+'</div><div class="begin-actions">'+(solved?'<button id="bnext" class="primary">'+(rangeEnd()?'Verder op mijn weg ›':j+1===lesson.items.length?(l+1===lessons.length?'Naar het overzicht':'Volgende les ›'):'Volgende oefening ›')+'</button><button id="bretry" class="secondary">Nog eens doen</button>':'<button id="bhint" class="secondary">Geef me een tip</button><button id="bsolution" class="ghost">Toon oplossing</button>')+'</div>'+(solved&&j>0?'<p class="begin-note">'+(assisted?'Opgelost met hulp.':'Zelfstandig opgelost.')+'</p>':'')+'</section></div></div>';
- el.querySelector('#boverview').onclick=overview;el.querySelector('#btheoryToggle')?.addEventListener('click',()=>{theoryOpen=!theoryOpen;if(theoryOpen&&!solved)assisted=true;const toggle=el.querySelector('#btheoryToggle');toggle.setAttribute('aria-expanded',String(theoryOpen));toggle.textContent=theoryOpen?'Verberg uitleg':'Bekijk uitleg';el.querySelector('#btheoryText').hidden=!theoryOpen;});el.querySelectorAll('[data-bs]').forEach(x=>x.onclick=()=>squareClick(+x.dataset.bs));el.querySelectorAll('[data-bchoice]').forEach(x=>x.onclick=()=>choose(+x.dataset.bchoice));el.querySelector('#bhint')?.addEventListener('click',help);el.querySelector('#bsolution')?.addEventListener('click',solution);el.querySelector('#bnext')?.addEventListener('click',next);el.querySelector('#bretry')?.addEventListener('click',()=>{load();render(false)});if(top)showTop();
+ el.innerHTML='<div class="begin-course"><div class="begin-topline"><button id="boverview" class="ghost">'+(range?'‹ Mijn weg':'‹ Alle beginnerslessen')+'</button><span>'+(range?range.list.length>1?'Deel '+(range.at+1)+' van '+range.list.length:'Les':'Les '+(l+1)+' van '+lessons.length)+'</span></div><div class="begin-lessonhead"><h1>'+esc(lesson.title)+'</h1><div class="begin-lessonsteps">'+lesson.items.map((_,i)=>'<span class="'+(i===j?'current':progress.done[lesson.id+'-'+i]?'complete':'')+'">'+(i===0?'Voorbeeld':isGame(lesson.items[i])?'♛ Spel':'Oefening '+i)+'</span>').join('')+'</div></div>'+(!isGame(q)?guestHTML()+'<section class="panel begin-theory"><span class="begin-ridder ridder-sprite" data-mood="'+(f.kind==='good'?'approve':f.kind==='warning'?'reassure':'listen')+'" role="img" aria-label="De Ridder in harnas"></span><div class="begin-theory-copy">'+(j>0?'<button id="btheoryToggle" type="button" class="secondary" aria-expanded="'+String(theoryOpen)+'" aria-controls="btheoryText">'+(theoryOpen?'Verberg uitleg':'Bekijk uitleg')+'</button>':'')+'<div id="btheoryText" '+(theoryOpen?'':'hidden')+'><p>'+esc(lesson.intro)+'</p><div class="begin-rule"><strong>Onthoud:</strong> '+esc(lesson.rule)+'</div></div><button type="button" class="speak-btn ghost" data-speak="'+esc(lesson.intro+' '+lesson.rule+' '+q.prompt)+'">Lees voor</button></div></section>':'')+(isGame(q)?gameHTML(q):'<div class="begin-exercise '+(!position?'no-board':'')+'">'+(position?'<section class="panel begin-boardpanel"><h2 class="begin-mobileprompt">'+esc(q.prompt)+'</h2>'+board(q)+'</section>':'')+'<section class="panel begin-task"><div class="eyebrow">'+(j===0?'Begeleid voorbeeld':'Oefening '+j+' van '+(lesson.items.length-1))+'</div><h2>'+esc(q.prompt)+'</h2>'+(q.kind==='quiz'?'<div class="begin-quiz">'+q.choices.map((v,i)=>'<button class="secondary '+(solved&&i===q.correct?'correct':chosen===i?'incorrect':'')+'" data-bchoice="'+i+'" '+(solved?'disabled':'')+'>'+esc(v)+'</button>').join('')+'</div>':'')+'<div class="feedback '+f.kind+' begin-feedback" role="status" aria-live="polite"><strong>'+esc(f.heading)+'</strong>'+esc(f.body)+'</div><div class="begin-actions">'+(solved?'<button id="bnext" class="primary">'+(rangeEnd()?'Verder op mijn weg ›':j+1===lesson.items.length?(l+1===lessons.length?'Naar het overzicht':'Volgende les ›'):'Volgende oefening ›')+'</button><button id="bretry" class="secondary">Nog eens doen</button>':'<button id="bhint" class="secondary">Geef me een tip</button><button id="bsolution" class="ghost">Toon oplossing</button>')+'</div>'+(solved&&j>0?'<p class="begin-note">'+(assisted?'Opgelost met hulp.':'Zelfstandig opgelost.')+'</p>':'')+'</section></div>')+'</div>';
+ if(isGame(q))bindGame(el,q);
+ el.querySelector('#boverview').onclick=overview;el.querySelector('#btheoryToggle')?.addEventListener('click',()=>{theoryOpen=!theoryOpen;if(theoryOpen&&!solved)assisted=true;const toggle=el.querySelector('#btheoryToggle');toggle.setAttribute('aria-expanded',String(theoryOpen));toggle.textContent=theoryOpen?'Verberg uitleg':'Bekijk uitleg';el.querySelector('#btheoryText').hidden=!theoryOpen;});if(!isGame(q))el.querySelectorAll('[data-bs]').forEach(x=>x.onclick=()=>squareClick(+x.dataset.bs));el.querySelectorAll('[data-bchoice]').forEach(x=>x.onclick=()=>choose(+x.dataset.bchoice));el.querySelector('#bhint')?.addEventListener('click',help);el.querySelector('#bsolution')?.addEventListener('click',solution);el.querySelector('#bnext')?.addEventListener('click',next);el.querySelector('#bretry')?.addEventListener('click',()=>{load();render(false)});if(top)showTop();
  }
- return {render,startOrResume,reset:()=>{l=null;range=null},erase(){progress={done:{},last:null};l=null;range=null;save()},rangeProgress,openRange,pathButtons,openPath};
+ /* De losse lessen staan als naslag onder het traject. */
+ function lessonsHTML(){return '<div class="begin-lessons">'+lessons.map((x,i)=>'<button class="begin-lesson" data-blesson="'+i+'"><span class="begin-icon" aria-hidden="true">'+x.icon+'</span><span><strong>'+esc(x.title)+'</strong><small>'+lessonCount(x)+' / '+x.items.length+' afgerond'+(progress.crowns?.[x.id]?' · ♛ '+progress.crowns[x.id]+' / '+huntLevels[x.id][1].length*3:'')+'</small></span><span class="begin-check">'+(lessonCount(x)===x.items.length?'✓':'›')+'</span></button>').join('')+'</div>'}
+ function openOne(i,finish){l=i;j=0;range={list:[i],at:0,finish};load();go('beginner')}
+ return {lessonsHTML,openOne,render,startOrResume,reset:()=>{l=null;range=null},erase(){progress={done:{},last:null};l=null;range=null;save()},rangeProgress,openRange,pathButtons,openPath};
 }
