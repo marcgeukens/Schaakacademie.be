@@ -1,24 +1,6 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "articles": [
-    {
-      "date": "2026-12-21",
-      "section": "België",
-      "title": "Het Belgisch kampioenschap komt naar Mechelen",
-      "summary": "De Koninklijke Mechelse Schaakkring organiseert het BK van 2027. De officiële toernooisite is online; de praktische inschrijvingsinformatie volgt.",
-      "source": "Koninklijke Belgische Schaakbond",
-      "url": "https://blog.frbe-kbsb-ksb.be/nl/blog/website-belgisch-kampioenschap-schaken-2027-staat-online/",
-      "region": "local"
-    },
-    {
-      "region": "local",
-      "date": "2026-12-24",
-      "section": "Belgische competitie",
-      "title": "De nieuwe kalender van de interclubs is bekend",
-      "summary": "Op 26 september 2027 begint het nieuwe seizoen van de nationale interclubs. Wil je ooit in een echte ploeg tegen andere clubs spelen? Nu weet je wanneer het volgende seizoen begint.",
-      "source": "Koninklijke Belgische Schaakbond",
-      "url": "https://blog.frbe-kbsb-ksb.be/nl/blog/data-van-de-belgische-interclubs-van-seizoen-2026-2027-2/"
-    },
     {
       "region": "local",
       "date": "2026-12-26",
@@ -31,6 +13,60 @@
         "label": "Reglement Ladies Open",
         "url": "https://kgsrl.be/bflo/2627/log27_index.html"
       }
+    },
+    {
+      "date": "2026-12-24",
+      "section": "Belgische clubs",
+      "title": "De schaakbond betaalt ratingkosten nog tot eind 2027",
+      "summary": "Belgische clubs en toernooiorganisatoren hoeven de kosten voor het verwerken van partijen voor de FIDE-rating voorlopig niet zelf te betalen. De Belgische Schaakbond neemt die kosten minstens tot eind 2027 op zich.",
+      "source": "Koninklijke Belgische Schaakbond",
+      "url": "https://blog.frbe-kbsb-ksb.be/nl/blog/kbsb-verlengt-vrijstelling-van-ratingkosten-voor-clubs-tot-eind-2027/",
+      "region": "local"
+    },
+    {
+      "region": "local",
+      "date": "2026-12-24",
+      "section": "Belgische competitie",
+      "title": "De nieuwe kalender van de interclubs is bekend",
+      "summary": "Op 26 september 2027 begint het nieuwe seizoen van de nationale interclubs. Wil je ooit in een echte ploeg tegen andere clubs spelen? Nu weet je wanneer het volgende seizoen begint.",
+      "source": "Koninklijke Belgische Schaakbond",
+      "url": "https://blog.frbe-kbsb-ksb.be/nl/blog/data-van-de-belgische-interclubs-van-seizoen-2026-2027-2/"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "België",
+      "title": "Het Belgisch kampioenschap komt naar Mechelen",
+      "summary": "De Koninklijke Mechelse Schaakkring organiseert het BK van 2027. De officiële toernooisite is online; de praktische inschrijvingsinformatie volgt.",
+      "source": "Koninklijke Belgische Schaakbond",
+      "url": "https://blog.frbe-kbsb-ksb.be/nl/blog/website-belgisch-kampioenschap-schaken-2027-staat-online/",
+      "region": "local"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "WK rapid",
+      "title": "Pranav Venkatesh en Lei Tingjie winnen het WK rapid",
+      "summary": "De 20-jarige Pranav Venkatesh bleef in Istanbul ongeslagen en haalde 10 uit 13. Magnus Carlsen werd tweede in het open toernooi. Lei Tingjie pakte de vrouwentitel na vier overwinningen op rij.",
+      "source": "FIDE",
+      "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+      "region": "world"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "Jeugdschaak",
+      "title": "Eerste partijen op het WK voor schoolteams",
+      "summary": "Zestien schoolteams zijn in Istanbul aan de wereldfinale begonnen. In de eerste ronde wonnen drie scholen op alle vier de borden. Het FIDE-verslag bevat ook een stelling waarin je zelf de volgende zet kunt zoeken.",
+      "source": "FIDE",
+      "url": "https://www.fide.com/sixteen-schools-meet-in-istanbul-world-schools-team-championship-2026-grand-final-begins/",
+      "region": "world"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "Jeugdschaak",
+      "title": "Adewumi en Li winnen het Noord-Amerikaans jeugdkampioenschap",
+      "summary": "Tani Adewumi won de open reeks onder 20 jaar met 7½ uit 9 en behaalde zijn derde en laatste grootmeesternorm. Sophie Li won de meisjesreeks na zeven overwinningen op rij en remise in haar slotpartij.",
+      "source": "FIDE",
+      "url": "https://www.fide.com/2026-north-american-junior-championship/",
+      "region": "world"
     },
     {
       "date": "2026-12-14",
