@@ -33,10 +33,18 @@ try{
  assert(node('#main').innerHTML.includes('Jouw schaakcoach'));
  assert(node('#main').innerHTML.includes('Vraag het De Ridder'));
  const home=node('#main').innerHTML;
- assert(home.includes('Speel met De Ridder')&&home.includes('Leer schaken'));
- assert(home.indexOf('Speel met De Ridder')<home.indexOf('Leer schaken'));
+ assert(home.includes('Begin je weg naar ridder')&&home.includes('Speel met De Ridder'));
+ assert(home.indexOf('Begin je weg naar ridder')<home.indexOf('Speel met De Ridder'));
  for(const label of ['Mijn gespeelde partijen','Stellingen beoordelen','Naar thematraining','Openingen leren'])assert(!home.includes(label));
  assert.deepEqual([...node('#nav').innerHTML.matchAll(/data-nav="([^"]+)"/g)].map(match=>match[1]),['home','duel','beginner','training','news','progress']);
+ // De weg naar ridder vertrekt van de bestaande voortgang en verandert die niet.
+ app.go('journey');
+ assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,16);
+ assert(node('#main').innerHTML.includes('0 van 16 stappen gezet'));
+ assert(node('#main').innerHTML.includes('ook zonder account'));
+ app.go('news');
+ assert(node('#main').innerHTML.includes('Partij van de week'));
+ assert(node('#main').innerHTML.includes('Clubs in België'));
  // The explanation setting updates the coach's own words without starting a game.
  app.go('duel');
  assert(node('#main').innerHTML.includes('Hoeveel uitleg wil je?'));
