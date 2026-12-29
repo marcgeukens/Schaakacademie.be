@@ -26,15 +26,17 @@ globalThis.location={search:'',pathname:'/',protocol:'file:'};
 const store=new Map();Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});
 globalThis.confirm=()=>true;
 globalThis.fetch=async()=>{throw Error('Network disabled for tests')};
-source+='\nexport {duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,mentorRecommendation,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view,assessment,reviewGame,roundLesson,duel});';
+source+='\nexport {duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,position,history,view,assessment,reviewGame,roundLesson,duel});';
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
  assert(node('#main').innerHTML.includes('Jouw schaakcoach'));
  assert(node('#main').innerHTML.includes('Vraag het De Ridder'));
- assert(node('#main').innerHTML.indexOf('Speel met De Ridder')>=0);
- assert(node('#main').innerHTML.indexOf('Speel met De Ridder')<node('#main').innerHTML.indexOf('Naar thematraining'));
- assert(node('#nav').innerHTML.indexOf('Speel tegen De Ridder')<node('#nav').innerHTML.indexOf('Thematraining'));
+ const home=node('#main').innerHTML;
+ assert(home.includes('Speel met De Ridder')&&home.includes('Leer schaken'));
+ assert(home.indexOf('Speel met De Ridder')<home.indexOf('Leer schaken'));
+ for(const label of ['Mijn gespeelde partijen','Stellingen beoordelen','Naar thematraining','Openingen leren'])assert(!home.includes(label));
+ assert.deepEqual([...node('#nav').innerHTML.matchAll(/data-nav="([^"]+)"/g)].map(match=>match[1]),['home','duel','beginner','training','news','progress']);
  // The explanation setting updates the coach's own words without starting a game.
  app.go('duel');
  assert(node('#main').innerHTML.includes('Hoeveel uitleg wil je?'));
@@ -42,7 +44,7 @@ try{
  assert(node('#main').innerHTML.includes('Mijn gespeelde partijen'));
  assert(node('#main').innerHTML.includes('game-archive'));
  assert(node('#main').innerHTML.indexOf('Start de partij')<node('#main').innerHTML.indexOf('Mijn gespeelde partijen'));
- assert(!node('#nav').innerHTML.includes('Partijen analyseren'));assert(node('#nav').innerHTML.includes('Stellingen beoordelen'));
+ assert(!node('#nav').innerHTML.includes('Stellingen beoordelen'));
  assert(node('#main').innerHTML.includes('Bij mijn zetten hou ik het kort'));
  node('#duelPace').value='auto';node('#duelPace').onchange();
  assert(node('#duelSetupExplanation').textContent.includes('Bij mijn zetten hou ik het kort'));
@@ -51,8 +53,11 @@ try{
  node('#duelLevel').onchange({target:{value:'2'}});
  assert(node('#duelLevelNote').textContent.includes('hoger niveau'));
  assert.equal(nextOpening({}).id,'italian-1');
- app.go('training');assert(node('#main').innerHTML.includes('Thematraining'));assert(node('#main').innerHTML.includes('Oefen per thema'));
- app.go('openings');
+ app.go('training');
+ assert(node('#main').innerHTML.includes('Oefen per thema'));
+ assert(node('#main').innerHTML.includes('Openingen leren'));
+ assert(node('#main').innerHTML.includes('Stellingen beoordelen'));
+ node('#homeOpenings').onclick();
  assert.equal((node('#main').innerHTML.match(/class="panel opening-family"/g)||[]).length,4);
  assert.equal((node('#main').innerHTML.match(/class="opening-lesson"/g)||[]).length,4);
  node('#openingMore').onclick();assert.equal((node('#main').innerHTML.match(/class="panel opening-family"/g)||[]).length,7);
