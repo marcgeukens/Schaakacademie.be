@@ -49,9 +49,7 @@ const genummerd=()=>{let n=0;const w=()=>'\uE102'+n+++'\uE103';return {kop:w(),t
 const AICF=['https://aicf.in/','All India Chess Federation'],BOND={en:[['https://new.uschess.org/club-search-and-affiliate-directory','Clubs in the USA'],['https://www.englishchess.org.uk/','English Chess Federation']],es:[['https://feda.org/','Federación Española de Ajedrez']],fr:[['http://www.echecs.asso.fr/','Fédération Française des Échecs']],de:[['https://www.schachbund.de/','Deutscher Schachbund']],in:[AICF],hi:[AICF],ta:[AICF],bn:[AICF],mr:[AICF],te:[AICF]};
 export function clubs(s,L){const v=/\+newsLink\('https:\/\/blog\.frbe[^\n]*\n\s*\+newsLink\('https:\/\/schaakbond\.nl[^\n]*?'\)\+/;if(!v.test(s))throw Error('clubs '+L);
  return s.replace(v,()=>[...(BOND[L]||[]),['https://directory.fide.com/list/member_federations/main',L==='en'||L==='in'?'Every country (FIDE)':'FIDE']].map(([u,t])=>"+newsLink('"+u+"','"+t+"')").join('\n  ')+'+')}
-export function hofWoorden(s,L){const p=plat(HOFTEKST[L]);/* icoon: elke taal haar eigen coach */
- s=s.replace('<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-ridder.png">','<link rel="icon" type="image/png" sizes="96x96" href="./assets/ridder-icon-blue.png">');
- return clubs(s,L).replace(/\uE102(\d+)\uE103/g,(_,i)=>p[i].replace(/'/g,'’'))}
+export function hofWoorden(s,L){const p=plat(HOFTEKST[L]);return clubs(s,L).replace(/\uE102(\d+)\uE103/g,(_,i)=>p[i].replace(/'/g,'’'))}
 export function hofLijst(L,puzzelpad='./uitleg/puzzel-van-de-dag.html',nummers=false){const t=nummers?genummerd():HOFTEKST[L],q=x=>"'"+x.replace(/'/g,'’')+"'";
  return [
  ["function knightLook(){","function knightLook(){document.documentElement?.classList?.toggle('hof',isKnight());"],

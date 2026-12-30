@@ -70,7 +70,9 @@ export function werkSeoBij(root = fileURLToPath(new URL('../', import.meta.url))
    schrijf(path.join(basis, rel), html => {
     const einde = html.indexOf('</head>');
     if (einde < 0) return html;
-    const kop = herschrijfKop(html.slice(0, einde), canonical);
+    let kop = herschrijfKop(html.slice(0, einde), canonical);
+    // Icoon: De Ridder voor Nederlands en Engels, elders de eigen coach.
+    if (map && taal !== 'en') kop = kop.replace('sizes="192x192" href="/assets/favicon-ridder.png"', 'sizes="96x96" href="./assets/ridder-icon-blue.png"');
     const rest = html.slice(einde);
     const module = rest.indexOf('<script type="module">');
     const voorSpel = (module < 0 ? rest : rest.slice(0, module)).replace(
