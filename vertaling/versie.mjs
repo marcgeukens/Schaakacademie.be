@@ -10,9 +10,8 @@ for(const [,,,map] of TALEN){const D=R+map;if(!fs.existsSync(D+'index.html'))con
  if(!p.includes(sha(oud)))throw Error(map+'index.html: CSP klopt niet vóór versie');
  p=p.split(sha(oud)).join(sha(nieuw)).replace('<script type="module">'+oud,()=>'<script type="module">'+nieuw).replace(/href="(\.\/)?([\w-]+\.css)(\?v=[^"]*)?"/g,(m,d='',n)=>fs.existsSync(D+n)?'href="'+d+n+'?v='+h(rd(D+n))+'"':m);
  fs.writeFileSync(D+'index.html',p)}
-/* Elke site heeft haar eigen contactadres; de Nederlandse site houdt info@schaakacademie.be.
-   info@chesselot.com werkt nog niet (30 december 2026): zet CHESSELOT_MAIL pas daarna op 'info@chesselot.com' en draai dit script. */
-const CHESSELOT_MAIL='info@schaakacademie.be',ADRES=/info@(?:schaakacademie\.be|chesselot\.com|chessmahal\.com)/g;
+/* Elke site heeft haar eigen contactadres; de Nederlandse site houdt info@schaakacademie.be. Alle drie komen bij Marc aan. */
+const CHESSELOT_MAIL='info@chesselot.com',ADRES=/info@(?:schaakacademie\.be|chesselot\.com|chessmahal\.com)/g;
 const MAHAL=['in','hi','ta','bn','mr','te'],paginas=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?(/^(assets|vendor)$/.test(e.name)?[]:paginas(d+e.name+'/')):e.name.endsWith('.html')?[d+e.name]:[]);
 for(const [taal,,,map] of TALEN){if(!map||!fs.existsSync(R+map))continue;const adres=MAHAL.includes(taal)?'info@chessmahal.com':CHESSELOT_MAIL;
  for(const f of paginas(R+map)){const a=rd(f);
