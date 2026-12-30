@@ -653,6 +653,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "schaakklas",
+   "n": "Voor leraren",
+   "t": "Schaken in de klas: geef live schaakles",
+   "d": "Open gratis een schaakklas. Leerlingen doen mee met een code op gsm, tablet of laptop: live uitleg, vragen, een klasrace en 60 kant-en-klare lessen.",
+   "T": {
+    "leraar": "Ik ben de leraar",
+    "leraar2": "Open een klas en geef live les.",
+    "leerling": "Ik doe mee",
+    "leerling2": "Vul de code van je leraar in.",
+    "code": "Klascode",
+    "mee": "Doe mee",
+    "open": "Open een klas",
+    "verder": "Verder met",
+    "scan": "Surf naar dit adres of scan de code",
+    "niemand": "Nog niemand. Toon de code op het grote scherm.",
+    "leerlingen": "Leerlingen",
+    "kies": "Kies een les",
+    "volgende": "Volgende",
+    "vorige": "Vorige",
+    "klaar": "Klaar",
+    "opfris": "Opfrissen",
+    "uitleg": "Uitleg",
+    "vraag": "Vraag aan de klas",
+    "race": "Klasrace",
+    "race2": "Iedereen krijgt dezelfde puzzels. Wie rijdt het verst?",
+    "minuten": "min.",
+    "nog": "Nog een race",
+    "stoprace": "Stop de race",
+    "podium": "Podium",
+    "samengoed": "Samen losten jullie N puzzels op!",
+    "slot": "Wat heb je geleerd?",
+    "buur": "Leg het uit aan je buur, in je eigen woorden.",
+    "zelf": "Zelf oefenen",
+    "zelf2": "Iedereen oefent nu even op zijn eigen toestel.",
+    "duo": "Speel in duo’s",
+    "duo2": "Iedereen speelt een partij tegen een klasgenoot.",
+    "toon": "Toon het antwoord",
+    "antwoorden": "antwoorden",
+    "welke": "Welke zet zou jij spelen?",
+    "denk": "Denk goed na en kies op je eigen scherm.",
+    "verstuurd": "Verstuurd! Je mag nog veranderen.",
+    "juist": "Juist!",
+    "fout": "Net niet. Kijk mee naar de uitleg.",
+    "kijk": "Kijk en luister naar je leraar.",
+    "wacht": "Je bent erbij! We wachten op de leraar.",
+    "vrij": "Vrij bord",
+    "samen": "Samen spelen",
+    "zet": "Zetten",
+    "pijl": "Pijl of veld",
+    "stelop": "Stukken plaatsen",
+    "terug": "Terug",
+    "begin": "Beginstelling",
+    "leeg": "Leeg bord",
+    "vraagdit": "Stel dit als vraag",
+    "zoek": "Ik zoek je klas…",
+    "nietgevonden": "Ik vind deze klas niet. Klopt de code, en is de klas open?",
+    "andere": "Andere code",
+    "weg": "Even geen verbinding. Ik probeer opnieuw.",
+    "verwijder": "uit de klas halen?",
+    "sluit": "Sluit de klas",
+    "zekersluit": "De klas sluiten voor iedereen?",
+    "gesloten": "De klas is gesloten. Goed gewerkt!",
+    "codefout": "De code heeft zeven cijfers.",
+    "tijd": "Tijd!",
+    "tegen": "Je speelt tegen",
+    "naar": "Naar je partij",
+    "kijkmee": "Je bent even over. Speel intussen tegen de computer.",
+    "punten": [
+     "60 kant-en-klare lessen in vijf niveaus",
+     "Vragen aan de hele klas, met de antwoorden op jouw scherm",
+     "Klasrace, duo’s en een vrij bord",
+     "Geen accounts en geen e-mailadressen nodig"
+    ],
+    "niveaus": [
+     "Ontdekken",
+     "Op weg",
+     "Slim spelen",
+     "Combineren",
+     "Meester"
+    ]
+   },
+   "q": [
+    [
+     "Hebben leerlingen een account nodig?",
+     "Nee. Ze kiezen een schuilnaam en een figuurtje, en vullen de klascode in. Na de les blijft er niets van hen op een server staan."
+    ],
+    [
+     "Ik kan zelf amper schaken. Kan ik dit geven?",
+     "Ja. Elke les zet de uitleg, de vragen en de antwoorden voor je klaar. Je hoeft enkel op Volgende te drukken en het gesprek te leiden."
+    ],
+    [
+     "Hoe is een les opgebouwd?",
+     "Eerst iets opfrissen van vorige keer, dan korte uitleg op het bord, samen oefenen, een spel en tot slot aan elkaar uitleggen wat je leerde."
+    ]
+   ]
   }
  },
  "en": {
@@ -1309,6 +1406,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "chess-classroom",
+   "n": "For teachers",
+   "t": "Chess in the classroom: teach live",
+   "d": "Open a free chess class. Students join with a code on a phone, tablet or laptop: live board, questions, a class race and 60 ready-made lessons.",
+   "T": {
+    "leraar": "I’m the teacher",
+    "leraar2": "Open a class and teach live.",
+    "leerling": "I’m joining",
+    "leerling2": "Enter your teacher’s code.",
+    "code": "Class code",
+    "mee": "Join",
+    "open": "Open a class",
+    "verder": "Continue with",
+    "scan": "Go to this address or scan the code",
+    "niemand": "Nobody yet. Show the code on the big screen.",
+    "leerlingen": "Students",
+    "kies": "Choose a lesson",
+    "volgende": "Next",
+    "vorige": "Back",
+    "klaar": "Finish",
+    "opfris": "Warm-up",
+    "uitleg": "Explanation",
+    "vraag": "Question for the class",
+    "race": "Class race",
+    "race2": "Everyone gets the same puzzles. Who rides furthest?",
+    "minuten": "min",
+    "nog": "Another race",
+    "stoprace": "Stop the race",
+    "podium": "Podium",
+    "samengoed": "Together you solved N puzzles!",
+    "slot": "What did you learn?",
+    "buur": "Explain it to your neighbour in your own words.",
+    "zelf": "Practise on your own",
+    "zelf2": "Everyone practises on their own device now.",
+    "duo": "Play in pairs",
+    "duo2": "Everyone plays a game against a classmate.",
+    "toon": "Show the answer",
+    "antwoorden": "answers",
+    "welke": "Which move would you play?",
+    "denk": "Think carefully and choose on your own screen.",
+    "verstuurd": "Sent! You can still change it.",
+    "juist": "Correct!",
+    "fout": "Not quite. Watch the explanation.",
+    "kijk": "Watch and listen to your teacher.",
+    "wacht": "You’re in! Waiting for the teacher.",
+    "vrij": "Free board",
+    "samen": "Play together",
+    "zet": "Move",
+    "pijl": "Arrow or square",
+    "stelop": "Place pieces",
+    "terug": "Undo",
+    "begin": "Starting position",
+    "leeg": "Empty board",
+    "vraagdit": "Ask this as a question",
+    "zoek": "Looking for your class…",
+    "nietgevonden": "I can’t find this class. Is the code right, and is the class open?",
+    "andere": "Another code",
+    "weg": "Connection lost for a moment. Trying again.",
+    "verwijder": "remove from the class?",
+    "sluit": "Close the class",
+    "zekersluit": "Close the class for everyone?",
+    "gesloten": "The class is closed. Well done!",
+    "codefout": "The code has seven digits.",
+    "tijd": "Time’s up!",
+    "tegen": "You’re playing against",
+    "naar": "Go to your game",
+    "kijkmee": "You’re the odd one out. Play the computer in the meantime.",
+    "punten": [
+     "60 ready-made lessons in five levels",
+     "Ask the whole class and see the answers on your screen",
+     "Class race, pairs and a free board",
+     "No accounts or email addresses needed"
+    ],
+    "niveaus": [
+     "Discover",
+     "On the way",
+     "Play smart",
+     "Combine",
+     "Master"
+    ]
+   },
+   "q": [
+    [
+     "Do students need an account?",
+     "No. They pick a nickname and a character and enter the class code. Nothing about them stays on a server after the lesson."
+    ],
+    [
+     "I barely play chess myself. Can I teach this?",
+     "Yes. Every lesson has the explanation, the questions and the answers ready. You just press Next and lead the conversation."
+    ],
+    [
+     "How is a lesson built?",
+     "First a warm-up from last time, then a short explanation on the board, practice together, a game, and finally explaining to each other what you learned."
+    ]
+   ]
   }
  },
  "es": {
@@ -1965,6 +2159,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "clase-de-ajedrez",
+   "n": "Para profesores",
+   "t": "Ajedrez en el aula: da clase en directo",
+   "d": "Abre gratis una clase de ajedrez. El alumnado entra con un código desde el móvil, la tableta o el portátil: tablero en directo, preguntas, carrera y 60 lecciones listas.",
+   "T": {
+    "leraar": "Soy docente",
+    "leraar2": "Abre una clase y enseña en directo.",
+    "leerling": "Quiero entrar",
+    "leerling2": "Escribe el código de tu profe.",
+    "code": "Código de clase",
+    "mee": "Entrar",
+    "open": "Abrir una clase",
+    "verder": "Seguir con",
+    "scan": "Entra en esta dirección o escanea el código",
+    "niemand": "Todavía nadie. Muestra el código en la pantalla grande.",
+    "leerlingen": "Alumnado",
+    "kies": "Elige una lección",
+    "volgende": "Siguiente",
+    "vorige": "Atrás",
+    "klaar": "Listo",
+    "opfris": "Repaso",
+    "uitleg": "Explicación",
+    "vraag": "Pregunta para la clase",
+    "race": "Carrera de clase",
+    "race2": "Todo el mundo recibe los mismos problemas. ¿Quién llega más lejos?",
+    "minuten": "min",
+    "nog": "Otra carrera",
+    "stoprace": "Parar la carrera",
+    "podium": "Podio",
+    "samengoed": "¡Entre todos habéis resuelto N problemas!",
+    "slot": "¿Qué has aprendido?",
+    "buur": "Explícaselo a quien tienes al lado, con tus palabras.",
+    "zelf": "Practicar por tu cuenta",
+    "zelf2": "Ahora cada uno practica en su dispositivo.",
+    "duo": "Jugar en parejas",
+    "duo2": "Todo el mundo juega una partida con alguien de clase.",
+    "toon": "Mostrar la respuesta",
+    "antwoorden": "respuestas",
+    "welke": "¿Qué jugada harías tú?",
+    "denk": "Piensa bien y elige en tu pantalla.",
+    "verstuurd": "¡Enviado! Aún puedes cambiarlo.",
+    "juist": "¡Correcto!",
+    "fout": "Casi. Mira la explicación.",
+    "kijk": "Mira y escucha a tu profe.",
+    "wacht": "¡Ya estás dentro! Esperamos al profe.",
+    "vrij": "Tablero libre",
+    "samen": "Jugar juntos",
+    "zet": "Mover",
+    "pijl": "Flecha o casilla",
+    "stelop": "Colocar piezas",
+    "terug": "Deshacer",
+    "begin": "Posición inicial",
+    "leeg": "Tablero vacío",
+    "vraagdit": "Preguntar esto",
+    "zoek": "Buscando tu clase…",
+    "nietgevonden": "No encuentro esta clase. ¿Es correcto el código y está abierta?",
+    "andere": "Otro código",
+    "weg": "Sin conexión un momento. Lo intento de nuevo.",
+    "verwijder": "¿sacar de la clase?",
+    "sluit": "Cerrar la clase",
+    "zekersluit": "¿Cerrar la clase para todos?",
+    "gesloten": "La clase está cerrada. ¡Buen trabajo!",
+    "codefout": "El código tiene siete cifras.",
+    "tijd": "¡Tiempo!",
+    "tegen": "Juegas contra",
+    "naar": "Ir a tu partida",
+    "kijkmee": "Te has quedado sin pareja. Juega mientras tanto contra el ordenador.",
+    "punten": [
+     "60 lecciones listas en cinco niveles",
+     "Pregunta a toda la clase y ve las respuestas en tu pantalla",
+     "Carrera, parejas y tablero libre",
+     "Sin cuentas ni correos electrónicos"
+    ],
+    "niveaus": [
+     "Descubrir",
+     "En camino",
+     "Jugar con cabeza",
+     "Combinar",
+     "Maestría"
+    ]
+   },
+   "q": [
+    [
+     "¿El alumnado necesita una cuenta?",
+     "No. Eligen un apodo y un personaje y escriben el código. Después de la clase no queda nada suyo en ningún servidor."
+    ],
+    [
+     "Casi no sé jugar. ¿Puedo dar esta clase?",
+     "Sí. Cada lección trae preparadas la explicación, las preguntas y las respuestas. Solo tienes que pulsar Siguiente y guiar la conversación."
+    ],
+    [
+     "¿Cómo es una lección?",
+     "Primero un repaso, luego una explicación breve en el tablero, práctica en grupo, un juego y, al final, explicarse unos a otros lo aprendido."
+    ]
+   ]
   }
  },
  "hi": {
@@ -2621,6 +2912,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "shatranj-kaksha",
+   "n": "शिक्षकों के लिए",
+   "t": "कक्षा में शतरंज: लाइव पढ़ाएँ",
+   "d": "मुफ़्त शतरंज कक्षा खोलें। छात्र फ़ोन, टैबलेट या लैपटॉप पर कोड से जुड़ते हैं: लाइव बोर्ड, सवाल, कक्षा की दौड़ और 60 तैयार पाठ।",
+   "T": {
+    "leraar": "मैं शिक्षक हूँ",
+    "leraar2": "कक्षा खोलें और लाइव पढ़ाएँ।",
+    "leerling": "मुझे जुड़ना है",
+    "leerling2": "अपने शिक्षक का कोड लिखो।",
+    "code": "कक्षा कोड",
+    "mee": "जुड़ो",
+    "open": "कक्षा खोलें",
+    "verder": "जारी रखें:",
+    "scan": "इस पते पर जाओ या कोड स्कैन करो",
+    "niemand": "अभी कोई नहीं। कोड बड़ी स्क्रीन पर दिखाएँ।",
+    "leerlingen": "छात्र",
+    "kies": "पाठ चुनें",
+    "volgende": "आगे",
+    "vorige": "पीछे",
+    "klaar": "पूरा हुआ",
+    "opfris": "दोहराना",
+    "uitleg": "समझाना",
+    "vraag": "कक्षा से सवाल",
+    "race": "कक्षा की दौड़",
+    "race2": "सबको एक जैसी पहेलियाँ मिलती हैं। सबसे आगे कौन जाएगा?",
+    "minuten": "मिनट",
+    "nog": "एक और दौड़",
+    "stoprace": "दौड़ रोकें",
+    "podium": "विजेता मंच",
+    "samengoed": "सबने मिलकर N पहेलियाँ हल कीं!",
+    "slot": "तुमने क्या सीखा?",
+    "buur": "अपने शब्दों में अपने साथी को समझाओ।",
+    "zelf": "खुद अभ्यास",
+    "zelf2": "अब हर कोई अपने डिवाइस पर अभ्यास करे।",
+    "duo": "जोड़ी में खेलो",
+    "duo2": "हर कोई एक सहपाठी से बाज़ी खेलता है।",
+    "toon": "जवाब दिखाएँ",
+    "antwoorden": "जवाब",
+    "welke": "तुम कौन-सी चाल चलोगे?",
+    "denk": "अच्छे से सोचो और अपनी स्क्रीन पर चुनो।",
+    "verstuurd": "भेज दिया! अभी बदल सकते हो।",
+    "juist": "सही!",
+    "fout": "बस थोड़ा-सा चूके। समझाने पर ध्यान दो।",
+    "kijk": "देखो और शिक्षक की बात सुनो।",
+    "wacht": "तुम जुड़ गए! शिक्षक का इंतज़ार है।",
+    "vrij": "खुला बोर्ड",
+    "samen": "साथ खेलें",
+    "zet": "चाल",
+    "pijl": "तीर या खाना",
+    "stelop": "मोहरे रखें",
+    "terug": "वापस",
+    "begin": "शुरुआती स्थिति",
+    "leeg": "खाली बोर्ड",
+    "vraagdit": "इसे सवाल बनाएँ",
+    "zoek": "तुम्हारी कक्षा ढूँढ रहे हैं…",
+    "nietgevonden": "यह कक्षा नहीं मिली। क्या कोड सही है और कक्षा खुली है?",
+    "andere": "दूसरा कोड",
+    "weg": "संपर्क थोड़ी देर टूटा। फिर कोशिश कर रहे हैं।",
+    "verwijder": "कक्षा से हटाएँ?",
+    "sluit": "कक्षा बंद करें",
+    "zekersluit": "सबके लिए कक्षा बंद करें?",
+    "gesloten": "कक्षा बंद हो गई। शाबाश!",
+    "codefout": "कोड में सात अंक होते हैं।",
+    "tijd": "समय पूरा!",
+    "tegen": "तुम्हारा मुक़ाबला:",
+    "naar": "अपनी बाज़ी पर जाओ",
+    "kijkmee": "इस बार जोड़ी नहीं बनी। तब तक कंप्यूटर से खेलो।",
+    "punten": [
+     "पाँच स्तरों में 60 तैयार पाठ",
+     "पूरी कक्षा से पूछें और जवाब अपनी स्क्रीन पर देखें",
+     "कक्षा की दौड़, जोड़ियाँ और खुला बोर्ड",
+     "न खाता चाहिए, न ईमेल"
+    ],
+    "niveaus": [
+     "खोज",
+     "राह पर",
+     "समझदारी से खेल",
+     "संयोजन",
+     "महारत"
+    ]
+   },
+   "q": [
+    [
+     "क्या छात्रों को खाता चाहिए?",
+     "नहीं। वे एक उपनाम और किरदार चुनते हैं और कक्षा कोड लिखते हैं। पाठ के बाद उनकी कोई जानकारी सर्वर पर नहीं रहती।"
+    ],
+    [
+     "मुझे खुद शतरंज कम आता है। क्या मैं पढ़ा सकता हूँ?",
+     "हाँ। हर पाठ में समझाना, सवाल और जवाब तैयार हैं। आपको बस आगे दबाना है और बातचीत चलानी है।"
+    ],
+    [
+     "पाठ कैसे बना है?",
+     "पहले पिछली बार का दोहराव, फिर बोर्ड पर छोटी-सी बात, साथ में अभ्यास, एक खेल और अंत में एक-दूसरे को समझाना कि क्या सीखा।"
+    ]
+   ]
   }
  },
  "zh": {
@@ -3275,6 +3663,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "xue-guoji-xiangqi-ketang",
+   "n": "给老师",
+   "t": "课堂国际象棋：现场教学",
+   "d": "免费开设国际象棋课堂。学生用手机、平板或电脑输入课堂码即可加入：实时棋盘、提问、全班竞赛和60节现成课程。",
+   "T": {
+    "leraar": "我是老师",
+    "leraar2": "开设课堂，现场教学。",
+    "leerling": "我要加入",
+    "leerling2": "输入老师给的课堂码。",
+    "code": "课堂码",
+    "mee": "加入",
+    "open": "开设课堂",
+    "verder": "继续课堂",
+    "scan": "打开这个网址或扫描二维码",
+    "niemand": "还没有人加入。把课堂码显示在大屏幕上。",
+    "leerlingen": "学生",
+    "kies": "选择课程",
+    "volgende": "下一步",
+    "vorige": "上一步",
+    "klaar": "完成",
+    "opfris": "热身",
+    "uitleg": "讲解",
+    "vraag": "全班提问",
+    "race": "全班竞赛",
+    "race2": "所有人做同样的题。谁跑得最远？",
+    "minuten": "分钟",
+    "nog": "再赛一次",
+    "stoprace": "结束竞赛",
+    "podium": "领奖台",
+    "samengoed": "你们一起解出了 N 道题！",
+    "slot": "你学到了什么？",
+    "buur": "用自己的话讲给同桌听。",
+    "zelf": "自己练习",
+    "zelf2": "现在每个人在自己的设备上练习。",
+    "duo": "两人对弈",
+    "duo2": "每个人和一位同学下一盘棋。",
+    "toon": "显示答案",
+    "antwoorden": "个回答",
+    "welke": "你会走哪一步？",
+    "denk": "仔细想想，在自己的屏幕上选择。",
+    "verstuurd": "已发送！你还可以修改。",
+    "juist": "答对了！",
+    "fout": "差一点。一起看讲解。",
+    "kijk": "看棋盘，听老师讲。",
+    "wacht": "你已加入！正在等老师。",
+    "vrij": "自由棋盘",
+    "samen": "一起玩",
+    "zet": "走子",
+    "pijl": "箭头或格子",
+    "stelop": "摆放棋子",
+    "terug": "撤销",
+    "begin": "初始局面",
+    "leeg": "空棋盘",
+    "vraagdit": "把它作为问题",
+    "zoek": "正在寻找你的课堂…",
+    "nietgevonden": "找不到这个课堂。课堂码对吗？课堂开了吗？",
+    "andere": "换一个课堂码",
+    "weg": "连接暂时中断，正在重试。",
+    "verwijder": "移出课堂？",
+    "sluit": "关闭课堂",
+    "zekersluit": "为所有人关闭课堂？",
+    "gesloten": "课堂已结束。做得好！",
+    "codefout": "课堂码是七位数字。",
+    "tijd": "时间到！",
+    "tegen": "你的对手是",
+    "naar": "进入对局",
+    "kijkmee": "这次你没有搭档，先和电脑下吧。",
+    "punten": [
+     "五个级别，60节现成课程",
+     "向全班提问，答案显示在你的屏幕上",
+     "全班竞赛、两人对弈和自由棋盘",
+     "无需账号，无需邮箱"
+    ],
+    "niveaus": [
+     "发现",
+     "起步",
+     "巧下",
+     "组合",
+     "大师"
+    ]
+   },
+   "q": [
+    [
+     "学生需要账号吗？",
+     "不需要。他们选一个昵称和角色，输入课堂码即可。下课后服务器上不会留下他们的任何信息。"
+    ],
+    [
+     "我自己几乎不会下棋，能教吗？",
+     "能。每节课都准备好了讲解、问题和答案。你只需点“下一步”，带领大家讨论。"
+    ],
+    [
+     "一节课怎么安排？",
+     "先复习上次的内容，再在棋盘上简短讲解，一起练习，玩一个游戏，最后互相讲一讲学到了什么。"
+    ]
+   ]
   }
  },
  "yue": {
@@ -3931,6 +4416,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "kwokjai-jeungkei-fotong",
+   "n": "畀老師",
+   "t": "課室國際象棋：即場教學",
+   "d": "免費開國際象棋班房。學生用手機、平板或電腦輸入班房碼就可以加入：即時棋盤、提問、全班比賽同60堂現成課程。",
+   "T": {
+    "leraar": "我係老師",
+    "leraar2": "開班房，即場教學。",
+    "leerling": "我要加入",
+    "leerling2": "輸入老師畀你嘅班房碼。",
+    "code": "班房碼",
+    "mee": "加入",
+    "open": "開班房",
+    "verder": "繼續班房",
+    "scan": "去呢個網址或者掃描二維碼",
+    "niemand": "仲未有人。將班房碼放上大螢幕。",
+    "leerlingen": "學生",
+    "kies": "揀一堂課",
+    "volgende": "下一步",
+    "vorige": "上一步",
+    "klaar": "完成",
+    "opfris": "熱身",
+    "uitleg": "講解",
+    "vraag": "問全班",
+    "race": "全班比賽",
+    "race2": "個個做同樣嘅題目。邊個跑得最遠？",
+    "minuten": "分鐘",
+    "nog": "再比一次",
+    "stoprace": "停止比賽",
+    "podium": "頒獎台",
+    "samengoed": "你哋一齊解開咗 N 題！",
+    "slot": "你學到啲乜？",
+    "buur": "用自己嘅說話講畀隔籬同學聽。",
+    "zelf": "自己練習",
+    "zelf2": "而家個個喺自己部機練習。",
+    "duo": "兩人對弈",
+    "duo2": "個個同一位同學捉一盤。",
+    "toon": "顯示答案",
+    "antwoorden": "個答案",
+    "welke": "你會行邊步？",
+    "denk": "諗清楚，喺自己個螢幕度揀。",
+    "verstuurd": "送出咗！仲可以改。",
+    "juist": "啱喇！",
+    "fout": "差少少。一齊睇講解。",
+    "kijk": "睇住棋盤，聽老師講。",
+    "wacht": "你入咗嚟喇！等緊老師。",
+    "vrij": "自由棋盤",
+    "samen": "一齊玩",
+    "zet": "行棋",
+    "pijl": "箭嘴或者格",
+    "stelop": "擺棋",
+    "terug": "還原",
+    "begin": "開局位置",
+    "leeg": "空棋盤",
+    "vraagdit": "用嚟問全班",
+    "zoek": "搵緊你嘅班房…",
+    "nietgevonden": "搵唔到呢個班房。班房碼啱唔啱？班房開咗未？",
+    "andere": "另一個班房碼",
+    "weg": "暫時斷咗線，試緊再連。",
+    "verwijder": "移出班房？",
+    "sluit": "關閉班房",
+    "zekersluit": "為所有人關閉班房？",
+    "gesloten": "班房已經關閉。做得好！",
+    "codefout": "班房碼係七個數字。",
+    "tijd": "夠鐘！",
+    "tegen": "你嘅對手係",
+    "naar": "去你盤棋",
+    "kijkmee": "今次你冇拍檔，住先同電腦捉啦。",
+    "punten": [
+     "五個級別，60堂現成課程",
+     "問全班問題，答案喺你個螢幕度睇到",
+     "全班比賽、兩人對弈同自由棋盤",
+     "唔使帳號，唔使電郵"
+    ],
+    "niveaus": [
+     "發現",
+     "起步",
+     "醒目捉棋",
+     "組合",
+     "大師"
+    ]
+   },
+   "q": [
+    [
+     "學生使唔使開帳號？",
+     "唔使。佢哋揀個花名同角色，輸入班房碼就得。落堂之後，伺服器唔會留低佢哋任何資料。"
+    ],
+    [
+     "我自己都唔係好識捉棋，教唔教到？",
+     "教到。每堂課都有齊講解、問題同答案。你只需要撳「下一步」，帶住大家討論。"
+    ],
+    [
+     "一堂課點安排？",
+     "先溫返上次嘅內容，再喺棋盤度簡短講解，一齊練習，玩個遊戲，最後互相講吓學到啲乜。"
+    ]
+   ]
   }
  },
  "fr": {
@@ -4587,6 +5169,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "classe-d-echecs",
+   "n": "Pour les profs",
+   "t": "Les échecs en classe : cours en direct",
+   "d": "Ouvre gratuitement une classe d’échecs. Les élèves rejoignent avec un code sur téléphone, tablette ou ordinateur : échiquier en direct, questions, course et 60 leçons prêtes.",
+   "T": {
+    "leraar": "Je suis le prof",
+    "leraar2": "Ouvre une classe et enseigne en direct.",
+    "leerling": "Je participe",
+    "leerling2": "Entre le code de ton prof.",
+    "code": "Code de classe",
+    "mee": "Participer",
+    "open": "Ouvrir une classe",
+    "verder": "Reprendre",
+    "scan": "Va à cette adresse ou scanne le code",
+    "niemand": "Personne pour l’instant. Affiche le code sur le grand écran.",
+    "leerlingen": "Élèves",
+    "kies": "Choisir une leçon",
+    "volgende": "Suivant",
+    "vorige": "Retour",
+    "klaar": "Terminer",
+    "opfris": "Échauffement",
+    "uitleg": "Explication",
+    "vraag": "Question à la classe",
+    "race": "Course de la classe",
+    "race2": "Tout le monde reçoit les mêmes problèmes. Qui ira le plus loin ?",
+    "minuten": "min",
+    "nog": "Encore une course",
+    "stoprace": "Arrêter la course",
+    "podium": "Podium",
+    "samengoed": "Ensemble, vous avez résolu N problèmes !",
+    "slot": "Qu’as-tu appris ?",
+    "buur": "Explique-le à ton voisin avec tes propres mots.",
+    "zelf": "S’entraîner seul",
+    "zelf2": "Chacun s’entraîne maintenant sur son appareil.",
+    "duo": "Jouer en duo",
+    "duo2": "Chacun joue une partie contre un camarade.",
+    "toon": "Montrer la réponse",
+    "antwoorden": "réponses",
+    "welke": "Quel coup jouerais-tu ?",
+    "denk": "Réfléchis bien et choisis sur ton écran.",
+    "verstuurd": "Envoyé ! Tu peux encore changer.",
+    "juist": "Juste !",
+    "fout": "Presque. Regarde l’explication.",
+    "kijk": "Regarde et écoute ton prof.",
+    "wacht": "Tu es dans la classe ! On attend le prof.",
+    "vrij": "Échiquier libre",
+    "samen": "Jouer ensemble",
+    "zet": "Déplacer",
+    "pijl": "Flèche ou case",
+    "stelop": "Placer des pièces",
+    "terug": "Annuler",
+    "begin": "Position de départ",
+    "leeg": "Échiquier vide",
+    "vraagdit": "Poser la question",
+    "zoek": "Je cherche ta classe…",
+    "nietgevonden": "Je ne trouve pas cette classe. Le code est-il bon et la classe est-elle ouverte ?",
+    "andere": "Autre code",
+    "weg": "Connexion perdue un instant. Nouvel essai.",
+    "verwijder": "retirer de la classe ?",
+    "sluit": "Fermer la classe",
+    "zekersluit": "Fermer la classe pour tout le monde ?",
+    "gesloten": "La classe est fermée. Bravo !",
+    "codefout": "Le code a sept chiffres.",
+    "tijd": "Temps écoulé !",
+    "tegen": "Tu joues contre",
+    "naar": "Aller à ta partie",
+    "kijkmee": "Tu n’as pas de partenaire. Joue contre l’ordinateur en attendant.",
+    "punten": [
+     "60 leçons prêtes en cinq niveaux",
+     "Pose une question à toute la classe et vois les réponses à l’écran",
+     "Course, duos et échiquier libre",
+     "Ni compte ni adresse e-mail"
+    ],
+    "niveaus": [
+     "Découvrir",
+     "En route",
+     "Jouer malin",
+     "Combiner",
+     "Maîtriser"
+    ]
+   },
+   "q": [
+    [
+     "Les élèves ont-ils besoin d’un compte ?",
+     "Non. Ils choisissent un pseudo et un personnage, puis entrent le code. Après le cours, rien d’eux ne reste sur un serveur."
+    ],
+    [
+     "Je joue à peine. Puis-je donner ce cours ?",
+     "Oui. Chaque leçon contient l’explication, les questions et les réponses. Il suffit d’appuyer sur Suivant et d’animer la discussion."
+    ],
+    [
+     "Comment se déroule une leçon ?",
+     "D’abord un petit rappel, puis une courte explication à l’échiquier, des exercices ensemble, un jeu, et enfin chacun explique à l’autre ce qu’il a appris."
+    ]
+   ]
   }
  },
  "ta": {
@@ -5243,6 +5922,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "sathuranga-vaguppu",
+   "n": "ஆசிரியர்களுக்கு",
+   "t": "வகுப்பறையில் சதுரங்கம்: நேரடியாகக் கற்பியுங்கள்",
+   "d": "இலவசமாக ஒரு சதுரங்க வகுப்பைத் திறங்கள். மாணவர்கள் கைபேசி, டேப்லெட் அல்லது மடிக்கணினியில் குறியீட்டுடன் சேரலாம்: நேரடிப் பலகை, கேள்விகள், வகுப்புப் பந்தயம், 60 தயாரான பாடங்கள்.",
+   "T": {
+    "leraar": "நான் ஆசிரியர்",
+    "leraar2": "வகுப்பைத் திறந்து நேரடியாகக் கற்பியுங்கள்.",
+    "leerling": "நான் சேர்கிறேன்",
+    "leerling2": "ஆசிரியர் தந்த குறியீட்டை எழுது.",
+    "code": "வகுப்புக் குறியீடு",
+    "mee": "சேர்",
+    "open": "வகுப்பைத் திற",
+    "verder": "தொடர்க:",
+    "scan": "இந்த முகவரிக்குச் செல் அல்லது குறியீட்டை ஸ்கேன் செய்",
+    "niemand": "இன்னும் யாரும் இல்லை. குறியீட்டைப் பெரிய திரையில் காட்டுங்கள்.",
+    "leerlingen": "மாணவர்கள்",
+    "kies": "பாடத்தைத் தேர்ந்தெடு",
+    "volgende": "அடுத்து",
+    "vorige": "முந்தையது",
+    "klaar": "முடிந்தது",
+    "opfris": "நினைவூட்டல்",
+    "uitleg": "விளக்கம்",
+    "vraag": "வகுப்புக்கு ஒரு கேள்வி",
+    "race": "வகுப்புப் பந்தயம்",
+    "race2": "அனைவருக்கும் ஒரே புதிர்கள். யார் அதிக தூரம் செல்வார்?",
+    "minuten": "நிமி.",
+    "nog": "இன்னொரு பந்தயம்",
+    "stoprace": "பந்தயத்தை நிறுத்து",
+    "podium": "வெற்றி மேடை",
+    "samengoed": "சேர்ந்து N புதிர்களைத் தீர்த்தீர்கள்!",
+    "slot": "என்ன கற்றுக்கொண்டாய்?",
+    "buur": "உன் சொந்த வார்த்தைகளில் பக்கத்து நண்பருக்கு விளக்கு.",
+    "zelf": "தனியாகப் பயிற்சி",
+    "zelf2": "இப்போது ஒவ்வொருவரும் தம் சாதனத்தில் பயிற்சி செய்கிறார்கள்.",
+    "duo": "ஜோடியாக விளையாடு",
+    "duo2": "ஒவ்வொருவரும் ஒரு வகுப்புத் தோழருடன் ஆடுகிறார்கள்.",
+    "toon": "பதிலைக் காட்டு",
+    "antwoorden": "பதில்கள்",
+    "welke": "நீ எந்த நகர்வைச் செய்வாய்?",
+    "denk": "நன்றாக யோசித்து உன் திரையில் தேர்ந்தெடு.",
+    "verstuurd": "அனுப்பப்பட்டது! இன்னும் மாற்றலாம்.",
+    "juist": "சரி!",
+    "fout": "கொஞ்சம் தவறிவிட்டது. விளக்கத்தைப் பார்.",
+    "kijk": "பார்த்து ஆசிரியர் சொல்வதைக் கேள்.",
+    "wacht": "நீ சேர்ந்துவிட்டாய்! ஆசிரியருக்காகக் காத்திருக்கிறோம்.",
+    "vrij": "திறந்த பலகை",
+    "samen": "சேர்ந்து விளையாடு",
+    "zet": "நகர்த்து",
+    "pijl": "அம்பு அல்லது கட்டம்",
+    "stelop": "காய்களை வை",
+    "terug": "பின்செல்",
+    "begin": "தொடக்க நிலை",
+    "leeg": "வெற்றுப் பலகை",
+    "vraagdit": "இதைக் கேள்வியாகக் கேள்",
+    "zoek": "உன் வகுப்பைத் தேடுகிறோம்…",
+    "nietgevonden": "இந்த வகுப்பு கிடைக்கவில்லை. குறியீடு சரியா, வகுப்பு திறந்துள்ளதா?",
+    "andere": "வேறு குறியீடு",
+    "weg": "இணைப்பு சற்றுத் துண்டித்தது. மீண்டும் முயல்கிறோம்.",
+    "verwijder": "வகுப்பிலிருந்து நீக்கவா?",
+    "sluit": "வகுப்பை மூடு",
+    "zekersluit": "அனைவருக்கும் வகுப்பை மூடவா?",
+    "gesloten": "வகுப்பு முடிந்தது. அருமை!",
+    "codefout": "குறியீட்டில் ஏழு இலக்கங்கள் உள்ளன.",
+    "tijd": "நேரம் முடிந்தது!",
+    "tegen": "உன் எதிராளி:",
+    "naar": "உன் ஆட்டத்துக்குச் செல்",
+    "kijkmee": "இப்போது உனக்கு ஜோடி இல்லை. அதுவரை கணினியுடன் விளையாடு.",
+    "punten": [
+     "ஐந்து நிலைகளில் 60 தயாரான பாடங்கள்",
+     "முழு வகுப்பையும் கேட்டு, பதில்களை உங்கள் திரையில் பாருங்கள்",
+     "வகுப்புப் பந்தயம், ஜோடி ஆட்டம், திறந்த பலகை",
+     "கணக்கோ மின்னஞ்சலோ தேவையில்லை"
+    ],
+    "niveaus": [
+     "கண்டறிதல்",
+     "பயணத்தில்",
+     "புத்திசாலி ஆட்டம்",
+     "இணைத்தல்",
+     "தேர்ச்சி"
+    ]
+   },
+   "q": [
+    [
+     "மாணவர்களுக்குக் கணக்கு தேவையா?",
+     "இல்லை. அவர்கள் ஒரு புனைபெயரையும் பாத்திரத்தையும் தேர்ந்து, வகுப்புக் குறியீட்டை எழுதினால் போதும். பாடம் முடிந்ததும் அவர்களைப் பற்றிய எதுவும் சேவையகத்தில் இருக்காது."
+    ],
+    [
+     "எனக்கே சதுரங்கம் அதிகம் தெரியாது. நான் கற்பிக்க முடியுமா?",
+     "முடியும். ஒவ்வொரு பாடத்திலும் விளக்கம், கேள்விகள், பதில்கள் தயாராக உள்ளன. நீங்கள் அடுத்து என்பதை அழுத்தி உரையாடலை நடத்தினால் போதும்."
+    ],
+    [
+     "ஒரு பாடம் எப்படி அமைந்துள்ளது?",
+     "முதலில் சென்ற முறை கற்றதன் நினைவூட்டல், பின் பலகையில் சிறு விளக்கம், சேர்ந்து பயிற்சி, ஒரு விளையாட்டு, இறுதியில் கற்றதை ஒருவருக்கொருவர் விளக்குதல்."
+    ]
+   ]
   }
  },
  "bn": {
@@ -5899,6 +6675,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "daba-class",
+   "n": "শিক্ষকদের জন্য",
+   "t": "ক্লাসে দাবা: সরাসরি শেখান",
+   "d": "বিনামূল্যে দাবার ক্লাস খুলুন। শিক্ষার্থীরা ফোন, ট্যাবলেট বা ল্যাপটপে কোড দিয়ে যোগ দেয়: সরাসরি বোর্ড, প্রশ্ন, ক্লাসের দৌড় আর ৬০টি তৈরি পাঠ।",
+   "T": {
+    "leraar": "আমি শিক্ষক",
+    "leraar2": "ক্লাস খুলে সরাসরি শেখান।",
+    "leerling": "আমি যোগ দিচ্ছি",
+    "leerling2": "শিক্ষকের দেওয়া কোড লেখো।",
+    "code": "ক্লাস কোড",
+    "mee": "যোগ দাও",
+    "open": "ক্লাস খুলুন",
+    "verder": "চালিয়ে যান:",
+    "scan": "এই ঠিকানায় যাও বা কোড স্ক্যান করো",
+    "niemand": "এখনও কেউ নেই। বড় পর্দায় কোড দেখান।",
+    "leerlingen": "শিক্ষার্থী",
+    "kies": "পাঠ বেছে নিন",
+    "volgende": "পরের ধাপ",
+    "vorige": "আগের ধাপ",
+    "klaar": "শেষ",
+    "opfris": "ঝালিয়ে নেওয়া",
+    "uitleg": "ব্যাখ্যা",
+    "vraag": "ক্লাসের জন্য প্রশ্ন",
+    "race": "ক্লাসের দৌড়",
+    "race2": "সবাই একই ধাঁধা পায়। কে সবচেয়ে দূরে যাবে?",
+    "minuten": "মিনিট",
+    "nog": "আরেকটি দৌড়",
+    "stoprace": "দৌড় থামান",
+    "podium": "বিজয় মঞ্চ",
+    "samengoed": "সবাই মিলে N টি ধাঁধার সমাধান করেছ!",
+    "slot": "কী শিখলে?",
+    "buur": "নিজের ভাষায় পাশের বন্ধুকে বুঝিয়ে বলো।",
+    "zelf": "নিজে অনুশীলন",
+    "zelf2": "এখন সবাই নিজের যন্ত্রে অনুশীলন করছে।",
+    "duo": "জুটিতে খেলো",
+    "duo2": "সবাই একজন সহপাঠীর সঙ্গে খেলে।",
+    "toon": "উত্তর দেখান",
+    "antwoorden": "উত্তর",
+    "welke": "তুমি কোন চাল দিতে?",
+    "denk": "ভালো করে ভাবো, নিজের পর্দায় বেছে নাও।",
+    "verstuurd": "পাঠানো হয়েছে! এখনও বদলাতে পারো।",
+    "juist": "ঠিক!",
+    "fout": "একটুর জন্য হলো না। ব্যাখ্যাটা দেখো।",
+    "kijk": "দেখো আর শিক্ষকের কথা শোনো।",
+    "wacht": "তুমি যোগ দিয়েছ! শিক্ষকের অপেক্ষায় আছি।",
+    "vrij": "খোলা বোর্ড",
+    "samen": "একসঙ্গে খেলুন",
+    "zet": "চাল",
+    "pijl": "তীর বা ঘর",
+    "stelop": "ঘুঁটি বসান",
+    "terug": "ফেরত",
+    "begin": "শুরুর অবস্থান",
+    "leeg": "খালি বোর্ড",
+    "vraagdit": "এটি প্রশ্ন হিসেবে দিন",
+    "zoek": "তোমার ক্লাস খুঁজছি…",
+    "nietgevonden": "ক্লাসটি পাওয়া গেল না। কোড কি ঠিক, ক্লাস কি খোলা?",
+    "andere": "অন্য কোড",
+    "weg": "সংযোগ একটু কেটে গেছে। আবার চেষ্টা করছি।",
+    "verwijder": "ক্লাস থেকে সরাবেন?",
+    "sluit": "ক্লাস বন্ধ করুন",
+    "zekersluit": "সবার জন্য ক্লাস বন্ধ করবেন?",
+    "gesloten": "ক্লাস শেষ। দারুণ করেছ!",
+    "codefout": "কোডে সাতটি সংখ্যা থাকে।",
+    "tijd": "সময় শেষ!",
+    "tegen": "তোমার প্রতিপক্ষ:",
+    "naar": "তোমার খেলায় যাও",
+    "kijkmee": "এবার তোমার জুটি নেই। ততক্ষণ কম্পিউটারের সঙ্গে খেলো।",
+    "punten": [
+     "পাঁচ ধাপে ৬০টি তৈরি পাঠ",
+     "পুরো ক্লাসকে প্রশ্ন করুন, উত্তর দেখুন নিজের পর্দায়",
+     "ক্লাসের দৌড়, জুটি আর খোলা বোর্ড",
+     "অ্যাকাউন্ট বা ইমেল লাগে না"
+    ],
+    "niveaus": [
+     "আবিষ্কার",
+     "পথে",
+     "বুদ্ধির খেলা",
+     "কম্বিনেশন",
+     "দক্ষতা"
+    ]
+   },
+   "q": [
+    [
+     "শিক্ষার্থীদের কি অ্যাকাউন্ট লাগে?",
+     "না। তারা একটি ডাকনাম ও চরিত্র বেছে ক্লাস কোড লেখে। পাঠের পরে সার্ভারে তাদের কিছুই থাকে না।"
+    ],
+    [
+     "আমি নিজেই দাবা কম জানি। আমি কি শেখাতে পারব?",
+     "হ্যাঁ। প্রতিটি পাঠে ব্যাখ্যা, প্রশ্ন ও উত্তর তৈরি আছে। আপনি শুধু পরের ধাপ চাপবেন আর আলোচনা চালাবেন।"
+    ],
+    [
+     "একটি পাঠ কীভাবে সাজানো?",
+     "প্রথমে আগের পাঠ ঝালিয়ে নেওয়া, তারপর বোর্ডে ছোট ব্যাখ্যা, একসঙ্গে অনুশীলন, একটি খেলা, আর শেষে একে অন্যকে বুঝিয়ে বলা কী শিখলে।"
+    ]
+   ]
   }
  },
  "mr": {
@@ -6555,6 +7428,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "buddhibal-varg",
+   "n": "शिक्षकांसाठी",
+   "t": "वर्गात बुद्धिबळ: थेट शिकवा",
+   "d": "मोफत बुद्धिबळ वर्ग सुरू करा. विद्यार्थी फोन, टॅबलेट किंवा लॅपटॉपवर कोड टाकून सामील होतात: थेट पट, प्रश्न, वर्गाची शर्यत आणि ६० तयार धडे.",
+   "T": {
+    "leraar": "मी शिक्षक आहे",
+    "leraar2": "वर्ग सुरू करा आणि थेट शिकवा.",
+    "leerling": "मला सामील व्हायचे आहे",
+    "leerling2": "शिक्षकांनी दिलेला कोड लिही.",
+    "code": "वर्ग कोड",
+    "mee": "सामील हो",
+    "open": "वर्ग सुरू करा",
+    "verder": "पुढे चालू:",
+    "scan": "या पत्त्यावर जा किंवा कोड स्कॅन कर",
+    "niemand": "अजून कोणी नाही. कोड मोठ्या स्क्रीनवर दाखवा.",
+    "leerlingen": "विद्यार्थी",
+    "kies": "धडा निवडा",
+    "volgende": "पुढे",
+    "vorige": "मागे",
+    "klaar": "पूर्ण",
+    "opfris": "उजळणी",
+    "uitleg": "स्पष्टीकरण",
+    "vraag": "वर्गाला प्रश्न",
+    "race": "वर्गाची शर्यत",
+    "race2": "सगळ्यांना सारखीच कोडी मिळतात. सर्वात पुढे कोण जाईल?",
+    "minuten": "मिनिटे",
+    "nog": "आणखी एक शर्यत",
+    "stoprace": "शर्यत थांबवा",
+    "podium": "विजेत्यांचा मंच",
+    "samengoed": "सगळ्यांनी मिळून N कोडी सोडवली!",
+    "slot": "तू काय शिकलास?",
+    "buur": "शेजारच्या मित्राला तुझ्या शब्दांत समजावून सांग.",
+    "zelf": "स्वतः सराव",
+    "zelf2": "आता प्रत्येकजण आपल्या उपकरणावर सराव करतो.",
+    "duo": "जोडीने खेळा",
+    "duo2": "प्रत्येकजण एका वर्गमित्रासोबत डाव खेळतो.",
+    "toon": "उत्तर दाखवा",
+    "antwoorden": "उत्तरे",
+    "welke": "तू कोणती चाल खेळशील?",
+    "denk": "नीट विचार कर आणि तुझ्या स्क्रीनवर निवड.",
+    "verstuurd": "पाठवले! अजून बदलता येईल.",
+    "juist": "बरोबर!",
+    "fout": "थोडक्यात चुकले. स्पष्टीकरण बघ.",
+    "kijk": "बघ आणि शिक्षकांचे ऐक.",
+    "wacht": "तू सामील झालास! शिक्षकांची वाट पाहत आहोत.",
+    "vrij": "मोकळा पट",
+    "samen": "एकत्र खेळा",
+    "zet": "चाल",
+    "pijl": "बाण किंवा घर",
+    "stelop": "सोंगट्या ठेवा",
+    "terug": "मागे घ्या",
+    "begin": "सुरुवातीची मांडणी",
+    "leeg": "रिकामा पट",
+    "vraagdit": "हे प्रश्न म्हणून विचारा",
+    "zoek": "तुझा वर्ग शोधत आहोत…",
+    "nietgevonden": "हा वर्ग सापडला नाही. कोड बरोबर आहे का आणि वर्ग सुरू आहे का?",
+    "andere": "दुसरा कोड",
+    "weg": "जोडणी क्षणभर तुटली. पुन्हा प्रयत्न करत आहोत.",
+    "verwijder": "वर्गातून काढायचे?",
+    "sluit": "वर्ग बंद करा",
+    "zekersluit": "सगळ्यांसाठी वर्ग बंद करायचा?",
+    "gesloten": "वर्ग संपला. शाब्बास!",
+    "codefout": "कोडमध्ये सात अंक असतात.",
+    "tijd": "वेळ संपली!",
+    "tegen": "तुझा प्रतिस्पर्धी:",
+    "naar": "तुझ्या डावाकडे जा",
+    "kijkmee": "या वेळी तुला जोडी नाही. तोपर्यंत संगणकाशी खेळ.",
+    "punten": [
+     "पाच स्तरांत ६० तयार धडे",
+     "संपूर्ण वर्गाला विचारा आणि उत्तरे तुमच्या स्क्रीनवर पाहा",
+     "वर्गाची शर्यत, जोड्या आणि मोकळा पट",
+     "खाते किंवा ईमेल लागत नाही"
+    ],
+    "niveaus": [
+     "शोध",
+     "वाटेवर",
+     "हुशारीने खेळ",
+     "संयोजन",
+     "प्रावीण्य"
+    ]
+   },
+   "q": [
+    [
+     "विद्यार्थ्यांना खाते लागते का?",
+     "नाही. ते टोपणनाव आणि पात्र निवडतात आणि वर्ग कोड लिहितात. धड्यानंतर त्यांची कोणतीही माहिती सर्व्हरवर राहत नाही."
+    ],
+    [
+     "मला स्वतःला बुद्धिबळ फारसे येत नाही. मी शिकवू शकतो का?",
+     "हो. प्रत्येक धड्यात स्पष्टीकरण, प्रश्न आणि उत्तरे तयार आहेत. तुम्ही फक्त पुढे दाबायचे आणि चर्चा घडवायची."
+    ],
+    [
+     "धडा कसा असतो?",
+     "आधी मागच्या धड्याची उजळणी, मग पटावर छोटे स्पष्टीकरण, एकत्र सराव, एक खेळ आणि शेवटी काय शिकलो ते एकमेकांना सांगणे."
+    ]
+   ]
   }
  },
  "te": {
@@ -7211,6 +8181,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "chadarangam-tharagathi",
+   "n": "ఉపాధ్యాయుల కోసం",
+   "t": "తరగతిలో చదరంగం: ప్రత్యక్షంగా నేర్పండి",
+   "d": "ఉచితంగా చదరంగం తరగతి తెరవండి. విద్యార్థులు ఫోన్, టాబ్లెట్ లేదా ల్యాప్‌టాప్‌లో కోడ్‌తో చేరతారు: ప్రత్యక్ష బోర్డు, ప్రశ్నలు, తరగతి పరుగు, 60 సిద్ధమైన పాఠాలు.",
+   "T": {
+    "leraar": "నేను ఉపాధ్యాయుడిని",
+    "leraar2": "తరగతి తెరిచి ప్రత్యక్షంగా నేర్పండి.",
+    "leerling": "నేను చేరతాను",
+    "leerling2": "మీ టీచర్ ఇచ్చిన కోడ్ రాయి.",
+    "code": "తరగతి కోడ్",
+    "mee": "చేరు",
+    "open": "తరగతి తెరవండి",
+    "verder": "కొనసాగించండి:",
+    "scan": "ఈ చిరునామాకు వెళ్లు లేదా కోడ్ స్కాన్ చేయి",
+    "niemand": "ఇంకా ఎవరూ లేరు. కోడ్‌ను పెద్ద తెరపై చూపండి.",
+    "leerlingen": "విద్యార్థులు",
+    "kies": "పాఠం ఎంచుకోండి",
+    "volgende": "తర్వాత",
+    "vorige": "వెనుకకు",
+    "klaar": "పూర్తి",
+    "opfris": "పునశ్చరణ",
+    "uitleg": "వివరణ",
+    "vraag": "తరగతికి ప్రశ్న",
+    "race": "తరగతి పరుగు",
+    "race2": "అందరికీ ఒకే పజిల్స్. ఎవరు ఎక్కువ దూరం వెళ్తారు?",
+    "minuten": "నిమి.",
+    "nog": "మరో పరుగు",
+    "stoprace": "పరుగు ఆపండి",
+    "podium": "విజేతల వేదిక",
+    "samengoed": "అందరూ కలిసి N పజిల్స్ పరిష్కరించారు!",
+    "slot": "ఏం నేర్చుకున్నావు?",
+    "buur": "నీ సొంత మాటల్లో పక్కవారికి వివరించు.",
+    "zelf": "సొంతంగా సాధన",
+    "zelf2": "ఇప్పుడు ప్రతి ఒక్కరూ తమ పరికరంలో సాధన చేస్తారు.",
+    "duo": "జంటగా ఆడండి",
+    "duo2": "ప్రతి ఒక్కరూ ఒక తోటి విద్యార్థితో ఆడతారు.",
+    "toon": "జవాబు చూపించు",
+    "antwoorden": "జవాబులు",
+    "welke": "నువ్వు ఏ ఎత్తు వేస్తావు?",
+    "denk": "బాగా ఆలోచించి నీ తెరపై ఎంచుకో.",
+    "verstuurd": "పంపబడింది! ఇంకా మార్చుకోవచ్చు.",
+    "juist": "సరైనది!",
+    "fout": "కొద్దిలో తప్పింది. వివరణ చూడు.",
+    "kijk": "చూసి టీచర్ చెప్పేది విను.",
+    "wacht": "నువ్వు చేరావు! టీచర్ కోసం వేచి ఉన్నాం.",
+    "vrij": "స్వేచ్ఛా బోర్డు",
+    "samen": "కలిసి ఆడండి",
+    "zet": "ఎత్తు",
+    "pijl": "బాణం లేదా గడి",
+    "stelop": "పావులు పెట్టు",
+    "terug": "వెనక్కి తీసుకో",
+    "begin": "ప్రారంభ స్థితి",
+    "leeg": "ఖాళీ బోర్డు",
+    "vraagdit": "దీన్ని ప్రశ్నగా అడుగు",
+    "zoek": "నీ తరగతి కోసం వెతుకుతున్నాం…",
+    "nietgevonden": "ఈ తరగతి కనిపించలేదు. కోడ్ సరైనదేనా, తరగతి తెరిచి ఉందా?",
+    "andere": "వేరే కోడ్",
+    "weg": "కనెక్షన్ కాసేపు పోయింది. మళ్లీ ప్రయత్నిస్తున్నాం.",
+    "verwijder": "తరగతి నుంచి తొలగించాలా?",
+    "sluit": "తరగతి మూసివేయి",
+    "zekersluit": "అందరికీ తరగతి మూసివేయాలా?",
+    "gesloten": "తరగతి ముగిసింది. శభాష్!",
+    "codefout": "కోడ్‌లో ఏడు అంకెలు ఉంటాయి.",
+    "tijd": "సమయం అయిపోయింది!",
+    "tegen": "నీ ప్రత్యర్థి:",
+    "naar": "నీ ఆటకు వెళ్లు",
+    "kijkmee": "ఈసారి నీకు జంట లేరు. అప్పటివరకు కంప్యూటర్‌తో ఆడు.",
+    "punten": [
+     "ఐదు స్థాయిల్లో 60 సిద్ధమైన పాఠాలు",
+     "తరగతి మొత్తాన్ని అడిగి, జవాబులు మీ తెరపై చూడండి",
+     "తరగతి పరుగు, జంటలు, స్వేచ్ఛా బోర్డు",
+     "ఖాతా గానీ ఈమెయిల్ గానీ అక్కర్లేదు"
+    ],
+    "niveaus": [
+     "కనుగొనడం",
+     "దారిలో",
+     "తెలివైన ఆట",
+     "కలయిక",
+     "నైపుణ్యం"
+    ]
+   },
+   "q": [
+    [
+     "విద్యార్థులకు ఖాతా కావాలా?",
+     "వద్దు. వారు ఒక మారుపేరు, ఒక పాత్ర ఎంచుకుని తరగతి కోడ్ రాస్తారు. పాఠం తర్వాత వారి వివరాలు ఏవీ సర్వర్‌లో ఉండవు."
+    ],
+    [
+     "నాకే చదరంగం అంతగా రాదు. నేను నేర్పగలనా?",
+     "అవును. ప్రతి పాఠంలో వివరణ, ప్రశ్నలు, జవాబులు సిద్ధంగా ఉన్నాయి. మీరు తర్వాత నొక్కి చర్చ నడిపిస్తే చాలు."
+    ],
+    [
+     "పాఠం ఎలా ఉంటుంది?",
+     "ముందు గత పాఠం పునశ్చరణ, తర్వాత బోర్డుపై చిన్న వివరణ, కలిసి సాధన, ఒక ఆట, చివరికి నేర్చుకున్నది ఒకరికొకరు చెప్పుకోవడం."
+    ]
+   ]
   }
  },
  "de": {
@@ -7867,6 +8934,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "schachklasse",
+   "n": "Für Lehrkräfte",
+   "t": "Schach in der Schule: live unterrichten",
+   "d": "Öffne kostenlos eine Schachklasse. Die Kinder machen mit einem Code auf Handy, Tablet oder Laptop mit: Live-Brett, Fragen, Klassenrennen und 60 fertige Stunden.",
+   "T": {
+    "leraar": "Ich unterrichte",
+    "leraar2": "Öffne eine Klasse und unterrichte live.",
+    "leerling": "Ich mache mit",
+    "leerling2": "Gib den Code deiner Lehrkraft ein.",
+    "code": "Klassencode",
+    "mee": "Mitmachen",
+    "open": "Klasse öffnen",
+    "verder": "Weiter mit",
+    "scan": "Öffne diese Adresse oder scanne den Code",
+    "niemand": "Noch niemand da. Zeig den Code auf der großen Leinwand.",
+    "leerlingen": "Teilnehmer",
+    "kies": "Stunde wählen",
+    "volgende": "Weiter",
+    "vorige": "Zurück",
+    "klaar": "Fertig",
+    "opfris": "Aufwärmen",
+    "uitleg": "Erklärung",
+    "vraag": "Frage an die Klasse",
+    "race": "Klassenrennen",
+    "race2": "Alle bekommen dieselben Aufgaben. Wer reitet am weitesten?",
+    "minuten": "Min.",
+    "nog": "Noch ein Rennen",
+    "stoprace": "Rennen beenden",
+    "podium": "Siegertreppchen",
+    "samengoed": "Zusammen habt ihr N Aufgaben gelöst!",
+    "slot": "Was hast du gelernt?",
+    "buur": "Erklär es deinem Nachbarn mit eigenen Worten.",
+    "zelf": "Selbst üben",
+    "zelf2": "Jetzt übt jeder auf dem eigenen Gerät.",
+    "duo": "In Paaren spielen",
+    "duo2": "Alle spielen eine Partie gegen jemanden aus der Klasse.",
+    "toon": "Antwort zeigen",
+    "antwoorden": "Antworten",
+    "welke": "Welchen Zug würdest du spielen?",
+    "denk": "Denk gut nach und wähl auf deinem Bildschirm.",
+    "verstuurd": "Gesendet! Du kannst noch ändern.",
+    "juist": "Richtig!",
+    "fout": "Knapp daneben. Schau dir die Erklärung an.",
+    "kijk": "Schau und hör zu.",
+    "wacht": "Du bist dabei! Gleich geht es los.",
+    "vrij": "Freies Brett",
+    "samen": "Zusammen spielen",
+    "zet": "Ziehen",
+    "pijl": "Pfeil oder Feld",
+    "stelop": "Figuren setzen",
+    "terug": "Zurücknehmen",
+    "begin": "Grundstellung",
+    "leeg": "Leeres Brett",
+    "vraagdit": "Als Frage stellen",
+    "zoek": "Ich suche deine Klasse…",
+    "nietgevonden": "Ich finde diese Klasse nicht. Stimmt der Code und ist die Klasse offen?",
+    "andere": "Anderer Code",
+    "weg": "Kurz keine Verbindung. Ich versuche es noch einmal.",
+    "verwijder": "aus der Klasse nehmen?",
+    "sluit": "Klasse schließen",
+    "zekersluit": "Die Klasse für alle schließen?",
+    "gesloten": "Die Klasse ist geschlossen. Gut gemacht!",
+    "codefout": "Der Code hat sieben Ziffern.",
+    "tijd": "Zeit ist um!",
+    "tegen": "Du spielst gegen",
+    "naar": "Zu deiner Partie",
+    "kijkmee": "Du bist gerade übrig. Spiel so lange gegen den Computer.",
+    "punten": [
+     "60 fertige Stunden in fünf Stufen",
+     "Fragen an alle, mit den Antworten auf deinem Bildschirm",
+     "Klassenrennen, Paare und freies Brett",
+     "Keine Konten, keine E-Mail-Adressen"
+    ],
+    "niveaus": [
+     "Entdecken",
+     "Unterwegs",
+     "Schlau spielen",
+     "Kombinieren",
+     "Meisterklasse"
+    ]
+   },
+   "q": [
+    [
+     "Brauchen die Kinder ein Konto?",
+     "Nein. Sie wählen einen Spitznamen und eine Figur und geben den Code ein. Nach der Stunde bleibt nichts von ihnen auf einem Server."
+    ],
+    [
+     "Ich spiele selbst kaum Schach. Kann ich das unterrichten?",
+     "Ja. In jeder Stunde liegen Erklärung, Fragen und Antworten bereit. Du drückst nur auf Weiter und leitest das Gespräch."
+    ],
+    [
+     "Wie ist eine Stunde aufgebaut?",
+     "Zuerst Aufwärmen mit Stoff vom letzten Mal, dann eine kurze Erklärung am Brett, gemeinsames Üben, ein Spiel, und am Ende erklären sich alle gegenseitig, was sie gelernt haben."
+    ]
+   ]
   }
  },
  "pt": {
@@ -8523,6 +9687,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "aula-de-xadrez",
+   "n": "Para professores",
+   "t": "Xadrez na escola: dê aula ao vivo",
+   "d": "Abra uma turma de xadrez grátis. Os alunos entram com um código no celular, tablet ou notebook: tabuleiro ao vivo, perguntas, corrida e 60 aulas prontas.",
+   "T": {
+    "leraar": "Sou professor(a)",
+    "leraar2": "Abra uma turma e ensine ao vivo.",
+    "leerling": "Quero entrar",
+    "leerling2": "Digite o código da turma.",
+    "code": "Código da turma",
+    "mee": "Entrar",
+    "open": "Abrir turma",
+    "verder": "Continuar com",
+    "scan": "Acesse este endereço ou escaneie o código",
+    "niemand": "Ninguém ainda. Mostre o código na tela grande.",
+    "leerlingen": "Alunos",
+    "kies": "Escolha uma aula",
+    "volgende": "Próximo",
+    "vorige": "Voltar",
+    "klaar": "Concluir",
+    "opfris": "Aquecimento",
+    "uitleg": "Explicação",
+    "vraag": "Pergunta para a turma",
+    "race": "Corrida da turma",
+    "race2": "Todo mundo recebe os mesmos problemas. Quem vai mais longe?",
+    "minuten": "min",
+    "nog": "Mais uma corrida",
+    "stoprace": "Parar a corrida",
+    "podium": "Pódio",
+    "samengoed": "Juntos vocês resolveram N problemas!",
+    "slot": "O que você aprendeu?",
+    "buur": "Explique ao colega do lado com suas palavras.",
+    "zelf": "Treinar sozinho",
+    "zelf2": "Agora cada um treina no próprio aparelho.",
+    "duo": "Jogar em duplas",
+    "duo2": "Todo mundo joga uma partida contra um colega.",
+    "toon": "Mostrar a resposta",
+    "antwoorden": "respostas",
+    "welke": "Que lance você jogaria?",
+    "denk": "Pense bem e escolha na sua tela.",
+    "verstuurd": "Enviado! Você ainda pode mudar.",
+    "juist": "Certo!",
+    "fout": "Quase. Acompanhe a explicação.",
+    "kijk": "Olhe e escute a explicação.",
+    "wacht": "Você entrou! Vamos esperar a aula começar.",
+    "vrij": "Tabuleiro livre",
+    "samen": "Jogar juntos",
+    "zet": "Mover",
+    "pijl": "Seta ou casa",
+    "stelop": "Colocar peças",
+    "terug": "Desfazer",
+    "begin": "Posição inicial",
+    "leeg": "Tabuleiro vazio",
+    "vraagdit": "Fazer esta pergunta",
+    "zoek": "Procurando sua turma…",
+    "nietgevonden": "Não achei esta turma. O código está certo e a turma está aberta?",
+    "andere": "Outro código",
+    "weg": "Sem conexão por um instante. Tentando de novo.",
+    "verwijder": "tirar da turma?",
+    "sluit": "Fechar a turma",
+    "zekersluit": "Fechar a turma para todos?",
+    "gesloten": "A turma foi encerrada. Bom trabalho!",
+    "codefout": "O código tem sete números.",
+    "tijd": "Tempo!",
+    "tegen": "Você joga contra",
+    "naar": "Ir para sua partida",
+    "kijkmee": "Você ficou sem dupla. Jogue contra o computador enquanto isso.",
+    "punten": [
+     "60 aulas prontas em cinco níveis",
+     "Pergunte à turma toda e veja as respostas na sua tela",
+     "Corrida, duplas e tabuleiro livre",
+     "Sem contas e sem e-mails"
+    ],
+    "niveaus": [
+     "Descobrir",
+     "A caminho",
+     "Jogar com cabeça",
+     "Combinar",
+     "Maestria"
+    ]
+   },
+   "q": [
+    [
+     "Os alunos precisam de conta?",
+     "Não. Eles escolhem um apelido e um personagem e digitam o código. Depois da aula, nada deles fica em servidor."
+    ],
+    [
+     "Mal sei jogar xadrez. Consigo dar esta aula?",
+     "Sim. Cada aula já traz a explicação, as perguntas e as respostas. É só tocar em Próximo e conduzir a conversa."
+    ],
+    [
+     "Como é uma aula?",
+     "Primeiro um aquecimento com a aula anterior, depois uma explicação curta no tabuleiro, prática em grupo, um jogo e, no fim, cada um explica ao outro o que aprendeu."
+    ]
+   ]
   }
  },
  "tr": {
@@ -9179,6 +10440,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "satranc-sinifi",
+   "n": "Öğretmenler için",
+   "t": "Sınıfta satranç: canlı ders ver",
+   "d": "Ücretsiz bir satranç sınıfı aç. Öğrenciler telefon, tablet ya da bilgisayardan bir kodla katılır: canlı tahta, sorular, sınıf yarışı ve 60 hazır ders.",
+   "T": {
+    "leraar": "Ben öğretmenim",
+    "leraar2": "Bir sınıf aç ve canlı ders ver.",
+    "leerling": "Ben katılıyorum",
+    "leerling2": "Öğretmeninin verdiği kodu yaz.",
+    "code": "Sınıf kodu",
+    "mee": "Katıl",
+    "open": "Sınıf aç",
+    "verder": "Devam et:",
+    "scan": "Bu adrese git ya da kodu tara",
+    "niemand": "Henüz kimse yok. Kodu büyük ekranda göster.",
+    "leerlingen": "Öğrenciler",
+    "kies": "Bir ders seç",
+    "volgende": "İleri",
+    "vorige": "Geri",
+    "klaar": "Bitir",
+    "opfris": "Isınma",
+    "uitleg": "Açıklama",
+    "vraag": "Sınıfa soru",
+    "race": "Sınıf yarışı",
+    "race2": "Herkese aynı bulmacalar gelir. En uzağa kim gider?",
+    "minuten": "dk",
+    "nog": "Bir yarış daha",
+    "stoprace": "Yarışı durdur",
+    "podium": "Kürsü",
+    "samengoed": "Birlikte N bulmaca çözdünüz!",
+    "slot": "Ne öğrendin?",
+    "buur": "Yanındaki arkadaşına kendi sözlerinle anlat.",
+    "zelf": "Kendi başına çalış",
+    "zelf2": "Şimdi herkes kendi cihazında çalışıyor.",
+    "duo": "İkili oyna",
+    "duo2": "Herkes bir sınıf arkadaşıyla oynar.",
+    "toon": "Cevabı göster",
+    "antwoorden": "cevap",
+    "welke": "Sen hangi hamleyi oynardın?",
+    "denk": "İyi düşün ve kendi ekranında seç.",
+    "verstuurd": "Gönderildi! Hâlâ değiştirebilirsin.",
+    "juist": "Doğru!",
+    "fout": "Az kaldı. Açıklamayı izle.",
+    "kijk": "Bak ve öğretmenini dinle.",
+    "wacht": "Sınıftasın! Öğretmeni bekliyoruz.",
+    "vrij": "Serbest tahta",
+    "samen": "Birlikte oyna",
+    "zet": "Hamle",
+    "pijl": "Ok ya da kare",
+    "stelop": "Taş yerleştir",
+    "terug": "Geri al",
+    "begin": "Başlangıç konumu",
+    "leeg": "Boş tahta",
+    "vraagdit": "Bunu soru olarak sor",
+    "zoek": "Sınıfın aranıyor…",
+    "nietgevonden": "Bu sınıfı bulamadım. Kod doğru mu, sınıf açık mı?",
+    "andere": "Başka kod",
+    "weg": "Bağlantı bir an koptu. Yeniden deniyorum.",
+    "verwijder": "sınıftan çıkarılsın mı?",
+    "sluit": "Sınıfı kapat",
+    "zekersluit": "Sınıf herkes için kapatılsın mı?",
+    "gesloten": "Sınıf kapandı. Harika çalıştın!",
+    "codefout": "Kod yedi rakamlıdır.",
+    "tijd": "Süre bitti!",
+    "tegen": "Rakibin:",
+    "naar": "Oyununa git",
+    "kijkmee": "Şimdilik eşin yok. Bu arada bilgisayara karşı oyna.",
+    "punten": [
+     "Beş seviyede 60 hazır ders",
+     "Bütün sınıfa sor, cevapları ekranında gör",
+     "Sınıf yarışı, ikili oyunlar ve serbest tahta",
+     "Hesap ya da e-posta gerekmez"
+    ],
+    "niveaus": [
+     "Keşfet",
+     "Yolda",
+     "Akıllı oyna",
+     "Kombinasyon",
+     "Ustalık"
+    ]
+   },
+   "q": [
+    [
+     "Öğrencilerin hesap açması gerekir mi?",
+     "Hayır. Bir takma ad ve karakter seçip sınıf kodunu yazarlar. Dersten sonra sunucuda onlara ait hiçbir şey kalmaz."
+    ],
+    [
+     "Ben de pek satranç bilmiyorum. Bu dersi verebilir miyim?",
+     "Evet. Her derste açıklama, sorular ve cevaplar hazırdır. Sen yalnızca İleri’ye basar ve sohbeti yönetirsin."
+    ],
+    [
+     "Bir ders nasıl ilerler?",
+     "Önce geçen dersten kısa bir ısınma, sonra tahtada kısa bir açıklama, birlikte alıştırma, bir oyun ve en sonunda öğrendiklerini birbirine anlatma."
+    ]
+   ]
   }
  },
  "ar": {
@@ -9836,6 +11194,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "fasl-shatranj",
+   "n": "للمعلّمين",
+   "t": "الشطرنج في الصف: درس مباشر",
+   "d": "افتح صف شطرنج مجانًا. ينضم الطلاب برمز من الهاتف أو الجهاز اللوحي أو الحاسوب: رقعة مباشرة وأسئلة وسباق و60 درسًا جاهزًا.",
+   "T": {
+    "leraar": "أنا المعلّم",
+    "leraar2": "افتح صفًا وقدّم درسًا مباشرًا.",
+    "leerling": "أريد الانضمام",
+    "leerling2": "اكتب رمز معلّمك.",
+    "code": "رمز الصف",
+    "mee": "انضم",
+    "open": "افتح صفًا",
+    "verder": "تابع مع",
+    "scan": "افتح هذا العنوان أو امسح الرمز",
+    "niemand": "لا أحد بعد. اعرض الرمز على الشاشة الكبيرة.",
+    "leerlingen": "الطلاب",
+    "kies": "اختر درسًا",
+    "volgende": "التالي",
+    "vorige": "السابق",
+    "klaar": "إنهاء",
+    "opfris": "مراجعة",
+    "uitleg": "شرح",
+    "vraag": "سؤال للصف",
+    "race": "سباق الصف",
+    "race2": "يحصل الجميع على الألغاز نفسها. من يصل أبعد؟",
+    "minuten": "د",
+    "nog": "سباق آخر",
+    "stoprace": "أوقف السباق",
+    "podium": "منصة الفائزين",
+    "samengoed": "عدد الألغاز التي حللتموها معًا: N!",
+    "slot": "ماذا تعلّمت؟",
+    "buur": "اشرحه لمن بجانبك بكلماتك.",
+    "zelf": "تدريب فردي",
+    "zelf2": "يتدرّب الآن كل واحد على جهازه.",
+    "duo": "العبوا ثنائيًا",
+    "duo2": "يلعب كل طالب مباراة مع زميل.",
+    "toon": "أظهر الجواب",
+    "antwoorden": "إجابات",
+    "welke": "أي نقلة تلعب؟",
+    "denk": "فكّر جيدًا واختر على شاشتك.",
+    "verstuurd": "أُرسلت! ما زال بإمكانك التغيير.",
+    "juist": "صحيح!",
+    "fout": "اقتربت. تابع الشرح.",
+    "kijk": "انظر واستمع إلى معلّمك.",
+    "wacht": "أنت معنا! ننتظر المعلّم.",
+    "vrij": "رقعة حرة",
+    "samen": "العبوا معًا",
+    "zet": "تحريك",
+    "pijl": "سهم أو مربع",
+    "stelop": "وضع القطع",
+    "terug": "تراجع",
+    "begin": "وضع البداية",
+    "leeg": "رقعة فارغة",
+    "vraagdit": "اطرح هذا سؤالًا",
+    "zoek": "أبحث عن صفك…",
+    "nietgevonden": "لم أجد هذا الصف. هل الرمز صحيح وهل الصف مفتوح؟",
+    "andere": "رمز آخر",
+    "weg": "انقطع الاتصال لحظة. أحاول من جديد.",
+    "verwijder": "إخراجه من الصف؟",
+    "sluit": "أغلق الصف",
+    "zekersluit": "إغلاق الصف للجميع؟",
+    "gesloten": "أُغلق الصف. أحسنت!",
+    "codefout": "يتكوّن الرمز من سبعة أرقام.",
+    "tijd": "انتهى الوقت!",
+    "tegen": "تلعب ضد",
+    "naar": "إلى مباراتك",
+    "kijkmee": "بقيت بلا زميل. العب ضد الحاسوب في هذه الأثناء.",
+    "punten": [
+     "60 درسًا جاهزًا في خمسة مستويات",
+     "اسأل الصف كله وشاهد الإجابات على شاشتك",
+     "سباق الصف ولعب ثنائي ورقعة حرة",
+     "بلا حسابات ولا بريد إلكتروني"
+    ],
+    "niveaus": [
+     "اكتشاف",
+     "على الطريق",
+     "لعب ذكي",
+     "تركيب",
+     "إتقان"
+    ]
+   },
+   "q": [
+    [
+     "هل يحتاج الطلاب إلى حساب؟",
+     "لا. يختارون اسمًا مستعارًا وشخصية ويكتبون رمز الصف. بعد الدرس لا يبقى شيء عنهم على أي خادم."
+    ],
+    [
+     "أنا بالكاد ألعب الشطرنج. هل يمكنني تقديم الدرس؟",
+     "نعم. في كل درس الشرح والأسئلة والأجوبة جاهزة. ما عليك إلا الضغط على التالي وإدارة الحوار."
+    ],
+    [
+     "كيف يُبنى الدرس؟",
+     "مراجعة قصيرة أولًا، ثم شرح موجز على الرقعة، وتمرين جماعي، ولعبة، وفي النهاية يشرح كل واحد لزميله ما تعلّمه."
+    ]
+   ]
   }
  },
  "in": {
@@ -10492,6 +11947,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "chess-classroom",
+   "n": "For teachers",
+   "t": "Chess in the classroom: teach live",
+   "d": "Open a free chess class. Students join with a code on a phone, tablet or laptop: live board, questions, a class race and 60 ready-made lessons.",
+   "T": {
+    "leraar": "I’m the teacher",
+    "leraar2": "Open a class and teach live.",
+    "leerling": "I’m joining",
+    "leerling2": "Enter your teacher’s code.",
+    "code": "Class code",
+    "mee": "Join",
+    "open": "Open a class",
+    "verder": "Continue with",
+    "scan": "Go to this address or scan the code",
+    "niemand": "Nobody yet. Show the code on the big screen.",
+    "leerlingen": "Students",
+    "kies": "Choose a lesson",
+    "volgende": "Next",
+    "vorige": "Back",
+    "klaar": "Finish",
+    "opfris": "Warm-up",
+    "uitleg": "Explanation",
+    "vraag": "Question for the class",
+    "race": "Class race",
+    "race2": "Everyone gets the same puzzles. Who rides furthest?",
+    "minuten": "min",
+    "nog": "Another race",
+    "stoprace": "Stop the race",
+    "podium": "Podium",
+    "samengoed": "Together you solved N puzzles!",
+    "slot": "What did you learn?",
+    "buur": "Explain it to your neighbour in your own words.",
+    "zelf": "Practise on your own",
+    "zelf2": "Everyone practises on their own device now.",
+    "duo": "Play in pairs",
+    "duo2": "Everyone plays a game against a classmate.",
+    "toon": "Show the answer",
+    "antwoorden": "answers",
+    "welke": "Which move would you play?",
+    "denk": "Think carefully and choose on your own screen.",
+    "verstuurd": "Sent! You can still change it.",
+    "juist": "Correct!",
+    "fout": "Not quite. Watch the explanation.",
+    "kijk": "Watch and listen to your teacher.",
+    "wacht": "You’re in! Waiting for the teacher.",
+    "vrij": "Free board",
+    "samen": "Play together",
+    "zet": "Move",
+    "pijl": "Arrow or square",
+    "stelop": "Place pieces",
+    "terug": "Undo",
+    "begin": "Starting position",
+    "leeg": "Empty board",
+    "vraagdit": "Ask this as a question",
+    "zoek": "Looking for your class…",
+    "nietgevonden": "I can’t find this class. Is the code right, and is the class open?",
+    "andere": "Another code",
+    "weg": "Connection lost for a moment. Trying again.",
+    "verwijder": "remove from the class?",
+    "sluit": "Close the class",
+    "zekersluit": "Close the class for everyone?",
+    "gesloten": "The class is closed. Well done!",
+    "codefout": "The code has seven digits.",
+    "tijd": "Time’s up!",
+    "tegen": "You’re playing against",
+    "naar": "Go to your game",
+    "kijkmee": "You’re the odd one out. Play the computer in the meantime.",
+    "punten": [
+     "60 ready-made lessons in five levels",
+     "Ask the whole class and see the answers on your screen",
+     "Class race, pairs and a free board",
+     "No accounts or email addresses needed"
+    ],
+    "niveaus": [
+     "Discover",
+     "On the way",
+     "Play smart",
+     "Combine",
+     "Master"
+    ]
+   },
+   "q": [
+    [
+     "Do students need an account?",
+     "No. They pick a nickname and a character and enter the class code. Nothing about them stays on a server after the lesson."
+    ],
+    [
+     "I barely play chess myself. Can I teach this?",
+     "Yes. Every lesson has the explanation, the questions and the answers ready. You just press Next and lead the conversation."
+    ],
+    [
+     "How is a lesson built?",
+     "First a warm-up from last time, then a short explanation on the board, practice together, a game, and finally explaining to each other what you learned."
+    ]
+   ]
   }
  },
  "sw": {
@@ -11148,6 +12700,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "darasa-la-sataranji",
+   "n": "Kwa walimu",
+   "t": "Sataranji darasani: fundisha moja kwa moja",
+   "d": "Fungua darasa la sataranji bure. Wanafunzi hujiunga kwa msimbo kwenye simu, tableti au kompyuta: ubao wa pamoja, maswali, mbio za darasa na masomo 60 tayari.",
+   "T": {
+    "leraar": "Mimi ni mwalimu",
+    "leraar2": "Fungua darasa na ufundishe moja kwa moja.",
+    "leerling": "Najiunga",
+    "leerling2": "Andika msimbo wa mwalimu wako.",
+    "code": "Msimbo wa darasa",
+    "mee": "Jiunge",
+    "open": "Fungua darasa",
+    "verder": "Endelea na",
+    "scan": "Nenda kwenye anwani hii au changanua msimbo",
+    "niemand": "Bado hakuna mtu. Onyesha msimbo kwenye skrini kubwa.",
+    "leerlingen": "Wanafunzi",
+    "kies": "Chagua somo",
+    "volgende": "Mbele",
+    "vorige": "Nyuma",
+    "klaar": "Maliza",
+    "opfris": "Kukumbuka",
+    "uitleg": "Maelezo",
+    "vraag": "Swali kwa darasa",
+    "race": "Mbio za darasa",
+    "race2": "Kila mtu anapata mafumbo yaleyale. Nani atafika mbali zaidi?",
+    "minuten": "dak.",
+    "nog": "Mbio nyingine",
+    "stoprace": "Simamisha mbio",
+    "podium": "Jukwaa la washindi",
+    "samengoed": "Kwa pamoja mmetatua mafumbo N!",
+    "slot": "Umejifunza nini?",
+    "buur": "Mweleze jirani yako kwa maneno yako mwenyewe.",
+    "zelf": "Mazoezi binafsi",
+    "zelf2": "Sasa kila mtu anafanya mazoezi kwenye kifaa chake.",
+    "duo": "Cheza wawili wawili",
+    "duo2": "Kila mtu anacheza na mwanafunzi mwenzake.",
+    "toon": "Onyesha jibu",
+    "antwoorden": "majibu",
+    "welke": "Wewe ungecheza hatua gani?",
+    "denk": "Fikiri vizuri na uchague kwenye skrini yako.",
+    "verstuurd": "Imetumwa! Bado unaweza kubadilisha.",
+    "juist": "Sahihi!",
+    "fout": "Karibu. Fuata maelezo.",
+    "kijk": "Tazama na umsikilize mwalimu.",
+    "wacht": "Umeingia! Tunamsubiri mwalimu.",
+    "vrij": "Ubao huru",
+    "samen": "Cheza pamoja",
+    "zet": "Sogeza",
+    "pijl": "Mshale au mraba",
+    "stelop": "Weka kete",
+    "terug": "Rudisha",
+    "begin": "Mpangilio wa mwanzo",
+    "leeg": "Ubao mtupu",
+    "vraagdit": "Uliza hili kama swali",
+    "zoek": "Natafuta darasa lako…",
+    "nietgevonden": "Sioni darasa hili. Msimbo ni sahihi, na darasa liko wazi?",
+    "andere": "Msimbo mwingine",
+    "weg": "Mtandao umekatika kidogo. Najaribu tena.",
+    "verwijder": "umtoe darasani?",
+    "sluit": "Funga darasa",
+    "zekersluit": "Ufunge darasa kwa wote?",
+    "gesloten": "Darasa limefungwa. Kazi nzuri!",
+    "codefout": "Msimbo una tarakimu saba.",
+    "tijd": "Muda umeisha!",
+    "tegen": "Unacheza dhidi ya",
+    "naar": "Nenda kwenye mchezo wako",
+    "kijkmee": "Huna mwenzako kwa sasa. Cheza dhidi ya kompyuta kwanza.",
+    "punten": [
+     "Masomo 60 tayari katika viwango vitano",
+     "Uliza darasa zima na uone majibu kwenye skrini yako",
+     "Mbio za darasa, wawili wawili na ubao huru",
+     "Hakuna akaunti wala barua pepe"
+    ],
+    "niveaus": [
+     "Kugundua",
+     "Njiani",
+     "Cheza kwa akili",
+     "Kuunganisha",
+     "Ustadi"
+    ]
+   },
+   "q": [
+    [
+     "Je, wanafunzi wanahitaji akaunti?",
+     "Hapana. Wanachagua jina la utani na mhusika, kisha wanaandika msimbo. Baada ya somo hakuna taarifa zao zinazobaki kwenye seva."
+    ],
+    [
+     "Mimi mwenyewe sijui sana sataranji. Naweza kufundisha?",
+     "Ndiyo. Kila somo lina maelezo, maswali na majibu tayari. Wewe bonyeza Mbele tu na uongoze mazungumzo."
+    ],
+    [
+     "Somo limepangwaje?",
+     "Kwanza kukumbuka ya mara iliyopita, kisha maelezo mafupi ubaoni, mazoezi ya pamoja, mchezo, na mwishoni kuelezana mlichojifunza."
+    ]
+   ]
   }
  },
  "latam": {
@@ -11804,6 +13453,103 @@
      ]
     ]
    }
+  },
+  "klas": {
+   "s": "clase-de-ajedrez",
+   "n": "Para profesores",
+   "t": "Ajedrez en el aula: da clase en directo",
+   "d": "Abre gratis una clase de ajedrez. El alumnado entra con un código desde el móvil, la tableta o el portátil: tablero en directo, preguntas, carrera y 60 lecciones listas.",
+   "T": {
+    "leraar": "Soy docente",
+    "leraar2": "Abre una clase y enseña en directo.",
+    "leerling": "Quiero entrar",
+    "leerling2": "Escribe el código de tu profe.",
+    "code": "Código de clase",
+    "mee": "Entrar",
+    "open": "Abrir una clase",
+    "verder": "Seguir con",
+    "scan": "Entra en esta dirección o escanea el código",
+    "niemand": "Todavía nadie. Muestra el código en la pantalla grande.",
+    "leerlingen": "Alumnado",
+    "kies": "Elige una lección",
+    "volgende": "Siguiente",
+    "vorige": "Atrás",
+    "klaar": "Listo",
+    "opfris": "Repaso",
+    "uitleg": "Explicación",
+    "vraag": "Pregunta para la clase",
+    "race": "Carrera de clase",
+    "race2": "Todo el mundo recibe los mismos problemas. ¿Quién llega más lejos?",
+    "minuten": "min",
+    "nog": "Otra carrera",
+    "stoprace": "Parar la carrera",
+    "podium": "Podio",
+    "samengoed": "¡Entre todos habéis resuelto N problemas!",
+    "slot": "¿Qué aprendiste?",
+    "buur": "Explícaselo a quien tienes al lado, con tus palabras.",
+    "zelf": "Practicar por tu cuenta",
+    "zelf2": "Ahora cada uno practica en su dispositivo.",
+    "duo": "Jugar en parejas",
+    "duo2": "Todo el mundo juega una partida con alguien de clase.",
+    "toon": "Mostrar la respuesta",
+    "antwoorden": "respuestas",
+    "welke": "¿Qué jugada harías tú?",
+    "denk": "Piensa bien y elige en tu pantalla.",
+    "verstuurd": "¡Enviado! Aún puedes cambiarlo.",
+    "juist": "¡Correcto!",
+    "fout": "Casi. Mira la explicación.",
+    "kijk": "Mira y escucha a tu profe.",
+    "wacht": "¡Ya estás dentro! Esperamos al profe.",
+    "vrij": "Tablero libre",
+    "samen": "Jugar juntos",
+    "zet": "Mover",
+    "pijl": "Flecha o casilla",
+    "stelop": "Colocar piezas",
+    "terug": "Deshacer",
+    "begin": "Posición inicial",
+    "leeg": "Tablero vacío",
+    "vraagdit": "Preguntar esto",
+    "zoek": "Buscando tu clase…",
+    "nietgevonden": "No encuentro esta clase. ¿Es correcto el código y está abierta?",
+    "andere": "Otro código",
+    "weg": "Sin conexión un momento. Lo intento de nuevo.",
+    "verwijder": "¿sacar de la clase?",
+    "sluit": "Cerrar la clase",
+    "zekersluit": "¿Cerrar la clase para todos?",
+    "gesloten": "La clase está cerrada. ¡Buen trabajo!",
+    "codefout": "El código tiene siete cifras.",
+    "tijd": "¡Tiempo!",
+    "tegen": "Juegas contra",
+    "naar": "Ir a tu partida",
+    "kijkmee": "Te quedaste sin pareja. Juega mientras tanto contra el ordenador.",
+    "punten": [
+     "60 lecciones listas en cinco niveles",
+     "Pregunta a toda la clase y ve las respuestas en tu pantalla",
+     "Carrera, parejas y tablero libre",
+     "Sin cuentas ni correos electrónicos"
+    ],
+    "niveaus": [
+     "Descubrir",
+     "En camino",
+     "Jugar con cabeza",
+     "Combinar",
+     "Maestría"
+    ]
+   },
+   "q": [
+    [
+     "¿El alumnado necesita una cuenta?",
+     "No. Eligen un apodo y un personaje y escriben el código. Después de la clase no queda nada suyo en ningún servidor."
+    ],
+    [
+     "Casi no sé jugar. ¿Puedo dar esta clase?",
+     "Sí. Cada lección trae preparadas la explicación, las preguntas y las respuestas. Solo tienes que pulsar Siguiente y guiar la conversación."
+    ],
+    [
+     "¿Cómo es una lección?",
+     "Primero un repaso, luego una explicación breve en el tablero, práctica en grupo, un juego y, al final, explicarse unos a otros lo aprendido."
+    ]
+   ]
   }
  }
 }
