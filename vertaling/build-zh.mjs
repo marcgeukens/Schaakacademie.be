@@ -1,7 +1,7 @@
 /* Bouwt de twee Chinese sites: /zh (vereenvoudigd Chinees, vasteland) en /yue (Kantonees, Hongkong), uit de Nederlandse bronbestanden.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-zh.mjs zh  en  node vertaling/build-zh.mjs yue
    Teksten: nl-zh.json / nl-yue.json, samengestelde zinnen: zh-zinnen.json (nummers = plaats in hi-zinnen.mjs). ω² of §² = tweede stuk of veld. */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
+import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
 const L=process.argv[2];if(!['zh','yue'].includes(L))throw Error('kies zh of yue');const Z=JSON.parse(fs.readFileSync(new URL('zh-zinnen.json',import.meta.url),'utf8'))[L];
 const T=JSON.parse(fs.readFileSync(new URL('zh-site.json',import.meta.url),'utf8'))[L];
 const rij=(P,n)=>P.map((x,i)=>Z[n+i]===undefined?null:[x[0],Z[n+i]]).filter(Boolean);
@@ -71,9 +71,10 @@ function build(){
  s=s.replace(/(src=\\?"|src="|url\()assets\//g,'$1../assets/').replace(/\.\/vendor\/stockfish\/NOTICE/g,'../vendor/stockfish/NOTICE').replace(/\.\/leren-schaken\.html/g,'./xue/').replace(/\.\/statistieken\.html/g,'../statistieken.html').replace(/\.\/wachtwoord\.html/g,'../wachtwoord.html');
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
  {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · ${T.hindi}</small></a></div>'`)}
+ s=dagLinks(s,L);
  const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
  h=zetTaal(h,L);{const m2=/<script type="module">([\s\S]*?)<\/script>/.exec(h);m.index=m2.index}
- let top=h.slice(0,m.index),end=h.slice(m.index+m[0].length);
+ let top=h.slice(0,m.index),end=h.slice(m.index+m[0].length);top=dagLinks(top,L);end=dagLinks(end,L);
  top=top.replace(/'sha256-[^']+'/,"'"+hash+"'").replace('<html lang="nl">','<html lang="'+T.lang+'">')
   .replace(/Gratis leren schaken in het Nederlands \| Schaakacademie\.be/g,T.titel)
   .replace(/Leer gratis schaken in het Nederlands\. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder\./g,T.desc)

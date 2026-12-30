@@ -403,6 +403,62 @@
      ]
     ]
    }
+  },
+  "puzzel": {
+   "s": "puzzel-van-de-dag",
+   "n": "Puzzel van de dag",
+   "t": "Schaakpuzzel van de dag",
+   "d": "Elke dag een nieuwe schaakpuzzel: vind het schaakmat in drie pogingen en daag je vrienden uit. Gratis en zonder account.",
+   "i": "Drie pogingen. Iedereen krijgt vandaag dezelfde puzzel.",
+   "m": "Morgen staat er een nieuwe klaar.",
+   "k": "Meer schaken",
+   "T": {
+    "naam": "Schaakpuzzel van de dag",
+    "wit": "Wit aan zet:",
+    "zwart": "Zwart aan zet:",
+    "mat1": "geef mat in één zet.",
+    "mat2": "geef mat in twee zetten.",
+    "goed": [
+     "Schitterend, meteen raak!",
+     "Gevonden!",
+     "Oef, net op tijd!"
+    ],
+    "mis": "Vandaag niet. Morgen een nieuwe kans!",
+    "oplossing": "Oplossing:",
+    "fout": "Dat is het niet. Kijk nog eens.",
+    "nog": "Sterk! Nu de genadeslag.",
+    "gekopieerd": "Gekopieerd. Plak maar in een bericht!",
+    "deel": "Deel je uitslag",
+    "stuk": {
+     "P": "pion",
+     "N": "paard",
+     "B": "loper",
+     "R": "toren",
+     "Q": "dame",
+     "K": "koning"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "werkbladen",
+   "n": "Werkbladen",
+   "t": "Gratis schaakwerkbladen voor kinderen",
+   "d": "Vier gratis schaakwerkbladen om te printen, met oplossingen. Voor in de klas, in de club of aan de keukentafel.",
+   "i": "Vier bladen en een oplossingenblad. Vrij te gebruiken in de klas, in de club en thuis.",
+   "p": "Print de werkbladen",
+   "b": [
+    "Mat in één zet",
+    "Waar kan dit stuk heen?"
+   ],
+   "o": [
+    "Teken een pijl voor de zet die schaakmat geeft.",
+    "Zet een kruisje op elk veld waar het stuk heen kan."
+   ],
+   "w": "Wit aan zet",
+   "z": "Zwart aan zet",
+   "naam": "Naam",
+   "a": "Oplossingen",
+   "blad": "Blad"
   }
  },
  "en": {
@@ -809,6 +865,62 @@
      ]
     ]
    }
+  },
+  "puzzel": {
+   "s": "daily-puzzle",
+   "n": "Daily puzzle",
+   "t": "Daily chess puzzle",
+   "d": "A new chess puzzle every day: find the checkmate in three tries and challenge your friends. Free, no account needed.",
+   "i": "Three tries. Everyone gets the same puzzle today.",
+   "m": "A new one is waiting tomorrow.",
+   "k": "More chess",
+   "T": {
+    "naam": "Daily chess puzzle",
+    "wit": "White to move:",
+    "zwart": "Black to move:",
+    "mat1": "checkmate in one.",
+    "mat2": "checkmate in two.",
+    "goed": [
+     "Brilliant, first try!",
+     "Got it!",
+     "Phew, just in time!"
+    ],
+    "mis": "Not today. New puzzle, new chance tomorrow!",
+    "oplossing": "Solution:",
+    "fout": "Not quite. Have another look.",
+    "nog": "Strong! Now finish it off.",
+    "gekopieerd": "Copied. Paste it in a message!",
+    "deel": "Share your result",
+    "stuk": {
+     "P": "pawn",
+     "N": "knight",
+     "B": "bishop",
+     "R": "rook",
+     "Q": "queen",
+     "K": "king"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "worksheets",
+   "n": "Worksheets",
+   "t": "Free printable chess worksheets for kids",
+   "d": "Four free printable chess worksheets with answers. For the classroom, the chess club or the kitchen table.",
+   "i": "Four sheets plus an answer sheet. Free to use in class, at your club and at home.",
+   "p": "Print the worksheets",
+   "b": [
+    "Checkmate in one",
+    "Where can this piece go?"
+   ],
+   "o": [
+    "Draw an arrow for the move that gives checkmate.",
+    "Put a cross on every square the piece can move to."
+   ],
+   "w": "White to move",
+   "z": "Black to move",
+   "naam": "Name",
+   "a": "Answers",
+   "blad": "Sheet"
   }
  },
  "es": {
@@ -1215,6 +1327,62 @@
      ]
     ]
    }
+  },
+  "puzzel": {
+   "s": "problema-del-dia",
+   "n": "Problema del día",
+   "t": "Problema de ajedrez del día",
+   "d": "Un problema de ajedrez nuevo cada día: encuentra el jaque mate en tres intentos y reta a tus amigos. Gratis y sin cuenta.",
+   "i": "Tres intentos. Hoy todo el mundo tiene el mismo problema.",
+   "m": "Mañana te espera otro.",
+   "k": "Más ajedrez",
+   "T": {
+    "naam": "Problema de ajedrez del día",
+    "wit": "Juegan blancas:",
+    "zwart": "Juegan negras:",
+    "mat1": "mate en una.",
+    "mat2": "mate en dos.",
+    "goed": [
+     "¡Olé, a la primera!",
+     "¡Lo tienes!",
+     "¡Uf, por los pelos!"
+    ],
+    "mis": "Hoy no ha podido ser. ¡Mañana, otra oportunidad!",
+    "oplossing": "Solución:",
+    "fout": "No es esa. Mira otra vez.",
+    "nog": "¡Muy bien! Ahora remata.",
+    "gekopieerd": "Copiado. ¡Pégalo en un mensaje!",
+    "deel": "Comparte tu resultado",
+    "stuk": {
+     "P": "peón",
+     "N": "caballo",
+     "B": "alfil",
+     "R": "torre",
+     "Q": "dama",
+     "K": "rey"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "fichas",
+   "n": "Fichas para imprimir",
+   "t": "Fichas de ajedrez para niños, gratis y para imprimir",
+   "d": "Cuatro fichas de ajedrez gratis para imprimir, con soluciones. Para clase, el club o la mesa de la cocina.",
+   "i": "Cuatro fichas y una hoja de soluciones. De uso libre en clase, en el club y en casa.",
+   "p": "Imprimir las fichas",
+   "b": [
+    "Mate en una",
+    "¿Adónde puede ir esta pieza?"
+   ],
+   "o": [
+    "Dibuja una flecha con la jugada que da jaque mate.",
+    "Pon una cruz en cada casilla a la que puede ir la pieza."
+   ],
+   "w": "Juegan blancas",
+   "z": "Juegan negras",
+   "naam": "Nombre",
+   "a": "Soluciones",
+   "blad": "Ficha"
   }
  },
  "hi": {
@@ -1621,6 +1789,62 @@
      ]
     ]
    }
+  },
+  "puzzel": {
+   "s": "aaj-ki-paheli",
+   "n": "आज की पहेली",
+   "t": "आज की शतरंज पहेली",
+   "d": "हर दिन एक नई शतरंज पहेली: तीन कोशिशों में शह और मात ढूँढो और दोस्तों को चुनौती दो। मुफ़्त, बिना खाते के।",
+   "i": "तीन कोशिशें। आज सबके लिए यही पहेली है।",
+   "m": "कल नई पहेली आएगी।",
+   "k": "और शतरंज",
+   "T": {
+    "naam": "आज की शतरंज पहेली",
+    "wit": "सफ़ेद की चाल:",
+    "zwart": "काले की चाल:",
+    "mat1": "एक चाल में मात दो।",
+    "mat2": "दो चालों में मात दो।",
+    "goed": [
+     "कमाल! पहली ही बार में!",
+     "मिल गया!",
+     "बाल-बाल बचे!"
+    ],
+    "mis": "आज नहीं हुआ। कल फिर मौक़ा है!",
+    "oplossing": "हल:",
+    "fout": "यह नहीं। फिर से देखो।",
+    "nog": "शाबाश! अब आख़िरी वार करो।",
+    "gekopieerd": "कॉपी हो गया। दोस्त को भेजो!",
+    "deel": "अपना नतीजा दिखाओ",
+    "stuk": {
+     "P": "प्यादा",
+     "N": "घोड़ा",
+     "B": "ऊँट",
+     "R": "हाथी",
+     "Q": "वज़ीर",
+     "K": "राजा"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "worksheets",
+   "n": "वर्कशीट",
+   "t": "बच्चों के लिए मुफ़्त शतरंज वर्कशीट",
+   "d": "छापने के लिए चार मुफ़्त शतरंज वर्कशीट, हल के साथ। कक्षा, क्लब या घर के लिए।",
+   "i": "चार वर्कशीट और एक हल का पन्ना। कक्षा, क्लब और घर में मुफ़्त इस्तेमाल करो।",
+   "p": "वर्कशीट छापो",
+   "b": [
+    "एक चाल में मात",
+    "यह मोहरा कहाँ जा सकता है?"
+   ],
+   "o": [
+    "जिस चाल से मात होती है, उसका तीर बनाओ।",
+    "जहाँ-जहाँ मोहरा जा सकता है, उस खाने में क्रॉस लगाओ।"
+   ],
+   "w": "सफ़ेद की चाल",
+   "z": "काले की चाल",
+   "naam": "नाम",
+   "a": "हल",
+   "blad": "पन्ना"
   }
  },
  "zh": {
@@ -2027,6 +2251,62 @@
      ]
     ]
    }
+  },
+  "puzzel": {
+   "s": "daily-puzzle",
+   "n": "每日一题",
+   "t": "国际象棋每日一题",
+   "d": "每天一道新的国际象棋题：三次机会找出将死，再去考考你的朋友。免费，不用注册。",
+   "i": "三次机会。今天所有人做的都是同一道题。",
+   "m": "明天还有新的一题。",
+   "k": "继续下棋",
+   "T": {
+    "naam": "国际象棋每日一题",
+    "wit": "白方走：",
+    "zwart": "黑方走：",
+    "mat1": "一步将死。",
+    "mat2": "两步将死。",
+    "goed": [
+     "一眼看穿，高手！",
+     "找到了！",
+     "好险，刚好过关！"
+    ],
+    "mis": "今天差一点。明天再战！",
+    "oplossing": "答案：",
+    "fout": "不是这一步，再看看。",
+    "nog": "漂亮！现在一招制胜。",
+    "gekopieerd": "已复制，去发给朋友吧！",
+    "deel": "晒一晒成绩",
+    "stuk": {
+     "P": "兵",
+     "N": "马",
+     "B": "象",
+     "R": "车",
+     "Q": "后",
+     "K": "王"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "worksheets",
+   "n": "练习题打印",
+   "t": "儿童国际象棋练习题，免费打印",
+   "d": "四张免费的国际象棋练习题，附答案，可直接打印。适合课堂、棋社和家里的餐桌。",
+   "i": "四张练习纸，加一张答案。课堂、棋社和家里都可以免费使用。",
+   "p": "打印练习题",
+   "b": [
+    "一步将死",
+    "这个棋子能去哪里？"
+   ],
+   "o": [
+    "画一个箭头，标出将死的那一步。",
+    "在棋子能走到的每个格子里打叉。"
+   ],
+   "w": "白方走",
+   "z": "黑方走",
+   "naam": "姓名",
+   "a": "答案",
+   "blad": "第N张"
   }
  },
  "yue": {
@@ -2433,6 +2713,62 @@
      ]
     ]
    }
+  },
+  "puzzel": {
+   "s": "daily-puzzle",
+   "n": "每日一題",
+   "t": "國際象棋每日一題",
+   "d": "每日一條新嘅國際象棋題目：三次機會搵出將死，再考下你班朋友。免費，唔使開帳戶。",
+   "i": "三次機會。今日個個做嘅都係同一題。",
+   "m": "聽日又有新題目。",
+   "k": "繼續捉棋",
+   "T": {
+    "naam": "國際象棋每日一題",
+    "wit": "白方行：",
+    "zwart": "黑方行：",
+    "mat1": "一步將死。",
+    "mat2": "兩步將死。",
+    "goed": [
+     "一睇就中，高手！",
+     "搵到喇！",
+     "好險，啱啱好過關！"
+    ],
+    "mis": "今日差少少。聽日再嚟過！",
+    "oplossing": "答案：",
+    "fout": "唔係呢步，再睇下。",
+    "nog": "靚！而家一招收工。",
+    "gekopieerd": "複製咗，send 畀朋友啦！",
+    "deel": "晒下成績",
+    "stuk": {
+     "P": "兵",
+     "N": "馬",
+     "B": "象",
+     "R": "車",
+     "Q": "后",
+     "K": "王"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "worksheets",
+   "n": "工作紙",
+   "t": "兒童國際象棋工作紙，免費列印",
+   "d": "四張免費國際象棋工作紙，附答案，可以直接列印。啱課堂、棋會同屋企飯枱。",
+   "i": "四張工作紙，加一張答案。課堂、棋會同屋企都可以免費用。",
+   "p": "列印工作紙",
+   "b": [
+    "一步將死",
+    "呢隻棋子可以去邊？"
+   ],
+   "o": [
+    "畫個箭嘴，標出將死嗰步。",
+    "喺棋子去得到嘅每一格打交叉。"
+   ],
+   "w": "白方行",
+   "z": "黑方行",
+   "naam": "姓名",
+   "a": "答案",
+   "blad": "第N張"
   }
  }
 }

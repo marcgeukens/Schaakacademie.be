@@ -1,7 +1,7 @@
 /* Bouwt de Engelse site in /en uit de Nederlandse bronbestanden.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build.mjs
    Nieuwe Nederlandse zinnen zonder vertaling worden op het einde gemeld: zet ze in nl-en.json en bouw opnieuw. */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal} from './talen.mjs';
+import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';
 const R=new URL('../',import.meta.url).pathname,D=JSON.parse(fs.readFileSync(R+'vertaling/nl-en.json','utf8')),missing=new Map();
 const EN={pion:'pawn',paard:'knight',loper:'bishop',toren:'rook',dame:'queen',koning:'king'};
 const cap=t=>t[0].toUpperCase()+t.slice(1),piece=p=>p[0]<'a'?cap(EN[p.toLowerCase()]):EN[p];
@@ -82,9 +82,10 @@ function build(){
  s=s.replace(/(src=\\?"|src="|url\()assets\//g,'$1../assets/').replace(/\.\/vendor\/stockfish\/NOTICE/g,'../vendor/stockfish/NOTICE').replace(/\.\/leren-schaken\.html/g,'./learn-chess.html').replace(/\.\/statistieken\.html/g,'../statistieken.html').replace(/\.\/wachtwoord\.html/g,'../wachtwoord.html');
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
  {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · Chess in Hindi</small></a></div>'`)}
+ s=dagLinks(s,'en');
  const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
  h=zetTaal(h,'en');{const m2=/<script type="module">([\s\S]*?)<\/script>/.exec(h);m.index=m2.index}
- let top=h.slice(0,m.index),end=h.slice(m.index+m[0].length);
+ let top=h.slice(0,m.index),end=h.slice(m.index+m[0].length);top=dagLinks(top,'en');end=dagLinks(end,'en');
  top=top.replace(/'sha256-[^']+'/,"'"+hash+"'").replace('<html lang="nl">','<html lang="en">')
   .replace(/Gratis leren schaken in het Nederlands \| Schaakacademie\.be/g,'Chesselot | Learn chess for free with Sir Chesselot')
   .replace(/Leer gratis schaken in het Nederlands\. Ontdek interactieve lessen voor beginners en kinderen, oefen schaaktactiek en speel tegen je schaakcoach De Ridder\./g,'Enter Chesselot, the castle where you learn chess for free. Lessons for beginners and kids, tactics training, a grand tournament and your own coach: Sir Chesselot.')
