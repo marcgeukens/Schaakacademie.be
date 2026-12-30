@@ -44,7 +44,7 @@ html.hof #main .pic-tile{border-radius:10px;background:var(--hof-vlak)!important
 html.hof #main :is(.find-card,.find-fact){background:var(--hof-vlak);border:1px solid var(--hof-lijn);box-shadow:none}
 html.hof .pic-emoji.strijd,html.hof #main .final-foe .ridder-sprite{background:#111f31 url(HOFMAP/ridder-harnas-gezichten.webp) 100% 0/300% 300% no-repeat!important;border-radius:10px!important}
 html.hof .role-face:not(.adventure,.newsreader){background:#121f31 url(HOFMAP/ridder-armour.webp) 0 0/300% 200% no-repeat!important;border-color:var(--hof-lijn)}html.hof .role-face.sports{background-position:50% 0!important}html.hof .role-face.strategist{background:#121f31 url(HOFMAP/ridder-rollen.webp) 100% 0/200% 200% no-repeat!important}
-/* overal in harnas; alleen bij de training en de openingen in pak */
+/* Bij training en openingen draagt de coach zijn lokale lesoutfit. */
 html.hof body .mentor-strip:has(#trainRound,.training-round-actions) .ridder-sprite.ridder-sprite.ridder-sprite.ridder-sprite[data-mood]{background-image:url(HOFMAP/ridder-rollen.webp)!important;background-size:200% 200%!important;background-position:100% 0!important}
 html.hof .mentor-strip{background:#111f31!important;border:1px solid var(--hof-lijn)!important;border-radius:12px}
 html.hof .role-face.teacher{background-position:0 0!important}

@@ -1,5 +1,5 @@
 /* De volwassen versie: dezelfde site en knoppen, maar strak vormgegeven en met de geschilderde Ridder.
-   In harnas als hij speelt, in vest, pak of tweed op de startpagina en bij de uitleg. Actief als <html> de klasse "hof" heeft. */
+   De Ridder draagt een harnas aan het bord en een middeleeuwse tuniek bij de oefeningen. Actief als <html> de klasse "hof" heeft. */
 import fs from 'node:fs';
 const V=new URL('./',import.meta.url).pathname;
 export const HOFTEKST={
