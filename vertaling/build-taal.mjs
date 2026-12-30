@@ -68,7 +68,7 @@ function build(){
  s=code(s).replace(/\uE000/g,'').replace('/*COACH*/',()=>coachEN);
  s=s.replace(/(src=\\?"|src="|url\()assets\//g,'$1../assets/').replace(/\.\/vendor\/stockfish\/NOTICE/g,'../vendor/stockfish/NOTICE').replace(/\.\/leren-schaken\.html/g,'./'+T.map+'/').replace(/\.\/statistieken\.html/g,'../statistieken.html').replace(/\.\/wachtwoord\.html/g,'../wachtwoord.html');
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
- {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · ${T.hindi}</small></a></div>'`)}
+ if(T.hindi){const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · ${T.hindi}</small></a></div>'`)}
  s=dagLinks(s,L);
  const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
  h=zetTaal(h,L);{const m2=/<script type="module">([\s\S]*?)<\/script>/.exec(h);m.index=m2.index}
@@ -111,5 +111,7 @@ build();
  let h=own(fs.readFileSync(E+'index.html','utf8'));const js=/<script type="module">([\s\S]*?)<\/script>/.exec(h)[1];h=h.replace(/'sha256-[^']+'/,"'sha256-"+crypto.createHash('sha256').update(js).digest('base64')+"'");
  h=h.replace(/https:\/\/schaakacademie\.be\/assets\/schaakacademie-domain-logo\.webp/g,NLS+L+'/assets/chesselot-logo.webp').replace(/<link rel="apple-touch-icon"[^>]*>/,'<link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa-icon-180.png">').replace('content="Schaakacademie"','content="Chesselot"').replace(/<script defer src="\/pwa-install\.js"><\/script>/,'');
  h=h.replace(/<style(?![^>]*chesselot)[^>]*>[\s\S]*?<\/style>/g,recolor).replace(/theme-color" content="[^"]*"/,'theme-color" content="'+T.theme+'"');for(const f of ['beginner.css','site-info.css'])fs.writeFileSync(E+f,recolor(fs.readFileSync(E+f,'utf8')));
+ /* Editie onder een ander merk, bijvoorbeeld Chess Mahal voor de Indiase talen. */
+ if(T.merk){const M=T.merk;h=h.replace(/chesselot-logo\.webp" width="760" height="180"/g,M.logo+'" width="'+M.w+'" height="'+M.h+'"').replace(/chesselot-logo\.webp/g,M.logo).replace(/\bChesselot\b/g,M.naam);const j2=/<script type="module">([\s\S]*?)<\/script>/.exec(h)[1];h=h.replace(/'sha256-[^']+'/,"'sha256-"+crypto.createHash('sha256').update(j2).digest('base64')+"'")}
  fs.writeFileSync(E+'index.html',h)}
 console.log('Klaar.',missing.size,'teksten zonder vertaling');const nlBron=['index.html','beginners.mjs','openings.mjs','ridders.mjs','cloud.mjs','stockfish-client.mjs'].map(f=>fs.readFileSync(R+f,'utf8').replace(/\\'/g,"'")).join('');for(const k of [...missing.keys()])if(!nlBron.includes(k))missing.delete(k);console.log('waarvan Nederlands:',missing.size);for(const [k,a] of missing)console.log('  -',a,JSON.stringify(k));

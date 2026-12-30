@@ -1,0 +1,55 @@
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+  padding: 18px 14px;
+  border-top: 1px solid #40666c;
+  font-size: .9rem;
+}
+
+.site-footer a, .info-page a {
+  color: #f3cb82;
+}
+
+.site-footer a:focus-visible, .info-page a:focus-visible {
+  outline: 2px solid #f3cb82;
+  outline-offset: 4px;
+}
+
+.info-page {
+  margin: 0;
+  background: #163338;
+  color: #f2f0eb;
+  font: 16px/1.6 system-ui, sans-serif;
+  color-scheme: dark;
+  overflow-wrap: anywhere;
+}
+
+.info-page header {
+  padding: 16px max(16px, calc((100% - 720px) / 2));
+  border-bottom: 1px solid #40666c;
+  background: #0f2f34;
+}
+
+.info-page header img {
+  display: block;
+  width: min(230px, 100%);
+  height: auto;
+  clip-path: inset(1px round 8px);
+}
+
+.info-page main {
+  max-width: 720px;
+  min-height: 45vh;
+  margin: auto;
+  padding: 30px 16px 42px;
+}
+
+.info-page h1, .info-page h2 {
+  line-height: 1.2;
+}
+
+.info-page h2 {
+  margin-top: 1.5em;
+}

@@ -1,5 +1,5 @@
 /* Alle talen op één plaats: code, naam, korte knop, map, hreflang voor Google. */
-export const TALEN=[['nl','Nederlands','NL','','nl'],['en','English','EN','en/','en'],['es','Español','ES','es/','es'],['fr','Français','FR','fr/','fr'],['zh','简体中文','简','zh/','zh-Hans'],['yue','廣東話（香港）','粵','yue/','zh-HK'],['hi','हिन्दी','हि','hi/','hi']];
+export const TALEN=[['nl','Nederlands','NL','','nl'],['en','English','EN','en/','en'],['es','Español','ES','es/','es'],['fr','Français','FR','fr/','fr'],['zh','简体中文','简','zh/','zh-Hans'],['yue','廣東話（香港）','粵','yue/','zh-HK'],['hi','हिन्दी','हि','hi/','hi'],['ta','தமிழ்','த','ta/','ta']];
 const B='https://schaakacademie.be/';
 export const hrefl=l=>TALEN.find(t=>t[0]===l)[4];
 export const koppen=()=>TALEN.map(t=>'<link rel="alternate" hreflang="'+t[4]+'" href="'+B+t[3]+'">').join('')+'<link rel="alternate" hreflang="x-default" href="'+B+'en/">';
