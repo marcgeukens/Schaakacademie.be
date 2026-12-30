@@ -1,5 +1,5 @@
 // Automatisch gebouwd met vertaling/build.mjs. Pas het Nederlandse bestand of nl-zh.json aan.
-import {SUPABASE_URL, SUPABASE_KEY} from './config.mjs';
+import {SUPABASE_URL, SUPABASE_KEY} from './config.mjs?v=c6f192fc';
 const mergeRun=a=>a;
 const SESSION_KEY='liam-dagmissie-session-v2';
 export class Cloud {

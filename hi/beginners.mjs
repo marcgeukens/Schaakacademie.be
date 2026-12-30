@@ -1,5 +1,5 @@
 /* Schaakacademie.be — rustige, originele basislessen. Geen effecten op XP of toetsen. */
-import {huntLevels,huntMoves,huntStart,huntStep,danger,par} from './lesspellen.mjs?v=1';
+import {huntLevels,huntMoves,huntStart,huntStep,danger,par} from './lesspellen.mjs?v=a8862d92';
 const P=(pieces,turn='w',rights='-')=>{
   const b=Array(64).fill(''); for(const [a,p] of Object.entries(pieces)) b[(8-Number(a[1]))*8+'abcdefgh'.indexOf(a[0])]=p;
   return Array.from({length:8},(_,r)=>b.slice(r*8,r*8+8).map(x=>x||'1').join('').replace(/1+/g,x=>x.length)).join('/')+' '+turn+' '+rights+' - 0 1';
