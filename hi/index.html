@@ -1,4 +1,4 @@
-<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#3a1230"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-HmE1JNDnyk47XzHOqaFDJK3h+7qjeUr7HkKWH/GfFaI='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Chess Mahal · शतरंज महल | बच्चों के लिए मुफ़्त शतरंज</title><meta name="description" content="विक्रम उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।"><link rel="canonical" href="https://schaakacademie.be/hi/"><meta property="og:type" content="website"><meta property="og:site_name" content="Chess Mahal"><meta property="og:locale" content="hi_IN"><meta property="og:title" content="Chess Mahal · शतरंज महल | बच्चों के लिए मुफ़्त शतरंज"><meta property="og:description" content="विक्रम उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।"><meta property="og:image" content="https://schaakacademie.be/hi/assets/pwa-icon-512.png"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Chess Mahal"><link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/fonts/yatra-one-devanagari.woff2"><link rel="icon" type="image/png" sizes="96x96" href="./assets/ridder-icon-blue.png"><style>
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#3a1230"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-KYTlOHlAOmv3uoO+Rc76eS//EBujqhGhGE440v0EsNI='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Chess Mahal · शतरंज महल | बच्चों के लिए मुफ़्त शतरंज</title><meta name="description" content="विक्रम उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।"><link rel="canonical" href="https://schaakacademie.be/hi/"><meta property="og:type" content="website"><meta property="og:site_name" content="Chess Mahal"><meta property="og:locale" content="hi_IN"><meta property="og:title" content="Chess Mahal · शतरंज महल | बच्चों के लिए मुफ़्त शतरंज"><meta property="og:description" content="विक्रम उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।"><meta property="og:image" content="https://schaakacademie.be/hi/assets/pwa-icon-512.png"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Chess Mahal"><link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/fonts/yatra-one-devanagari.woff2"><link rel="icon" type="image/png" sizes="96x96" href="./assets/ridder-icon-blue.png"><style>
 
 :root{
  --paper:#271722;--nav:#1e111a;--surface:#362230;--surface2:#412939;--ink:#f2f0eb;--muted:#bcacb4;--line:#513649;
@@ -1550,6 +1550,10 @@ button.ghost:hover{background:#672a55;color:#ffe1a0}
  .level-result>div:first-child{align-items:flex-start}#main .level-result .begin-ridder.ridder-sprite{width:72px;height:72px}
 }
 @media print{#nav.navlinks{display:none!important}}
+
+.joust-record:empty{display:none}.mentor-tile{align-items:center}
+@media(max-width:699px){#main .mentor-dock{display:grid;grid-template-columns:1fr 1fr;gap:10px}#main .mentor-dock .mentor-tile{padding:10px;gap:9px;margin:0;min-height:64px}.mentor-dock .mentor-tile>span:last-child{display:none}.mentor-dock .mentor-tile strong{font-size:15px;line-height:1.25}}
+@media(max-width:379px){html[lang=nl] #main .welcome-art{width:22%;right:4%}}
 </style><link rel="stylesheet" href="./beginner.css"><link rel="stylesheet" href="./site-info.css"><style id="chessmahal">/* Chess Mahal: groot, kleurrijk en weinig tekst. Eerst gsm. */
 @font-face{font-family:'Yatra One';font-weight:400 700;font-display:swap;src:url(assets/fonts/yatra-one-devanagari.woff2) format('woff2');unicode-range:U+0900-097F,U+200C-200D,U+20B9,U+25CC}
 body,button,input,select{font-family:"Mukta","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,sans-serif;letter-spacing:0!important}
@@ -1601,8 +1605,8 @@ h1,h2,#main .journey-rank h2,.pic-tile strong{font-family:'Yatra One',"Noto Sans
  body{line-height:1.5}
  #main{padding:8px 10px 20px!important}
  .sidebar{justify-content:center!important;border-bottom:2px solid #e9b44c!important}.brand.brand-logo{flex:0 1 190px!important}
- #nav.navlinks{grid-template-columns:repeat(5,minmax(0,1fr))!important;background:#2a0d24;border-top:2px solid #e9b44c;padding:4px 4px calc(4px + env(safe-area-inset-bottom))!important}
- #nav.navlinks button{min-height:60px;font-size:14px;font-weight:700;border-radius:16px}#nav.navlinks .nav-symbol{font-size:25px}
+ #nav.navlinks{grid-template-columns:repeat(6,minmax(0,1fr))!important;background:#2a0d24;border-top:2px solid #e9b44c;padding:4px 4px calc(4px + env(safe-area-inset-bottom))!important}
+ #nav.navlinks button{min-height:60px;padding-inline:0;font-size:13px;font-weight:700;border-radius:16px}#nav.navlinks .nav-symbol{font-size:25px}
  #nav.navlinks button.active{background:#7a2a60}
  body{padding-bottom:calc(70px + env(safe-area-inset-bottom))!important}
  .mahal-hero{min-height:0;height:62vw;max-height:300px;padding:10px 14px;background-position:76% 100%}
@@ -1620,14 +1624,23 @@ h1,h2,#main .journey-rank h2,.pic-tile strong{font-family:'Yatra One',"Noto Sans
 /* Indische stukken en plaatjes */
 .piece.w{--piece-eye:#554738}.piece.b{--piece-fill:#37251f;--piece-edge:#170d0a;--piece-detail:#e3a94a;--piece-eye:#f0cf9a}.piece.w{--piece-detail:#d98a2b}
 .set-pick{padding:4px 12px 4px 8px!important}.set-pick b{font-size:22px}
-.mahal-tiger{width:clamp(84px,13vw,140px);height:auto;margin:0 0 0 -34px;align-self:flex-end;flex:none}
+
 .path-node{overflow:hidden}.path-piece{display:grid;place-items:center;width:100%;height:100%;background:#c99b6d}.path-piece .piece{position:static!important;display:block;width:82%;height:82%}.path-piece svg{width:100%;height:100%}
 .path-emoji{display:grid;place-items:center;width:100%;height:100%;font-size:38px;line-height:1;background:linear-gradient(#7a2a60,#4a1238)}
 .path-step.done .path-node,.path-step.now .path-node{border-color:#ffd467!important}
 #main .path-step:not(.done,.now) .path-node>*{opacity:1!important;filter:none!important}
 #main .path-node{border-color:#e07a2a;border-width:4px;border-style:solid}.path-line path{stroke:#ff9d2e!important;opacity:.9}.path-line .walked{stroke:#ffd467!important}
 .mini-board{gap:0!important;padding:0!important;display:grid!important;grid-template-columns:repeat(3,1fr);width:min(86%,150px);aspect-ratio:1;border:4px solid #e9b44c;border-radius:12px;overflow:hidden}.mini-board>span{margin:0!important;padding:0!important;gap:0!important;display:grid;place-items:center;min-width:0;aspect-ratio:1}.mini-board .l{background:#f1dfbd}.mini-board .d{background:#b1794e}.mini-board .piece{position:static!important;display:block;width:92%;height:92%}.mini-board svg{width:100%;height:100%}.mini-emoji{font-size:clamp(20px,2.4vw,28px);line-height:1}
-@media(max-width:720px){.mini-emoji{font-size:clamp(20px,7vw,30px)}.path-emoji{font-size:30px}.mahal-tiger{width:21vw;margin-left:-7vw}.color-pick{flex-wrap:wrap;gap:8px}.color-pick>span{display:none}.color-pick button{padding:4px 10px 4px 6px;font-size:16px}}
+@media(max-width:720px){.mini-emoji{font-size:clamp(20px,7vw,30px)}.path-emoji{font-size:30px}.color-pick{flex-wrap:wrap;gap:8px}.color-pick>span{display:none}.color-pick button{padding:4px 10px 4px 6px;font-size:16px}}
+
+/* Ontdek */
+#main .find-card{display:block;margin:0 0 14px;padding:16px;border-radius:22px;background:linear-gradient(#7a2a60,#551c46);border:2px solid #a1427f;color:#fff6e4;text-align:left}
+#main .find-old{background:linear-gradient(120deg,#d95f12,#b3225c);border-color:#ffd467}.find-old h2{margin:0 0 4px;font-size:27px}.find-old p{margin:0 0 12px;font-size:17px}
+.find-army{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.find-army span{display:grid;justify-items:center;padding:6px 2px;border-radius:16px;background:#f3e2bf;color:#3a1230}.find-army .piece{position:static!important;display:block;width:min(100%,74px);height:auto;aspect-ratio:1}.find-army .piece svg{width:100%;height:100%}.find-army b{font-size:14px}
+#main .find-fact{display:flex;align-items:center;gap:14px;width:100%;background:linear-gradient(120deg,#1f9d8a,#0f5f63);border-color:#7fe0cf;font-size:17px;white-space:normal}.find-fact>span:first-child{font-size:38px}.find-fact>span:nth-child(2){flex:1}.find-fact strong,.find-fact #factText{display:block}.find-fact>b{font-size:28px}
+.find-title{margin:22px 0 10px!important}.find-stars{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}#main .find-stars .find-card{display:grid;justify-items:center;text-align:center;margin:0}.find-stars span{font-size:40px;line-height:1.2}.find-stars strong{font-size:17px}.find-stars small{font-size:14px;color:#ffe2a6}
+.find-news{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}#main .find-news .find-card{margin:0}.find-news strong{font-size:18px}.find-news p{margin:6px 0 10px;font-size:16px}.find-news a{color:#ffd467;font-weight:700}
+@media(max-width:720px){.find-stars{grid-template-columns:1fr 1fr}}
 </style></head><body><div class="layout"><aside class="sidebar"><div class="brand brand-logo"><img src="./assets/chessmahal-logo.webp" width="760" height="162" alt="Chess Mahal" fetchpriority="high"></div><nav class="navlinks" id="nav" aria-label="मेन्यू"></nav><div class="sidefoot" hidden><span id="profile-state"></span><button id="identity" data-nav="account">खाता</button></div></aside><main id="main"><section class="club-home"><h1>शतरंज महल: मुफ़्त में शतरंज सीखो</h1><p>विक्रम उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।</p><p><a href="./seekho/">शतरंज के नियम पढ़ो</a></p></section></main></div>
 <footer class="site-footer"><a href="./seekho/">शतरंज के नियम</a><a href="./about.html">हमारे बारे में</a><a href="./privacy.html">गोपनीयता</a><a href="mailto:info@schaakacademie.be">संपर्क</a></footer>
 <script type="module">const hiFix=t=>String(t).replace(/(प्याद|घोड़|काल)ा(?= (?:ने|को|से|का|के|की|पर|में|तक|वाले)(?:[ ,।?!]|$))/g,'$1े').replace(/([a-h][1-8])\.(?=\s|$)/g,'$1।');
@@ -1900,7 +1913,7 @@ function compareSelf(){
  return '<section class="panel compare-card"><h2>ख़ुद से मुक़ाबला</h2><p>'+esc(c.m.short)+' · नई स्थितियों में अपने दम पर हल</p><div class="compare-grid"><div class="compare-box"><div class="score-label">शुरुआत में</div><div class="value">'+a+' / 5</div><div class="progressbar"><i style="width:'+pct(a,5)+'%"></i></div></div><div class="compare-box recent '+(d>0?'good':'')+'"><div class="score-label">हाल में</div><div class="value">'+b+' / 5</div><div class="progressbar"><i style="width:'+pct(b,5)+'%"></i></div></div></div><div class="compare-change '+(d<=0?'neutral':'')+'">'+(d>0?'↗ '+d+' ज़्यादा अपने दम पर हल':d===0?'तुम्हारा नतीजा टिका हुआ है।':'इस विषय पर थोड़ा और ध्यान दो।')+'</div><p class="compare-note">एक ही विषय की पहली पाँच और सबसे हाल की पाँच नई स्थितियाँ। अभ्यास आसान या कठिन हो सकते हैं।</p></section>';
 }
 function nav(){knightLook();
- const links=[['home','होम','🏠'],['beginner','सीखो','📖'],['duel','खेलो','♞'],['mela','मेला','🎡'],['progress','इनाम','🏆']];
+ const links=[['home','होम','🏠'],['beginner','सीखो','📖'],['duel','खेलो','♞'],['mela','मेला','🎡'],['news','खोजो','🔎'],['progress','इनाम','🏆']];
  const pageActive=v=>view===v||(v==='beginner'&&view==='journey')||(v==='duel'&&['analysis','lesson','replay'].includes(view))||(v==='training'&&['assess','module','train','results','openings','guide'].includes(view));
  $('#nav').innerHTML=links.map(([v,t,g])=>'<button class="'+(pageActive(v)?'active':'')+'"'+(pageActive(v)?' aria-current="page"':'')+' data-nav="'+v+'"><span class="nav-symbol" aria-hidden="true">'+g+'</span><span>'+t+'</span></button>').join('');
  const accountLink=$('#identity');
@@ -3716,12 +3729,12 @@ function mentorMood(paused){
 function coachHTML(){
  const st=journeyState(),fresh=!st.started&&!journeyBook().track&&!history.log.length;
  const cards=readyPartyReviewCards().length;
- const actions=fresh?btn('chooseBasis','मुझे शतरंज सीखनी है<small>पहली चाल से महारथी की परीक्षा तक</small>','primary two-line')+btn('chooseKnight','मुझे खेलना आता है<small>मुझे असली चुनौती चाहिए</small>','secondary two-line')
+ const actions=fresh?btn('chooseBasis','मुझे शतरंज सीखनी है')+btn('chooseKnight','मुझे खेलना आता है','secondary')
   :btn('journeyGo',st.next?'सफ़र जारी रखो':'अपना सफ़र देखो')+btn('ridderPlay','विक्रम उस्ताद से खेलो','secondary');
  const knight=!!journeyBook().knight,dubbed=knight&&justDubbed;justDubbed=false;
- const words=dubbed?'महल के फाटक खुले हैं। सातों दरबारियों को हराओ और शाही दरबार में अपनी जगह बनाओ। पता नहीं कि तुम कितने ताक़तवर हो? तो पहले शाही परीक्षा दो।':fresh?'मैं हूँ विक्रम उस्ताद, तुम्हारा शतरंज का कोच। नए हो? मैं तुम्हें पहली चाल से महारथी बनने तक साथ ले चलूँगा। पहले से खेलते हो? शाही दरबार तुम्हारी राह देख रहा है। खाता बनाने की ज़रूरत नहीं।'
-  :st.next?'क़दम '+(st.next.i+1)+' / '+st.steps.length+': '+st.next.title+(/[?!]$/.test(st.next.title)?' ':'। ')+st.next.why:'तुमने यह पूरा सफ़र तय कर लिया। शाबाश!';
- const tile=(id,icon,title,text)=>'<button id="'+id+'" class="mentor-tile"><span class="mentor-icon" aria-hidden="true">'+icon+'</span><span><strong>'+title+'</strong><small>'+text+'</small></span><span aria-hidden="true">›</span></button>';
+ const words=dubbed?'पूरा दरबार तुम्हें ललकार रहा है। पहले किससे भिड़ोगे?':fresh?'पहली चाल से महारथी तक। मुफ़्त, बिना खाते के।'
+  :st.next?'क़दम '+(st.next.i+1)+' / '+st.steps.length+': '+st.next.title:'तुमने यह पूरा सफ़र तय कर लिया। शाबाश!';
+ const tile=(id,icon,title,text)=>'<button id="'+id+'" class="mentor-tile"><span class="mentor-icon" aria-hidden="true">'+icon+'</span><span><strong>'+title+'</strong>'+(text?'<small>'+text+'</small>':'')+'</span><span aria-hidden="true">›</span></button>';
  return `<section class="mentor-room">
  <div class="welcome">
   <div class="welcome-copy">
@@ -3729,12 +3742,11 @@ function coachHTML(){
    <h1>${dubbed?'उठो, <em>महारथी!</em>':'आओ, स्वागत है! <em>शतरंज महल</em>'}</h1>
    <p>${esc(words)}</p>
    <div class="welcome-actions">${actions}</div>
-   ${fresh?'<div class="welcome-links">'+btn('ridderPlay','या बस एक बाज़ी खेलो ›','ghost')+'</div>':'<div class="welcome-links">'+(knight?btn('knightOff','मस्त टोली पर लौटो','ghost'):btn('chooseKnight','मुझे खेलना आता है ›','ghost')+'<p>उनके लिए जो खेलना जानते हैं और चुनौती चाहते हैं।</p>')+'</div>'}
-   <div class="welcome-info">मुफ़्त <span>·</span> हर उम्र के लिए</div>
+   ${fresh?'<div class="welcome-links">'+btn('ridderPlay','या बस एक बाज़ी खेलो ›','ghost')+'</div>':'<div class="welcome-links">'+(knight?btn('knightOff','मस्त टोली पर लौटो','ghost'):btn('chooseKnight','मुझे खेलना आता है ›','ghost'))+'</div>'}
   </div>
   <div class="welcome-art" aria-hidden="true">${ridderPortrait(mentorMood(false),'mentor-portrait')}</div>
  </div>
- <div class="mentor-dock">`+(continuation()?tile('mentorNext','◎','अभ्यास जारी रखो','वह अभी पूरा नहीं हुआ था'):tile('dailyGo','◎','आज का अभ्यास','पाँच स्थितियाँ, पहले वे जो पिछली बार ग़लत हुईं'))+tile('ownGo','♟',cards?'अपनी बाज़ियों से सीखो':'मेरी बाज़ियाँ',cards?(cards===1?'1 स्थिति तैयार है':cards+' स्थितियाँ तैयार हैं'):'अपनी बाज़ियाँ देखो और जाँचो')+(knight?tile('knightTest','♛','शाही परीक्षा','स्तर की जाँच: तुम कहाँ तक पहुँचोगे?'):tile('gameGo','★','गाँव का मेला','छोटे खेल: तारे बटोरो, पहरेदारों से बचो'))+'<button id="mentorAsk" class="mentor-tile" aria-expanded="false" aria-controls="mentorTalk"><span class="mentor-icon" aria-hidden="true">?</span><span><strong>विक्रम उस्ताद से पूछो</strong><small>तुम्हारे स्तर का एक सुझाव</small></span><span aria-hidden="true">›</span></button></div><div id="mentorTalk" hidden class="mentor-talk"><div id="mentorAnswer" aria-live="polite"></div><div class="mentor-questions">'+btn('askPlan','मुझे किसका अभ्यास करना चाहिए?','secondary')+btn('askMistakes','ग़लतियों से कैसे सीखूँ?','secondary')+btn('askOpening','कौन-सी ओपनिंग चुनूँ?','secondary')+btn('askPlay','शांत होकर कैसे खेलूँ?','secondary')+'</div><p class="mentor-note">मेरे सुझाव तुम्हारे अभ्यास के नतीजों और इसी डिवाइस पर चलने वाले हिसाब से बनते हैं। कोई बाहरी चैट सेवा नहीं।</p>'+soundButton('soundHome')+'</div></section>';
+ <div class="mentor-dock">`+(continuation()?tile('mentorNext','◎','अभ्यास जारी रखो',''):tile('dailyGo','◎','आज का अभ्यास',''))+tile('ownGo','♟',cards?'अपनी बाज़ियों से सीखो':'मेरी बाज़ियाँ',cards?(cards===1?'1 स्थिति तैयार है':cards+' स्थितियाँ तैयार हैं'):'')+(knight?tile('knightTest','♛','शाही परीक्षा',''):tile('gameGo','★','गाँव का मेला',''))+'<button id="mentorAsk" class="mentor-tile" aria-expanded="false" aria-controls="mentorTalk"><span class="mentor-icon" aria-hidden="true">?</span><span><strong>विक्रम उस्ताद से पूछो</strong></span><span aria-hidden="true">›</span></button></div><div id="mentorTalk" hidden class="mentor-talk"><div id="mentorAnswer" aria-live="polite"></div><div class="mentor-questions">'+btn('askPlan','मुझे किसका अभ्यास करना चाहिए?','secondary')+btn('askMistakes','ग़लतियों से कैसे सीखूँ?','secondary')+btn('askOpening','कौन-सी ओपनिंग चुनूँ?','secondary')+btn('askPlay','शांत होकर कैसे खेलूँ?','secondary')+'</div><p class="mentor-note">मेरे सुझाव तुम्हारे अभ्यास के नतीजों और इसी डिवाइस पर चलने वाले हिसाब से बनते हैं। कोई बाहरी चैट सेवा नहीं।</p>'+soundButton('soundHome')+'</div></section>';
 }
 function bindCoach(){
  const opening=nextOpening(history.openingLessons||{});
@@ -4006,12 +4018,12 @@ function homeKnightHTML(){
  return '<section class="home-bots tourney" aria-labelledby="tourneyTitle"><div class="tourney-hall"><h2 id="tourneyTitle">शाही दंगल</h2><p>'+(beaten===7?'शाही दरबार में तुम्हारी जगह पक्की!':beaten?beaten+' / 7 को हराया':'सातों को हराओ और शाही दरबार में अपनी जगह बनाओ')+'</p></div>'
   +'<div class="home-bot-row">'+knightIds.map(id=>'<button type="button" data-home-bot="'+id+'"'+(id===next?' class="host"':'')+'>'+botFace(id,'',botBeaten(id)?'sip':'rest')+(botBeaten(id)?'<span class="bot-won" role="img" aria-label="हरा दिया">♛</span>':'')+'<strong>'+esc(bots[id].short||bots[id].name)+'</strong>'+botStars(bots[id].stars)+'</button>').join('')+'</div>'
   +'<p class="home-bot-say"><strong>'+esc(bot.short||bot.name)+':</strong> <q>'+esc(lines[Math.floor(Math.random()*lines.length)])+'</q></p></section>'
-  +'<div class="knight-hall"><section class="panel parchment"><h2>पतंग का पेंच</h2><p>तीन पतंगें। हर चूक पर एक कट जाती है, और स्थितियाँ कठिन होती जाती हैं। सिर्फ़ तुम्हारी पहली चाल गिनी जाती है।</p>'
-  +'<p class="joust-record">'+(best?'तुम्हारा रिकॉर्ड: <strong>'+best+'</strong>':'अभी तुम्हारे नाम कोई रिकॉर्ड नहीं है।')+'</p>'+btn('joustStart','पतंग उड़ाओ!')+'</section>'
-  +'<section class="panel parchment"><h2>महामुक़ाबला</h2><div class="final-foe">'+ridderPortrait(ridderBeaten()?'impressed':'listen','begin-ridder')+'<p>'+(ridderBeaten()?'तुमने मुझे पूरी ताक़त पर हराया। महल में बरसों तक इसके गीत गाए जाएँगे।':'तुम और मैं। मैं पूरी ताक़त से खेलूँगा, न कोई सुझाव, न कोई रहम। इसे तो ख़ुद मैग्नस भी नहीं जीत पाएगा!')+'</p></div>'+btn('finalStart',ridderBeaten()?'मुझे फिर ललकारो':'विक्रम उस्ताद को ललकारो')+'</section></div>';
+  +'<div class="knight-hall"><section class="panel parchment"><h2>पतंग का पेंच</h2><p>तीन पतंगें। कितनी दूर जाओगे?</p>'
+  +'<p class="joust-record">'+(best?'तुम्हारा रिकॉर्ड: <strong>'+best+'</strong>':'')+'</p>'+btn('joustStart','पतंग उड़ाओ!')+'</section>'
+  +'<section class="panel parchment"><h2>महामुक़ाबला</h2><div class="final-foe">'+ridderPortrait(ridderBeaten()?'impressed':'listen','begin-ridder')+'<p>'+(ridderBeaten()?'तुमने मुझे पूरी ताक़त पर हरा दिया!':'इसे तो ख़ुद मैग्नस भी न जीत पाएँ!')+'</p></div>'+btn('finalStart',ridderBeaten()?'मुझे फिर ललकारो':'विक्रम उस्ताद को ललकारो')+'</section></div>';
 }
 /* Altijd zichtbaar: wisselen tussen de bots en het hof, zonder je weg of voortgang te veranderen. */
-function foeTabsHTML(){return '<div class="foe-tabs" role="group" aria-label="अपने मुक़ाबले चुनो">'+[[false,'blub','मस्त टोली','शोर, शरारत और मस्ती'],[true,'zwart','शाही दरबार','तमीज़, शांति और जल्दी सोना']].map(([k,id,t,sub])=>'<button type="button" data-foes="'+(k?1:0)+'" aria-pressed="'+(k===isKnight())+'">'+botFace(id)+'<span>'+t+'<small>'+sub+'</small></span></button>').join('')+'</div><p class="foe-note">दोनों टोलियाँ बराबर ताक़तवर हैं। जितने ज़्यादा बिंदु, उतना कठिन।</p>'}
+function foeTabsHTML(){return '<div class="foe-tabs" role="group" aria-label="अपने मुक़ाबले चुनो">'+[[false,'blub','मस्त टोली','शोर, शरारत और मस्ती'],[true,'zwart','शाही दरबार','तमीज़, शांति और जल्दी सोना']].map(([k,id,t,sub])=>'<button type="button" data-foes="'+(k?1:0)+'" aria-pressed="'+(k===isKnight())+'">'+botFace(id)+'<span>'+t+'<small>'+sub+'</small></span></button>').join('')+'</div>'}
 function bindFoeTabs(redraw){document.querySelectorAll('[data-foes]').forEach(x=>x.onclick=()=>{
  const on=x.dataset.foes==='1';if(on===isKnight())return;
  const i=familyOf(duelOpponent).indexOf(duelOpponent),y=window.scrollY,top=x.getBoundingClientRect().top;
@@ -4022,7 +4034,7 @@ function knightLook(){document.body?.classList?.toggle('knights',view!=='news')}
 /* Elke bezoek begroet een andere bot je. Tik er een aan om hem uit te dagen. */
 function homeBotsHTML(){
  const host=foes()[Math.floor(Math.random()*foes().length)],bot=bots[host],lines=[...bot.hello,...bot.idle],beaten=foes().filter(botBeaten).length;
- return '<section class="home-bots" aria-labelledby="homeBotsTitle"><div class="home-bots-head"><h2 id="homeBotsTitle">किससे टकराओगे?</h2><span>'+(beaten?beaten+' / 7 को हराया':'सात साथी, आसान से दमदार तक')+'</span></div>'
+ return '<section class="home-bots" aria-labelledby="homeBotsTitle"><div class="home-bots-head"><h2 id="homeBotsTitle">किससे टकराओगे?</h2><span>'+(beaten?beaten+' / 7 को हराया':'')+'</span></div>'
   +'<div class="home-bot-row">'+foes().map(id=>'<button type="button" data-home-bot="'+id+'"'+(id===host?' class="host"':'')+'>'+botFace(id,'',id===host||botBeaten(id)?'blij':'rest')+(botBeaten(id)?'<span class="bot-won" role="img" aria-label="हरा दिया">♛</span>':'')+'<strong>'+esc(bots[id].short||bots[id].name)+'</strong>'+botStars(bots[id].stars)+'</button>').join('')+'</div>'
   +'<p class="home-bot-say"><strong>'+esc(bot.short||bot.name)+':</strong> <q>'+esc(lines[Math.floor(Math.random()*lines.length)])+'</q></p></section>';
 }
@@ -4032,7 +4044,7 @@ let playColor='w';
 function mahalHTML(){
  const st=journeyState(),hello=['आओ, खेलते हैं!','आज क्या सीखें?','तैयार हो?','शाबाश, तुम आ गए!'][Math.floor(Math.random()*4)];
  const p=(id,img,t,s,k)=>'<button id="'+id+'" class="pic-tile '+k+'"><span class="pic-art">'+img+'</span><strong>'+t+'</strong><small>'+s+'</small></button>',b=x=>'<img src="assets/bots/'+x+'-blij.svg" alt="" width="200" height="200">';
- return '<section class="mahal-hero"><h1>शतरंज महल</h1><div class="mahal-coach">'+ridderPortrait('pleased','mentor-portrait')+'<img class="mahal-tiger" src="assets/sheru.svg" alt=""><p class="mahal-say">'+hello+'</p></div></section>'
+ return '<section class="mahal-hero"><h1>शतरंज महल</h1><div class="mahal-coach">'+ridderPortrait('pleased','mentor-portrait')+'<p class="mahal-say">'+hello+'</p></div></section>'
   +'<div class="pic-grid">'+p('mLearn',b('oehoe'),'सीखो',st.started&&st.next?'क़दम '+(st.next.i+1)+' / '+st.steps.length:'पहली चाल से','k1')+p('mPlay','<span class="sheru">'+ridderPortrait('pleased','begin-ridder')+'</span>','खेलो',duel&&!duel.over?'बाज़ी जारी है':'विक्रम और दोस्त','k2')+p('mPuzzle',b('bliep'),'पहेली','रोज़ की पाँच','k3')+p('mMela',b('kwak'),'मेला','छोटे खेल','k4')+'</div>';
 }
 function bindMahal(){bind('mLearn',()=>{beginner.reset();go('journey')});bind('mPlay',()=>go('duel'));bind('mPuzzle',()=>continuation()?resume():startDaily());bind('mMela',()=>go('mela'))}
@@ -4735,7 +4747,17 @@ function clubFinder(){
   +newsLink('https://blog.frbe-kbsb-ksb.be/nl/overzicht-van-schaakclubs-in-belgie/','ऑल इंडिया चेस फ़ेडरेशन')
   +newsLink('https://schaakbond.nl/spelers/jeugd/zoek-een-jeugdschaakclub/','FIDE: बच्चों के लिए शतरंज')+'</div>';
 }
+const facts=['घोड़ा अकेला मोहरा है जो कूद सकता है।','बिसात पर 64 खाने होते हैं।','सबसे छोटी मात सिर्फ़ दो चालों में हो जाती है।','छोटा-सा प्यादा वज़ीर बन सकता है।','पहले 4 चालों के बाद ही अरबों अलग बाज़ियाँ हो सकती हैं।','राजा कभी मारा नहीं जाता। मात होते ही खेल ख़त्म।'];let factAt=0;
 function newsPage(){
+ const army=[['P','पैदल'],['N','घुड़सवार'],['R','हाथी'],['Q','मंत्री']],stars=[['🏆','विश्वनाथन आनंद','5 बार विश्व चैंपियन'],['👑','डी. गुकेश','18 साल में विश्व चैंपियन, 2024'],['🌟','दिव्या देशमुख','महिला विश्व कप, 2025'],['⚡','प्रणव वेंकटेश','रैपिड विश्व चैंपियन, 2026']];
+ $('#main').innerHTML='<h1 class="play-title">खोजो</h1><section class="find-card find-old"><h2>शतरंज भारत से आया!</h2><p>क़रीब 1500 साल पहले इसका नाम था <strong>चतुरंग</strong>।</p><div class="find-army">'+army.map(([k,t])=>'<span>'+pieceMarkup(k)+'<b>'+t+'</b></span>').join('')+'</div></section>'
+  +'<button id="factGo" class="find-card find-fact"><span aria-hidden="true">💡</span><span><strong>क्या तुम जानते हो?</strong><span id="factText" aria-live="polite">'+facts[factAt]+'</span></span><b aria-hidden="true">↻</b></button>'
+  +'<h2 class="find-title">भारत के सितारे</h2><div class="find-stars">'+stars.map(([e,n,t])=>'<div class="find-card"><span aria-hidden="true">'+e+'</span><strong>'+n+'</strong><small>'+t+'</small></div>').join('')+'</div>'
+  +'<h2 class="find-title">ताज़ा ख़बरें</h2><div class="find-news">'+freshNews(newsData.articles).map(a=>'<article class="find-card"><strong>'+esc(a.title)+'</strong><p>'+esc(a.summary)+'</p>'+newsLink(a.url,a.source)+'</article>').join('')+'</div>';
+ bind('factGo',()=>{factAt=(factAt+1)%facts.length;$('#factText').textContent=facts[factAt]});
+ if(!newsLoaded&&!newsLoading){newsLoading=true;fetch('./news.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{const v=cleanNews(d);if(v.articles.length)newsData=v}).catch(()=>{}).finally(()=>{newsLoaded=true;newsLoading=false;if(view==='news')newsPage()})}
+}
+function newsPageOld(){
  const articles=freshNews(newsData.articles);
  $('#main').innerHTML='<div class="news-page"><header class="news-masthead"><h1>खोजो</h1></header><div class="news-layout"><section class="news-feed">'
   +(articles.length?'<h2 class="news-region">शतरंज की ख़बरें</h2>'+articles.map((a,i)=>newsArticle(a,i===0)).join(''):'')

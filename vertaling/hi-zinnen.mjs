@@ -109,7 +109,7 @@ export const P2=[
 ["l.first+' van '+l.cards.length+' meteen gevonden'","l.cards.length+' में से '+l.first+' पहली बार में मिल गए'"],
 ["'Probeer het stuk op '+sq(best.f)+'.'","sq(best.f)+' वाला मोहरा आज़माओ।'"],
 ["'Stockfish verwacht '+describem(next,reply)+'.'","'Stockfish को यह जवाब लगता है: '+describem(next,reply)+'।'"],
-["'Stap '+(st.next.i+1)+' van '+st.steps.length+': '+st.next.title+(/[?!]$/.test(st.next.title)?' ':'. ')","'क़दम '+(st.next.i+1)+' / '+st.steps.length+': '+st.next.title+(/[?!]$/.test(st.next.title)?' ':'। ')"],
+["'Stap '+(st.next.i+1)+' van '+st.steps.length+': '+st.next.title","'क़दम '+(st.next.i+1)+' / '+st.steps.length+': '+st.next.title"],
 ["'Je hebt '+n+' stellingen om opnieuw te proberen. Kijk eerst naar dreigingen en ongedekte stukken.'","'तुम्हारे पास फिर से आज़माने को '+n+' स्थितियाँ हैं। पहले धमकियाँ और बिना बचाव वाले मोहरे देखो।'"],
 ["' Nu ben je op weg naar de rang van '+st.T.ranks[st.next.rank].name.toLowerCase()+'! '","' अब तुम्हारा अगला पद: '+st.T.ranks[st.next.rank].name+'! '"],
 ["'Vanaf vandaag ben je '+rank.name+'!'","'आज से तुम '+rank.name+' हो!'"],
@@ -144,8 +144,20 @@ export const P2=[
 ];
 
 /* Kinderversie: grote plaatjes, weinig tekst, menu met vijf knoppen. */
+/* Ontdek: weinig tekst, veel prent. Alleen vaststaande feiten over spelers; nieuws komt uit news.json. */
+const DISCOVER=`const facts=['घोड़ा अकेला मोहरा है जो कूद सकता है।','बिसात पर 64 खाने होते हैं।','सबसे छोटी मात सिर्फ़ दो चालों में हो जाती है।','छोटा-सा प्यादा वज़ीर बन सकता है।','पहले 4 चालों के बाद ही अरबों अलग बाज़ियाँ हो सकती हैं।','राजा कभी मारा नहीं जाता। मात होते ही खेल ख़त्म।'];let factAt=0;
+function newsPage(){
+ const army=[['P','पैदल'],['N','घुड़सवार'],['R','हाथी'],['Q','मंत्री']],stars=[['🏆','विश्वनाथन आनंद','5 बार विश्व चैंपियन'],['👑','डी. गुकेश','18 साल में विश्व चैंपियन, 2024'],['🌟','दिव्या देशमुख','महिला विश्व कप, 2025'],['⚡','प्रणव वेंकटेश','रैपिड विश्व चैंपियन, 2026']];
+ $('#main').innerHTML='<h1 class="play-title">खोजो</h1><section class="find-card find-old"><h2>शतरंज भारत से आया!</h2><p>क़रीब 1500 साल पहले इसका नाम था <strong>चतुरंग</strong>।</p><div class="find-army">'+army.map(([k,t])=>'<span>'+pieceMarkup(k)+'<b>'+t+'</b></span>').join('')+'</div></section>'
+  +'<button id="factGo" class="find-card find-fact"><span aria-hidden="true">💡</span><span><strong>क्या तुम जानते हो?</strong><span id="factText" aria-live="polite">'+facts[factAt]+'</span></span><b aria-hidden="true">↻</b></button>'
+  +'<h2 class="find-title">भारत के सितारे</h2><div class="find-stars">'+stars.map(([e,n,t])=>'<div class="find-card"><span aria-hidden="true">'+e+'</span><strong>'+n+'</strong><small>'+t+'</small></div>').join('')+'</div>'
+  +'<h2 class="find-title">ताज़ा ख़बरें</h2><div class="find-news">'+freshNews(newsData.articles).map(a=>'<article class="find-card"><strong>'+esc(a.title)+'</strong><p>'+esc(a.summary)+'</p>'+newsLink(a.url,a.source)+'</article>').join('')+'</div>';
+ bind('factGo',()=>{factAt=(factAt+1)%facts.length;$('#factText').textContent=facts[factAt]});
+ if(!newsLoaded&&!newsLoading){newsLoading=true;fetch('./news.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{const v=cleanNews(d);if(v.articles.length)newsData=v}).catch(()=>{}).finally(()=>{newsLoaded=true;newsLoading=false;if(view==='news')newsPage()})}
+}
+function newsPageOld(){`;
 export const HOME=[
-["const links=[['home','Start','♞'],['duel','Spelen','♚'],['beginner','Leren','♟'],['training','Trainen','◎'],['news','Ontdek','✦'],['progress','Mijn voortgang','★']];","const links=[['home','होम','🏠'],['beginner','सीखो','📖'],['duel','खेलो','♞'],['mela','मेला','🎡'],['progress','इनाम','🏆']];"],
+["const links=[['home','Start','♞'],['duel','Spelen','♚'],['beginner','Leren','♟'],['training','Trainen','◎'],['news','Ontdek','✦'],['progress','Mijn voortgang','★']];","const links=[['home','होम','🏠'],['beginner','सीखो','📖'],['duel','खेलो','♞'],['mela','मेला','🎡'],['news','खोजो','🔎'],['progress','इनाम','🏆']];"],
 ["(v==='progress'?'<span class=\"nav-long\">Mijn </span>voortgang':t)","t"],
 ["else if(view==='news')newsPage()","else if(view==='mela')melaPage();else if(view==='news')newsPage()"],
 ["function trackEvent(event,once=true){","function trackEvent(){}\nfunction trackEventOff(event,once=true){"],
@@ -158,6 +170,7 @@ export const HOME=[
 ["(book.knight&&st.track==='beter'?'':'<section class=\"panel games-corner\"","(true?'':'<section class=\"panel games-corner\""],
 ["/^nl[-_]BE/i","/^hi[-_]IN/i"],["/^nl/i","/^hi/i"],
 ["+clubFinder()",""],
+["function newsPage(){",DISCOVER],
 ];
 const own=`
 /* ---- Chess Mahal ---- */
@@ -165,7 +178,7 @@ let playColor='w';
 function mahalHTML(){
  const st=journeyState(),hello=['आओ, खेलते हैं!','आज क्या सीखें?','तैयार हो?','शाबाश, तुम आ गए!'][Math.floor(Math.random()*4)];
  const p=(id,img,t,s,k)=>'<button id="'+id+'" class="pic-tile '+k+'"><span class="pic-art">'+img+'</span><strong>'+t+'</strong><small>'+s+'</small></button>',b=x=>'<img src="assets/bots/'+x+'-blij.svg" alt="" width="200" height="200">';
- return '<section class="mahal-hero"><h1>शतरंज महल</h1><div class="mahal-coach">'+ridderPortrait('pleased','mentor-portrait')+'<img class="mahal-tiger" src="assets/sheru.svg" alt=""><p class="mahal-say">'+hello+'</p></div></section>'
+ return '<section class="mahal-hero"><h1>शतरंज महल</h1><div class="mahal-coach">'+ridderPortrait('pleased','mentor-portrait')+'<p class="mahal-say">'+hello+'</p></div></section>'
   +'<div class="pic-grid">'+p('mLearn',b('oehoe'),'सीखो',st.started&&st.next?'क़दम '+(st.next.i+1)+' / '+st.steps.length:'पहली चाल से','k1')+p('mPlay','<span class="sheru">'+ridderPortrait('pleased','begin-ridder')+'</span>','खेलो',duel&&!duel.over?'बाज़ी जारी है':'विक्रम और दोस्त','k2')+p('mPuzzle',b('bliep'),'पहेली','रोज़ की पाँच','k3')+p('mMela',b('kwak'),'मेला','छोटे खेल','k4')+'</div>';
 }
 function bindMahal(){bind('mLearn',()=>{beginner.reset();go('journey')});bind('mPlay',()=>go('duel'));bind('mPuzzle',()=>continuation()?resume():startDaily());bind('mMela',()=>go('mela'))}
