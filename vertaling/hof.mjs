@@ -86,7 +86,7 @@ export function clubs(s,L){const v=/\+newsLink\('https:\/\/blog\.frbe[^\n]*\n\s*
 export function hofWoorden(s,L){const p=plat(HOFTEKST[L]);return clubs(s,L).replace(/\uE102(\d+)\uE103/g,(_,i)=>p[i].replace(/'/g,'’'))}
 export function hofLijst(L,puzzelpad='./uitleg/puzzel-van-de-dag.html',nummers=false){const t=nummers?genummerd():HOFTEKST[L],q=x=>"'"+x.replace(/'/g,'’')+"'";
  return [
- ["function knightLook(){","function knightLook(){document.documentElement?.classList?.toggle('hof',isKnight());"],
+ ["function knightLook(){","function knightLook(){document.documentElement?.classList?.toggle('hof',isKnight());try{localStorage.setItem('schaak-look',isKnight()?'hof':'bende')}catch{}"],
  [/^function nav\(\)\{/m,"function nav(){knightLook();"],
  ["function mahalHTML(){",`/* Startscherm voor jeugd en volwassenen. */
 function hofHTML(st){

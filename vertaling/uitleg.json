@@ -470,7 +470,7 @@
    "t": "Schaken met een vriend",
    "d": "Stuur een link en speel samen schaak. Gratis, zonder account en zonder chat.",
    "i": "Kies je kleur, stuur de link door en speel. Meer is het niet.",
-   "let": "Er is geen chat en je ziet geen namen. Stuur de link alleen naar iemand die je kent.",
+   "let": "Er is geen chat. Kies een schuilnaam, niet je echte naam. Stuur de link alleen naar iemand die je kent.",
    "kort": "Je vriend",
    "opgaf": "Je vriend heeft opgegeven.",
    "T": {
@@ -506,6 +506,30 @@
      "Vijftig zetten zonder pionzet of slagzet.",
      "Opgegeven."
     ]
+   },
+   "deel": {
+    "stuur": "Stuur de link met",
+    "stuurzet": "Stuur je zet met",
+    "meer": "Andere apps",
+    "kopieer": "Kopieer",
+    "qr": "QR-code",
+    "qrt": "Laat je vriend deze code scannen.",
+    "kies": "Kies je figuurtje",
+    "alias": "Schuilnaam",
+    "apps": "Snapchat, Instagram…",
+    "lijst": [
+     "whatsapp",
+     "messenger",
+     "telegram",
+     "sms"
+    ],
+    "hier": "Samen op dit toestel",
+    "vast": "Bord blijft liggen",
+    "bord": "Bord draait mee",
+    "stukken": "Tegenover elkaar",
+    "ww": "Wit wint!",
+    "zw": "Zwart wint!",
+    "ver": "Tegen een vriend met een link"
    }
   }
  },
@@ -980,7 +1004,7 @@
    "t": "Play chess with a friend",
    "d": "Send a link and play chess together. Free, with no account and no chat.",
    "i": "Pick your colour, send the link and play. That’s all there is to it.",
-   "let": "There’s no chat and no names are shown. Only send the link to someone you know.",
+   "let": "There’s no chat. Use a nickname, not your real name. Only send the link to someone you know.",
    "kort": "Your friend",
    "opgaf": "Your friend resigned.",
    "T": {
@@ -1016,6 +1040,30 @@
      "Fifty moves without a pawn move or capture.",
      "Resignation."
     ]
+   },
+   "deel": {
+    "stuur": "Send the link with",
+    "stuurzet": "Send your move with",
+    "meer": "Other apps",
+    "kopieer": "Copy",
+    "qr": "QR code",
+    "qrt": "Let your friend scan this code.",
+    "kies": "Choose your character",
+    "alias": "Nickname",
+    "apps": "Snapchat, Instagram…",
+    "lijst": [
+     "whatsapp",
+     "messenger",
+     "telegram",
+     "sms"
+    ],
+    "hier": "Together on this device",
+    "vast": "Board stays still",
+    "bord": "Board turns each move",
+    "stukken": "Sitting face to face",
+    "ww": "White wins!",
+    "zw": "Black wins!",
+    "ver": "Against a friend with a link"
    }
   }
  },
@@ -1490,7 +1538,7 @@
    "t": "Jugar al ajedrez con un amigo",
    "d": "Envía un enlace y jugad juntos al ajedrez. Gratis, sin cuenta y sin chat.",
    "i": "Elige tu color, envía el enlace y a jugar. Así de fácil.",
-   "let": "No hay chat ni se ven nombres. Envía el enlace solo a alguien que conozcas.",
+   "let": "No hay chat. Usa un apodo, no tu nombre real. Envía el enlace solo a alguien que conozcas.",
    "kort": "Tu amigo",
    "opgaf": "Tu amigo se ha rendido.",
    "T": {
@@ -1526,6 +1574,30 @@
      "Cincuenta jugadas sin mover peón ni capturar.",
      "Abandono."
     ]
+   },
+   "deel": {
+    "stuur": "Envía el enlace con",
+    "stuurzet": "Envía tu jugada con",
+    "meer": "Otras apps",
+    "kopieer": "Copiar",
+    "qr": "Código QR",
+    "qrt": "Tu amigo puede escanear este código.",
+    "kies": "Elige tu personaje",
+    "alias": "Apodo",
+    "apps": "Instagram, Snapchat…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "Juntos en este dispositivo",
+    "vast": "Tablero fijo",
+    "bord": "El tablero gira",
+    "stukken": "Cara a cara",
+    "ww": "¡Ganan las blancas!",
+    "zw": "¡Ganan las negras!",
+    "ver": "Contra un amigo con un enlace"
    }
   }
  },
@@ -2000,7 +2072,7 @@
    "t": "दोस्त के साथ शतरंज खेलो",
    "d": "एक लिंक भेजो और साथ में शतरंज खेलो। मुफ़्त, बिना खाते और बिना चैट के।",
    "i": "अपना रंग चुनो, लिंक भेजो और खेलो। बस इतना ही।",
-   "let": "यहाँ चैट नहीं है और नाम नहीं दिखते। लिंक सिर्फ़ उसे भेजो जिसे तुम जानते हो।",
+   "let": "यहाँ चैट नहीं है। असली नाम नहीं, कोई उपनाम रखो। लिंक सिर्फ़ उसे भेजो जिसे तुम जानते हो।",
    "kort": "दोस्त",
    "opgaf": "दोस्त ने हार मान ली।",
    "T": {
@@ -2036,6 +2108,30 @@
      "पचास चालों में न प्यादा चला, न कोई मोहरा पिटा।",
      "हार मान ली।"
     ]
+   },
+   "deel": {
+    "stuur": "लिंक इससे भेजो",
+    "stuurzet": "अपनी चाल इससे भेजो",
+    "meer": "दूसरे ऐप",
+    "kopieer": "कॉपी करो",
+    "qr": "QR कोड",
+    "qrt": "दोस्त से यह कोड स्कैन करने को कहो।",
+    "kies": "अपना किरदार चुनो",
+    "alias": "उपनाम",
+    "apps": "Instagram, Arattai, ShareChat…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "इसी डिवाइस पर साथ खेलो",
+    "vast": "बिसात स्थिर रहे",
+    "bord": "बिसात हर चाल पर घूमे",
+    "stukken": "आमने-सामने बैठकर",
+    "ww": "सफ़ेद जीत गया!",
+    "zw": "काला जीत गया!",
+    "ver": "लिंक से दोस्त के साथ"
    }
   }
  },
@@ -2510,7 +2606,7 @@
    "t": "和朋友一起下国际象棋",
    "d": "发送一个链接，就能一起下棋。免费，无需账号，没有聊天。",
    "i": "选好颜色，发送链接，就能开始。就这么简单。",
-   "let": "这里没有聊天，也不显示名字。只把链接发给你认识的人。",
+   "let": "这里没有聊天。请用昵称，不要用真名。只把链接发给你认识的人。",
    "kort": "朋友",
    "opgaf": "朋友认输了。",
    "T": {
@@ -2546,6 +2642,28 @@
      "五十回合没有走兵也没有吃子。",
      "认输。"
     ]
+   },
+   "deel": {
+    "stuur": "用什么发送链接",
+    "stuurzet": "用什么发送这步棋",
+    "meer": "其他应用",
+    "kopieer": "复制链接",
+    "qr": "二维码",
+    "qrt": "让朋友扫一扫这个二维码。",
+    "kies": "选择你的形象",
+    "alias": "昵称",
+    "apps": "微信、QQ、微博…",
+    "lijst": [
+     "mail",
+     "sms"
+    ],
+    "hier": "在同一台设备上一起玩",
+    "vast": "棋盘不动",
+    "bord": "棋盘随回合转动",
+    "stukken": "面对面坐",
+    "ww": "白方获胜！",
+    "zw": "黑方获胜！",
+    "ver": "用链接和朋友对战"
    }
   }
  },
@@ -3020,7 +3138,7 @@
    "t": "同朋友一齐捉國際象棋",
    "d": "傳條連結，就可以一齊捉棋。免費，唔使帳戶，冇聊天功能。",
    "i": "揀好顏色，傳條連結，就可以開始。就係咁簡單。",
-   "let": "呢度冇聊天，亦唔會顯示名。淨係傳條連結畀你識嘅人。",
+   "let": "呢度冇聊天。用花名，唔好用真名。淨係傳條連結畀你識嘅人。",
    "kort": "朋友",
    "opgaf": "朋友認輸咗。",
    "T": {
@@ -3056,6 +3174,30 @@
      "五十個回合冇行兵又冇食子。",
      "認輸。"
     ]
+   },
+   "deel": {
+    "stuur": "用咩傳送連結",
+    "stuurzet": "用咩傳送呢步棋",
+    "meer": "其他應用程式",
+    "kopieer": "複製連結",
+    "qr": "QR 碼",
+    "qrt": "叫朋友掃呢個碼。",
+    "kies": "揀你嘅角色",
+    "alias": "花名",
+    "apps": "Signal、WeChat、Instagram…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "喺同一部機一齊玩",
+    "vast": "棋盤唔郁",
+    "bord": "棋盤跟住轉",
+    "stukken": "面對面坐",
+    "ww": "白方贏咗！",
+    "zw": "黑方贏咗！",
+    "ver": "用連結同朋友對戰"
    }
   }
  },
@@ -3530,7 +3672,7 @@
    "t": "Jouer aux échecs avec un ami",
    "d": "Envoie un lien et jouez ensemble aux échecs. Gratuit, sans compte et sans messagerie.",
    "i": "Choisis ta couleur, envoie le lien et joue. C’est tout.",
-   "let": "Il n’y a pas de messagerie et aucun nom n’est affiché. N’envoie le lien qu’à quelqu’un que tu connais.",
+   "let": "Il n’y a pas de messagerie. Prends un pseudo, pas ton vrai nom. N’envoie le lien qu’à quelqu’un que tu connais.",
    "kort": "Ton ami",
    "opgaf": "Ton ami a abandonné.",
    "T": {
@@ -3566,6 +3708,30 @@
      "Cinquante coups sans coup de pion ni prise.",
      "Abandon."
     ]
+   },
+   "deel": {
+    "stuur": "Envoie le lien avec",
+    "stuurzet": "Envoie ton coup avec",
+    "meer": "Autres applis",
+    "kopieer": "Copier",
+    "qr": "Code QR",
+    "qrt": "Ton ami peut scanner ce code.",
+    "kies": "Choisis ton personnage",
+    "alias": "Pseudo",
+    "apps": "Snapchat, Instagram…",
+    "lijst": [
+     "whatsapp",
+     "messenger",
+     "telegram",
+     "sms"
+    ],
+    "hier": "Ensemble sur cet appareil",
+    "vast": "Échiquier fixe",
+    "bord": "L’échiquier tourne",
+    "stukken": "Face à face",
+    "ww": "Les Blancs gagnent !",
+    "zw": "Les Noirs gagnent !",
+    "ver": "Contre un ami avec un lien"
    }
   }
  },
@@ -4040,7 +4206,7 @@
    "t": "நண்பருடன் சதுரங்கம் ஆடு",
    "d": "ஒரு இணைப்பை அனுப்பி சேர்ந்து சதுரங்கம் ஆடுங்கள். இலவசம், கணக்கு வேண்டாம், அரட்டை இல்லை.",
    "i": "நிறத்தைத் தேர்ந்தெடு, இணைப்பை அனுப்பு, ஆடு. அவ்வளவுதான்.",
-   "let": "அரட்டை இல்லை, பெயர்கள் தெரியாது. உனக்குத் தெரிந்தவருக்கு மட்டும் இணைப்பை அனுப்பு.",
+   "let": "அரட்டை இல்லை. உண்மையான பெயர் வேண்டாம், புனைபெயர் வை. உனக்குத் தெரிந்தவருக்கு மட்டும் இணைப்பை அனுப்பு.",
    "kort": "நண்பர்",
    "opgaf": "நண்பர் விட்டுக்கொடுத்தார்.",
    "T": {
@@ -4076,6 +4242,30 @@
      "ஐம்பது நகர்வுகளில் சிப்பாய் நகரவில்லை, எதுவும் வெட்டப்படவில்லை.",
      "விட்டுக்கொடுக்கப்பட்டது."
     ]
+   },
+   "deel": {
+    "stuur": "இணைப்பை இதில் அனுப்பு",
+    "stuurzet": "உன் நகர்வை இதில் அனுப்பு",
+    "meer": "பிற செயலிகள்",
+    "kopieer": "நகலெடு",
+    "qr": "QR குறியீடு",
+    "qrt": "நண்பர் இந்தக் குறியீட்டை ஸ்கேன் செய்யட்டும்.",
+    "kies": "உன் பாத்திரத்தைத் தேர்ந்தெடு",
+    "alias": "புனைபெயர்",
+    "apps": "Arattai, Instagram, ShareChat…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "இதே சாதனத்தில் சேர்ந்து ஆடு",
+    "vast": "பலகை அசையாது",
+    "bord": "பலகை முறைக்கு முறை திரும்பும்",
+    "stukken": "நேருக்கு நேர்",
+    "ww": "வெள்ளை வென்றது!",
+    "zw": "கருப்பு வென்றது!",
+    "ver": "இணைப்பு மூலம் நண்பருடன்"
    }
   }
  },
@@ -4550,7 +4740,7 @@
    "t": "বন্ধুর সঙ্গে দাবা খেলো",
    "d": "একটা লিঙ্ক পাঠাও আর একসঙ্গে দাবা খেলো। বিনামূল্যে, অ্যাকাউন্ট ছাড়া, চ্যাট ছাড়া।",
    "i": "রং বেছে নাও, লিঙ্ক পাঠাও আর খেলো। ব্যস, এইটুকুই।",
-   "let": "এখানে চ্যাট নেই, নামও দেখা যায় না। শুধু চেনা কাউকে লিঙ্ক পাঠাও।",
+   "let": "এখানে চ্যাট নেই। আসল নাম নয়, একটা ছদ্মনাম দাও। শুধু চেনা কাউকে লিঙ্ক পাঠাও।",
    "kort": "বন্ধু",
    "opgaf": "বন্ধু হার মেনেছে।",
    "T": {
@@ -4586,6 +4776,30 @@
      "পঞ্চাশ চালে বোড়ে নড়েনি, কোনো ঘুঁটি কাটাও পড়েনি।",
      "হার মেনে নেওয়া হয়েছে।"
     ]
+   },
+   "deel": {
+    "stuur": "লিঙ্ক পাঠাও এভাবে",
+    "stuurzet": "তোমার চাল পাঠাও এভাবে",
+    "meer": "অন্য অ্যাপ",
+    "kopieer": "কপি করো",
+    "qr": "QR কোড",
+    "qrt": "বন্ধুকে এই কোডটা স্ক্যান করতে দাও।",
+    "kies": "তোমার চরিত্র বেছে নাও",
+    "alias": "ছদ্মনাম",
+    "apps": "imo, Instagram, ShareChat…",
+    "lijst": [
+     "whatsapp",
+     "messenger",
+     "telegram",
+     "sms"
+    ],
+    "hier": "এই ডিভাইসেই একসঙ্গে",
+    "vast": "বোর্ড স্থির থাকবে",
+    "bord": "প্রতি চালে বোর্ড ঘুরবে",
+    "stukken": "মুখোমুখি বসে",
+    "ww": "সাদা জিতেছে!",
+    "zw": "কালো জিতেছে!",
+    "ver": "লিঙ্ক দিয়ে বন্ধুর সঙ্গে"
    }
   }
  },
@@ -5060,7 +5274,7 @@
    "t": "मित्रासोबत बुद्धिबळ खेळ",
    "d": "एक लिंक पाठव आणि एकत्र बुद्धिबळ खेळा. मोफत, खात्याशिवाय आणि चॅटशिवाय.",
    "i": "रंग निवड, लिंक पाठव आणि खेळ. बस, एवढंच.",
-   "let": "इथे चॅट नाही आणि नावं दिसत नाहीत. लिंक फक्त ओळखीच्या व्यक्तीलाच पाठव.",
+   "let": "इथे चॅट नाही. खरं नाव नको, टोपणनाव वापर. लिंक फक्त ओळखीच्या व्यक्तीलाच पाठव.",
    "kort": "मित्र",
    "opgaf": "मित्राने हार मानली.",
    "T": {
@@ -5096,6 +5310,30 @@
      "पन्नास चालींत प्यादं हललं नाही आणि काही मारलं गेलं नाही.",
      "हार मानली."
     ]
+   },
+   "deel": {
+    "stuur": "लिंक यावरून पाठव",
+    "stuurzet": "तुझी चाल यावरून पाठव",
+    "meer": "इतर अ‍ॅप्स",
+    "kopieer": "कॉपी कर",
+    "qr": "QR कोड",
+    "qrt": "मित्राला हा कोड स्कॅन करू दे.",
+    "kies": "तुझं पात्र निवड",
+    "alias": "टोपणनाव",
+    "apps": "Instagram, Arattai, ShareChat…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "याच डिव्हाइसवर एकत्र",
+    "vast": "पट स्थिर राहील",
+    "bord": "प्रत्येक चालीला पट फिरेल",
+    "stukken": "समोरासमोर बसून",
+    "ww": "पांढरा जिंकला!",
+    "zw": "काळा जिंकला!",
+    "ver": "लिंकने मित्रासोबत"
    }
   }
  },
@@ -5570,7 +5808,7 @@
    "t": "స్నేహితుడితో చదరంగం ఆడు",
    "d": "ఒక లింక్ పంపి కలిసి చదరంగం ఆడండి. ఉచితం, ఖాతా అక్కర్లేదు, చాట్ లేదు.",
    "i": "రంగు ఎంచుకో, లింక్ పంపు, ఆడు. అంతే.",
-   "let": "ఇక్కడ చాట్ లేదు, పేర్లు కనిపించవు. నీకు తెలిసినవారికి మాత్రమే లింక్ పంపు.",
+   "let": "ఇక్కడ చాట్ లేదు. అసలు పేరు కాకుండా మారుపేరు వాడు. నీకు తెలిసినవారికి మాత్రమే లింక్ పంపు.",
    "kort": "స్నేహితుడు",
    "opgaf": "స్నేహితుడు ఓటమి ఒప్పుకున్నాడు.",
    "T": {
@@ -5606,6 +5844,30 @@
      "యాభై ఎత్తుల్లో బంటు కదలలేదు, ఏ పావూ పోలేదు.",
      "ఓటమి ఒప్పుకున్నారు."
     ]
+   },
+   "deel": {
+    "stuur": "లింక్‌ను దీనితో పంపు",
+    "stuurzet": "నీ ఎత్తును దీనితో పంపు",
+    "meer": "ఇతర యాప్‌లు",
+    "kopieer": "కాపీ చెయ్",
+    "qr": "QR కోడ్",
+    "qrt": "నీ స్నేహితుడు ఈ కోడ్‌ను స్కాన్ చేయొచ్చు.",
+    "kies": "నీ పాత్రను ఎంచుకో",
+    "alias": "మారుపేరు",
+    "apps": "Instagram, Arattai, ShareChat…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "ఇదే పరికరంలో కలిసి ఆడండి",
+    "vast": "బోర్డు కదలదు",
+    "bord": "ప్రతి ఎత్తుకూ బోర్డు తిరుగుతుంది",
+    "stukken": "ఎదురెదురుగా కూర్చుని",
+    "ww": "తెలుపు గెలిచింది!",
+    "zw": "నలుపు గెలిచింది!",
+    "ver": "లింక్‌తో స్నేహితుడితో"
    }
   }
  },
@@ -6080,7 +6342,7 @@
    "t": "Schach mit Freunden spielen",
    "d": "Schick einen Link und spielt zusammen Schach. Kostenlos, ohne Konto und ohne Chat.",
    "i": "Farbe wählen, Link schicken, spielen. Mehr ist es nicht.",
-   "let": "Es gibt keinen Chat und keine Namen. Schick den Link nur an Leute, die du kennst.",
+   "let": "Es gibt keinen Chat. Nimm einen Spitznamen, nicht deinen echten Namen. Schick den Link nur an Leute, die du kennst.",
    "kort": "Freundschaftsspiel",
    "opgaf": "Die andere Seite hat aufgegeben.",
    "T": {
@@ -6116,6 +6378,30 @@
      "Fünfzig Züge ohne Bauernzug oder Schlagen.",
      "Aufgegeben."
     ]
+   },
+   "deel": {
+    "stuur": "Link schicken mit",
+    "stuurzet": "Zug schicken mit",
+    "meer": "Andere Apps",
+    "kopieer": "Kopieren",
+    "qr": "QR-Code",
+    "qrt": "Diesen Code einfach scannen lassen.",
+    "kies": "Wähl deine Figur",
+    "alias": "Spitzname",
+    "apps": "Signal, Threema, Snapchat…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "Zusammen an diesem Gerät",
+    "vast": "Brett bleibt liegen",
+    "bord": "Brett dreht sich mit",
+    "stukken": "Einander gegenüber",
+    "ww": "Weiß gewinnt!",
+    "zw": "Schwarz gewinnt!",
+    "ver": "Aus der Ferne mit einem Link"
    }
   }
  },
@@ -6590,7 +6876,7 @@
    "t": "Jogar xadrez com um amigo",
    "d": "Envie um link e joguem xadrez juntos. Grátis, sem conta e sem chat.",
    "i": "Escolha sua cor, envie o link e jogue. É só isso.",
-   "let": "Não há chat e nenhum nome aparece. Envie o link só para quem você conhece.",
+   "let": "Não há chat. Use um apelido, não seu nome verdadeiro. Envie o link só para quem você conhece.",
    "kort": "Seu amigo",
    "opgaf": "Seu amigo desistiu.",
    "T": {
@@ -6626,6 +6912,30 @@
      "Cinquenta lances sem mover peão nem capturar.",
      "Desistência."
     ]
+   },
+   "deel": {
+    "stuur": "Enviar o link com",
+    "stuurzet": "Enviar seu lance com",
+    "meer": "Outros apps",
+    "kopieer": "Copiar",
+    "qr": "Código QR",
+    "qrt": "Seu amigo pode escanear este código.",
+    "kies": "Escolha seu personagem",
+    "alias": "Apelido",
+    "apps": "Instagram, TikTok…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "Juntos neste aparelho",
+    "vast": "Tabuleiro parado",
+    "bord": "O tabuleiro gira",
+    "stukken": "Frente a frente",
+    "ww": "As brancas vencem!",
+    "zw": "As pretas vencem!",
+    "ver": "Contra um amigo com um link"
    }
   }
  },
@@ -7100,7 +7410,7 @@
    "t": "Arkadaşınla satranç oyna",
    "d": "Bir bağlantı gönder, birlikte satranç oynayın. Ücretsiz, hesapsız ve sohbetsiz.",
    "i": "Rengini seç, bağlantıyı gönder ve oyna. Hepsi bu.",
-   "let": "Sohbet yok, isim de görünmez. Bağlantıyı yalnızca tanıdığın birine gönder.",
+   "let": "Sohbet yok. Gerçek adını değil, bir takma ad kullan. Bağlantıyı yalnızca tanıdığın birine gönder.",
    "kort": "Arkadaşın",
    "opgaf": "Arkadaşın oyunu terk etti.",
    "T": {
@@ -7136,6 +7446,30 @@
      "Piyon hamlesi ya da taş alma olmadan elli hamle.",
      "Oyun terk edildi."
     ]
+   },
+   "deel": {
+    "stuur": "Bağlantıyı şununla gönder",
+    "stuurzet": "Hamleni şununla gönder",
+    "meer": "Diğer uygulamalar",
+    "kopieer": "Kopyala",
+    "qr": "QR kod",
+    "qrt": "Arkadaşın bu kodu taratabilir.",
+    "kies": "Karakterini seç",
+    "alias": "Takma ad",
+    "apps": "BiP, Instagram…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "Bu cihazda birlikte",
+    "vast": "Tahta sabit",
+    "bord": "Tahta her hamlede döner",
+    "stukken": "Karşılıklı oturarak",
+    "ww": "Beyaz kazandı!",
+    "zw": "Siyah kazandı!",
+    "ver": "Bağlantıyla arkadaşına karşı"
    }
   }
  },
@@ -7611,7 +7945,7 @@
    "t": "العب الشطرنج مع صديق",
    "d": "أرسل رابطًا والعبا الشطرنج معًا. مجانًا، بلا حساب وبلا دردشة.",
    "i": "اختر لونك، أرسل الرابط والعب. هذا كل شيء.",
-   "let": "لا توجد دردشة ولا تظهر أسماء. أرسل الرابط فقط إلى شخص تعرفه.",
+   "let": "لا توجد دردشة. استخدم اسمًا مستعارًا، لا اسمك الحقيقي. أرسل الرابط فقط إلى شخص تعرفه.",
    "kort": "صديقك",
    "opgaf": "انسحب صديقك.",
    "T": {
@@ -7647,6 +7981,30 @@
      "خمسون نقلة بلا نقلة بيدق ولا أخذ.",
      "انسحاب."
     ]
+   },
+   "deel": {
+    "stuur": "أرسل الرابط عبر",
+    "stuurzet": "أرسل نقلتك عبر",
+    "meer": "تطبيقات أخرى",
+    "kopieer": "نسخ",
+    "qr": "رمز QR",
+    "qrt": "دع صديقك يمسح هذا الرمز.",
+    "kies": "اختر شخصيتك",
+    "alias": "اسم مستعار",
+    "apps": "Snapchat, Instagram, imo…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "معًا على هذا الجهاز",
+    "vast": "الرقعة ثابتة",
+    "bord": "الرقعة تدور مع الدور",
+    "stukken": "وجهًا لوجه",
+    "ww": "فاز الأبيض!",
+    "zw": "فاز الأسود!",
+    "ver": "ضد صديق عبر رابط"
    }
   }
  },
@@ -8121,7 +8479,7 @@
    "t": "Play chess with a friend",
    "d": "Send a link and play chess together. Free, with no account and no chat.",
    "i": "Pick your colour, send the link and play. That’s all there is to it.",
-   "let": "There’s no chat and no names are shown. Only send the link to someone you know.",
+   "let": "There’s no chat. Use a nickname, not your real name. Only send the link to someone you know.",
    "kort": "Your friend",
    "opgaf": "Your friend resigned.",
    "T": {
@@ -8157,6 +8515,30 @@
      "Fifty moves without a pawn move or capture.",
      "Resignation."
     ]
+   },
+   "deel": {
+    "stuur": "Send the link with",
+    "stuurzet": "Send your move with",
+    "meer": "Other apps",
+    "kopieer": "Copy",
+    "qr": "QR code",
+    "qrt": "Let your friend scan this code.",
+    "kies": "Choose your character",
+    "alias": "Nickname",
+    "apps": "Instagram, Arattai, Snapchat…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "Together on this device",
+    "vast": "Board stays still",
+    "bord": "Board turns each move",
+    "stukken": "Sitting face to face",
+    "ww": "White wins!",
+    "zw": "Black wins!",
+    "ver": "Against a friend with a link"
    }
   }
  },
@@ -8631,7 +9013,7 @@
    "t": "Jugar al ajedrez con un amigo",
    "d": "Envía un enlace y jueguen ajedrez juntos. Gratis, sin cuenta y sin chat.",
    "i": "Elige tu color, envía el enlace y a jugar. Así de fácil.",
-   "let": "No hay chat ni se ven nombres. Envía el enlace solo a alguien que conozcas.",
+   "let": "No hay chat. Usa un apodo, no tu nombre real. Envía el enlace solo a alguien que conozcas.",
    "kort": "Tu amigo",
    "opgaf": "Tu amigo se ha rendido.",
    "T": {
@@ -8667,6 +9049,30 @@
      "Cincuenta jugadas sin mover peón ni capturar.",
      "Abandono."
     ]
+   },
+   "deel": {
+    "stuur": "Envía el enlace con",
+    "stuurzet": "Envía tu jugada con",
+    "meer": "Otras apps",
+    "kopieer": "Copiar",
+    "qr": "Código QR",
+    "qrt": "Tu amigo puede escanear este código.",
+    "kies": "Elige tu personaje",
+    "alias": "Apodo",
+    "apps": "Instagram, Snapchat…",
+    "lijst": [
+     "whatsapp",
+     "telegram",
+     "messenger",
+     "sms"
+    ],
+    "hier": "Juntos en este dispositivo",
+    "vast": "Tablero fijo",
+    "bord": "El tablero gira",
+    "stukken": "Cara a cara",
+    "ww": "¡Ganan las blancas!",
+    "zw": "¡Ganan las negras!",
+    "ver": "Contra un amigo con un enlace"
    }
   }
  }
