@@ -24,7 +24,7 @@ globalThis.fetch=async (url, opts={})=>{
  else throw Error('Unexpected request '+u.pathname);
  return new Response(status===204?null:JSON.stringify(data),{status,headers:{'Content-Type':'application/json','x-supabase-api-version':'2024-01-01'}});
 };
-globalThis.self=globalThis;
+globalThis.self=globalThis;Object.defineProperty(globalThis,'navigator',{value:{languages:['nl-BE']},configurable:true});
 const SDK=require("../supabase-2.57.4.js");
 const store=new Map();
 Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});

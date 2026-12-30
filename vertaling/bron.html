@@ -4809,7 +4809,7 @@ function openingsPage(){
   const show=expandedFamilies.has(f.id)?f.lessons.length:Math.min(f.lessons.length,Math.max(1,count+1));
   return '<section class="panel opening-family"><div class="opening-family-head"><div class="opening-mini">'+previewOpening(f.lessons[0],f.lessons[0].line.length)+'</div><div><span class="opening-tier">'+(f.side==='w'?'Jij speelt wit':'Jij speelt zwart')+'</span><h2>'+esc(f.title)+(f.id==='qg'?' <span lang="en">(Queen’s Gambit)</span>':'')+'</h2><p>'+esc(f.summary)+'</p><small>'+count+'/'+f.lessons.length+' lessen bekeken</small></div></div><div class="opening-lesson-list">'+f.lessons.slice(0,show).map(openingLessonCard).join('')+'</div>'+(show<f.lessons.length?'<button class="ghost opening-expand" data-expand="'+f.id+'">Toon meer lessen ›</button>':'')+'</section>'
  }).join('');
- $('#main').innerHTML=header('Openingen','Een paar goede openingen begrijpen is waardevoller dan tientallen varianten uit het hoofd leren.')+'<section class="opening-intro">'+coachFeedback({cls:'',mood:'listen',head:'We maken het klein.',body:recommended?'Mijn voorstel: '+families.find(f=>f.id===recommended.family).title+' — '+recommended.title+'. Je hoeft niet alle openingen te kennen.':'Je hebt de kern verkend. Herhaal of ontdek extra varianten.'})+'<div class="opening-meter"><strong>'+seen+' / '+families.filter(f=>f.core).length+' basislessen bekeken</strong><span>'+done+' zelfstandig gespeeld</span>'+(recommended?'<button id="recommendedOpening" class="primary">Begin hier</button>':'')+'</div></section><div class="opening-repertoire">'+cards+'</div><button id="openingMore" class="secondary opening-more">'+(openingMore?'Verberg extra openingen':'Ik wil meer openingen ontdekken')+'</button><section class="panel lesson"><h2>Mijn drie vuistregels</h2><ul><li>Controleer het centrum en kijk naar dreigingen.</li><li>Ontwikkel je lichte stukken naar actieve velden.</li><li>Breng je koning in veiligheid. Een voorbeeldlijn is geen verplicht recept.</li></ul></section>';
+ $('#main').innerHTML=header('Openingen','Een paar goede openingen begrijpen is waardevoller dan tientallen varianten uit het hoofd leren.')+wijsKaart()+'<section class="opening-intro">'+coachFeedback({cls:'',mood:'listen',head:'We maken het klein.',body:recommended?'Mijn voorstel: '+families.find(f=>f.id===recommended.family).title+' — '+recommended.title+'. Je hoeft niet alle openingen te kennen.':'Je hebt de kern verkend. Herhaal of ontdek extra varianten.'})+'<div class="opening-meter"><strong>'+seen+' / '+families.filter(f=>f.core).length+' basislessen bekeken</strong><span>'+done+' zelfstandig gespeeld</span>'+(recommended?'<button id="recommendedOpening" class="primary">Begin hier</button>':'')+'</div></section><div class="opening-repertoire">'+cards+'</div><button id="openingMore" class="secondary opening-more">'+(openingMore?'Verberg extra openingen':'Ik wil meer openingen ontdekken')+'</button><section class="panel lesson"><h2>Mijn drie vuistregels</h2><ul><li>Controleer het centrum en kijk naar dreigingen.</li><li>Ontwikkel je lichte stukken naar actieve velden.</li><li>Breng je koning in veiligheid. Een voorbeeldlijn is geen verplicht recept.</li></ul></section>';
  bind('recommendedOpening',()=>startGuide(recommended.id));bind('openingMore',()=>{openingMore=!openingMore;openingsPage()});
  document.querySelectorAll('[data-expand]').forEach(e=>e.onclick=()=>{expandedFamilies.add(e.dataset.expand);openingsPage()});
  document.querySelectorAll('[data-guide]').forEach(e=>e.onclick=()=>startGuide(e.dataset.guide));
@@ -4820,6 +4820,9 @@ function startGuide(id,mode='learn'){
  if(mode==='practice')advanceOpponent();
  render();showTop()
 }
+/* Openingenwijzer en andere goede zetten per les; ingevuld uit vertaling/wijzer-boek.mjs. */
+const WIJS=JSON.parse('[]');
+const wijsKaart=()=>'<a class="wijs-kaart" href="'+WIJS.u+'"><span aria-hidden="true">'+pieceMarkup('N')+'</span><span><strong>'+WIJS.n+'</strong><small>'+WIJS.d+'</small></span><b aria-hidden="true">›</b></a>';
 function advanceOpponent(){
  if(guideMode!=='practice')return;
  while(guideIndex<guide.line.length&&position.c!==guide.side){let m=move(position,guide.line[guideIndex][0]);if(!m)throw Error('Ongeldige openingslijn');position=play(position,m);last=[m.f,m.t];guideIndex++}
@@ -4828,6 +4831,7 @@ function guideSubmit(m,assisted=false){
  if(!guide||guideIndex>=guide.line.length||!m)return;
  if(guideMode==='practice'&&position.c!==guide.side)return;
  if(code(m)!==guide.line[guideIndex][0]){
+  if(WIJS.g[guide.id]?.[guideIndex]?.includes(code(m))){selected=-1;feedback={cls:'good',mood:'approve',head:'Goed gezien.',body:WIJS.o};guidePage();return}
   guideMisses++;selected=-1;
   feedback={cls:'bad',mood:'reassure',head:'Even opnieuw kijken.',body:'Dit kan een legale zet zijn. We oefenen hier één voorbeeldlijn; probeer het bijbehorende plan.'};guidePage();return
  }

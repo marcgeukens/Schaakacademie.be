@@ -10,7 +10,7 @@ const BALKSTIJL='<style id="klas-balk">.klas-strip{display:flex;align-items:cent
 for(const [taal,,,map] of TALEN){const D=R+map;if(!fs.existsSync(D+'index.html'))continue;
  const v=(m,q,n)=>fs.existsSync(D+n)?q+'./'+n+'?v='+h(rd(D+n))+q:m,imp=t=>t.replace(/(from\s*)(['"])\.\/([\w-]+\.mjs)(?:\?v=[^'"]*)?['"]/g,(m,f,q,n)=>f+v(q+'./'+n+q,q,n));
  for(let i=0;i<3;i++)for(const f of fs.readdirSync(D).filter(f=>/^(beginners|cloud|openings|ridders|stockfish-client|lesspellen|config|engine)\.mjs$/.test(f))){const a=rd(D+f),b=imp(a);if(a!==b)fs.writeFileSync(D+f,b)}
- let p=rd(D+'index.html');const oud=/<script type="module">([\s\S]*?)<\/script>/.exec(p)[1],nieuw=balk(imp(oud),taal);
+ let p=rd(D+'index.html');const oud=/<script type="module">([\s\S]*?)<\/script>/.exec(p)[1],nieuw=balk(imp(oud),taal).replace(/wachtwoord\.html(\?taal=\w+)?/g,m=>taal==='nl'?m:'wachtwoord.html?taal='+taal);
  if(!p.includes(sha(oud)))throw Error(map+'index.html: CSP klopt niet vóór versie');
  p=p.split(sha(oud)).join(sha(nieuw)).replace('<script type="module">'+oud,()=>'<script type="module">'+nieuw).replace(/href="(\.\/)?([\w-]+\.css)(\?v=[^"]*)?"/g,(m,d='',n)=>fs.existsSync(D+n)?'href="'+d+n+'?v='+h(rd(D+n))+'"':m);
  p=p.replace(/<style id="klas-balk">[\s\S]*?<\/style>/,'').replace('</head>',()=>BALKSTIJL+'</head>');
