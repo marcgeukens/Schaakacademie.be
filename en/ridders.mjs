@@ -111,12 +111,13 @@ export const liam={stars:2.5,level:0,wild:.22,miss:.5,slip:.35,missMate:.4,his:'
  lost:['Hey! My {stuk}! I was busy laughing!','OK, you can borrow that {stuk}.','That didn\'t count. Or did it? OK, it counted.','My {stuk}! Just you wait, I\'ve got a secret plan.'],
  check:['Check! Sounds so cool, right?','CHECK! Sorry, I always shout.','Watch your king! Check!'],
  checked:['Uh-oh! Run, king, run!','Check? Me? Hang on, where\'s my shield?'],
- idle:['This knight jumps in an L. L for Liam!','My dino suit is NOT pyjamas. It\'s armour with a tail.','I\'m missing a tooth, but I never miss a joke.','The Black Knight laughed at my joke. Really! His helmet was shaking.','One day I\'ll have a real horse. And a dragon. Mum doesn\'t know yet.','Shall I do a little dance while you think?','I\'ve already thought of three moves. Which one was the good one again?','A knight never gives up. Except for pancakes.','My shield also makes a great sledge.','Psst. The king is actually really slow. Don\'t tell anyone.'],
+ idle:['This knight jumps in an L. L for Liam!','I\'m missing a tooth, but I never miss a joke.','The Black Knight laughed at my joke. Really! His helmet was shaking.','One day I\'ll have a real horse. And a dragon. Mum doesn\'t know yet.','Shall I do a little dance while you think?','I\'ve already thought of three moves. Which one was the good one again?','A knight never gives up. Except for pancakes.','My shield also makes a great sledge.','Psst. The king is actually really slow. Don\'t tell anyone.'],
  win:['I WON! High five! Again? Again? Again?'],lose:['Wow, you\'re good! Will you teach me that trick?','Lost? No way, I was practising!'],draw:['A draw! So we\'re both the best!'],
  big:['WHAT?! Your QUEEN?! This is the best day of my life!'],ouch:['My queen! Nooo! OK… plan B!'],
  castle:['My king is in his fort. Just like my pillow fort!'],crown:['My pawn became a queen! And soon I\'ll be a knight!'],youcrown:['Your pawn can do magic! Can I try?'],
+ dino:{idle:['My dino suit is NOT pyjamas. It\'s armour with a tail.','With these tiny arms I can only just reach the pawns.','Dinosaurs couldn\'t play chess. I can. That\'s why I\'m still here!'],poke:['ROAR! Did I scare you?','Hey, no pulling my tail!']},
  undo:['Go on, try again. Fair\'s fair.'],ahead:['I\'m ahead! I\'m telling everybody!'],behind:['I\'m a bit behind. But knights like it exciting.'],
- poke:['ROAR! Did I scare you?','Haha, that tickles!','Hey, hands off my sword!','Want to know a secret? The queen is the boss.']};
+ poke:['Haha, that tickles!','Hey, hands off my sword!','Want to know a secret? The queen is the boss.']};
 /*LIAM-EINDE*/
 export const ridderMoods={
  joris:{lose:'blij',lost:'sip',poke:'blij',big:'schrik',youcrown:'schrik'},

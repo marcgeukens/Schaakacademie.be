@@ -110,12 +110,13 @@ export const liam={stars:2.5,level:0,wild:.22,miss:.5,slip:.35,missMate:.4,his:'
  lost:['Hé! Mijn {stuk}! Ik was net even aan het lachen!','Oké, die {stuk} mag je lenen.','Dat telde niet. Of wel? Oké, het telde.','Mijn {stuk}! Wacht maar, ik heb nog een geheim plan.'],
  check:['Schaak! Dat klinkt zo stoer, hè?','SCHAAK! Sorry, ik roep altijd hard.','Pas op je koning! Schaak!'],
  checked:['Oei! Rennen, koning, rennen!','Schaak? Bij mij? Even mijn schild zoeken.'],
- idle:['Dit paard springt in een L. De L van Liam!','Mijn dinopak is géén pyjama. Het is een harnas met een staart.','Ik mis een tand, maar ik mis nooit een grap.','De Zwarte Ridder heeft gelachen om mijn mop. Echt! Zijn helm schudde.','Later krijg ik een echt paard. En een draak. Mama weet het nog niet.','Zal ik een dansje doen terwijl jij nadenkt?','Ik heb al drie zetten bedacht. Welke was de goede ook alweer?','Een ridder geeft nooit op. Alleen voor pannenkoeken.','Mijn schild is ook heel goed als slee.','Psst. De koning is eigenlijk heel traag. Niet doorvertellen.'],
+ idle:['Dit paard springt in een L. De L van Liam!','Ik mis een tand, maar ik mis nooit een grap.','De Zwarte Ridder heeft gelachen om mijn mop. Echt! Zijn helm schudde.','Later krijg ik een echt paard. En een draak. Mama weet het nog niet.','Zal ik een dansje doen terwijl jij nadenkt?','Ik heb al drie zetten bedacht. Welke was de goede ook alweer?','Een ridder geeft nooit op. Alleen voor pannenkoeken.','Mijn schild is ook heel goed als slee.','Psst. De koning is eigenlijk heel traag. Niet doorvertellen.'],
  win:['GEWONNEN! Highfive! Nog eens? Nog eens? Nog eens?'],lose:['Wauw, jij bent goed! Leer je me dat trucje?','Verloren? Nee hoor, ik heb geoefend!'],draw:['Gelijk! Dan zijn we samen de beste!'],
  big:['WAT?! Je DAME?! Dit is de mooiste dag van mijn leven!'],ouch:['Mijn dame! Neeee! Oké… plan B!'],
  castle:['Mijn koning zit in zijn fort. Net als mijn kamp van kussens!'],crown:['Mijn pion is een dame geworden! En ik word straks ridder!'],youcrown:['Jouw pion kan toveren! Mag ik dat ook?'],
+ dino:{idle:['Mijn dinopak is géén pyjama. Het is een harnas met een staart.','Met deze korte armpjes kan ik net bij de pionnen.','Dino’s konden niet schaken. Ik wel. Daarom ben ik er nog!'],poke:['ROAR! Schrok je?','Hé, niet aan mijn staart trekken!']},
  undo:['Doe maar opnieuw. Eerlijk is eerlijk.'],ahead:['Ik sta voor! Dat ga ik aan iedereen vertellen!'],behind:['Ik sta een beetje achter. Maar ridders houden van spannend.'],
- poke:['ROAR! Schrok je?','Haha, dat kietelt!','Hé, afblijven van mijn zwaard!','Wil je een geheim weten? De dame is de baas.']};
+ poke:['Haha, dat kietelt!','Hé, afblijven van mijn zwaard!','Wil je een geheim weten? De dame is de baas.']};
 /*LIAM-EINDE*/
 export const ridderMoods={
  joris:{lose:'blij',lost:'sip',poke:'blij',big:'schrik',youcrown:'schrik'},

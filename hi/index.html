@@ -1528,7 +1528,7 @@ button.ghost:hover{background:#672a55;color:#ffe1a0}
 .home-bots-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 12px;margin-bottom:12px}.home-bots-head h2{margin:0;font-size:22px}.home-bots-head span{font-size:14px;color:var(--muted)}
 .home-bot-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px}
 .home-bot-row button{position:relative;display:grid;justify-items:center;align-content:start;gap:6px;padding:7px 5px 10px;min-width:0;background:none;border:2px solid transparent;border-radius:14px;box-shadow:none;color:var(--ink);font-size:14.5px;transition:transform .15s}
-.home-bot-row button:hover{border-color:var(--accent);background:#ffffff0a;transform:translateY(-3px)}
+.home-bot-row button:hover{border-color:var(--accent);background:#ffffff0a}@media(hover:hover){.home-bot-row button:hover{transform:translateY(-3px)}}
 .home-bot-row .bot-face{width:100%;height:auto;max-width:116px;aspect-ratio:1}
 .home-bot-say{margin:12px 0 0;background:#f7efdc;color:#391c30;border-radius:12px;padding:10px 15px;font-size:15.5px;line-height:1.5}.home-bot-say q{quotes:none}
 .club-home .mentor-dock{grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr))}
@@ -1546,7 +1546,7 @@ button.ghost:hover{background:#672a55;color:#ffe1a0}
  #nav.navlinks .nav-symbol{display:block;width:auto;font-size:21px;line-height:1.1}.nav-long{display:none}#nav.navlinks button>span:last-child{text-transform:capitalize}
  .duel-active:not(.duel-replay)>.gamegrid>.taskpanel>.duel-choices{order:2;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:2px 0}
  .duel-active:not(.duel-replay)>.gamegrid>.taskpanel>.duel-choices button{min-height:44px;padding:4px 3px;font-size:12.5px;line-height:1.15}
- .home-bots{padding:14px 12px}.home-bot-row{display:flex;overflow-x:auto;scroll-snap-type:x proximity;gap:6px;margin:0 -12px;padding:0 12px 4px;scrollbar-width:none}.home-bot-row button{flex:0 0 92px;scroll-snap-align:center}
+ .home-bots{padding:14px 12px}.home-bot-row{display:flex;align-items:flex-start;overflow-x:auto;scroll-snap-type:x proximity;gap:6px;margin:0 -12px;padding:0 12px 4px;scrollbar-width:none}.home-bot-row button{flex:0 0 92px;scroll-snap-align:center}
  .level-result>div:first-child{align-items:flex-start}#main .level-result .begin-ridder.ridder-sprite{width:72px;height:72px}
 }
 @media print{#nav.navlinks{display:none!important}}
