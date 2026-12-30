@@ -463,7 +463,51 @@
   "meld": [
    "Iets klopt niet?",
    "Wat klopt er niet?"
-  ]
+  ],
+  "vriend": {
+   "s": "schaken-met-een-vriend",
+   "n": "Speel met een vriend",
+   "t": "Schaken met een vriend",
+   "d": "Stuur een link en speel samen schaak. Gratis, zonder account en zonder chat.",
+   "i": "Kies je kleur, stuur de link door en speel. Meer is het niet.",
+   "let": "Er is geen chat en je ziet geen namen. Stuur de link alleen naar iemand die je kent.",
+   "kort": "Je vriend",
+   "opgaf": "Je vriend heeft opgegeven.",
+   "T": {
+    "ik_speel": "Ik speel met",
+    "wit": "Wit",
+    "zwart": "Zwart",
+    "toeval": "Verras me",
+    "stuur": "Stuur de link",
+    "stuurzet": "Stuur je zet",
+    "bericht": "Zin in een partijtje schaak? Klik op de link en we kunnen beginnen:",
+    "zetbericht": "Jij bent aan zet:",
+    "wacht": "Stuur de link en wacht tot je vriend hem opent.",
+    "jij": "Jij bent aan zet.",
+    "zij": "Je vriend is aan zet.",
+    "online": "Je vriend is erbij",
+    "weg": "Je vriend is er even niet. Stuur je zet door met een bericht.",
+    "op": "Geef op",
+    "zeker": "Wil je echt opgeven?",
+    "win": "Je wint!",
+    "verlies": "Je vriend wint.",
+    "remise": "Remise.",
+    "opnieuw": "Nog een partij",
+    "vraag": "Je vriend wil nog een partij!",
+    "kijk": "Kijk de partij na met je coach",
+    "fout": "Deze link klopt niet. Vraag je vriend om hem opnieuw te sturen, of begin zelf een partij.",
+    "schaak": "Schaak!",
+    "promo": "Kies een stuk",
+    "reden": [
+     "Schaakmat.",
+     "Pat.",
+     "Te weinig stukken om mat te zetten.",
+     "Driemaal dezelfde stelling.",
+     "Vijftig zetten zonder pionzet of slagzet.",
+     "Opgegeven."
+    ]
+   }
+  }
  },
  "en": {
   "dir": "en/learn/",
@@ -929,7 +973,51 @@
   "meld": [
    "Something wrong?",
    "What went wrong?"
-  ]
+  ],
+  "vriend": {
+   "s": "play-with-a-friend",
+   "n": "Play with a friend",
+   "t": "Play chess with a friend",
+   "d": "Send a link and play chess together. Free, with no account and no chat.",
+   "i": "Pick your colour, send the link and play. That’s all there is to it.",
+   "let": "There’s no chat and no names are shown. Only send the link to someone you know.",
+   "kort": "Your friend",
+   "opgaf": "Your friend resigned.",
+   "T": {
+    "ik_speel": "I’ll play",
+    "wit": "White",
+    "zwart": "Black",
+    "toeval": "Surprise me",
+    "stuur": "Send the link",
+    "stuurzet": "Send your move",
+    "bericht": "Fancy a game of chess? Click the link and we can start:",
+    "zetbericht": "It’s your move:",
+    "wacht": "Send the link and wait for your friend to open it.",
+    "jij": "It’s your move.",
+    "zij": "It’s your friend’s move.",
+    "online": "Your friend is here",
+    "weg": "Your friend is away. Send your move in a message.",
+    "op": "Resign",
+    "zeker": "Do you really want to resign?",
+    "win": "You win!",
+    "verlies": "Your friend wins.",
+    "remise": "Draw.",
+    "opnieuw": "Play again",
+    "vraag": "Your friend wants another game!",
+    "kijk": "Review the game with your coach",
+    "fout": "This link isn’t right. Ask your friend to send it again, or start a game yourself.",
+    "schaak": "Check!",
+    "promo": "Choose a piece",
+    "reden": [
+     "Checkmate.",
+     "Stalemate.",
+     "Not enough pieces left to checkmate.",
+     "The same position three times.",
+     "Fifty moves without a pawn move or capture.",
+     "Resignation."
+    ]
+   }
+  }
  },
  "es": {
   "dir": "es/aprende/",
@@ -1395,7 +1483,51 @@
   "meld": [
    "¿Algo no funciona?",
    "¿Qué ha pasado?"
-  ]
+  ],
+  "vriend": {
+   "s": "jugar-con-un-amigo",
+   "n": "Juega con un amigo",
+   "t": "Jugar al ajedrez con un amigo",
+   "d": "Envía un enlace y jugad juntos al ajedrez. Gratis, sin cuenta y sin chat.",
+   "i": "Elige tu color, envía el enlace y a jugar. Así de fácil.",
+   "let": "No hay chat ni se ven nombres. Envía el enlace solo a alguien que conozcas.",
+   "kort": "Tu amigo",
+   "opgaf": "Tu amigo se ha rendido.",
+   "T": {
+    "ik_speel": "Juego con",
+    "wit": "Blancas",
+    "zwart": "Negras",
+    "toeval": "Sorpréndeme",
+    "stuur": "Envía el enlace",
+    "stuurzet": "Envía tu jugada",
+    "bericht": "¿Echamos una partida de ajedrez? Abre el enlace y empezamos:",
+    "zetbericht": "Te toca mover:",
+    "wacht": "Envía el enlace y espera a que tu amigo lo abra.",
+    "jij": "Te toca mover.",
+    "zij": "Le toca a tu amigo.",
+    "online": "Tu amigo está aquí",
+    "weg": "Tu amigo no está ahora. Envíale tu jugada en un mensaje.",
+    "op": "Rendirse",
+    "zeker": "¿Seguro que quieres rendirte?",
+    "win": "¡Has ganado!",
+    "verlies": "Gana tu amigo.",
+    "remise": "Tablas.",
+    "opnieuw": "Otra partida",
+    "vraag": "¡Tu amigo quiere otra partida!",
+    "kijk": "Repasa la partida con tu maestro",
+    "fout": "Este enlace no es correcto. Pide a tu amigo que lo envíe otra vez o empieza tú una partida.",
+    "schaak": "¡Jaque!",
+    "promo": "Elige una pieza",
+    "reden": [
+     "Jaque mate.",
+     "Rey ahogado.",
+     "No quedan piezas suficientes para dar mate.",
+     "La misma posición tres veces.",
+     "Cincuenta jugadas sin mover peón ni capturar.",
+     "Abandono."
+    ]
+   }
+  }
  },
  "hi": {
   "dir": "hi/seekho/",
@@ -1861,7 +1993,51 @@
   "meld": [
    "कुछ गड़बड़ है?",
    "क्या गड़बड़ हुई?"
-  ]
+  ],
+  "vriend": {
+   "s": "dost-ke-saath",
+   "n": "दोस्त के साथ खेलो",
+   "t": "दोस्त के साथ शतरंज खेलो",
+   "d": "एक लिंक भेजो और साथ में शतरंज खेलो। मुफ़्त, बिना खाते और बिना चैट के।",
+   "i": "अपना रंग चुनो, लिंक भेजो और खेलो। बस इतना ही।",
+   "let": "यहाँ चैट नहीं है और नाम नहीं दिखते। लिंक सिर्फ़ उसे भेजो जिसे तुम जानते हो।",
+   "kort": "दोस्त",
+   "opgaf": "दोस्त ने हार मान ली।",
+   "T": {
+    "ik_speel": "मेरा रंग",
+    "wit": "सफ़ेद",
+    "zwart": "काला",
+    "toeval": "कोई भी",
+    "stuur": "लिंक भेजो",
+    "stuurzet": "अपनी चाल भेजो",
+    "bericht": "शतरंज की एक बाज़ी हो जाए? लिंक खोलो और शुरू करते हैं:",
+    "zetbericht": "तुम्हारी चाल है:",
+    "wacht": "लिंक भेजो और दोस्त के खोलने का इंतज़ार करो।",
+    "jij": "तुम्हारी चाल है।",
+    "zij": "दोस्त की चाल है।",
+    "online": "दोस्त यहाँ है",
+    "weg": "दोस्त अभी यहाँ नहीं है। अपनी चाल संदेश में भेजो।",
+    "op": "हार मानो",
+    "zeker": "क्या सच में हार माननी है?",
+    "win": "तुम जीत गए!",
+    "verlies": "दोस्त जीत गया।",
+    "remise": "बाज़ी बराबर।",
+    "opnieuw": "एक और बाज़ी",
+    "vraag": "दोस्त एक और बाज़ी चाहता है!",
+    "kijk": "उस्ताद के साथ बाज़ी देखो",
+    "fout": "यह लिंक सही नहीं है। दोस्त से दोबारा भेजने को कहो या ख़ुद बाज़ी शुरू करो।",
+    "schaak": "शह!",
+    "promo": "मोहरा चुनो",
+    "reden": [
+     "शह और मात।",
+     "पात।",
+     "मात देने के लिए मोहरे काफ़ी नहीं बचे।",
+     "वही स्थिति तीन बार आई।",
+     "पचास चालों में न प्यादा चला, न कोई मोहरा पिटा।",
+     "हार मान ली।"
+    ]
+   }
+  }
  },
  "zh": {
   "dir": "zh/xue/",
@@ -2327,7 +2503,51 @@
   "meld": [
    "发现问题？",
    "哪里不对？"
-  ]
+  ],
+  "vriend": {
+   "s": "he-pengyou-xiaqi",
+   "n": "和朋友下棋",
+   "t": "和朋友一起下国际象棋",
+   "d": "发送一个链接，就能一起下棋。免费，无需账号，没有聊天。",
+   "i": "选好颜色，发送链接，就能开始。就这么简单。",
+   "let": "这里没有聊天，也不显示名字。只把链接发给你认识的人。",
+   "kort": "朋友",
+   "opgaf": "朋友认输了。",
+   "T": {
+    "ik_speel": "我执",
+    "wit": "白方",
+    "zwart": "黑方",
+    "toeval": "随机",
+    "stuur": "发送链接",
+    "stuurzet": "发送这步棋",
+    "bericht": "来下盘国际象棋吗？点开链接就能开始：",
+    "zetbericht": "轮到你走了：",
+    "wacht": "发送链接，等朋友打开。",
+    "jij": "轮到你走。",
+    "zij": "轮到朋友走。",
+    "online": "朋友在线",
+    "weg": "朋友暂时不在。把这步棋发消息给他吧。",
+    "op": "认输",
+    "zeker": "真的要认输吗？",
+    "win": "你赢了！",
+    "verlies": "朋友赢了。",
+    "remise": "和棋。",
+    "opnieuw": "再来一盘",
+    "vraag": "朋友想再来一盘！",
+    "kijk": "和教练一起复盘",
+    "fout": "这个链接不对。请朋友重新发送，或者自己开一盘。",
+    "schaak": "将军！",
+    "promo": "选择棋子",
+    "reden": [
+     "将死。",
+     "逼和。",
+     "双方剩下的棋子不足以将死。",
+     "同一局面出现三次。",
+     "五十回合没有走兵也没有吃子。",
+     "认输。"
+    ]
+   }
+  }
  },
  "yue": {
   "dir": "yue/xue/",
@@ -2793,7 +3013,51 @@
   "meld": [
    "有嘢唔妥？",
    "邊度唔妥？"
-  ]
+  ],
+  "vriend": {
+   "s": "tung-pangyau-jukkei",
+   "n": "同朋友捉棋",
+   "t": "同朋友一齐捉國際象棋",
+   "d": "傳條連結，就可以一齊捉棋。免費，唔使帳戶，冇聊天功能。",
+   "i": "揀好顏色，傳條連結，就可以開始。就係咁簡單。",
+   "let": "呢度冇聊天，亦唔會顯示名。淨係傳條連結畀你識嘅人。",
+   "kort": "朋友",
+   "opgaf": "朋友認輸咗。",
+   "T": {
+    "ik_speel": "我用",
+    "wit": "白方",
+    "zwart": "黑方",
+    "toeval": "隨機",
+    "stuur": "傳送連結",
+    "stuurzet": "傳送呢步棋",
+    "bericht": "捉返盤國際象棋好冇？撳條連結就可以開始：",
+    "zetbericht": "輪到你行喇：",
+    "wacht": "傳條連結，等朋友打開。",
+    "jij": "輪到你行。",
+    "zij": "輪到朋友行。",
+    "online": "朋友喺度",
+    "weg": "朋友暫時唔喺度。用訊息傳呢步棋畀佢啦。",
+    "op": "認輸",
+    "zeker": "真係要認輸？",
+    "win": "你贏咗！",
+    "verlies": "朋友贏咗。",
+    "remise": "和棋。",
+    "opnieuw": "再捉一盤",
+    "vraag": "朋友想再捉一盤！",
+    "kijk": "同教練一齊覆盤",
+    "fout": "呢條連結唔啱。叫朋友再傳一次，或者自己開一盤。",
+    "schaak": "將軍！",
+    "promo": "揀隻棋",
+    "reden": [
+     "將死。",
+     "逼和。",
+     "剩低嘅棋子唔夠將死對方。",
+     "同一個局面出現咗三次。",
+     "五十個回合冇行兵又冇食子。",
+     "認輸。"
+    ]
+   }
+  }
  },
  "fr": {
   "dir": "fr/apprendre/",
@@ -3259,7 +3523,51 @@
   "meld": [
    "Un problème ?",
    "Que s’est-il passé ?"
-  ]
+  ],
+  "vriend": {
+   "s": "jouer-avec-un-ami",
+   "n": "Joue avec un ami",
+   "t": "Jouer aux échecs avec un ami",
+   "d": "Envoie un lien et jouez ensemble aux échecs. Gratuit, sans compte et sans messagerie.",
+   "i": "Choisis ta couleur, envoie le lien et joue. C’est tout.",
+   "let": "Il n’y a pas de messagerie et aucun nom n’est affiché. N’envoie le lien qu’à quelqu’un que tu connais.",
+   "kort": "Ton ami",
+   "opgaf": "Ton ami a abandonné.",
+   "T": {
+    "ik_speel": "Je joue avec",
+    "wit": "Blancs",
+    "zwart": "Noirs",
+    "toeval": "Surprends-moi",
+    "stuur": "Envoie le lien",
+    "stuurzet": "Envoie ton coup",
+    "bericht": "Une petite partie d’échecs ? Clique sur le lien et on commence :",
+    "zetbericht": "C’est à toi de jouer :",
+    "wacht": "Envoie le lien et attends que ton ami l’ouvre.",
+    "jij": "C’est à toi de jouer.",
+    "zij": "C’est à ton ami de jouer.",
+    "online": "Ton ami est là",
+    "weg": "Ton ami n’est pas là. Envoie-lui ton coup par message.",
+    "op": "Abandonner",
+    "zeker": "Tu veux vraiment abandonner ?",
+    "win": "Tu as gagné !",
+    "verlies": "Ton ami gagne.",
+    "remise": "Partie nulle.",
+    "opnieuw": "Encore une partie",
+    "vraag": "Ton ami veut rejouer !",
+    "kijk": "Revois la partie avec ton coach",
+    "fout": "Ce lien n’est pas bon. Demande à ton ami de le renvoyer, ou lance toi-même une partie.",
+    "schaak": "Échec !",
+    "promo": "Choisis une pièce",
+    "reden": [
+     "Échec et mat.",
+     "Pat.",
+     "Plus assez de pièces pour mater.",
+     "Trois fois la même position.",
+     "Cinquante coups sans coup de pion ni prise.",
+     "Abandon."
+    ]
+   }
+  }
  },
  "ta": {
   "dir": "ta/karpom/",
@@ -3725,7 +4033,51 @@
   "meld": [
    "ஏதாவது தவறா?",
    "என்ன நடந்தது?"
-  ]
+  ],
+  "vriend": {
+   "s": "nanbarudan-vilaiyadu",
+   "n": "நண்பருடன் ஆடு",
+   "t": "நண்பருடன் சதுரங்கம் ஆடு",
+   "d": "ஒரு இணைப்பை அனுப்பி சேர்ந்து சதுரங்கம் ஆடுங்கள். இலவசம், கணக்கு வேண்டாம், அரட்டை இல்லை.",
+   "i": "நிறத்தைத் தேர்ந்தெடு, இணைப்பை அனுப்பு, ஆடு. அவ்வளவுதான்.",
+   "let": "அரட்டை இல்லை, பெயர்கள் தெரியாது. உனக்குத் தெரிந்தவருக்கு மட்டும் இணைப்பை அனுப்பு.",
+   "kort": "நண்பர்",
+   "opgaf": "நண்பர் விட்டுக்கொடுத்தார்.",
+   "T": {
+    "ik_speel": "என் நிறம்",
+    "wit": "வெள்ளை",
+    "zwart": "கருப்பு",
+    "toeval": "எதுவானாலும்",
+    "stuur": "இணைப்பை அனுப்பு",
+    "stuurzet": "உன் நகர்வை அனுப்பு",
+    "bericht": "ஒரு சதுரங்க ஆட்டம் ஆடலாமா? இணைப்பைத் திற, தொடங்கலாம்:",
+    "zetbericht": "உன் முறை:",
+    "wacht": "இணைப்பை அனுப்பி, நண்பர் திறக்கும் வரை காத்திரு.",
+    "jij": "உன் முறை.",
+    "zij": "நண்பரின் முறை.",
+    "online": "நண்பர் இங்கே இருக்கிறார்",
+    "weg": "நண்பர் இப்போது இல்லை. உன் நகர்வைச் செய்தியாக அனுப்பு.",
+    "op": "விட்டுக்கொடு",
+    "zeker": "உண்மையில் விட்டுக்கொடுக்க வேண்டுமா?",
+    "win": "நீ வென்றாய்!",
+    "verlies": "நண்பர் வென்றார்.",
+    "remise": "சமன்.",
+    "opnieuw": "இன்னொரு ஆட்டம்",
+    "vraag": "நண்பர் இன்னொரு ஆட்டம் கேட்கிறார்!",
+    "kijk": "பயிற்சியாளருடன் ஆட்டத்தைப் பார்",
+    "fout": "இந்த இணைப்பு சரியில்லை. நண்பரை மீண்டும் அனுப்பச் சொல், அல்லது நீயே ஒரு ஆட்டம் தொடங்கு.",
+    "schaak": "முற்றுகை!",
+    "promo": "ஒரு காயைத் தேர்ந்தெடு",
+    "reden": [
+     "இறுதி முற்றுகை.",
+     "முடக்கம்.",
+     "முற்றுகையிடப் போதுமான காய்கள் இல்லை.",
+     "அதே நிலை மூன்று முறை வந்தது.",
+     "ஐம்பது நகர்வுகளில் சிப்பாய் நகரவில்லை, எதுவும் வெட்டப்படவில்லை.",
+     "விட்டுக்கொடுக்கப்பட்டது."
+    ]
+   }
+  }
  },
  "bn": {
   "dir": "bn/sekho/",
@@ -4191,7 +4543,51 @@
   "meld": [
    "কোনো ভুল চোখে পড়ল?",
    "কী হয়েছে?"
-  ]
+  ],
+  "vriend": {
+   "s": "bondhur-sathe",
+   "n": "বন্ধুর সঙ্গে খেলো",
+   "t": "বন্ধুর সঙ্গে দাবা খেলো",
+   "d": "একটা লিঙ্ক পাঠাও আর একসঙ্গে দাবা খেলো। বিনামূল্যে, অ্যাকাউন্ট ছাড়া, চ্যাট ছাড়া।",
+   "i": "রং বেছে নাও, লিঙ্ক পাঠাও আর খেলো। ব্যস, এইটুকুই।",
+   "let": "এখানে চ্যাট নেই, নামও দেখা যায় না। শুধু চেনা কাউকে লিঙ্ক পাঠাও।",
+   "kort": "বন্ধু",
+   "opgaf": "বন্ধু হার মেনেছে।",
+   "T": {
+    "ik_speel": "আমার রং",
+    "wit": "সাদা",
+    "zwart": "কালো",
+    "toeval": "যেকোনোটা",
+    "stuur": "লিঙ্ক পাঠাও",
+    "stuurzet": "তোমার চাল পাঠাও",
+    "bericht": "এক দান দাবা হবে নাকি? লিঙ্কটা খোলো, শুরু করি:",
+    "zetbericht": "তোমার চাল:",
+    "wacht": "লিঙ্ক পাঠাও আর বন্ধুর খোলার অপেক্ষা করো।",
+    "jij": "তোমার চাল।",
+    "zij": "বন্ধুর চাল।",
+    "online": "বন্ধু এখানে আছে",
+    "weg": "বন্ধু এখন নেই। তোমার চালটা মেসেজে পাঠাও।",
+    "op": "হার মানো",
+    "zeker": "সত্যিই হার মানবে?",
+    "win": "তুমি জিতেছ!",
+    "verlies": "বন্ধু জিতেছে।",
+    "remise": "খেলা ড্র।",
+    "opnieuw": "আরেক দান",
+    "vraag": "বন্ধু আরেক দান খেলতে চায়!",
+    "kijk": "কোচের সঙ্গে খেলাটা দেখো",
+    "fout": "লিঙ্কটা ঠিক নেই। বন্ধুকে আবার পাঠাতে বলো, নয়তো নিজেই একটা খেলা শুরু করো।",
+    "schaak": "কিস্তি!",
+    "promo": "একটা ঘুঁটি বেছে নাও",
+    "reden": [
+     "কিস্তিমাত।",
+     "চালমাত।",
+     "মাত করার মতো ঘুঁটি আর নেই।",
+     "একই অবস্থান তিনবার এসেছে।",
+     "পঞ্চাশ চালে বোড়ে নড়েনি, কোনো ঘুঁটি কাটাও পড়েনি।",
+     "হার মেনে নেওয়া হয়েছে।"
+    ]
+   }
+  }
  },
  "mr": {
   "dir": "mr/shika/",
@@ -4657,7 +5053,51 @@
   "meld": [
    "काही चुकलंय का?",
    "काय झालं?"
-  ]
+  ],
+  "vriend": {
+   "s": "mitrasobat-khel",
+   "n": "मित्रासोबत खेळ",
+   "t": "मित्रासोबत बुद्धिबळ खेळ",
+   "d": "एक लिंक पाठव आणि एकत्र बुद्धिबळ खेळा. मोफत, खात्याशिवाय आणि चॅटशिवाय.",
+   "i": "रंग निवड, लिंक पाठव आणि खेळ. बस, एवढंच.",
+   "let": "इथे चॅट नाही आणि नावं दिसत नाहीत. लिंक फक्त ओळखीच्या व्यक्तीलाच पाठव.",
+   "kort": "मित्र",
+   "opgaf": "मित्राने हार मानली.",
+   "T": {
+    "ik_speel": "माझा रंग",
+    "wit": "पांढरा",
+    "zwart": "काळा",
+    "toeval": "कोणताही",
+    "stuur": "लिंक पाठव",
+    "stuurzet": "तुझी चाल पाठव",
+    "bericht": "बुद्धिबळाचा एक डाव होऊन जाऊ दे? लिंक उघड आणि सुरू करूया:",
+    "zetbericht": "तुझी चाल आहे:",
+    "wacht": "लिंक पाठव आणि मित्र ती उघडेपर्यंत थांब.",
+    "jij": "तुझी चाल आहे.",
+    "zij": "मित्राची चाल आहे.",
+    "online": "मित्र इथे आहे",
+    "weg": "मित्र आत्ता इथे नाही. तुझी चाल संदेशातून पाठव.",
+    "op": "हार मान",
+    "zeker": "खरंच हार मानायची आहे?",
+    "win": "तू जिंकलास!",
+    "verlies": "मित्र जिंकला.",
+    "remise": "डाव बरोबरीत.",
+    "opnieuw": "आणखी एक डाव",
+    "vraag": "मित्राला आणखी एक डाव हवा आहे!",
+    "kijk": "गुरूंसोबत डाव पुन्हा बघ",
+    "fout": "ही लिंक बरोबर नाही. मित्राला पुन्हा पाठवायला सांग किंवा स्वतः डाव सुरू कर.",
+    "schaak": "शह!",
+    "promo": "मोहरा निवड",
+    "reden": [
+     "शह आणि मात.",
+     "पात.",
+     "मात करायला पुरेशी मोहरी उरली नाहीत.",
+     "तीच स्थिती तीन वेळा आली.",
+     "पन्नास चालींत प्यादं हललं नाही आणि काही मारलं गेलं नाही.",
+     "हार मानली."
+    ]
+   }
+  }
  },
  "te": {
   "dir": "te/nerchuko/",
@@ -5123,7 +5563,51 @@
   "meld": [
    "ఏదైనా తప్పుందా?",
    "ఏం జరిగింది?"
-  ]
+  ],
+  "vriend": {
+   "s": "snehituditho-aadu",
+   "n": "స్నేహితుడితో ఆడు",
+   "t": "స్నేహితుడితో చదరంగం ఆడు",
+   "d": "ఒక లింక్ పంపి కలిసి చదరంగం ఆడండి. ఉచితం, ఖాతా అక్కర్లేదు, చాట్ లేదు.",
+   "i": "రంగు ఎంచుకో, లింక్ పంపు, ఆడు. అంతే.",
+   "let": "ఇక్కడ చాట్ లేదు, పేర్లు కనిపించవు. నీకు తెలిసినవారికి మాత్రమే లింక్ పంపు.",
+   "kort": "స్నేహితుడు",
+   "opgaf": "స్నేహితుడు ఓటమి ఒప్పుకున్నాడు.",
+   "T": {
+    "ik_speel": "నా రంగు",
+    "wit": "తెలుపు",
+    "zwart": "నలుపు",
+    "toeval": "ఏదైనా సరే",
+    "stuur": "లింక్ పంపు",
+    "stuurzet": "నీ ఎత్తు పంపు",
+    "bericht": "ఒక చదరంగం ఆట ఆడదామా? లింక్ తెరువు, మొదలుపెడదాం:",
+    "zetbericht": "నీ వంతు:",
+    "wacht": "లింక్ పంపి, స్నేహితుడు తెరిచే వరకు ఆగు.",
+    "jij": "నీ వంతు.",
+    "zij": "స్నేహితుడి వంతు.",
+    "online": "స్నేహితుడు ఇక్కడే ఉన్నాడు",
+    "weg": "స్నేహితుడు ఇప్పుడు లేడు. నీ ఎత్తును సందేశంలో పంపు.",
+    "op": "ఓటమి ఒప్పుకో",
+    "zeker": "నిజంగా ఓటమి ఒప్పుకుంటావా?",
+    "win": "నువ్వు గెలిచావు!",
+    "verlies": "స్నేహితుడు గెలిచాడు.",
+    "remise": "ఆట డ్రా.",
+    "opnieuw": "ఇంకో ఆట",
+    "vraag": "స్నేహితుడు ఇంకో ఆట ఆడదామంటున్నాడు!",
+    "kijk": "కోచ్‌తో ఆటను మళ్లీ చూడు",
+    "fout": "ఈ లింక్ సరిగా లేదు. మళ్లీ పంపమని స్నేహితుడిని అడుగు, లేదా నువ్వే ఆట మొదలుపెట్టు.",
+    "schaak": "షా!",
+    "promo": "ఒక పావును ఎంచుకో",
+    "reden": [
+     "షా మాత్.",
+     "స్టేల్‌మేట్.",
+     "మాత్ చేయడానికి సరిపడా పావులు లేవు.",
+     "అదే స్థితి మూడుసార్లు వచ్చింది.",
+     "యాభై ఎత్తుల్లో బంటు కదలలేదు, ఏ పావూ పోలేదు.",
+     "ఓటమి ఒప్పుకున్నారు."
+    ]
+   }
+  }
  },
  "de": {
   "dir": "de/lernen/",
@@ -5589,7 +6073,51 @@
   "meld": [
    "Stimmt etwas nicht?",
    "Was ist passiert?"
-  ]
+  ],
+  "vriend": {
+   "s": "mit-freunden-spielen",
+   "n": "Spiel mit Freunden",
+   "t": "Schach mit Freunden spielen",
+   "d": "Schick einen Link und spielt zusammen Schach. Kostenlos, ohne Konto und ohne Chat.",
+   "i": "Farbe wählen, Link schicken, spielen. Mehr ist es nicht.",
+   "let": "Es gibt keinen Chat und keine Namen. Schick den Link nur an Leute, die du kennst.",
+   "kort": "Freundschaftsspiel",
+   "opgaf": "Die andere Seite hat aufgegeben.",
+   "T": {
+    "ik_speel": "Ich spiele mit",
+    "wit": "Weiß",
+    "zwart": "Schwarz",
+    "toeval": "Überrasch mich",
+    "stuur": "Link schicken",
+    "stuurzet": "Zug schicken",
+    "bericht": "Lust auf eine Partie Schach? Klick auf den Link und wir können anfangen:",
+    "zetbericht": "Du bist am Zug:",
+    "wacht": "Schick den Link und warte, bis er geöffnet wird.",
+    "jij": "Du bist am Zug.",
+    "zij": "Die andere Seite ist am Zug.",
+    "online": "Ihr seid beide da",
+    "weg": "Gerade ist niemand da. Schick deinen Zug als Nachricht.",
+    "op": "Aufgeben",
+    "zeker": "Willst du wirklich aufgeben?",
+    "win": "Du hast gewonnen!",
+    "verlies": "Die andere Seite gewinnt.",
+    "remise": "Remis.",
+    "opnieuw": "Noch eine Partie",
+    "vraag": "Lust auf eine Revanche? Sag ja!",
+    "kijk": "Schau dir die Partie mit deinem Coach an",
+    "fout": "Dieser Link stimmt nicht. Lass ihn dir noch einmal schicken oder starte selbst eine Partie.",
+    "schaak": "Schach!",
+    "promo": "Wähl eine Figur",
+    "reden": [
+     "Schachmatt.",
+     "Patt.",
+     "Zu wenig Figuren zum Mattsetzen.",
+     "Dreimal dieselbe Stellung.",
+     "Fünfzig Züge ohne Bauernzug oder Schlagen.",
+     "Aufgegeben."
+    ]
+   }
+  }
  },
  "pt": {
   "dir": "pt/aprender/",
@@ -6055,7 +6583,51 @@
   "meld": [
    "Algo errado?",
    "O que aconteceu?"
-  ]
+  ],
+  "vriend": {
+   "s": "jogar-com-um-amigo",
+   "n": "Jogue com um amigo",
+   "t": "Jogar xadrez com um amigo",
+   "d": "Envie um link e joguem xadrez juntos. Grátis, sem conta e sem chat.",
+   "i": "Escolha sua cor, envie o link e jogue. É só isso.",
+   "let": "Não há chat e nenhum nome aparece. Envie o link só para quem você conhece.",
+   "kort": "Seu amigo",
+   "opgaf": "Seu amigo desistiu.",
+   "T": {
+    "ik_speel": "Eu jogo com",
+    "wit": "Brancas",
+    "zwart": "Pretas",
+    "toeval": "Me surpreenda",
+    "stuur": "Enviar o link",
+    "stuurzet": "Enviar seu lance",
+    "bericht": "Que tal uma partida de xadrez? Clique no link e podemos começar:",
+    "zetbericht": "É a sua vez:",
+    "wacht": "Envie o link e espere seu amigo abrir.",
+    "jij": "É a sua vez.",
+    "zij": "É a vez do seu amigo.",
+    "online": "Seu amigo está aqui",
+    "weg": "Seu amigo não está agora. Envie seu lance por mensagem.",
+    "op": "Desistir",
+    "zeker": "Quer mesmo desistir?",
+    "win": "Você ganhou!",
+    "verlies": "Seu amigo ganhou.",
+    "remise": "Empate.",
+    "opnieuw": "Jogar de novo",
+    "vraag": "Seu amigo quer outra partida!",
+    "kijk": "Reveja a partida com seu mestre",
+    "fout": "Este link não está certo. Peça ao seu amigo para enviar de novo ou comece você uma partida.",
+    "schaak": "Xeque!",
+    "promo": "Escolha uma peça",
+    "reden": [
+     "Xeque-mate.",
+     "Rei afogado.",
+     "Não há peças suficientes para dar mate.",
+     "A mesma posição três vezes.",
+     "Cinquenta lances sem mover peão nem capturar.",
+     "Desistência."
+    ]
+   }
+  }
  },
  "tr": {
   "dir": "tr/ogren/",
@@ -6521,7 +7093,51 @@
   "meld": [
    "Bir sorun mu var?",
    "Ne oldu?"
-  ]
+  ],
+  "vriend": {
+   "s": "arkadasinla-oyna",
+   "n": "Arkadaşınla oyna",
+   "t": "Arkadaşınla satranç oyna",
+   "d": "Bir bağlantı gönder, birlikte satranç oynayın. Ücretsiz, hesapsız ve sohbetsiz.",
+   "i": "Rengini seç, bağlantıyı gönder ve oyna. Hepsi bu.",
+   "let": "Sohbet yok, isim de görünmez. Bağlantıyı yalnızca tanıdığın birine gönder.",
+   "kort": "Arkadaşın",
+   "opgaf": "Arkadaşın oyunu terk etti.",
+   "T": {
+    "ik_speel": "Rengim",
+    "wit": "Beyaz",
+    "zwart": "Siyah",
+    "toeval": "Bana sürpriz yap",
+    "stuur": "Bağlantıyı gönder",
+    "stuurzet": "Hamleni gönder",
+    "bericht": "Bir el satranca ne dersin? Bağlantıya tıkla, başlayalım:",
+    "zetbericht": "Sıra sende:",
+    "wacht": "Bağlantıyı gönder ve arkadaşının açmasını bekle.",
+    "jij": "Sıra sende.",
+    "zij": "Sıra arkadaşında.",
+    "online": "Arkadaşın burada",
+    "weg": "Arkadaşın şu an yok. Hamleni mesajla gönder.",
+    "op": "Terk et",
+    "zeker": "Oyunu gerçekten bırakmak istiyor musun?",
+    "win": "Kazandın!",
+    "verlies": "Arkadaşın kazandı.",
+    "remise": "Berabere.",
+    "opnieuw": "Bir oyun daha",
+    "vraag": "Arkadaşın bir oyun daha istiyor!",
+    "kijk": "Oyunu hocanla incele",
+    "fout": "Bu bağlantı doğru değil. Arkadaşından yeniden göndermesini iste ya da kendin bir oyun başlat.",
+    "schaak": "Şah!",
+    "promo": "Bir taş seç",
+    "reden": [
+     "Şah mat.",
+     "Pat.",
+     "Mat etmek için yeterli taş kalmadı.",
+     "Aynı konum üç kez tekrarlandı.",
+     "Piyon hamlesi ya da taş alma olmadan elli hamle.",
+     "Oyun terk edildi."
+    ]
+   }
+  }
  },
  "ar": {
   "dir": "ar/taallam/",
@@ -6988,7 +7604,51 @@
   "meld": [
    "هل يوجد خطأ؟",
    "ماذا حدث؟"
-  ]
+  ],
+  "vriend": {
+   "s": "ilab-maa-sadiq",
+   "n": "العب مع صديق",
+   "t": "العب الشطرنج مع صديق",
+   "d": "أرسل رابطًا والعبا الشطرنج معًا. مجانًا، بلا حساب وبلا دردشة.",
+   "i": "اختر لونك، أرسل الرابط والعب. هذا كل شيء.",
+   "let": "لا توجد دردشة ولا تظهر أسماء. أرسل الرابط فقط إلى شخص تعرفه.",
+   "kort": "صديقك",
+   "opgaf": "انسحب صديقك.",
+   "T": {
+    "ik_speel": "ألعب بـ",
+    "wit": "الأبيض",
+    "zwart": "الأسود",
+    "toeval": "فاجئني",
+    "stuur": "أرسل الرابط",
+    "stuurzet": "أرسل نقلتك",
+    "bericht": "ما رأيك في مباراة شطرنج؟ اضغط على الرابط ولنبدأ:",
+    "zetbericht": "حان دورك:",
+    "wacht": "أرسل الرابط وانتظر حتى يفتحه صديقك.",
+    "jij": "حان دورك.",
+    "zij": "الدور على صديقك.",
+    "online": "صديقك هنا",
+    "weg": "صديقك غير موجود الآن. أرسل نقلتك في رسالة.",
+    "op": "انسحب",
+    "zeker": "هل تريد الانسحاب فعلًا؟",
+    "win": "لقد فزت!",
+    "verlies": "فاز صديقك.",
+    "remise": "تعادل.",
+    "opnieuw": "مباراة أخرى",
+    "vraag": "صديقك يريد مباراة أخرى!",
+    "kijk": "راجع المباراة مع مدربك",
+    "fout": "هذا الرابط غير صحيح. اطلب من صديقك إرساله مرة أخرى أو ابدأ مباراة بنفسك.",
+    "schaak": "كش!",
+    "promo": "اختر قطعة",
+    "reden": [
+     "كش مات.",
+     "خنق.",
+     "لا تكفي القطع الباقية لإعطاء كش مات.",
+     "تكرّر الوضع نفسه ثلاث مرات.",
+     "خمسون نقلة بلا نقلة بيدق ولا أخذ.",
+     "انسحاب."
+    ]
+   }
+  }
  },
  "in": {
   "dir": "in/learn/",
@@ -7454,6 +8114,50 @@
   "meld": [
    "Something wrong?",
    "What went wrong?"
-  ]
+  ],
+  "vriend": {
+   "s": "play-with-a-friend",
+   "n": "Play with a friend",
+   "t": "Play chess with a friend",
+   "d": "Send a link and play chess together. Free, with no account and no chat.",
+   "i": "Pick your colour, send the link and play. That’s all there is to it.",
+   "let": "There’s no chat and no names are shown. Only send the link to someone you know.",
+   "kort": "Your friend",
+   "opgaf": "Your friend resigned.",
+   "T": {
+    "ik_speel": "I’ll play",
+    "wit": "White",
+    "zwart": "Black",
+    "toeval": "Surprise me",
+    "stuur": "Send the link",
+    "stuurzet": "Send your move",
+    "bericht": "Fancy a game of chess? Click the link and we can start:",
+    "zetbericht": "It’s your move:",
+    "wacht": "Send the link and wait for your friend to open it.",
+    "jij": "It’s your move.",
+    "zij": "It’s your friend’s move.",
+    "online": "Your friend is here",
+    "weg": "Your friend is away. Send your move in a message.",
+    "op": "Resign",
+    "zeker": "Do you really want to resign?",
+    "win": "You win!",
+    "verlies": "Your friend wins.",
+    "remise": "Draw.",
+    "opnieuw": "Play again",
+    "vraag": "Your friend wants another game!",
+    "kijk": "Review the game with your coach",
+    "fout": "This link isn’t right. Ask your friend to send it again, or start a game yourself.",
+    "schaak": "Check!",
+    "promo": "Choose a piece",
+    "reden": [
+     "Checkmate.",
+     "Stalemate.",
+     "Not enough pieces left to checkmate.",
+     "The same position three times.",
+     "Fifty moves without a pawn move or capture.",
+     "Resignation."
+    ]
+   }
+  }
  }
 }

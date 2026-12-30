@@ -1,4 +1,6 @@
 // Teksten van "Jouw week", de uitdaging van de dag en rang 4 tot 6, in alle talen. De Nederlandse zinnen staan letterlijk in bron.html.
+import {readFileSync} from 'node:fs';
+const NAAM={nl:'Vriend',en:'Friend',in:'Friend',es:'Amigo',fr:'Ami',de:'Freund',pt:'Amigo',tr:'Arkadaş',ar:'الصديق',zh:'朋友',yue:'朋友',hi:'दोस्त',ta:'நண்பர்',bn:'বন্ধু',mr:'मित्र',te:'స్నేహితుడు'};
 const NL=['Drakentemmer','Maarschalk','Legende','Je bent verder geraakt dan de meesten. Geniet er even van.','Jouw week','Los vandaag vijf oefeningen op of speel een partij. Dan telt deze dag mee.','Vandaag telt mee. Tot morgen!','Oefen vier dagen in een week en je krijgt een schild.','Uitdaging van vandaag','Schilden'];
 export const TERUG=Object.fromEntries(`en|Dragon Tamer|Marshal|Legend|You’ve come further than most. Take a moment to enjoy it.|Your week|Solve five exercises or play a game today and this day counts.|Today counts. See you tomorrow!|Practise on four days in a week and you earn a shield.|Today’s challenge|Shields
 es|Domador de dragones|Mariscal|Leyenda|Has llegado más lejos que la mayoría. Disfrútalo un momento.|Tu semana|Resuelve hoy cinco ejercicios o juega una partida y este día contará.|El día de hoy cuenta. ¡Hasta mañana!|Practica cuatro días en una semana y ganarás un escudo.|El reto de hoy|Escudos
@@ -16,4 +18,6 @@ bn|ড্রাগন-বশকারী|সেনাপতি|কিংবদ�
 mr|ड्रॅगन-विजेता|सरदार|दंतकथा|बहुतेकांपेक्षा तू पुढे आला आहेस. जरा आनंद घे.|तुझा आठवडा|आज पाच सराव सोडव किंवा एक डाव खेळ, मग हा दिवस मोजला जाईल.|आजचा दिवस मोजला. उद्या भेटू!|आठवड्यात चार दिवस सराव कर आणि एक ढाल मिळव.|आजचं आव्हान|ढाली
 te|డ్రాగన్ విజేత|సేనాని|దిగ్గజం|చాలామంది కంటే నువ్వు ముందుకు వచ్చావు. కాస్త ఆనందించు.|నీ వారం|ఈరోజు ఐదు సాధనలు పూర్తి చెయ్ లేదా ఒక ఆట ఆడు, ఈ రోజు లెక్కలోకి వస్తుంది.|ఈరోజు లెక్కలోకి వచ్చింది. రేపు కలుద్దాం!|వారంలో నాలుగు రోజులు సాధన చేస్తే ఒక డాలు వస్తుంది.|ఈరోజు సవాలు|డాళ్లు`.split('\n').map(r=>{const [l,...t]=r.split('|');if(t.length!==NL.length)throw Error('terugkeer.mjs: '+l+' '+t.length);return [l,t]}));
 TERUG.nl=NL;
+/* De kaart bij Spelen en de partij met een vriend: zelfde woorden als op de eigen pagina. */
+{const X=JSON.parse(readFileSync(new URL('uitleg.json',import.meta.url),'utf8')),W=l=>[NAAM[l],X[l].vriend.opgaf,X[l].vriend.n,X[l].vriend.d],nl=W('nl');for(const l in TERUG)if(l!=='nl')TERUG[l].push(...W(l));NL.push(...nl)}
 export const terugLijst=(t,q)=>NL.map((z,i)=>["'"+z+"'",q(t[i])]);
