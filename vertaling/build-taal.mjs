@@ -16,7 +16,7 @@ const sentence=u=>{ // één zin of tekstdeel zonder spaties rond
  const [k,q,p]=tplP(u);if(D[k]===undefined&&q.length&&p.length&&!/[a-zà-ÿ]{2,}/i.test(k))D[k]=k;if(D[k]===undefined)return null;
  let qi=0,pi=0;return D[k]==='∅'?'':esFix(D[k].replace(/§([¹²³⁴⁵⁶]?)/g,(_,n)=>q[n?'¹²³⁴⁵⁶'.indexOf(n):qi++]).replace(/([ωΩ])([1-9]?)(?!\d)/g,(_,c,n)=>{const x=p[n?n-1:pi++];return c==='Ω'?cap(EN[x.toLowerCase()]):EN[x.toLowerCase()]}));
 };
-const around=(t,f)=>{const a=/^\s*/.exec(t)[0],b=/\s*$/.exec(t.slice(a.length))[0],u=t.slice(a.length,t.length-b.length);if(!u)return t;const r=f(u);if(r===null)return null;return (r===''||/^[.,;:!?\u3000-\u9fff\uff00-\uffef“（]/.test(r)?'':a)+r+(r===''||/[\u3000-\u9fff\uff00-\uffef”）]$/.test(r)?'':b)};
+const around=(t,f)=>{const a=/^\s*/.exec(t)[0],b=/\s*$/.exec(t.slice(a.length))[0],u=t.slice(a.length,t.length-b.length);if(!u)return t;const r=f(u);if(r===null)return null;return (r===''||/^[.,;:!?؛،؟»\u3000-\u9fff\uff00-\uffef“（]/.test(r)?'':a)+r+(r===''||/[\u3000-\u9fff\uff00-\uffef”）]$/.test(r)?'':b)};
 /* Losse woorden: enkel op plaatsen waar het echt om tekst gaat. */
 const WORD={...EN,...T.woorden};
 const KEY=/(\bid:|lesson\(|game\(|puzzles\(|recap\(|\[true,|\[false,|opening:|bot:|:\[|img|"kind":|"mod":)\s*$/;
@@ -112,6 +112,11 @@ build();
  let h=own(fs.readFileSync(E+'index.html','utf8'));const js=/<script type="module">([\s\S]*?)<\/script>/.exec(h)[1];h=h.replace(/'sha256-[^']+'/,"'sha256-"+crypto.createHash('sha256').update(js).digest('base64')+"'");
  h=h.replace(/https:\/\/schaakacademie\.be\/assets\/schaakacademie-domain-logo\.webp/g,NLS+L+'/assets/chesselot-logo.webp').replace(/<link rel="apple-touch-icon"[^>]*>/,'<link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa-icon-180.png">').replace('content="Schaakacademie"','content="Chesselot"').replace(/<script defer src="\/pwa-install\.js"><\/script>/,'');
  h=h.replace(/<style(?![^>]*chesselot)[^>]*>[\s\S]*?<\/style>/g,recolor).replace(/theme-color" content="[^"]*"/,'theme-color" content="'+T.theme+'"');for(const f of ['beginner.css','site-info.css'])fs.writeFileSync(E+f,recolor(fs.readFileSync(E+f,'utf8')));
+ /* Van rechts naar links (Arabisch): stijlen spiegelen, het bord zelf blijft gewoon. */
+ if(T.dir==='rtl'){const spiegel=(await import('rtlcss')).default,om=c=>spiegel.process(c.replace(/(^|[{}])(\s*)([^{}@]*\.(?:coord|square|piece|board-arrows|preview|rank|file)(?![\w-])[^{}]*)(?=\{)/g,(_,a,b,sel)=>a+b+'/*rtl:ignore*/'+sel));
+  h=h.replace(/(<style[^>]*>)([\s\S]*?)(<\/style>)/g,(_,a,b,c)=>a+om(b)+c).replace(/px;padding-left:'\+x\(k\)/g,"px;padding-right:'+x(k)");for(const f of ['beginner.css','site-info.css'])fs.writeFileSync(E+f,om(fs.readFileSync(E+f,'utf8')));
+  {const oud="(color(p)==='w'?'الأبيض ':'الأسود ')+names[type(p)]";if(T.lang==='ar'){if(!h.includes(oud))throw Error('stuktitel');h=h.replace(oud,()=>"names[type(p)]+' '+(color(p)==='w'?(type(p)==='R'?'بيضاء':'أبيض'):(type(p)==='R'?'سوداء':'أسود'))")}}
+  const j3=/<script type="module">([\s\S]*?)<\/script>/.exec(h)[1];h=h.replace(/'sha256-[^']+'/,"'sha256-"+crypto.createHash('sha256').update(j3).digest('base64')+"'")}
  /* Editie onder een ander merk, bijvoorbeeld Chess Mahal voor de Indiase talen. */
  if(T.merk){const M=T.merk;h=h.replace(/chesselot-logo\.webp" width="760" height="180"/g,M.logo+'" width="'+M.w+'" height="'+M.h+'"').replace(/chesselot-logo\.webp/g,M.logo).replace(/\bChesselot\b/g,M.naam);const j2=/<script type="module">([\s\S]*?)<\/script>/.exec(h)[1];h=h.replace(/'sha256-[^']+'/,"'sha256-"+crypto.createHash('sha256').update(j2).digest('base64')+"'")}
  fs.writeFileSync(E+'index.html',h)}
