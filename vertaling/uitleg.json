@@ -5124,5 +5124,471 @@
    "ఏదైనా తప్పుందా?",
    "ఏం జరిగింది?"
   ]
+ },
+ "de": {
+  "dir": "de/lernen/",
+  "base": "https://schaakacademie.be/de/lernen/",
+  "rel": "../",
+  "theme": "#3a1220",
+  "site": "Chesselot auf Deutsch",
+  "logo": [
+   "assets/chesselot-logo.webp",
+   760,
+   180
+  ],
+  "home": "Startseite",
+  "index": [
+   "Schachregeln",
+   "Schachregeln: So zieht jede Figur",
+   "Alle Schachregeln kurz erklärt, jede mit einem klaren Brett. Für Kinder und Anfänger."
+  ],
+  "about": [
+   "about.html",
+   "Über uns"
+  ],
+  "cta": "Kostenlos üben mit dem Baron",
+  "more": "Lies auch",
+  "p": {
+   "paard": {
+    "s": "springer",
+    "n": "Der Springer",
+    "t": "Wie zieht der Springer beim Schach?",
+    "d": "Der Springer springt in L-Form: zwei Felder gerade und eins zur Seite. Schau es dir auf dem Brett an und üb kostenlos.",
+    "x": [
+     "Der Springer springt in Form eines <strong>L</strong>: zwei Felder gerade, dann eins zur Seite. Auf diesem Brett kann er auf jeden grünen Punkt.",
+     "Er ist die einzige Figur, die <strong>über andere springen</strong> darf, und landet immer auf der anderen Farbe."
+    ],
+    "q": [
+     [
+      "Wie viel ist ein Springer wert?",
+      "Ungefähr 3 Punkte, genauso viel wie ein Läufer."
+     ],
+     [
+      "Heißt er Springer oder Pferd?",
+      "Offiziell Springer. Pferd oder Rössel sagen aber viele, und jeder weiß, was gemeint ist."
+     ]
+    ]
+   },
+   "toren": {
+    "s": "turm",
+    "n": "Der Turm",
+    "t": "Wie zieht der Turm beim Schach?",
+    "d": "Der Turm zieht gerade, so weit er will. Schau es dir auf dem Brett an und üb kostenlos.",
+    "x": [
+     "Der Turm zieht <strong>gerade</strong>: nach vorn, nach hinten, nach links und nach rechts. Er darf so weit, wie er will, solange der Weg frei ist.",
+     "Schräg geht er nie, und über andere Figuren springt er auch nicht."
+    ],
+    "q": [
+     [
+      "Wie viel ist ein Turm wert?",
+      "Ungefähr 5 Punkte, mehr als ein Springer oder ein Läufer."
+     ],
+     [
+      "Wo beginnen die Türme?",
+      "In den Ecken: a1 und h1 für Weiß, a8 und h8 für Schwarz."
+     ]
+    ]
+   },
+   "loper": {
+    "s": "laeufer",
+    "n": "Der Läufer",
+    "t": "Wie zieht der Läufer beim Schach?",
+    "d": "Der Läufer zieht schräg und bleibt immer auf derselben Farbe. Schau es dir auf dem Brett an und üb kostenlos.",
+    "x": [
+     "Der Läufer zieht <strong>schräg</strong>, so weit er will.",
+     "Ein Läufer bleibt die ganze Partie auf <strong>einer einzigen Farbe</strong>. Darum hast du zwei: einen für die hellen und einen für die dunklen Felder."
+    ],
+    "q": [
+     [
+      "Wie viel ist ein Läufer wert?",
+      "Ungefähr 3 Punkte, wie ein Springer."
+     ],
+     [
+      "Darf ein Läufer springen?",
+      "Nein. Steht etwas im Weg, muss er anhalten oder es schlagen, wenn es dem Gegner gehört."
+     ]
+    ]
+   },
+   "dame": {
+    "s": "dame",
+    "n": "Die Dame",
+    "t": "Wie zieht die Dame beim Schach?",
+    "d": "Die Dame ist die stärkste Figur: gerade und schräg, so weit sie will. Schau es dir auf dem Brett an.",
+    "x": [
+     "Die Dame ist die <strong>stärkste Figur</strong>. Sie zieht gerade wie ein Turm und schräg wie ein Läufer, so weit sie will.",
+     "Springen kann sie nicht. Bring sie nicht zu früh ins Spiel, sonst wird sie übers ganze Brett gejagt."
+    ],
+    "q": [
+     [
+      "Dame oder Königin?",
+      "Schachspieler sagen Dame. Zu Hause am Küchentisch heißt sie oft Königin, gemeint ist dieselbe Figur."
+     ],
+     [
+      "Wie viel ist die Dame wert, und wo beginnt sie?",
+      "Ungefähr 9 Punkte. Sie beginnt auf ihrer eigenen Farbe: die weiße Dame auf d1, die schwarze auf d8."
+     ]
+    ]
+   },
+   "koning": {
+    "s": "koenig",
+    "n": "Der König",
+    "t": "Wie zieht der König beim Schach?",
+    "d": "Der König zieht ein Feld in jede Richtung, aber nie auf ein angegriffenes Feld. Schau es dir auf dem Brett an.",
+    "x": [
+     "Der König zieht <strong>ein einziges Feld</strong>, in jede Richtung.",
+     "Er darf nie auf ein Feld, auf dem er geschlagen werden könnte. Darum stehen zwei Könige nie direkt nebeneinander."
+    ],
+    "q": [
+     [
+      "Was tun, wenn der König angegriffen wird?",
+      "Dann steht er im Schach. Du musst sofort reagieren: wegziehen, den Angreifer schlagen oder etwas dazwischenstellen."
+     ],
+     [
+      "Darf der König manchmal zwei Felder ziehen?",
+      "Ja, ein einziges Mal: bei der <a href=\"./rochade.html\">Rochade</a>."
+     ]
+    ]
+   },
+   "pion": {
+    "s": "bauer",
+    "n": "Der Bauer",
+    "t": "Wie zieht der Bauer beim Schach?",
+    "d": "Der Bauer zieht ein Feld vor, beim ersten Zug auch zwei, und schlägt schräg. Schau es dir auf dem Brett an.",
+    "x": [
+     "Der Bauer zieht <strong>ein Feld nach vorn</strong>. Vom Startfeld aus dürfen es auch zwei sein. Zurück geht er nie.",
+     "Schlagen geht anders: <strong>ein Feld schräg nach vorn</strong>. Hier kann der Bauer auf d4 nach d5 ziehen oder auf c5 oder e5 schlagen."
+    ],
+    "q": [
+     [
+      "Was passiert, wenn ein Bauer drüben ankommt?",
+      "Er wird umgewandelt: in eine Dame, einen Turm, einen Läufer oder einen Springer. Fast immer nimmt man die Dame."
+     ],
+     [
+      "Wie viel ist ein Bauer wert?",
+      "1 Punkt."
+     ]
+    ]
+   },
+   "rokade": {
+    "s": "rochade",
+    "n": "Die Rochade",
+    "t": "Was ist die Rochade beim Schach?",
+    "d": "Bei der Rochade ziehen König und Turm in einem einzigen Zug. Lerne, wann sie erlaubt ist, mit einem klaren Brett.",
+    "x": [
+     "Bei der Rochade ziehen <strong>zwei Figuren in einem Zug</strong>. Der König geht zwei Felder auf einen Turm zu, und dieser Turm springt auf die andere Seite.",
+     "Dein König steht danach sicher, und dein Turm wacht auf. Bei der kurzen Rochade geht der König nach g1, bei der langen nach c1."
+    ],
+    "q": [
+     [
+      "Wann darf man rochieren?",
+      "Wenn König und Turm noch nicht gezogen haben und nichts dazwischensteht. Der König darf nicht im Schach stehen und nicht über ein angegriffenes Feld gehen oder darauf landen."
+     ],
+     [
+      "Darf man rochieren, wenn der Turm angegriffen ist?",
+      "Ja. Diese Regeln gelten nur für den König."
+     ]
+    ]
+   },
+   "enpassant": {
+    "s": "en-passant",
+    "n": "En passant",
+    "t": "Was bedeutet en passant beim Schach?",
+    "d": "En passant ist ein besonderer Schlagzug des Bauern, direkt nach einem Doppelschritt. So funktioniert er.",
+    "x": [
+     "Geht ein gegnerischer Bauer zwei Felder vor und landet neben deinem, darfst du ihn schlagen, <strong>als wäre er nur ein Feld gegangen</strong>.",
+     "Hier hat Schwarz gerade d7-d5 gespielt. Der weiße Bauer auf e5 schlägt schräg nach d6, und der schwarze Bauer auf d5 verschwindet vom Brett."
+    ],
+    "q": [
+     [
+      "Wann ist das erlaubt?",
+      "Nur im allernächsten Zug. Einen Zug später ist es zu spät."
+     ],
+     [
+      "Muss man en passant schlagen?",
+      "Nein, außer es ist dein einziger erlaubter Zug."
+     ]
+    ]
+   },
+   "schaakmat": {
+    "s": "schachmatt",
+    "n": "Schachmatt",
+    "t": "Was ist Schachmatt?",
+    "d": "Schachmatt heißt: Der König wird angegriffen und kann nicht mehr entkommen. Schau dir ein Beispiel an und üb gleich.",
+    "x": [
+     "Schachmatt ist es, wenn der König <strong>angegriffen wird und nicht mehr entkommen kann</strong>. Die Partie ist sofort vorbei.",
+     "Hier gibt der weiße Turm auf der letzten Reihe Schach. Der schwarze König kann nicht weg, weil ihm die eigenen Bauern im Weg stehen."
+    ],
+    "q": [
+     [
+      "Was ist der Unterschied zwischen Schach und Schachmatt?",
+      "Beim Schach lässt sich der König noch retten. Beim Schachmatt nicht mehr."
+     ],
+     [
+      "Wird der König wirklich geschlagen?",
+      "Nein. Beim Matt ist die Partie sofort zu Ende."
+     ]
+    ]
+   },
+   "pat": {
+    "s": "patt",
+    "n": "Patt",
+    "t": "Was ist Patt beim Schach?",
+    "d": "Patt heißt: Der König steht nicht im Schach, aber es gibt keinen erlaubten Zug mehr. Die Partie endet unentschieden.",
+    "x": [
+     "Patt ist es, wenn der König <strong>nicht im Schach</strong> steht, der Spieler aber <strong>keinen erlaubten Zug</strong> mehr hat. Die Partie endet unentschieden.",
+     "Hier ist Schwarz am Zug. Der König auf h8 wird nicht angegriffen, aber alle Felder um ihn herum schon."
+    ],
+    "q": [
+     [
+      "Wer gewinnt bei Patt?",
+      "Niemand. Es ist Remis, und beide bekommen einen halben Punkt."
+     ],
+     [
+      "Wie vermeide ich Patt, wenn ich gewinne?",
+      "Schau vor jedem Zug, ob dein Gegner danach noch etwas ziehen kann."
+     ]
+    ]
+   },
+   "opstelling": {
+    "s": "aufstellung",
+    "n": "Die Aufstellung",
+    "t": "Wie stellt man die Schachfiguren auf?",
+    "d": "Helles Feld rechts, Dame auf der eigenen Farbe. So stellst du das Schachbrett richtig auf.",
+    "x": [
+     "Leg das Brett so hin, dass beide Spieler <strong>unten rechts ein helles Feld</strong> haben. In die letzte Reihe kommen von außen nach innen Turm, Springer und Läufer. Dame und König stehen in der Mitte.",
+     "Die <strong>Dame steht auf ihrer eigenen Farbe</strong>: die weiße Dame auf einem hellen Feld, die schwarze auf einem dunklen. Davor stehen die acht Bauern."
+    ],
+    "q": [
+     [
+      "Wer fängt an?",
+      "Weiß macht immer den ersten Zug."
+     ],
+     [
+      "Wie viele Figuren hat jeder Spieler?",
+      "Sechzehn: acht Bauern, zwei Türme, zwei Springer, zwei Läufer, eine Dame und einen König."
+     ]
+    ]
+   },
+   "waarde": {
+    "s": "figurenwert",
+    "n": "Der Wert der Figuren",
+    "t": "Wie viel sind die Schachfiguren wert?",
+    "d": "Bauer 1, Springer 3, Läufer 3, Turm 5, Dame 9. Lerne, wann sich ein Tausch für dich lohnt.",
+    "x": [
+     "Ob sich ein Tausch lohnt, zählt man in Punkten: <strong>Bauer 1, Springer 3, Läufer 3, Turm 5 und Dame 9</strong>. Der König hat keinen Punktwert, denn ohne ihn geht es nicht.",
+     "Punkte entscheiden nicht, wer gewinnt, aber sie helfen beim Überlegen. Einen Turm für einen Springer herzugeben ist meistens ein schlechtes Geschäft."
+    ],
+    "q": [
+     [
+      "Ist ein Läufer besser als ein Springer?",
+      "Beide sind ungefähr gleich viel wert. Der Läufer mag offene Stellungen, der Springer volle."
+     ],
+     [
+      "Sehe ich die Punkte während der Partie?",
+      "Ja. Neben unserem Brett steht, wer vorn liegt, zum Beispiel +3."
+     ]
+    ]
+   },
+   "herdersmat": {
+    "s": "schaefermatt",
+    "n": "Das Schäfermatt",
+    "t": "Was ist das Schäfermatt?",
+    "d": "Das Schäfermatt ist ein Matt in vier Zügen auf f7. So funktioniert es, und so verhinderst du es.",
+    "x": [
+     "Beim Schäfermatt greifen Dame und Läufer gemeinsam <strong>f7</strong> an, den schwächsten Punkt von Schwarz. Die Züge: 1.e4 e5 2.Lc4 Sc6 3.Dh5 Sf6? 4.Dxf7 matt.",
+     "Der Läufer auf c4 deckt die Dame. Darum kann der König sie nicht schlagen."
+    ],
+    "q": [
+     [
+      "Wie verhindere ich das Schäfermatt?",
+      "Spiel nach 3.Dh5 zuerst 3...g6. Du greifst die Dame an, und f7 ist sicher. Danach ist Sf6 ein guter Zug."
+     ],
+     [
+      "Ist das ein guter Plan?",
+      "Gegen Anfänger klappt es manchmal. Kennt dein Gegner den Trick, steht deine Dame zu früh draußen und du verlierst Zeit."
+     ]
+    ]
+   },
+   "vork": {
+    "s": "gabel",
+    "n": "Die Gabel",
+    "t": "Was ist eine Gabel beim Schach?",
+    "d": "Bei einer Gabel greift eine Figur zwei andere gleichzeitig an. Schau dir eine Springergabel auf dem Brett an.",
+    "x": [
+     "Bei einer Gabel greift <strong>eine Figur zwei andere gleichzeitig an</strong>. Dein Gegner kann oft nur eine davon retten.",
+     "Hier gibt der Springer auf c7 dem König Schach und greift auch den Turm auf a8 an. Der König muss weg, und der Turm gehört dir."
+    ],
+    "q": [
+     [
+      "Welche Figur macht die besten Gabeln?",
+      "Der Springer ist gefürchtet, weil er springt und seine Opfer ihn meistens nicht zurückschlagen können. Aber jede Figur kann es, sogar ein Bauer."
+     ],
+     [
+      "Wie finde ich eine Gabel?",
+      "Such ungedeckte Figuren und dann ein Feld, von dem aus du zwei auf einmal angreifst."
+     ]
+    ]
+   },
+   "penning": {
+    "s": "fesselung",
+    "n": "Die Fesselung",
+    "t": "Was ist eine Fesselung beim Schach?",
+    "d": "Eine gefesselte Figur kann nicht weg, weil hinter ihr etwas Wichtigeres steht. Schau es dir auf dem Brett an.",
+    "x": [
+     "Eine gefesselte Figur <strong>sitzt fest</strong>, weil hinter ihr eine wichtigere Figur steht.",
+     "Hier steht der schwarze Springer zwischen deinem Turm und dem schwarzen König. Er darf nicht ziehen, sonst stünde der König im Schach."
+    ],
+    "q": [
+     [
+      "Welche Figuren können fesseln?",
+      "Läufer, Turm und Dame, weil sie auf langen Linien angreifen."
+     ],
+     [
+      "Was mache ich mit einer gefesselten Figur?",
+      "Greif sie noch einmal an, am besten mit einem Bauern. Weglaufen kann sie nicht."
+     ]
+    ]
+   },
+   "openingsregels": {
+    "s": "gut-eroeffnen",
+    "n": "Gut eröffnen",
+    "t": "Wie fängt man eine Schachpartie gut an?",
+    "d": "Drei einfache Regeln für die Eröffnung: Zentrum, Figuren, Rochade. Mit einem klaren Brett.",
+    "x": [
+     "Auswendig lernen musst du nichts. Drei Regeln reichen: <strong>Stell einen Bauern ins Zentrum, bring Springer und Läufer ins Spiel und rochiere</strong>.",
+     "Genau das hat Weiß auf diesem Brett getan: ein Bauer auf e4, ein Springer auf f3, ein Läufer auf c4 und ein sicherer König."
+    ],
+    "q": [
+     [
+      "Was ist der beste erste Zug?",
+      "1.e4 und 1.d4 sind am beliebtesten. Beide nehmen sich Raum im Zentrum."
+     ],
+     [
+      "Was sollte ich vermeiden?",
+      "Die Dame zu früh herausbringen, zweimal dieselbe Figur ziehen und den König in der Mitte lassen."
+     ]
+    ]
+   },
+   "italiaans": {
+    "s": "italienische-partie",
+    "n": "Die Italienische Partie",
+    "t": "Was ist die Italienische Partie?",
+    "d": "1.e4 e5 2.Sf3 Sc6 3.Lc4: Die Italienische Partie ist eine perfekte erste Eröffnung. Schau dir die Züge auf dem Brett an.",
+    "x": [
+     "Die Italienische Partie beginnt mit <strong>1.e4 e5 2.Sf3 Sc6 3.Lc4</strong>. Der Läufer schaut genau auf f7.",
+     "Schwarz antwortet oft mit Lc5. Beide Seiten bringen ihre Figuren schnell heraus und können bald rochieren."
+    ],
+    "q": [
+     [
+      "Ist sie gut für Anfänger?",
+      "Ja. Jeder Zug hat ein klares Ziel, und du lernst gleich, deine Figuren gut zu entwickeln."
+     ],
+     [
+      "Was spielt Weiß danach?",
+      "Oft c3 und d3, oder einfach die Rochade."
+     ]
+    ]
+   },
+   "spaans": {
+    "s": "spanische-partie",
+    "n": "Die Spanische Partie",
+    "t": "Was ist die Spanische Partie?",
+    "d": "1.e4 e5 2.Sf3 Sc6 3.Lb5: die Spanische Partie, auch Ruy Lopez genannt. Schau dir die Züge auf dem Brett an.",
+    "x": [
+     "Die Spanische Partie beginnt mit <strong>1.e4 e5 2.Sf3 Sc6 3.Lb5</strong>. Der Läufer greift den Springer an, der den Bauern auf e5 deckt.",
+     "Sie heißt auch <strong>Ruy Lopez</strong>, nach einem spanischen Priester, der sie 1561 in seinem Buch behandelte."
+    ],
+    "q": [
+     [
+      "Gewinnt Weiß sofort den Bauern auf e5?",
+      "Nein. Nach 3...a6 4.Lxc6 dxc6 5.Sxe5 holt Schwarz ihn sich mit Dd4 zurück."
+     ],
+     [
+      "Was ist anders als bei der Italienischen Partie?",
+      "Der Läufer geht nach b5 statt nach c4."
+     ]
+    ]
+   },
+   "siciliaans": {
+    "s": "sizilianische-verteidigung",
+    "n": "Die Sizilianische Verteidigung",
+    "t": "Was ist die Sizilianische Verteidigung?",
+    "d": "1.e4 c5: Schwarz sucht gleich den Kampf. Darum wählen so viele Spieler Sizilianisch.",
+    "x": [
+     "Die Sizilianische Verteidigung ist die Antwort <strong>1...c5</strong> auf 1.e4. Schwarz bewacht d4, ohne Weiß nachzumachen.",
+     "Nach 2.Sf3 und 3.d4 tauscht Schwarz den c-Bauern gegen den weißen d-Bauern. Daraus entstehen spannende Partien."
+    ],
+    "q": [
+     [
+      "Ist sie gut für Anfänger?",
+      "Du kannst sie spielen, aber es gibt sehr viele Varianten. Am Anfang ist 1...e5 einfacher."
+     ],
+     [
+      "Was ist die Najdorf-Variante?",
+      "Eine berühmte Variante, bei der Schwarz früh a6 spielt, um b5 zu kontrollieren."
+     ]
+    ]
+   }
+  },
+  "puzzel": {
+   "s": "raetsel-des-tages",
+   "n": "Rätsel des Tages",
+   "t": "Schachrätsel des Tages",
+   "d": "Jeden Tag ein neues Schachrätsel: Finde das Matt in drei Versuchen und fordere deine Freunde heraus. Kostenlos und ohne Konto.",
+   "i": "Drei Versuche. Heute haben alle dasselbe Rätsel.",
+   "m": "Morgen wartet ein neues auf dich.",
+   "k": "Mehr Schach",
+   "T": {
+    "naam": "Schachrätsel des Tages",
+    "wit": "Weiß am Zug:",
+    "zwart": "Schwarz am Zug:",
+    "mat1": "matt in einem Zug.",
+    "mat2": "matt in zwei Zügen.",
+    "goed": [
+     "Großartig, gleich beim ersten Mal!",
+     "Gefunden!",
+     "Puh, gerade noch!"
+    ],
+    "mis": "Heute nicht. Morgen neues Rätsel, neues Glück!",
+    "oplossing": "Lösung:",
+    "fout": "Nicht ganz. Schau nochmal.",
+    "nog": "Schön! Und jetzt mach den Sack zu.",
+    "gekopieerd": "Kopiert. Füg es in eine Nachricht ein!",
+    "deel": "Ergebnis teilen",
+    "stuk": {
+     "P": "Bauer",
+     "N": "Springer",
+     "B": "Läufer",
+     "R": "Turm",
+     "Q": "Dame",
+     "K": "König"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "arbeitsblaetter",
+   "n": "Arbeitsblätter",
+   "t": "Kostenlose Schach-Arbeitsblätter für Kinder zum Ausdrucken",
+   "d": "Vier kostenlose Schach-Arbeitsblätter mit Lösungen. Für Schule, Verein und Küchentisch.",
+   "i": "Vier Blätter und ein Lösungsblatt. Frei nutzbar in Schule, Verein und zu Hause.",
+   "p": "Arbeitsblätter drucken",
+   "b": [
+    "Matt in einem Zug",
+    "Wohin darf diese Figur?"
+   ],
+   "o": [
+    "Zeichne einen Pfeil für den Zug, der schachmatt setzt.",
+    "Mach ein Kreuz auf jedes Feld, auf das die Figur ziehen darf."
+   ],
+   "w": "Weiß am Zug",
+   "z": "Schwarz am Zug",
+   "naam": "Name",
+   "a": "Lösungen",
+   "blad": "Blatt"
+  },
+  "meld": [
+   "Stimmt etwas nicht?",
+   "Was ist passiert?"
+  ]
  }
 }

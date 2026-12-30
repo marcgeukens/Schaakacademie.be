@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-29",
+ "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-28",
+   "section": "Schnellschach-WM",
+   "title": "Pranav (20) landet vor Magnus Carlsen",
+   "summary": "Niemand konnte ihn schlagen: Der 20-jährige Pranav Venkatesh aus Indien holte 10 Punkte aus 13 Partien und ist Weltmeister im Schnellschach. Dabei war er nur als Nummer 45 gestartet. Magnus Carlsen fehlte am Ende ein halber Punkt.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-28",
+   "section": "Schnellschach-WM",
+   "title": "Mit einer Niederlage gestartet, mit Gold nach Hause",
+   "summary": "Lei Tingjie verlor ihre erste Partie, gab aber nicht auf. Ihre letzten vier Partien gewann sie alle. In der entscheidenden Partie lief bei Kateryna Lagno die Zeit ab, und so holte Lei den WM-Titel der Frauen.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-10",
+   "section": "Weltmeister",
+   "title": "Sindarov (21) ist der neue Weltmeister",
+   "summary": "Der 21-jährige Javokhir Sindarov besiegte Gukesh mit 7½–5½. Spiel die letzte Partie nach und such einen Moment, in dem du etwas anderes tun würdest.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
+   "extra": {
+    "label": "Partie 13 nachspielen",
+    "url": "https://worldchampionship.fide.com/game13"
+   }
+  }
+ ]
+}
