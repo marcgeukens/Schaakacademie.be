@@ -1,5 +1,6 @@
 /* Schaakklas: de leraar opent een klas met een code, leerlingen doen mee op hun eigen toestel. Geen accounts, geen chat, niets bewaard op een server.
    Leraar → klas: ondertekende berichten op kanaal klas-CODE. Leerling → leraar: losse berichten op klas-CODE-in, die enkel de leraar ontvangt. */
+import {maakSleep} from './sleep.mjs';
 const FILES='abcdefgh', W='w', B='b';
 const opp=c=>c==='w'?'b':'w', color=p=>p&&(/[A-Z]/.test(p)?'w':'b'), type=p=>p?.toUpperCase(), xy=i=>[i%8,Math.floor(i/8)], at=(x,y)=>x>=0&&x<8&&y>=0&&y<8?y*8+x:-1, sq=i=>FILES[i%8]+(8-Math.floor(i/8)), idx=s=>at(FILES.indexOf(s[0]),8-Number(s[1]));
 const knight=[[1,2],[2,1],[-1,2],[-2,1],[1,-2],[2,-1],[-1,-2],[-2,-1]],diag=[[1,1],[1,-1],[-1,1],[-1,-1]],orth=[[1,0],[-1,0],[0,1],[0,-1]],king=[...orth,...diag];
@@ -130,12 +131,12 @@ async function opentKlas(oud,kies){
  K.lijn=luister(kanaal(K.code)+'-in',vanLeerling,()=>{K.uit=K.uit||luister(kanaal(K.code),()=>{},()=>zend())});
  K.puls=setInterval(()=>{zend();leraar()},20000);history.replaceState(null,'','#leraar');
  /* Les vooraf gekozen: eerst de code tonen, met Volgende begint de les. */
- if(kies){noteer(kies[0]);K.les=kies[0];K.stappen=lesStappen(kies[0],kies[1]);K.i=-1}leraar();scrollTo(0,0);
+ if(kies){noteer(kies[0]);K.les=kies[0];K.stappen=lesStappen(kies[0],kies[1]);K.i=-1}leraar();scrollTo(0,0);if(K.scherm.k==='pauze'&&K.scherm.eind)K.pt=setTimeout(eindePauze,Math.max(500,K.scherm.eind-Date.now()));
 }
 const bewaarKlas=()=>K&&slaOp('schaakklas',{code:K.code,jwk:K.jwk,pub:K.pub,leden:[...K.leden],weg:[...K.weg],n:K.n,les:K.les,stappen:K.stappen,i:K.i,scherm:K.scherm,ant:[...K.ant],niveau:K.niveau,apart:K.apart,rap:K.rap,toer:K.toer});
 /* De hele toestand gaat telkens mee, zodat wie later binnenkomt meteen bij is. */
 async function zend(){
- if(!K)return;const j=JSON.stringify({n:++K.n,s:K.scherm,w:[...K.weg],...(K.vol.size?{v:[...K.vol]}:{}),l:actief().length}),h=b64(await crypto.subtle.sign(HA,K.priv,new TextEncoder().encode(K.code+j)));K.uit?.stuur({j,h,p:K.pub});bewaarKlas();
+ if(!K)return;if(K.scherm.k==='pauze')K.scherm.som=potTotaal();const j=JSON.stringify({n:++K.n,s:K.scherm,w:[...K.weg],...(K.vol.size?{v:[...K.vol]}:{}),l:actief().length}),h=b64(await crypto.subtle.sign(HA,K.priv,new TextEncoder().encode(K.code+j)));K.uit?.stuur({j,h,p:K.pub});bewaarKlas();
 }
 const actief=()=>[...K.leden.values()].filter(x=>Date.now()-x.t<110000);
 function vanLeerling(m){
@@ -145,10 +146,11 @@ function vanLeerling(m){
  /* Vol: enkel wie er nu echt is, telt mee. Wie wacht, probeert vanzelf opnieuw. */
  if(nieuw&&actief().length>=MAX){if(!K.vol.has(m.id)&&K.vol.size<100)K.vol.add(m.id);if(m.h)zendStraks();return}K.vol.delete(m.id);
  if(K.leden.size>150)for(const [id,y] of K.leden)if(Date.now()-y.t>110000&&id!==m.id)K.leden.delete(id);
- const x={id:m.id,f:figuur(m.f)?m.f:'blub',a:naam(m.a),t:Date.now(),p:oud?.p||0};K.leden.set(m.id,x);
+ const x={st:oud?.st||0,sx:oud?.sx||'',sp:oud?.sp||'',id:m.id,f:figuur(m.f)?m.f:'blub',a:naam(m.a),t:Date.now(),p:oud?.p||0};K.leden.set(m.id,x);
  if(m.r&&K.scherm.k==='race'&&m.r.x===K.scherm.x){x.p=Math.max(0,Math.min(99,Math.floor(Number(m.r.p))||0));x.px=m.r.x}
  if(m.z&&K.scherm.k==='vraag'&&m.z.x===K.scherm.x&&!K.scherm.toon&&/^([a-h][1-8]([a-h][1-8][qrbn]?)?|\d)$/.test(m.z.a))K.ant.set(m.id,m.z.a);
  if(m.u)toerUitslag(m.id,m.u.x,m.u.u);
+ if(m.pz&&K.scherm.k==='pauze'&&m.pz.x===K.scherm.x)pauzeBericht(m.id,x,m.pz);
  if(nieuw||m.h)zendStraks();leraarStraks();
 }
 const MAX=35;let zt=0,lt=0;const zendStraks=()=>{if(!zt)zt=setTimeout(()=>{zt=0;zend()},400)},leraarStraks=()=>{if(!lt)lt=setTimeout(()=>{lt=0;leraar()},180)};
@@ -165,7 +167,7 @@ function naarLes(){const a=K.apart;if(!a)return;K.apart=null;K.scherm=a.scherm;K
 function vrij(f=BEGIN,meer={}){if(K.les&&!meer.k)return zijbord(f);K.les=null;K.stappen=[];K.i=0;K.ant.clear();K.undo=[];kiesT=null;K.scherm={k:'bord',fen:f,vrij:1,...meer};zend();leraar()}
 function startRace(th,d,min){const l=kiesUit(deel(th,d).map(o=>BOEK.thema[th].l.indexOf(o)),40);for(const x of K.leden.values())x.p=0;K.race={th,deel:d};K.scherm={k:'race',x:nieuwNr(),th,l,eind:Date.now()+min*60000,duur:min*60000};zend();leraar();clearTimeout(K.rt);K.rt=setTimeout(stopRace,min*60000+1200)}
 function stopRace(){if(K?.scherm.k!=='race')return;clearTimeout(K.rt);const l=actief().filter(x=>x.px===K.scherm.x).sort((a,b)=>b.p-a.p);K.scherm={k:'podium',l:l.slice(0,3).map(x=>({f:x.f,a:heet(x),p:x.p})),som:l.reduce((n,x)=>n+x.p,0),alle:Object.fromEntries(l.map(x=>[x.id,x.p]))};zend();leraar();feest()}
-const kamer=pion=>(pion?'p':'')+[...crypto.getRandomValues(new Uint8Array(12))].map(x=>'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789'[x%56]).join('');
+const kamer=v=>(v===1?'p':v||'')+[...crypto.getRandomValues(new Uint8Array(12))].map(x=>'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789'[x%56]).join('');
 /* ---- Klastoernooi (Zwitsers): wie evenveel punten heeft, speelt tegen elkaar, en liefst nooit twee keer. ---- */
 const half=n=>(n>=1||!n?String(Math.floor(n)):'')+(n%1?'½':'');
 function stand(){
@@ -186,6 +188,19 @@ function toerEinde(){const l=stand();K.scherm={k:'podium',toer:1,l:l.slice(0,3).
 function toerBord(){const Z=K.toer,r=Z.rondes.at(-1);return '<div class="kl-vak kl-toer"><h2>'+T.ronde.replace('N',Z.rondes.length)+'</h2><ul>'+r.paren.map((g,i)=>'<li class="'+(g.u!=null?'klaar':g.ruzie?'ruzie':'')+'"><span>♔ '+esc(Z.leden[g.w].a)+'</span><div role="group">'+[[1,'1–0'],[.5,'½'],[0,'0–1']].map(([u,t])=>'<button type="button" data-pt="'+i+'" data-u="'+u+'" aria-pressed="'+(g.u===u)+'">'+t+'</button>').join('')+'</div><span>♚ '+esc(Z.leden[g.b].a)+'</span></li>').join('')+(r.vrij?'<li class="klaar"><span>'+esc(Z.leden[r.vrij].a)+'</span><div>+1</div><span></span></li>':'')+'</ul></div>'}
 const toerStand=()=>'<h3>'+T.stand+'</h3><ol class="kl-stand">'+stand().map(x=>'<li><img src="'+prent(x.f)+'" alt=""><span>'+esc(x.a)+'</span><b>'+half(x.p)+'</b></li>').join('')+'</ol>';
 function maakDuos(pion){const l=kiesUit(actief(),99),p={};for(let i=0;i+1<l.length;i+=2){const r=kamer(pion);p[l[i].id]=[r,'w',heet(l[i+1])];p[l[i+1].id]=[r,'b',heet(l[i])]}K.scherm={k:'duo',...(pion?{pion:1}:{}),p,rest:l.length%2?l.at(-1).id:''};zend();leraar()}
+const duoKnoppen=()=>[['r','🐎',D.spel.race],['c','🤝',D.spel.coop]].map(([m,e,n])=>'<button type="button" class="kl-knop" data-duo="'+m+'">'+e+' '+n+'</button>').join('');
+/* Pauze: leerlingen kiezen zelf; wie met een klasgenoot wil spelen, wordt hier aan iemand gekoppeld. */
+const potTotaal=()=>[...K.leden.values()].reduce((n,x)=>n+(x.sx===K.scherm.x?x.st||0:0),0);
+function startPauze(min){K.ant.clear();K.wil=new Map();K.scherm={k:'pauze',x:nieuwNr(),p:{},som:0,niv:K.niveau,eind:min?Date.now()+min*60000:0,duur:min*60000};zend();leraar();clearTimeout(K.pt);if(min)K.pt=setTimeout(eindePauze,min*60000)}
+function eindePauze(){if(K?.scherm.k!=='pauze')return;clearTimeout(K.pt);K.scherm={k:'pauzeklaar',som:potTotaal()};zend();leraar();if(K.scherm.som)feest()}
+function naPauze(){if(K.les&&K.stappen[K.i])return toonStap(K.i);K.scherm={k:'wacht'};zend();leraar()}
+function pauzeBericht(id,x,z){
+ x.sx=K.scherm.x;x.st=Math.max(0,Math.min(999,Math.floor(Number(z.n))||0));x.sp=/^(memory|weeg|doena|pad|vreemd|puzzels|[srcp])$/.test(z.s)?z.s:'';K.wil=K.wil||new Map();const p=K.scherm.p,w=/^[srcp]$/.test(z.w)?z.w:'';
+ if(!w){K.wil.delete(id);if(p[id]){delete p[id];zendStraks()}return}if(p[id])return;
+ const maat=[...K.wil].find(([i,m])=>i!==id&&m===w&&actief().some(q=>q.id===i))?.[0];if(!maat){K.wil.set(id,w);return}
+ K.wil.delete(maat);K.wil.delete(id);const r=kamer(w==='s'?'':w);p[maat]=[r,'w',heet(x)];p[id]=[r,'b',heet(K.leden.get(maat))];zend();
+}
+const SPELICOON={memory:'🃏',weeg:'⚖️',doena:'🎵',pad:'⭐',vreemd:'🔍',puzzels:'🧩',s:'♞',r:'🐎',c:'🤝',p:'♟'};
 let kiesT=null;
 const knop=(id,t,c='')=>'<button type="button" id="'+id+'" class="kl-knop '+c+'">'+t+'</button>';
 const bezig=a=>{document.body.classList.toggle('bezig',a);if(a)document.body.classList.remove('scan')};
@@ -200,6 +215,8 @@ function leraar(){
  }else if(s.k==='race'){
   const m=Math.max(10,...l.map(x=>x.px===s.x?x.p:0));bord='<div class="kl-race"><p class="kl-klok" data-eind="'+s.eind+'"></p>'+[...l].sort((a,b)=>(b.px===s.x?b.p:0)-(a.px===s.x?a.p:0)).map(x=>{const p=x.px===s.x?x.p:0;return '<div class="kl-baan"><span>'+esc(heet(x))+'</span><div><img src="'+prent(x.f)+'" alt="" style="inset-inline-start:calc('+Math.min(100,p/m*100)+'% - '+(p/m*44).toFixed(0)+'px)"></div><b>'+p+'</b></div>'}).join('')+'</div>';
  }else if(s.k==='podium')bord=podium(s);
+ else if(s.k==='pauze')bord='<div class="kl-pot"><h2>☕ '+T.pauze+'</h2>'+(s.eind?'<p class="kl-klok" data-eind="'+s.eind+'"></p>':'')+'<p class="kl-reuze">⭐ '+potTotaal()+'</p><div class="kl-meter"><i style="width:'+(potTotaal()%25*4)+'%"></i><span>'+(Math.floor(potTotaal()/25)+1)*25+' ⭐</span></div><div class="kl-bezig">'+l.map(x=>'<span><img src="'+prent(x.f)+'" alt="">'+esc(heet(x))+' <b>'+(x.sx===s.x&&SPELICOON[x.sp]||'')+'</b></span>').join('')+'</div></div>';
+ else if(s.k==='pauzeklaar')bord=potKlaar(s);
  else if(s.k==='duo'&&s.t&&K.toer)bord=toerBord();
  else if(s.k==='duo')bord='<div class="kl-vak"><h2>'+(s.pion?'♟ '+esc(D.pion.t):T.duo)+'</h2>'+(s.pion?'<p>'+esc(D.pion.d)+'</p>':'')+'<ul class="kl-duos">'+Object.entries(s.p).filter(([,v])=>v[1]==='w').map(([id,v])=>'<li>♔ '+esc(heet(K.leden.get(id)||{}))+' <b>–</b> ♚ '+esc(v[2])+'</li>').join('')+'</ul></div>';
  else bord=wachtHTML(link);
@@ -215,13 +232,15 @@ function leraar(){
  else if(s.k==='duo'&&s.t&&K.toer){const r=K.toer.rondes.at(-1),ok=r.paren.every(g=>g.u!=null);paneel='<h2>♛ '+T.toernooi+'</h2><p>'+T.toernooi_d+'</p><div class="kl-rij">'+knop('kRonde',T.volgronde,ok?'hoofd':'')+knop('kWin',T.einde)+'</div>'+toerStand()}
  else if(s.k==='podium')paneel=s.toer?toerStand()+'<div class="kl-rij">'+knop('kDip2',T.diplomas,'hoofd')+'</div>':(K.race?knop('kNog',T.nog,'hoofd'):'');
  else if(s.k==='duoklaar')paneel='<h2>'+(s.pion?'♟ '+esc(D.pion.t):T.duo)+'</h2><p>'+(s.pion?esc(D.pion.d):T.duo2)+'</p>'+knop('kDuo',T.duo,'hoofd');
+ else if(s.k==='pauze'||s.k==='pauzeklaar')paneel=knop('kNaPauze',T.terugles,'hoofd');
  else if(s.k==='zelf')paneel='<h2>'+T.zelf+'</h2><p>'+T.zelf2+'</p>';
  const les=K.les?'<nav class="kl-stappen"><strong>'+esc(lesTitel(K.les))+'</strong><div>'+K.stappen.map((x,i)=>'<button type="button" data-stap="'+i+'" class="'+(i===K.i?'aan':i<K.i?'af':'')+'" title="'+esc(x.op?T.opfris:{uitleg:T.uitleg,vraag:T.vraag,race:T.race,zelf:T.zelf,duo:T.duo,slot:T.slot}[x.k])+'">'+(x.op?'↺':{uitleg:'i',vraag:'?',race:'🐎',zelf:'✎',duo:'⚔',slot:'★'}[x.k])+'</button>').join('')+'</div><div class="kl-rij">'+knop('kVorige','‹ '+T.vorige)+(K.i<K.stappen.length-1?knop('kVolgende',T.volgende+' ›',K.apart||s.k==='vraag'&&!s.toon?'':'hoofd'):knop('kKlaar',T.klaar,'hoofd'))+'</div>'+(K.apart?'<div class="kl-rij">'+knop('kNaarLes','↩ '+T.naarles,'hoofd')+'</div>':s.k==='bord'?'':'<div class="kl-rij kl-zij">'+(s.k==='vraag'?knop('kDit','✋ '+T.dit):'')+knop('kZijLeeg','▦ '+T.leeg)+'</div>')+'</nav>':'';
  el.innerHTML='<div class="kl-leraar'+(K.teken==='zetop'&&s.k==='bord'?' opzet':'')+'"><div class="kl-links">'+bord+'</div><div class="kl-rechts">'+(DRUK?'<p class="kl-vak kl-staat fout">'+drukTekst()+'</p>':'')+qrKlein+les+(paneel?'<section class="kl-vak">'+paneel+'</section>':'')
   +'<details id="kdLes" class="kl-vak"'+(open==='kdLes'||!K.les&&!s.vrij&&!open&&s.k==='wacht'?' open':'')+'><summary>'+T.kies+'</summary><div class="kl-niveaus">'+T.niveaus.map((n,i)=>'<button type="button" data-niv="'+i+'" class="'+(i===K.niveau?'aan':'')+'" title="'+n+'" aria-label="'+(i+1)+'. '+n+'">'+(i+1)+'</button>').join('')+'</div><p class="kl-niv">'+(K.niveau+1)+' · '+T.niveaus[K.niveau]+'</p><ol class="kl-lessen">'+PLAN[K.niveau].map((c,i)=>'<li><button type="button" data-les="'+c+'" data-vorige="'+(PLAN[K.niveau][i-1]||(K.niveau?PLAN[K.niveau-1].at(-1):''))+'" class="'+(K.les===c?'aan':'')+'">'+esc(lesTitel(c))+'</button></li>').join('')+'</ol></details>'
   +(D.openingen?'<details id="kdOp" class="kl-vak"'+(open==='kdOp'?' open':'')+'><summary>'+D.openingen+'</summary>'+[...new Set(Object.keys(BOEK.opening).map(k=>k.split('-')[0]))].map(f=>{const l=Object.keys(BOEK.opening).filter(k=>k.split('-')[0]===f);return '<p class="kl-opening">'+(BOEK.opening[l[0]].w==='w'?'♙':'♟')+' '+esc(BOEK.opening[l[0]].g||'')+'</p><ol class="kl-lessen">'+l.map(k=>'<li><button type="button" data-les="op:'+k+'" data-vorige="" class="'+(K.les==='op:'+k?'aan':'')+'">'+esc(BOEK.opening[k].t)+'</button></li>').join('')+'</ol>'}).join('')+'</details>':'')
   +'<details id="kdMijn" class="kl-vak"'+(open==='kdMijn'?' open':'')+'><summary>★ '+T.mijn+'</summary>'+klasKeuze()+mijnHTML()+'</details>'
-  +'<details id="kdMeer" class="kl-vak"'+(open==='kdMeer'?' open':'')+'><summary>'+T.samen+'</summary><div class="kl-rij">'+knop('kVrij','♟ '+T.vrij)+knop('kToer','♛ '+T.toernooi)+knop('kDuo2','⚔ '+T.duo)+knop('kPion','♟ '+esc(D.pion.t))+'</div><p>🐎 '+T.race+'</p><div class="kl-rij">'+Object.keys(BOEK.thema).map(k=>'<button type="button" class="kl-knop" data-racethema="'+k+'">'+esc(BOEK.thema[k].t)+'</button>').join('')+'</div></details>'
+  +(s.k==='pauze'?'':'<details id="kdPauze" class="kl-vak"'+(open==='kdPauze'?' open':'')+'><summary>☕ '+T.pauze+'</summary><p>'+T.pauze2+'</p><div class="kl-rij">'+[5,10,15].map(m=>'<button type="button" class="kl-knop" data-pauze="'+m+'">'+m+' '+T.minuten+'</button>').join('')+'<button type="button" class="kl-knop" data-pauze="0">'+T.geentijd+'</button></div></details>')
+  +'<details id="kdMeer" class="kl-vak"'+(open==='kdMeer'?' open':'')+'><summary>'+T.samen+'</summary><div class="kl-rij">'+knop('kVrij','♟ '+T.vrij)+knop('kToer','♛ '+T.toernooi)+knop('kDuo2','⚔ '+T.duo)+knop('kPion','♟ '+esc(D.pion.t))+duoKnoppen()+'</div><p>🐎 '+T.race+'</p><div class="kl-rij">'+Object.keys(BOEK.thema).map(k=>'<button type="button" class="kl-knop" data-racethema="'+k+'">'+esc(BOEK.thema[k].t)+'</button>').join('')+'</div></details>'
   +'<details id="kdLeden" class="kl-vak"'+(open==='kdLeden'||s.k==='wacht'&&!open&&l.length?' open':'')+'><summary>'+T.leerlingen+' · '+l.length+'</summary>'+(l.length?'<div class="kl-leden">'+l.map(x=>'<button type="button" data-lid="'+x.id+'" class="'+(K.ant.has(x.id)&&s.k==='vraag'?'klaar':'')+'"><img src="'+prent(x.f)+'" alt="">'+esc(heet(x))+'</button>').join('')+'</div>':'<p>'+T.niemand+'</p>')+'</details>'
   +'<div class="kl-rij">'+knop('kRapport','▤ '+T.rapport)+knop('kDip','♕ '+T.diplomas)+knop('kSluit',T.sluit,'stil')+'</div></div></div>';
  bindLeraar(pos);klokje();qr(link);
@@ -230,6 +249,7 @@ const toonCode=c=>c.slice(0,3)+' '+c.slice(3);
 const wachtHTML=link=>'<div class="kl-wacht"><p>'+T.scan+'</p><p class="kl-adres">'+esc((location.host+location.pathname).replace(/\.html$/,'.html'))+'</p><p class="kl-reuzecode">'+toonCode(K.code)+'</p><div id="kQr"></div></div>';
 let qrLink='',qrSvg='';async function qr(link){const q=$('#kQr');if(!q)return;if(qrLink!==link){const {default:m}=await import(D.app+'vendor/qrcode/qrcode.mjs'),c=m(0,'M');c.addData(link);c.make();qrLink=link;qrSvg=c.createSvgTag({cellSize:4,margin:3,scalable:true})}const nu=$('#kQr');if(nu)nu.innerHTML=qrSvg}
 const podium=s=>'<div class="kl-podium"><h2>'+T.podium+'</h2><div>'+[1,0,2].filter(i=>s.l[i]).map(i=>'<figure class="p'+(i+1)+'"><img src="'+prent(s.l[i].f,'blij')+'" alt=""><figcaption>'+esc(s.l[i].a)+'<b>'+s.l[i].p+'</b></figcaption><span>'+(i+1)+'</span></figure>').join('')+'</div>'+(s.toer?'':'<p>'+T.samengoed.replace('N',s.som)+'</p>')+'</div>';
+const potKlaar=s=>'<div class="kl-pot"><h2>☕ '+T.pauze+'</h2><p class="kl-reuze">⭐ '+s.som+'</p><p class="kl-groot">'+T.sterren.replace('N',s.som)+'</p></div>';
 let kt=0;function klokje(){clearInterval(kt);const f=()=>{const k=el.querySelector('.kl-klok');if(!k)return clearInterval(kt);const s=Math.max(0,Math.ceil((+k.dataset.eind-Date.now())/1000));k.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};f();kt=setInterval(f,500)}
 function bindLeraar(pos){
  const s=K.scherm,op=(id,f)=>{const e=$('#'+id);if(e)e.onclick=f},tk=t=>()=>{K.teken=t;kiesT=null;leraar()},wijzig=x=>{K.undo.push({fen:s.fen,laatst:s.laatst,pijl:s.pijl,kleur:s.kleur});Object.assign(s,x);kiesT=null;zend();leraar()};
@@ -249,7 +269,7 @@ function bindLeraar(pos){
  op('kToer',()=>{$('#kdMeer').open=false;if(K.toer?.rondes.length&&!confirm(T.toernooi+': '+T.ronde.replace('N',1)+'?'))return;K.toer=null;toerRonde()});op('kRonde',()=>{const r=K.toer.rondes.at(-1);if(r.paren.every(g=>g.u!=null)||confirm(T.volgronde+'?')){for(const g of r.paren)if(g.u==null)g.u=.5;toerRonde()}});op('kWin',toerEinde);op('kRapport',rapport);op('kDip',diplomas);op('kDip2',diplomas);op('kBewaar',()=>bewaarBord(s));
  el.querySelectorAll('[data-pt]').forEach(b=>b.onclick=()=>{const g=K.toer.rondes.at(-1).paren[+b.dataset.pt],u=+b.dataset.u;g.vast=g.u!==u||!g.vast;g.u=g.vast?u:null;g.ruzie=false;bewaarKlas();leraar()});
  const wm=$('#kdMijn');if(wm){bindKlas(wm,leraar);bindMijn(wm,c=>{noteer(c);K.les=c;K.stappen=lesStappen(c,'');wm.open=false;toonStap(0);scrollTo(0,0)},leraar)}
- op('kStop',stopRace);op('kNog',()=>{K.scherm={k:'klaar',...K.race};zend();leraar()});op('kDuo',()=>maakDuos(s.pion));op('kDuo2',()=>maakDuos());op('kPion',()=>maakDuos(1));op('kVrij',()=>{$('#kdMeer').open=false;vrij()});
+ op('kStop',stopRace);op('kNog',()=>{K.scherm={k:'klaar',...K.race};zend();leraar()});op('kDuo',()=>maakDuos(s.pion));op('kDuo2',()=>maakDuos());op('kPion',()=>maakDuos(1));el.querySelectorAll('[data-duo]').forEach(b=>b.onclick=()=>{const d=$('#kdMeer');if(d)d.open=false;maakDuos(b.dataset.duo)});el.querySelectorAll('[data-pauze]').forEach(b=>b.onclick=()=>{$('#kdPauze').open=false;startPauze(+b.dataset.pauze);scrollTo(0,0)});op('kNaPauze',()=>K.scherm.k==='pauze'&&potTotaal()?eindePauze():naPauze());op('kVrij',()=>{$('#kdMeer').open=false;vrij()});
  op('kToon',()=>{const d=document.createElement('div');d.className='kl-groteqr';d.innerHTML=wachtHTML();d.onclick=()=>d.remove();document.body.append(d);qr(location.origin+location.pathname+'#k'+K.code+'.'+K.vinger)});
  el.querySelectorAll('[data-lid]').forEach(b=>b.onclick=()=>{const x=K.leden.get(b.dataset.lid);if(x&&confirm(heet(x)+': '+T.verwijder)){K.leden.delete(x.id);K.ant.delete(x.id);K.weg.add(x.id);zend();leraar()}});
  op('kSluit',async()=>{if(!confirm(T.zekersluit))return;K.scherm={k:'dicht'};await zend();setTimeout(()=>{K.lijn.sluit();K.uit?.sluit();clearInterval(K.puls);K=null;slaOp('schaakklas',null);history.replaceState(null,'',location.pathname);start()},400)});
@@ -274,7 +294,7 @@ function stuurUit(u){const s=L?.s;if(s?.k!=='duo'||!s.t||!s.p[L.id])return;const
 addEventListener('storage',e=>{if(e.key!=='schaakvriend-klaar'||!L?.s?.t)return;try{const r=JSON.parse(e.newValue);if(r.k===L.s.p[L.id]?.[0])stuurUit(r.u)}catch{}});
 /* Wie het tabblad sluit, verdwijnt na enkele seconden uit de lijst. Wie enkel herlaadt, is dan al terug. */
 const weggaan=()=>{if(L?.lijn&&L.s?.k!=='dicht')naarLeraar(L.code,{id:L.id,f:mij.f,a:mij.a,uit:1},true)};
-const meld=(x={})=>L&&naarLeraar(L.code,{id:L.id,f:mij.f,a:mij.a,...x});
+const meld=(x={})=>L&&naarLeraar(L.code,{id:L.id,f:mij.f,a:mij.a,...(L.s?.k==='pauze'&&L.p?{pz:{x:L.p.x,n:L.p.n,s:L.p.wil||L.p.spel,w:L.p.wil}}:{}),...x});
 /* Alleen berichten met de handtekening van deze leraar tellen. */
 async function vanLeraar(m){
  if(!L||typeof m?.j!=='string'||typeof m.h!=='string'||typeof m.p!=='string')return;
@@ -288,14 +308,31 @@ async function vanLeraar(m){
   if(s.k==='vraag'&&vorig?.x!==s.x){const a=haal('schaakklas-ant');L.ant=a?.x===s.x?a.a:'';L.kies=null}if(s.k==='vraag'&&s.toon&&goedOp(s))feest();
   if(s.k==='race'&&L.race?.x!==s.x){const oud=haal('schaakklas-race');L.race=oud?.x===s.x?oud:{x:s.x,i:0,p:0,eind:Date.now()+Math.min(s.duur,Math.max(5000,s.eind-Date.now()))};L.kies=null;nieuweRace()}
   if(s.k==='duo'&&s.t&&vorig?.x!==s.x){const u=haal('schaakklas-uit');L.uit=u?.x===s.x?u:null}
+  if(s.k==='pauze'&&L.p?.x!==s.x)L.p={x:s.x,spel:'',wil:'',n:0,eind:s.eind?Date.now()+Math.min(s.duur,Math.max(3000,s.eind-Date.now())):0};if(s.k==='pauzeklaar'&&s.som)feest();
   if(s.k==='podium'&&s.l.length&&s.alle[L.id]===s.l[0].p)feest();
   if(s.k==='dicht'){slaOp('schaakklas-ik',null);slaOp('schaakklas-ik',null,localStorage);L.lijn.sluit();clearInterval(L.puls)}leerling();
  }catch{}
 }
 const goedOp=s=>s.keuze?L.ant!==''&&+L.ant===s.juist:(s.goed||[]).includes(L.ant);
 function nieuweRace(){const R=L.race,o=BOEK.thema[L.s.th].l[L.s.l[R.i%L.s.l.length]];R.o=o;R.pos=parse(o.f);L.kies=null;R.fout=0;slaOp('schaakklas-race',{x:R.x,i:R.i,p:R.p,eind:R.eind})}
+/* Partij met een klasgenoot in het scherm van de klas zelf; het kader wordt nooit hertekend zolang de partij dezelfde is. */
+const kader=p=>'<iframe class="kl-kader" title="'+esc(T.partij)+'" src="'+D.vriend+'?klas=1#'+p[0]+'.'+p[1]+'"></iframe>';
+const pBalk=()=>'<div class="kl-pbalk">'+(L.p.spel||L.p.wil?knop('pTerug','‹ '+T.anders):'<strong>☕ '+T.pauze+'</strong>')+(L.p.eind?'<span class="kl-klok" data-eind="'+L.p.eind+'"></span>':'')+'<b id="pSter">⭐ '+L.p.n+'</b></div>';
+let stopSpel=null,meldT=0;
+function sterErbij(n){if(!L?.p)return;L.p.n+=n;const e=$('#pSter');if(e){e.textContent='⭐ '+L.p.n;e.animate?.([{transform:'scale(1)'},{transform:'scale(1.5)'},{transform:'scale(1)'}],{duration:450})}if(!meldT)meldT=setTimeout(()=>{meldT=0;meld()},7000)}
+const keuzeP=(spel,wil)=>{L.p.spel=spel;L.p.wil=wil;meld();leerling()};
+async function pauzeScherm(){
+ const P=L.p,duo=P.wil?L.s.p[L.id]:null,sleutel=duo?duo[0]:P.wil?'zoek':P.spel||'menu';if(el.querySelector('[data-pz]')?.dataset.pz===P.x+sleutel)return;stopSpel?.();stopSpel=null;
+ const kaart=(d,e,n,u)=>'<button type="button" class="kl-kaart" '+d+'><span aria-hidden="true">'+e+'</span><strong>'+n+'</strong>'+(u?'<small>'+u+'</small>':'')+'</button>';
+ el.innerHTML='<div class="kl-pauze" data-pz="'+P.x+sleutel+'">'+pBalk()+(duo?kader(duo):P.wil?'<div class="kl-vak midden"><img class="kl-groteprent" src="'+prent(mij.f,'denk')+'" alt=""><p class="kl-groot">'+T.zoekp+'</p></div>':P.spel?'<h2>'+esc(T[P.spel])+'</h2>'+(T[P.spel+'2']?'<p>'+T[P.spel+'2']+'</p>':'')+'<div id="pVak"></div>'
+  :'<h2>'+T.pkies+'</h2><div class="kl-kaarten">'+['memory','weeg','doena','pad','vreemd','puzzels'].map(k=>kaart('data-solo="'+k+'"',SPELICOON[k],T[k],T[k+'2'])).join('')+'</div><h2>'+T.samenp+'</h2><div class="kl-kaarten">'+[['s',T.partij,''],['r',D.spel.race,D.spel.race_d],['c',D.spel.coop,''],['p',D.spel.pion,D.spel.pion_d]].map(([k,n,u])=>kaart('data-samen="'+k+'"',SPELICOON[k],n,u)).join('')+'</div>')+'</div>';klokje();
+ const t=$('#pTerug');if(t)t.onclick=()=>keuzeP('','');el.querySelectorAll('[data-solo]').forEach(b=>b.onclick=()=>keuzeP(b.dataset.solo,''));el.querySelectorAll('[data-samen]').forEach(b=>b.onclick=()=>keuzeP('',b.dataset.samen));
+ if(P.spel){await data();const m=await import(D.app+'klasspel.mjs'),v=$('#pVak');if(!v)return;const N=[[['vision',0],['mate',0]],[['mate',0],['vision',1],['defense',0]],[['fork',0],['pin',0],['mate',1]],[['mate2',0],['fork',1]],[['tactic',0],['mate2',1]]][L.s.niv]||[['mate',0]];
+  stopSpel=m.speel(v,P.spel,{stuk,prent,figuren:D.figuren,esc,ster:sterErbij,bord:bordHTML,wit:D.wit,zwart:D.zwart,puzzels:N.flatMap(([a,b])=>deel(a,b)),regels:{parse,legal,code,color,idx}});scrollTo(0,0)}
+}
+addEventListener('message',e=>{if(e.origin===location.origin&&L?.s?.k==='pauze'&&L.p?.wil&&e.data?.klasSter)sterErbij(Math.min(5,Math.max(0,Number(e.data.klasSter)||0)))});
 function leerling(){
- if(!L)return;bezig(true);const s=L.s,ik='<div class="kl-ik"><img src="'+prent(mij.f)+'" alt=""><strong>'+esc(heet(mij))+'</strong></div>';let h='';
+ if(!L)return;if(L.s?.k==='pauze'&&L.p){bezig(true);return pauzeScherm()}stopSpel?.();stopSpel=null;if(L.s?.k==='duo'&&!L.s.t&&L.s.p[L.id]&&el.querySelector('[data-duokamer]')?.dataset.duokamer===L.s.p[L.id][0])return;bezig(true);const s=L.s,ik='<div class="kl-ik"><img src="'+prent(mij.f)+'" alt=""><strong>'+esc(heet(mij))+'</strong></div>';let h='';
  if(!s)h='<div class="kl-vak midden"><p class="kl-groot">'+(DRUK?drukTekst():Date.now()-L.sinds>6500?T.nietgevonden:T.zoek)+'</p>'+(Date.now()-L.sinds>6500?knop('lOpnieuw',T.andere,'hoofd'):'')+'</div>';
  else if(s.k==='bord'){h='<div class="kl-links">'+bordHTML(veilig(s.fen),{laatst:(s.laatst||[]).filter(nr),kleur:(s.kleur||[]).filter(nr),pijl:(s.pijl||[]).filter(p=>nr(p[0])&&nr(p[1]))})+'</div><div class="kl-rechts"><section class="kl-vak">'+(s.titel?'<h2>'+esc(s.titel)+'</h2>':'')+'<p class="kl-groot">'+esc(s.tekst||T.kijk)+'</p></section>'+ik+'</div>'}
  else if(s.k==='vraag'){
@@ -306,7 +343,9 @@ function leerling(){
  }else if(s.k==='race'&&L.race){
   const R=L.race,af=Date.now()>R.eind;h='<div class="kl-links">'+(af?'<div class="kl-vak midden"><p class="kl-reuze">'+R.p+'</p><p class="kl-groot">'+T.tijd+'</p></div>':bordHTML(R.pos,{kies:L.kies,doel:L.kies===null?[]:legal(R.pos).filter(m=>m.f===L.kies).map(m=>m.t),kant:R.pos.c==='b'?'b':'w',goed:R.fout>1?[idx(R.o.a[0])]:[]}))+'</div><div class="kl-rechts"><section class="kl-vak"><p class="kl-klok" data-eind="'+R.eind+'"></p><p class="kl-punten">🐎 '+R.p+'</p>'+(af?'':'<p class="kl-groot">'+(R.pos.c==='w'?D.wit:D.zwart)+'</p><p>'+esc(R.o.p)+'</p>')+'</section>'+ik+'</div>';
  }else if(s.k==='podium')h=podium(s)+(s.alle[L.id]!==undefined?'<p class="kl-punten midden">'+(s.toer?'♛':'🐎')+' '+s.alle[L.id]+'</p>':'');
+ else if(s.k==='duo'&&!s.t&&s.p[L.id])h='<div class="kl-pauze" data-duokamer="'+s.p[L.id][0]+'">'+kader(s.p[L.id])+'</div>';
  else if(s.k==='duo'){const p=s.p[L.id];h='<div class="kl-vak midden">'+(s.t?'<h2>♛ '+T.ronde.replace('N',s.t)+'</h2>':'')+(s.t&&s.rest===L.id?'<p class="kl-groot">'+T.vrijaf+'</p><a class="kl-knop hoofd" target="_blank" rel="noopener" href="'+D.app+'#play">'+D.speel+'</a>':p?'<p class="kl-groot">'+T.tegen+' <strong>'+esc(p[2])+'</strong></p>'+(s.pion?'<p>♟ '+esc(D.pion.d)+'</p>':'')+'<a class="kl-knop hoofd" target="_blank" rel="noopener" href="'+D.vriend+'#'+p[0]+'.'+p[1]+'">'+T.naar+'</a>'+(s.t?'<p>'+T.uitslag+'</p><div class="kl-rij midden">'+[['w',T.won],['g',T.gelijk],['v',T.verloor]].map(([u,t])=>'<button type="button" class="kl-knop'+(L.uit?.x===s.x&&L.uit.u===u?' aan':'')+'" data-uit="'+u+'">'+t+'</button>').join('')+'</div>':''):'<p class="kl-groot">'+T.kijkmee+'</p><a class="kl-knop hoofd" target="_blank" rel="noopener" href="'+D.app+'#play">'+D.speel+'</a>')+'</div>'}
+ else if(s.k==='pauzeklaar')h=potKlaar(s);
  else if(s.k==='zelf')h='<div class="kl-vak midden"><p class="kl-groot">'+T.zelf2+'</p><a class="kl-knop hoofd" target="_blank" rel="noopener" href="'+D.app+'#les-'+Number(s.les)+'">'+T.zelf+'</a></div>';
  else if(s.k==='vol')h='<div class="kl-vak midden"><p class="kl-groot">'+T.vol+'</p>'+knop('lOpnieuw',T.andere)+'</div>';
  else if(s.k==='dicht')h='<div class="kl-vak midden"><p class="kl-groot">'+T.gesloten+'</p><a class="kl-knop hoofd" href="'+D.app+'">'+D.speel+'</a></div>';
@@ -343,6 +382,12 @@ function start(fout=''){
  $('#sMee').onclick=mee;$('#sCode').onkeydown=$('#sNaam').onkeydown=e=>{if(e.key==='Enter')mee()};
  $('#sOpen').onclick=()=>opentKlas();const fk=el.querySelector('.kl-figuren'),gk=fk.querySelector('[aria-pressed=true]');if(gk)fk.scrollTop=gk.offsetTop-fk.clientHeight/2+gk.offsetHeight/2;const v=$('#sVerder');if(v)v.onclick=()=>opentKlas(oud);
 }
+/* Slepen: op het lerarenbord zet je zo stukken, pijlen en een eigen stelling; van het bord af is weg. Leerlingen slepen hun antwoord. */
+maakSleep(el,{mag:b=>!L||!['bord','podium'].includes(L.s?.k),eigen:({van,naar,bank})=>{
+ if(K){const s=K.scherm;if(s.k!=='bord')return true;if(K.teken!=='zetop'){if(K.teken==='pijl'&&kiesT!==null){kiesT=null;leraar()}return false}
+  const p=veilig(s.fen),n=p.b.slice();if(naar===null&&van===null)return true;if(van!==null){if(naar!==null)n[naar]=n[van];n[van]=null}else n[naar]=bank;
+  K.undo.push({fen:s.fen,laatst:s.laatst,pijl:s.pijl,kleur:s.kleur});Object.assign(s,{fen:naarFen(n,p.c),laatst:[]});kiesT=null;zend();leraar();return true}
+ if(L?.s?.k==='vraag'&&L.ant.length>2)$('#lTerug')?.click();return false}});
 addEventListener('visibilitychange',()=>{if(document.hidden)return;if(L?.lijn&&L.s?.k!=='dicht'){L.lijn.wek();meld({h:1})}if(K){K.lijn.wek();K.uit?.wek();zend()}});
 if(location.hash==='#leraar'&&haal('schaakklas'))opentKlas(haal('schaakklas'));else{const h=/^#k(\d{7})(?:\.([A-Za-z0-9]{8}))?$/.exec(location.hash);start();const ik=haal('schaakklas-ik');if(h&&ik?.code===h[1]&&figuur(ik.f)){mij={f:ik.f,a:naam(ik.a)};doeMee(h[1],h[2]||'')}}
 addEventListener('pagehide',weggaan);addEventListener('pageshow',e=>{if(e.persisted&&L?.lijn&&L.s?.k!=='dicht'){L.lijn.wek();meld({h:1})}});
