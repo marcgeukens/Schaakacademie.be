@@ -56,10 +56,27 @@ ta|இதே கணக்கு schaakacademie.be, chesselot.com, chessmahal.com
 bn|এই একই অ্যাকাউন্ট schaakacademie.be, chesselot.com আর chessmahal.com-এও চলে।
 mr|हेच खाते schaakacademie.be, chesselot.com आणि chessmahal.com वरही चालते.
 te|ఇదే ఖాతా schaakacademie.be, chesselot.com, chessmahal.com లలో కూడా పనిచేస్తుంది.`.split('\n').map(r=>r.split('|')));
-for(const l in HOFTEKST)[HOFTEKST[l].coach,HOFTEKST[l].kind]=COACH[l];for(const l in HOFTEKST)HOFTEKST[l].overal=OVERAL[l];
+for(const l in HOFTEKST)[HOFTEKST[l].coach,HOFTEKST[l].kind]=COACH[l];
+const EERSTE=Object.fromEntries(`nl|Speel een rustige partij. Winnen hoeft niet, ik help je onderweg.
+en|Play a calm game. You don’t have to win, and I’ll help along the way.
+es|Juega una partida tranquila. No hace falta ganar, yo te ayudo.
+fr|Joue une partie tranquille. Pas besoin de gagner, je t’aide en chemin.
+de|Spiel eine ruhige Partie. Du musst nicht gewinnen, ich helfe dir unterwegs.
+pt|Jogue uma partida tranquila. Não precisa ganhar, eu ajudo no caminho.
+tr|Sakin bir oyun oyna. Kazanman gerekmiyor, yol boyunca yardım ederim.
+ar|العب مباراة هادئة. ليس عليك أن تفوز، وسأساعدك في الطريق.
+zh|安心下一盘。不一定要赢，我会一路帮你。
+yue|慢慢捉一盤。唔使一定要贏，我會一路幫你。
+in|Play a calm game. You don’t have to win, and I’ll help along the way.
+hi|आराम से एक बाज़ी खेलो। जीतना ज़रूरी नहीं, मैं साथ में मदद करूँगा।
+ta|நிதானமாக ஒரு ஆட்டம் ஆடு. வெல்ல வேண்டும் என்று இல்லை, நான் கூடவே உதவுவேன்.
+bn|ধীরেসুস্থে একটা খেলা খেলো। জিততেই হবে এমন নয়, আমি সঙ্গে সাহায্য করব।
+mr|शांतपणे एक डाव खेळ. जिंकायलाच हवं असं नाही, मी सोबत मदत करते.
+te|నిదానంగా ఒక ఆట ఆడు. గెలవాల్సిన అవసరం లేదు, నేను తోడుగా సాయం చేస్తాను.`.split('\n').map(r=>r.split('|')));
+for(const l in HOFTEKST){HOFTEKST[l].overal=OVERAL[l];HOFTEKST[l].eerste=EERSTE[l]}
 /* Wijzigingen in de code, na die van de eenvoudige indeling. */
-const plat=t=>[t.kop,...t.titel,t.speel,t.verder,t.puzzel,...t.tegels.flat(),t.coach,t.kind,t.overal];
-const genummerd=()=>{let n=0;const w=()=>'\uE102'+n+++'\uE103';return {kop:w(),titel:[w(),w(),w(),w()],speel:w(),verder:w(),puzzel:w(),tegels:[0,1,2,3].map(()=>[w(),w()]),coach:w(),kind:w(),overal:w()}};
+const plat=t=>[t.kop,...t.titel,t.speel,t.verder,t.puzzel,...t.tegels.flat(),t.coach,t.kind,t.overal,t.eerste];
+const genummerd=()=>{let n=0;const w=()=>'\uE102'+n+++'\uE103';return {kop:w(),titel:[w(),w(),w(),w()],speel:w(),verder:w(),puzzel:w(),tegels:[0,1,2,3].map(()=>[w(),w()]),coach:w(),kind:w(),overal:w(),eerste:w()}};
 /* Zet na het vertalen van de rest de echte woorden op hun plaats. */
 /* Clubs: buiten het Nederlands geen Belgische en Nederlandse clubs, wel de eigen bond en de wereldlijst van FIDE. */
 const AICF=['https://aicf.in/','All India Chess Federation'],BOND={en:[['https://new.uschess.org/club-search-and-affiliate-directory','Clubs in the USA'],['https://www.englishchess.org.uk/','English Chess Federation']],es:[['https://feda.org/','Federación Española de Ajedrez']],fr:[['http://www.echecs.asso.fr/','Fédération Française des Échecs']],de:[['https://www.schachbund.de/','Deutscher Schachbund']],in:[AICF],hi:[AICF],ta:[AICF],bn:[AICF],mr:[AICF],te:[AICF]};
@@ -82,6 +99,7 @@ function mahalHTML(){
  if(isKnight())return hofHTML();`],
  ["<p class=\"mahal-say\">'+hello+'</p>",`<p class="mahal-say"><b>'+hello+'</b><small>${q(t.kind).slice(1,-1)}</small></p>`],
  ["Je oefeningen en partijlessen worden gesynchroniseerd met je account.'","Je oefeningen en partijlessen worden gesynchroniseerd met je account.'+' '+${q(t.overal)}"].map(x=>x.replace('${q(t.overal)}',q(t.overal))),
+ ["'Speel een rustige partij. Winnen hoeft niet, ik help je onderweg.'",q(t.eerste)],
  ["Dan kun je je hier aanmelden.'","Dan kun je je hier aanmelden.'+' '+"+q(t.overal)],
  ["(theme?roleFace('adventure '+theme)","(theme&&!isKnight()?roleFace('adventure '+theme)"],
  [":roleFace(view==='progress'?'sports':view==='module'?",":roleFace(isKnight()?(view==='progress'?'sports':'teacher'):view==='progress'?'sports':view==='module'?"],

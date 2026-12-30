@@ -73,7 +73,7 @@ h1,h2,#main .journey-rank h2,.pic-tile strong{font-family:'Yatra One',"Noto Sans
 .piece.w{--piece-eye:#554738}.piece.b{--piece-fill:#37251f;--piece-edge:#170d0a;--piece-detail:#e3a94a;--piece-eye:#f0cf9a}.piece.w{--piece-detail:#d98a2b}
 .set-pick{padding:4px 12px 4px 8px!important}.set-pick b{font-size:22px}
 
-.path-node{overflow:hidden}.path-piece{display:grid;place-items:center;width:100%;height:100%;background:#c99b6d}.path-piece .piece{position:static!important;display:block;width:82%;height:82%}.path-piece svg{width:100%;height:100%}
+.path ol{display:block!important;gap:0!important}.path-node{overflow:hidden}.path-piece{display:grid;place-items:center;width:100%;height:100%;background:#c99b6d}.path-piece .piece{position:static!important;display:block;width:82%;height:82%}.path-piece svg{width:100%;height:100%}
 .path-emoji{display:grid;place-items:center;width:100%;height:100%;font-size:38px;line-height:1;background:linear-gradient(#7a2a60,#4a1238)}
 .path-step.done .path-node,.path-step.now .path-node{border-color:#ffd467!important}
 #main .path-step:not(.done,.now) .path-node>*{opacity:1!important;filter:none!important}

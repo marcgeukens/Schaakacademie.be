@@ -26,7 +26,7 @@ globalThis.location={search:'',pathname:'/',protocol:'file:'};
 const store=new Map();Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,String(v)),removeItem:k=>store.delete(k)},configurable:true});
 globalThis.confirm=()=>true;
 globalThis.fetch=async()=>{throw Error('Network disabled for tests')};
-source+='\nexport {knightMode,startJoust,record,joustRecord,startLevelTest,levelNext,levelResult,tierOf,bots,coachTalk,duelOpponentPick,duelHumanMove,duelUndo,journeyOpen,journeyState,journeyChoose,journeyPage,journeyBook,duelEnd,duelPlanTip,duelReport,duelBigMistake,continueAfterMateWarning,startDaily,getMod,duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,session,position,history,view,assessment,reviewGame,roundLesson,duel});';
+source+='\nexport {themeSkill,adaptPick,puzzleRank,levelApply,personalSet,knightMode,startJoust,record,joustRecord,startLevelTest,levelNext,levelResult,tierOf,bots,coachTalk,duelOpponentPick,duelHumanMove,duelUndo,journeyOpen,journeyState,journeyChoose,journeyPage,journeyBook,duelEnd,duelPlanTip,duelReport,duelBigMistake,continueAfterMateWarning,startDaily,getMod,duelStart,duelApply,duelPage,assessmentPool,assessmentCategory,assessmentPage,openAssessment,assessmentEvaluate,assessmentMove,assessmentReveal,nextAssessment,gameArchive,restoreArchivedGame,saveCompletedGame,openReplay,duelReplayPick,duelReplayOpen,duelReplayDetailHTML,analyzeReplayMove,partyScoreText,partyImprovementText,startPartyReview,collectLessons,lessonBook,weeklyGame,duelJudgment,lessonMove,beginLessons,verifyPartyLesson,partyLessonSignificant,stockfish,parse,legal,move,play,fen,code,mate,inCheck,START,guideSubmit,startGuide,go,openingProgress,merge,duelChoose,duelEval,picture,openingById,openingLessonCard,skillGoal,earnedBadgeCount,sessionAchievements,DATA};\nexport const state=()=>({guide,guideIndex,guideMode,guideHelp,guideMisses,guideReveal,session,position,history,view,assessment,reviewGame,roundLesson,duel});';
 writeFileSync(new URL('../index-test-runtime.mjs',import.meta.url),source);
 try{
  const app=await import('../index-test-runtime.mjs?test=1');
@@ -38,10 +38,10 @@ try{
  assert.deepEqual([...node('#nav').innerHTML.matchAll(/data-nav="([^"]+)"/g)].map(match=>match[1]),['home','duel','beginner','training','news','progress']);
  // De weg naar ridder vertrekt van de bestaande voortgang en verandert die niet.
  app.go('journey');
- assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,19);
- assert(node('#main').innerHTML.includes('0 van 19 stappen gezet'));
+ assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,12);
+ assert(node('#main').innerHTML.includes('0 van 12 stappen gezet'));
  assert(node('#main').innerHTML.includes('ook zonder account'));
- app.journeyChoose('beter');assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,18);app.journeyChoose('basis');
+ app.journeyChoose('beter');assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,22);app.journeyChoose('basis');
  app.go('news');
  assert(node('#main').innerHTML.includes('Partij van de week'));
  assert(node('#main').innerHTML.includes('Clubs in België'));
@@ -310,6 +310,13 @@ try{
  assert.equal(app.levelNext([{correct:true},{correct:true},{correct:true}]),4);assert.equal(app.levelNext([{correct:false},{correct:false},{correct:false}]),0);
  const run=f=>{const rows=[];for(let i=0;i<12;i++){const t=app.levelNext(rows);rows.push({mod:['vision','mate','pin','mate2','tactic'][t],correct:f(t)})}return app.levelResult(rows)};
  assert.deepEqual([run(()=>false),run(t=>t<1),run(t=>t<3),run(()=>true)],[0,0,2,3].map((x,i)=>i===1?run(t=>t<1):x));assert(run(t=>t<1)<=1);
+ // Na de toets vallen makkelijke stappen weg, en oefeningen groeien mee met wat je kunt.
+ const dicht=()=>app.journeyState('beter').steps.filter(x=>x.tot&&!x.done).length;
+ app.levelApply(0);const open0=dicht();app.levelApply(2);assert(dicht()<open0);assert.equal(app.journeyState('beter').steps.find(x=>x.id==='penning').done,true);
+ const plaats=q=>app.puzzleRank('pin').indexOf(q),gemiddeld=()=>{let n=0;for(let i=0;i<30;i++)n+=plaats(app.adaptPick('pin',[]));return n/30};
+ app.levelApply(0);const laag=gemiddeld();app.levelApply(3);const hoog=gemiddeld();assert(hoog>laag+15,laag+' '+hoog);
+ {const set=app.personalSet('pin',10);assert.equal(set.length,10);assert.equal(new Set(set.map(q=>q.id)).size,10);assert.equal(app.personalSet('endgame',99).length,40)}
+ delete app.journeyBook().niveau;for(const x of app.journeyState('beter').steps)if(x.tot)delete app.journeyBook().steps[x.id];
  app.journeyChoose('basis');
 
  // Zeven bots: eigen stem, De Ridder coacht, en winst wordt per bot bewaard zonder de ridderproef te behalen.
