@@ -20,5 +20,9 @@ mr|पांढरा|काळा|{K} यानंतर मात देऊ �
 export const REACTIE=Object.fromEntries(T.split('\n').map(r=>{const [l,...a]=r.split('|');if(a.length!==18)throw Error('reactie.mjs '+l+': '+a.length);return [l,a]}));
 REACTIE.in=REACTIE.en;REACTIE.latam=REACTIE.es;
 /* Plaats voor de woorden in bron.html; na het vertalen van de rest komen hier de zinnen van de taal. */
+import {SPEL} from './spelen-teksten.mjs';import {readFileSync} from 'node:fs';
+/* De tegels van de volwassen spelletjespagina: adres, naam, uitleg en gastheer. */
+const DIR=JSON.parse(readFileSync(new URL('uitleg.json',import.meta.url),'utf8')),WIE={kluis:'zwart',fabel:'fabiaan',weeg:'machteld',memo:'joris',storm:'roderik',tocht:'joris',dames:'isabeau',geheugen:'anselmus'};
+const tegels=L=>{const S=SPEL[L],d=DIR[L].dir;return {u:'./'+(L==='nl'?d:d.split('/').slice(1).join('/'))+S.s+'.html',k:Object.keys(WIE).map(k=>[k,S[k],S[k+'_d'],WIE[k]])}};
 export const PLAATS="JSON.parse('[]')";
-export const reactieWoorden=(s,L)=>{if(!s.includes('REACTIE='+PLAATS))throw Error('reactie.mjs: geen plaats in '+L);return s.replace('REACTIE='+PLAATS,()=>'REACTIE='+JSON.stringify(REACTIE[L]))};
+export const reactieWoorden=(s,L)=>{if(!s.includes('REACTIE='+PLAATS))throw Error('reactie.mjs: geen plaats in '+L);return s.replace('REACTIE='+PLAATS,()=>'REACTIE='+JSON.stringify(REACTIE[L])).replace('HOFSPEL='+PLAATS,()=>'HOFSPEL='+JSON.stringify(tegels(L)))};

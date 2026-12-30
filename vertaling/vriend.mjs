@@ -40,6 +40,8 @@ const prent=(f,m='')=>{const x=figuur(f);return x.w?'https://schaakacademie.be/'
 /* Speelsterkte: uit de app gelezen; na een partij via een link gaat de uitslag terug naar de app. */
 const sterk=()=>{try{return Math.round(Number(localStorage.getItem('schaak-sterkte')))||0}catch{return 0}};
 function telMee(e){
+ /* Partij uit een klastoernooi? De klaspagina op hetzelfde toestel leest hier de uitslag. */
+ if(P&&!P.hier&&!P.m&&e)try{localStorage.setItem('schaakvriend-klaar',JSON.stringify({k:P.kamer,u:e.w?(e.w===P.c?'w':'v'):'g',t:Date.now()}))}catch{}
  if(!P||P.hier||P.m||!e||!P.v?.r||P.telt||S.codes.length<4)return;P.telt=1;bewaar();
  try{const l=JSON.parse(localStorage.getItem('schaak-vriend-uitslag')||'[]');l.push({t:Date.now(),u:e.w?(e.w===P.c?1:0):.5,o:P.v.r});localStorage.setItem('schaak-vriend-uitslag',JSON.stringify(l.slice(-50)))}catch{}
 }

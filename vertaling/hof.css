@@ -103,4 +103,11 @@ html.hof .level-pick button[aria-pressed=true]{outline:1px solid #efc05c;outline
 @media(min-width:721px){.duel-live-actions .duel-bot.duel-bot{gap:16px}.duel-active .duel-bot>div{gap:6px}.duel-bot>div>span[role=status]{line-height:1.35;margin-bottom:4px}.duel-bot .bot-say.bot-say{padding:10px 15px;line-height:1.4}}
 /* In het ridderhof geen kinderfiguurtjes in de beginnerslessen. */
 html.hof :is(.lesson-talk,.lesson-guest){display:none!important}
-html.hof .hof-spelen{margin:16px 0}
+html.hof .hof-spelen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0}
+html.hof .hof-spelen a{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--hof-lijn);border-radius:10px;background:var(--hof-vlak);color:#f3f0e8;text-decoration:none}
+html.hof .hof-spelen a:hover{border-color:var(--hof-goud)}
+html.hof .hof-spelen img{display:block;width:100%;height:auto;aspect-ratio:1.35;object-fit:cover;object-position:50% 18%;border-radius:0}
+html.hof .hof-spelen a>span:last-child{display:block;padding:11px 13px 13px}
+html.hof .hof-spelen strong{display:block;font:400 19px/1.25 Georgia,"Times New Roman",serif}
+html.hof .hof-spelen small{display:block;margin-top:4px;color:#b4c0d2;font-size:14px;line-height:1.35}
+@media(max-width:1100px){html.hof .hof-spelen{grid-template-columns:1fr 1fr}}

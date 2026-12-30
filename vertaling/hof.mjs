@@ -108,15 +108,13 @@ function mahalHTML(){
  ["<p class=\"mahal-say\">'+hello+'</p>",`<p class="mahal-say"><b>'+hello+'</b><small>${q(t.kind).slice(1,-1)}</small></p>`],
  ["Je oefeningen en partijlessen worden gesynchroniseerd met je account.'","Je oefeningen en partijlessen worden gesynchroniseerd met je account.'+' '+${q(t.overal)}"].map(x=>x.replace('${q(t.overal)}',q(t.overal))),
  /* Spelletjes voor volwassenen: geen kinderfiguurtjes en sterrenjachten, wel de uitdagingen van het hof. */
- ["function melaPage(){",`function hofSpelen(){
+ ["function melaPage(){",`const HOFSPEL=JSON.parse('[]');
+function hofSpelen(){
  $('#main').innerHTML=header(${q(t.tegels[3][0])},${q(t.tegels[3][1])})
   +'<div class="pic-grid two"><button id="joustStart" class="pic-tile k3"><span class="pic-emoji">🐎</span><strong>Het steekspel</strong><small>${kort('Drie levens')}</small></button><button id="finalStart" class="pic-tile k2"><span class="pic-emoji strijd"></span><strong>De eindstrijd</strong><small>${kort('De Ridder op volle kracht')}</small></button></div>'
-  +'<div class="training-tools hof-spelen">'
-  +trainingTool('mate2','Mat in twee',getMod('mate2').length+' stellingen','Voor wie mat in één al vlot ziet.')
-  +trainingTool('tactic','Winnende combinaties',getMod('tactic').length+' stellingen','Eén zet wint. Reken een paar zetten vooruit.')
-  +'</div><a class="vriend-kaart" href="${puzzelpad}"><span aria-hidden="true">'+pieceMarkup('Q')+pieceMarkup('k')+'</span><span><strong>${t.puzzel}</strong></span><b aria-hidden="true">›</b></a>'
+  +'<div class="hof-spelen">'+HOFSPEL.k.map(([k,t,d,w])=>'<a href="'+HOFSPEL.u+'#'+k+'">'+botFace(w,'','')+'<span><strong>'+esc(t)+'</strong><small>'+esc(d)+'</small></span></a>').join('')+'</div>'
   +'<a class="vriend-kaart" href="./uitleg/schaken-met-een-vriend.html"><span aria-hidden="true">'+pieceMarkup('N')+pieceMarkup('n')+'</span><span><strong>'+'Speel met een vriend'+'</strong><small>'+'Stuur een link en speel samen schaak. Gratis, zonder account en zonder chat.'+'</small></span><b aria-hidden="true">›</b></a>';
- bind('joustStart',startJoust);bind('finalStart',startFinal);bind('mate2',()=>startExtra('mate2'));bind('tactic',()=>startExtra('tactic'));
+ bind('joustStart',startJoust);bind('finalStart',startFinal);
 }
 function melaPage(){
  if(isKnight())return hofSpelen();`],
