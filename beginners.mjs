@@ -268,7 +268,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  const crownRow=n=>'<span class="crowns" role="img" aria-label="'+n+' van 3 kroontjes">'+[1,2,3].map(k=>'<i class="'+(k<=n?'on':'')+'">♛</i>').join('')+'</span>';
  function gameHTML(q){
   const ser=q.kind==='series',hunt=q.kind==='hunt'||ser,bot=guests[lessons[l].id][0],f=feedback;
-  return '<div class="begin-exercise"><section class="panel begin-boardpanel">'+gameBoard(q)+'</section><section class="panel begin-task"><div class="eyebrow">Spel'+(hunt?' · ronde '+(game.round+1)+' van '+q.rounds:' · '+game.at+' van '+q.n)+'</div><h2>'+esc(q.title)+'</h2><p class="begin-goal">'+esc(q.prompt)+'</p>'
+  return '<div class="begin-exercise"><section class="panel begin-boardpanel">'+gameBoard(q)+'</section><section class="panel begin-task"><div class="eyebrow">Spel'+(hunt?' · ronde '+(game.round+1)+' van '+q.rounds:' · '+game.at+' van '+q.n)+'</div><h2>'+esc(q.title)+'</h2><p class="begin-goal">'+esc(q.prompt)+'</p>'+(q.kind==='coords'&&game.at<q.n?'<div class="coord-ask">'+sq(game.targets[game.at])+'</div>':'')
    +'<div class="lesson-guest"><img src="assets/bots/'+bot+(game.mood==='rest'?'':'-'+game.mood)+'.svg" alt="" width="200" height="200"><q class="bot-say" aria-live="polite">'+esc(game.say||'Hmm…')+'</q></div>'
    +(hunt&&!ser?'<p class="hunt-count"><strong>'+game.moves+'</strong> '+(game.moves===1?'zet':'zetten')+' · het kan in <strong>'+game.par+'</strong></p>':'')
    +(solved?'<div class="feedback good begin-feedback" role="status"><strong>'+(hunt&&!assisted?'Spel uitgespeeld!':esc(f.heading))+'</strong>'+esc(hunt?(ser?game.why+' ':'')+'Je kroontjes per ronde:':f.body)+(hunt?'<div class="hunt-crowns">'+game.crowns.map(crownRow).join('')+'</div>':'')+'</div>'

@@ -6,7 +6,7 @@ const BASE='https://schaakacademie.be/hi/';
 const R=new URL('../',import.meta.url).pathname,O=R+'hi/',N=t=>t.normalize('NFC'),missing=new Map(),glue=new Map();
 const D=Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(R+'vertaling/nl-hi.json','utf8'))).map(([k,v])=>[k,N(v)]));
 const PC={pion:'प्यादा',paard:'घोड़ा',loper:'ऊँट',toren:'हाथी',dame:'वज़ीर',koning:'राजा'};for(const k in PC)PC[k]=N(PC[k]);
-const FIX="const hiFix=t=>String(t).replace(/"+N('(प्याद|घोड़|काल)ा(?= (?:ने|को|से|का|के|की|पर|में|तक|वाले)(?:[ ,।?!]|$))')+"/g,'$1"+'े'+"');",hiFix=new Function(FIX+'return hiFix')();
+const FIX="const hiFix=t=>String(t).replace(/"+N('(प्याद|घोड़|काल)ा(?= (?:ने|को|से|का|के|की|पर|में|तक|वाले)(?:[ ,।?!]|$))')+"/g,'$1"+'े'+"').replace(/([a-h][1-8])\\.(?=\\s|$)/g,'$1।');",hiFix=new Function(FIX+'return hiFix')();
 const sentence=u=>{let m;
  if(m=/^Een mogelijk vervolg: (.*)$/.exec(u))return N('आगे की चालें: ')+m[1].replace(/\b(pion|paard|loper|toren|dame|koning)\b/g,x=>PC[x]);
  if(m=/^Zo win je (\d+) punten aan materiaal\.$/.exec(u))return N('इससे '+m[1]+' अंक मिलते हैं।');

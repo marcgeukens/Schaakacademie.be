@@ -131,7 +131,7 @@ const paths=[
  {title:'मुझे थोड़ा और आगे बढ़ना है',desc:'शह, मात, पहली चालों और दोहरे हमलों का अभ्यास करना है।',start:11,tag:'आसान दाँव-पेच',icon:'♞'}
 ];
 export const beginnerPaths=paths;
-const hiFix=t=>String(t).replace(/(प्याद|घोड़|काल)ा(?= (?:ने|को|से|का|के|की|पर|में|तक|वाले)(?:[ ,।?!]|$))/g,'$1े');
+const hiFix=t=>String(t).replace(/(प्याद|घोड़|काल)ा(?= (?:ने|को|से|का|के|की|पर|में|तक|वाले)(?:[ ,।?!]|$))/g,'$1े').replace(/([a-h][1-8])\.(?=\s|$)/g,'$1।');
 const esc=s=>hiFix(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const key='schaakacademie-beginners-v1';
 const pieceNames={K:'राजा',Q:'वज़ीर',R:'हाथी',B:'ऊँट',N:'घोड़ा',P:'प्यादा'};
@@ -269,7 +269,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  const crownRow=n=>'<span class="crowns" role="img" aria-label="'+n+' / 3 ताज">'+[1,2,3].map(k=>'<i class="'+(k<=n?'on':'')+'">♛</i>').join('')+'</span>';
  function gameHTML(q){
   const ser=q.kind==='series',hunt=q.kind==='hunt'||ser,bot=guests[lessons[l].id][0],f=feedback;
-  return '<div class="begin-exercise"><section class="panel begin-boardpanel">'+gameBoard(q)+'</section><section class="panel begin-task"><div class="eyebrow">खेल'+(hunt?' · दौर '+(game.round+1)+' / '+q.rounds:' · '+game.at+' / '+q.n)+'</div><h2>'+esc(q.title)+'</h2><p class="begin-goal">'+esc(q.prompt)+'</p>'
+  return '<div class="begin-exercise"><section class="panel begin-boardpanel">'+gameBoard(q)+'</section><section class="panel begin-task"><div class="eyebrow">खेल'+(hunt?' · दौर '+(game.round+1)+' / '+q.rounds:' · '+game.at+' / '+q.n)+'</div><h2>'+esc(q.title)+'</h2><p class="begin-goal">'+esc(q.prompt)+'</p>'+(q.kind==='coords'&&game.at<q.n?'<div class="coord-ask">'+sq(game.targets[game.at])+'</div>':'')
    +'<div class="lesson-guest"><img src="assets/bots/'+bot+(game.mood==='rest'?'':'-'+game.mood)+'.svg" alt="" width="200" height="200"><q class="bot-say" aria-live="polite">'+esc(game.say||'हम्म…')+'</q></div>'
    +(hunt&&!ser?'<p class="hunt-count"><strong>'+game.moves+'</strong> '+(game.moves===1?'चाल':'चालें')+' · सबसे कम: <strong>'+game.par+'</strong></p>':'')
    +(solved?'<div class="feedback good begin-feedback" role="status"><strong>'+(hunt&&!assisted?'खेल पूरा!':esc(f.heading))+'</strong>'+esc(hunt?(ser?game.why+' ':'')+'हर दौर के ताज:':f.body)+(hunt?'<div class="hunt-crowns">'+game.crowns.map(crownRow).join('')+'</div>':'')+'</div>'
