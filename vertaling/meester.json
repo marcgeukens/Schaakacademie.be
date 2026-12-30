@@ -1,0 +1,1370 @@
+{
+"t": {
+"nl": {
+"k": "Lessen voor gevorderden",
+"l": [
+{
+"t": "De oppositie",
+"i": "In een pionneneindspel beslist vaak één veld. Staan de koningen recht tegenover elkaar met één veld ertussen, dan heeft wie niet aan zet is de oppositie. De andere koning moet wijken.",
+"r": "Val je aan? Zet je koning vóór je pion. Verdedig je? Ga recht achteruit."
+},
+{
+"t": "De pionnendoorbraak",
+"i": "Soms heeft niemand een vrije pion, maar kun je er één maken door pionnen te offeren.",
+"r": "Reken uit wie het eerst promoveert, en offer dan zonder spijt."
+},
+{
+"t": "De koningsmars van Réti",
+"i": "In 1921 bedacht Richard Réti een stelling die onmogelijk lijkt: de witte koning haalt de zwarte pion nooit in, en toch wordt het remise.",
+"r": "Een koning die schuin loopt, volgt twee plannen tegelijk."
+},
+{
+"t": "De molen",
+"i": "Toren en loper werken samen. De toren vertrekt met aftrekschaak, slaat iets en keert met schaak terug.",
+"r": "Zolang je schaak geeft, komt je tegenstander niet aan zijn eigen plan toe."
+},
+{
+"t": "De Griekse gift",
+"i": "De loper offert zich op h7. De koning wordt naar buiten gelokt, en paard en dame komen er meteen bij.",
+"r": "Kan je paard naar g5 en je dame naar h5? Reken het offer dan uit."
+},
+{
+"t": "Het stikmat",
+"i": "Een koning die door zijn eigen stukken is ingesloten, kan door één paard mat gezet worden.",
+"r": "Dubbelschaak, dameoffer, paard: onthoud dit patroon."
+},
+{
+"t": "Zugzwang",
+"i": "Soms is het een nadeel dat je moet zetten: elke zet maakt je stelling slechter.",
+"r": "Zoek de zet na welke je tegenstander geen goede zet meer heeft."
+},
+{
+"t": "Niet altijd een dame",
+"i": "Een pion hoeft geen dame te worden. Soms wint alleen een toren of een paard.",
+"r": "Kijk vóór je promoveert of het geen pat is, en of een paard schaak geeft."
+},
+{
+"t": "Redding door pat",
+"i": "Sta je verloren en kan je koning nergens heen? Geef dan je laatste stukken weg: pat is remise.",
+"r": "Kan je koning niet meer bewegen, offer dan de rest."
+},
+{
+"t": "De verkeerde loper",
+"i": "Een loper met een randpion wint niet altijd. Heeft het promotieveld niet de kleur van de loper en staat de verdediger in de hoek, dan is het remise.",
+"r": "Haast je met je koning naar de hoek."
+}
+]
+},
+"en": {
+"k": "Lessons for advanced players",
+"l": [
+{
+"t": "The opposition",
+"i": "In a pawn ending a single square often decides. When the kings face each other with one square between them, the side not to move has the opposition. The other king must give way.",
+"r": "Attacking? Put your king in front of your pawn. Defending? Step straight back."
+},
+{
+"t": "The pawn breakthrough",
+"i": "Sometimes nobody has a passed pawn, but you can create one by sacrificing pawns.",
+"r": "Work out who promotes first, then sacrifice without regret."
+},
+{
+"t": "Réti’s king march",
+"i": "In 1921 Richard Réti composed a position that looks impossible: the white king never catches the black pawn, and yet it’s a draw.",
+"r": "A king that walks diagonally follows two plans at once."
+},
+{
+"t": "The windmill",
+"i": "Rook and bishop work together. The rook leaves with a discovered check, captures something and returns with check.",
+"r": "As long as you keep giving check, your opponent never gets to carry out a plan."
+},
+{
+"t": "The Greek gift",
+"i": "The bishop sacrifices itself on h7. The king is lured out, and knight and queen join in at once.",
+"r": "Can your knight reach g5 and your queen h5? Then calculate the sacrifice."
+},
+{
+"t": "Smothered mate",
+"i": "A king boxed in by its own pieces can be mated by a single knight.",
+"r": "Double check, queen sacrifice, knight: remember this pattern."
+},
+{
+"t": "Zugzwang",
+"i": "Sometimes having to move is a disadvantage: every move makes your position worse.",
+"r": "Look for the move after which your opponent has no good move left."
+},
+{
+"t": "Not always a queen",
+"i": "A pawn doesn’t have to become a queen. Sometimes only a rook or a knight wins.",
+"r": "Before you promote, check for stalemate, and see whether a knight gives check."
+},
+{
+"t": "Saved by stalemate",
+"i": "Are you lost, and can your king go nowhere? Then give away your last pieces: stalemate is a draw.",
+"r": "If your king can’t move any more, sacrifice the rest."
+},
+{
+"t": "The wrong bishop",
+"i": "A bishop with a rook’s pawn doesn’t always win. If the bishop doesn’t control the promotion square and the defender reaches the corner, it’s a draw.",
+"r": "Hurry your king to the corner."
+}
+]
+},
+"es": {
+"k": "Lecciones para avanzados",
+"l": [
+{
+"t": "La oposición",
+"i": "En un final de peones a menudo decide una sola casilla. Si los reyes están frente a frente con una casilla en medio, tiene la oposición quien no mueve. El otro rey debe ceder.",
+"r": "¿Atacas? Pon el rey delante del peón. ¿Defiendes? Retrocede en línea recta."
+},
+{
+"t": "La ruptura de peones",
+"i": "A veces nadie tiene un peón pasado, pero puedes crearlo sacrificando peones.",
+"r": "Calcula quién corona primero y luego sacrifica sin miedo."
+},
+{
+"t": "La marcha del rey de Réti",
+"i": "En 1921 Richard Réti compuso una posición que parece imposible: el rey blanco nunca alcanza al peón negro y, aun así, es tablas.",
+"r": "Un rey que avanza en diagonal sigue dos planes a la vez."
+},
+{
+"t": "El molino",
+"i": "La torre y el alfil trabajan juntos. La torre sale con jaque a la descubierta, captura algo y vuelve con jaque.",
+"r": "Mientras sigas dando jaque, tu rival no puede hacer su plan."
+},
+{
+"t": "El regalo griego",
+"i": "El alfil se sacrifica en h7. El rey sale de su refugio, y el caballo y la dama se suman enseguida.",
+"r": "¿Puede tu caballo ir a g5 y tu dama a h5? Entonces calcula el sacrificio."
+},
+{
+"t": "El mate de la coz",
+"i": "Un rey encerrado por sus propias piezas puede recibir mate de un solo caballo.",
+"r": "Jaque doble, sacrificio de dama, caballo: recuerda este patrón."
+},
+{
+"t": "Zugzwang",
+"i": "A veces tener que mover es una desventaja: cada jugada empeora tu posición.",
+"r": "Busca la jugada tras la cual tu rival ya no tiene ninguna buena."
+},
+{
+"t": "No siempre una dama",
+"i": "Un peón no tiene que convertirse en dama. A veces solo gana una torre o un caballo.",
+"r": "Antes de coronar, mira si hay ahogado y si un caballo da jaque."
+},
+{
+"t": "Salvado por el ahogado",
+"i": "¿Estás perdido y tu rey no puede moverse? Entrega tus últimas piezas: el ahogado es tablas.",
+"r": "Si tu rey ya no puede moverse, sacrifica lo demás."
+},
+{
+"t": "El alfil malo",
+"i": "Un alfil con un peón de torre no siempre gana. Si el alfil no controla la casilla de coronación y el defensor llega a la esquina, es tablas.",
+"r": "Lleva el rey deprisa a la esquina."
+}
+]
+},
+"fr": {
+"k": "Leçons pour joueurs avancés",
+"l": [
+{
+"t": "L’opposition",
+"i": "Dans une finale de pions, une seule case décide souvent. Si les rois se font face avec une case entre eux, celui qui n’a pas le trait a l’opposition. L’autre roi doit céder.",
+"r": "Tu attaques ? Mets ton roi devant ton pion. Tu défends ? Recule tout droit."
+},
+{
+"t": "La percée de pions",
+"i": "Parfois personne n’a de pion passé, mais tu peux en créer un en sacrifiant des pions.",
+"r": "Calcule qui se promeut en premier, puis sacrifie sans regret."
+},
+{
+"t": "La marche du roi de Réti",
+"i": "En 1921, Richard Réti a composé une position qui semble impossible : le roi blanc ne rattrape jamais le pion noir, et pourtant c’est nul.",
+"r": "Un roi qui avance en diagonale suit deux plans à la fois."
+},
+{
+"t": "Le moulin",
+"i": "La tour et le fou travaillent ensemble. La tour part avec un échec à la découverte, prend quelque chose et revient avec échec.",
+"r": "Tant que tu donnes échec, ton adversaire ne peut pas suivre son plan."
+},
+{
+"t": "Le cadeau grec",
+"i": "Le fou se sacrifie en h7. Le roi est attiré dehors, et le cavalier et la dame arrivent aussitôt.",
+"r": "Ton cavalier peut aller en g5 et ta dame en h5 ? Alors calcule le sacrifice."
+},
+{
+"t": "Le mat à l’étouffée",
+"i": "Un roi enfermé par ses propres pièces peut être maté par un seul cavalier.",
+"r": "Échec double, sacrifice de dame, cavalier : retiens ce schéma."
+},
+{
+"t": "Le zugzwang",
+"i": "Parfois, devoir jouer est un désavantage : chaque coup affaiblit ta position.",
+"r": "Cherche le coup après lequel ton adversaire n’a plus de bon coup."
+},
+{
+"t": "Pas toujours une dame",
+"i": "Un pion ne doit pas forcément devenir une dame. Parfois, seuls une tour ou un cavalier gagnent.",
+"r": "Avant de promouvoir, vérifie s’il y a pat, et si un cavalier donne échec."
+},
+{
+"t": "Sauvé par le pat",
+"i": "Tu es perdu et ton roi ne peut plus bouger ? Donne tes dernières pièces : le pat est nul.",
+"r": "Si ton roi ne peut plus bouger, sacrifie le reste."
+},
+{
+"t": "Le mauvais fou",
+"i": "Un fou avec un pion de bord ne gagne pas toujours. Si le fou ne contrôle pas la case de promotion et que le défenseur atteint le coin, c’est nul.",
+"r": "Amène vite ton roi dans le coin."
+}
+]
+},
+"de": {
+"k": "Stunden für Fortgeschrittene",
+"l": [
+{
+"t": "Die Opposition",
+"i": "Im Bauernendspiel entscheidet oft ein einziges Feld. Stehen sich die Könige mit einem Feld dazwischen gegenüber, hat die Seite die Opposition, die nicht am Zug ist. Der andere König muss weichen.",
+"r": "Du greifst an? Stell den König vor deinen Bauern. Du verteidigst? Geh gerade zurück."
+},
+{
+"t": "Der Bauerndurchbruch",
+"i": "Manchmal hat niemand einen Freibauern, aber du kannst dir einen schaffen, indem du Bauern opferst.",
+"r": "Rechne aus, wer zuerst umwandelt, und opfere dann ohne Reue."
+},
+{
+"t": "Rétis Königsmarsch",
+"i": "1921 erfand Richard Réti eine Stellung, die unmöglich aussieht: Der weiße König holt den schwarzen Bauern nie ein, und trotzdem ist es remis.",
+"r": "Ein König, der schräg läuft, verfolgt zwei Pläne zugleich."
+},
+{
+"t": "Die Mühle",
+"i": "Turm und Läufer arbeiten zusammen. Der Turm zieht mit Abzugsschach weg, schlägt etwas und kehrt mit Schach zurück.",
+"r": "Solange du Schach gibst, kommt dein Gegner nicht zu seinem Plan."
+},
+{
+"t": "Das griechische Geschenk",
+"i": "Der Läufer opfert sich auf h7. Der König wird herausgelockt, und Springer und Dame sind sofort zur Stelle.",
+"r": "Kann dein Springer nach g5 und deine Dame nach h5? Dann rechne das Opfer durch."
+},
+{
+"t": "Das erstickte Matt",
+"i": "Ein König, der von eigenen Figuren eingesperrt ist, kann von einem einzigen Springer mattgesetzt werden.",
+"r": "Doppelschach, Damenopfer, Springer: Merk dir dieses Muster."
+},
+{
+"t": "Zugzwang",
+"i": "Manchmal ist es ein Nachteil, ziehen zu müssen: Jeder Zug verschlechtert deine Stellung.",
+"r": "Such den Zug, nach dem dein Gegner keinen guten Zug mehr hat."
+},
+{
+"t": "Nicht immer eine Dame",
+"i": "Ein Bauer muss keine Dame werden. Manchmal gewinnt nur ein Turm oder ein Springer.",
+"r": "Prüf vor der Umwandlung, ob es patt ist und ob ein Springer Schach gibt."
+},
+{
+"t": "Rettung durch Patt",
+"i": "Du stehst auf Verlust und dein König kann nirgends hin? Dann gib deine letzten Figuren her: Patt ist remis.",
+"r": "Kann dein König nicht mehr ziehen, opfere den Rest."
+},
+{
+"t": "Der falsche Läufer",
+"i": "Ein Läufer mit einem Randbauern gewinnt nicht immer. Beherrscht der Läufer das Umwandlungsfeld nicht und erreicht der Verteidiger die Ecke, ist es remis.",
+"r": "Lauf mit dem König schnell in die Ecke."
+}
+]
+},
+"pt": {
+"k": "Aulas para avançados",
+"l": [
+{
+"t": "A oposição",
+"i": "Num final de peões, muitas vezes uma única casa decide. Se os reis estão frente a frente com uma casa entre eles, quem não tem o lance está com a oposição. O outro rei precisa ceder.",
+"r": "Está atacando? Ponha o rei na frente do peão. Está defendendo? Recue em linha reta."
+},
+{
+"t": "A ruptura de peões",
+"i": "Às vezes ninguém tem peão passado, mas você pode criar um sacrificando peões.",
+"r": "Calcule quem promove primeiro e depois sacrifique sem medo."
+},
+{
+"t": "A marcha do rei de Réti",
+"i": "Em 1921, Richard Réti compôs uma posição que parece impossível: o rei branco nunca alcança o peão preto e, mesmo assim, é empate.",
+"r": "Um rei que anda na diagonal segue dois planos ao mesmo tempo."
+},
+{
+"t": "O moinho",
+"i": "A torre e o bispo trabalham juntos. A torre sai com xeque descoberto, captura algo e volta com xeque.",
+"r": "Enquanto você der xeque, o adversário não consegue seguir o plano dele."
+},
+{
+"t": "O presente grego",
+"i": "O bispo se sacrifica em h7. O rei é atraído para fora, e o cavalo e a dama chegam logo.",
+"r": "Seu cavalo pode ir a g5 e sua dama a h5? Então calcule o sacrifício."
+},
+{
+"t": "O mate sufocado",
+"i": "Um rei preso pelas próprias peças pode levar mate de um único cavalo.",
+"r": "Xeque duplo, sacrifício de dama, cavalo: guarde esse padrão."
+},
+{
+"t": "Zugzwang",
+"i": "Às vezes ter que jogar é uma desvantagem: todo lance piora a sua posição.",
+"r": "Procure o lance depois do qual o adversário não tem mais nenhum lance bom."
+},
+{
+"t": "Nem sempre uma dama",
+"i": "Um peão não precisa virar dama. Às vezes só uma torre ou um cavalo vence.",
+"r": "Antes de promover, veja se há afogamento e se um cavalo dá xeque."
+},
+{
+"t": "Salvo pelo afogamento",
+"i": "Está perdido e seu rei não tem para onde ir? Entregue as últimas peças: rei afogado é empate.",
+"r": "Se o seu rei não pode mais se mover, sacrifique o resto."
+},
+{
+"t": "O bispo errado",
+"i": "Um bispo com um peão de torre nem sempre vence. Se o bispo não controla a casa de promoção e o defensor chega ao canto, é empate.",
+"r": "Leve o rei depressa para o canto."
+}
+]
+},
+"tr": {
+"k": "İleri düzey dersler",
+"l": [
+{
+"t": "Opozisyon",
+"i": "Piyon oyunsonunda çoğu zaman tek bir kare belirleyicidir. Şahlar aralarında bir kareyle karşı karşıyaysa opozisyon, hamle sırası olmayan taraftadır. Öteki şah yol vermek zorundadır.",
+"r": "Saldırıyor musun? Şahını piyonunun önüne koy. Savunuyor musun? Dümdüz geri git."
+},
+{
+"t": "Piyon yarması",
+"i": "Bazen kimsenin geçer piyonu yoktur, ama piyon feda ederek bir tane yaratabilirsin.",
+"r": "Kimin önce terfi edeceğini hesapla, sonra çekinmeden feda et."
+},
+{
+"t": "Réti’nin şah yürüyüşü",
+"i": "Richard Réti 1921’de imkânsız görünen bir konum kurdu: Beyaz şah siyah piyona asla yetişemez, ama oyun yine de beraberedir.",
+"r": "Çapraz yürüyen bir şah aynı anda iki planı izler."
+},
+{
+"t": "Değirmen",
+"i": "Kale ile fil birlikte çalışır. Kale açarak şah verip gider, bir taş alır ve yine şahla döner.",
+"r": "Şah verdiğin sürece rakibin kendi planına sıra gelmez."
+},
+{
+"t": "Yunan hediyesi",
+"i": "Fil h7’de kendini feda eder. Şah dışarı çekilir, at ve vezir hemen yetişir.",
+"r": "Atın g5’e, vezirin h5’e gidebiliyor mu? Öyleyse fedayı hesapla."
+},
+{
+"t": "Boğmaca mat",
+"i": "Kendi taşlarının arasında sıkışan bir şah, tek bir atla mat olabilir.",
+"r": "Çifte şah, vezir fedası, at: bu kalıbı aklında tut."
+},
+{
+"t": "Zugzwang",
+"i": "Bazen hamle yapmak zorunda olmak bir dezavantajdır: her hamle konumunu bozar.",
+"r": "Rakibine iyi hamle bırakmayan hamleyi ara."
+},
+{
+"t": "Her zaman vezir değil",
+"i": "Bir piyon vezir olmak zorunda değildir. Bazen yalnızca kale ya da at kazandırır.",
+"r": "Terfi etmeden önce pat var mı, at şah çekiyor mu diye bak."
+},
+{
+"t": "Patla kurtuluş",
+"i": "Kaybediyor musun ve şahının gidecek yeri yok mu? Son taşlarını ver: pat beraberliktir.",
+"r": "Şahın artık hareket edemiyorsa kalanları feda et."
+},
+{
+"t": "Yanlış fil",
+"i": "Fil ile kenar piyonu her zaman kazanmaz. Fil terfi karesini kontrol etmiyorsa ve savunan köşeye ulaşırsa oyun berabere biter.",
+"r": "Şahını hızla köşeye götür."
+}
+]
+},
+"sw": {
+"k": "Masomo kwa waliobobea",
+"l": [
+{
+"t": "Upinzani wa wafalme",
+"i": "Katika mwisho wa vitunda, mara nyingi mraba mmoja huamua. Wafalme wakitazamana na mraba mmoja kati yao, asiye na zamu ndiye mwenye upinzani. Mfalme mwingine lazima apishe.",
+"r": "Unashambulia? Weka mfalme mbele ya kitunda chako. Unajilinda? Rudi nyuma moja kwa moja."
+},
+{
+"t": "Kupenya kwa vitunda",
+"i": "Wakati mwingine hakuna mwenye kitunda huru, lakini unaweza kukitengeneza kwa kutoa vitunda sadaka.",
+"r": "Hesabu nani atapandishwa kwanza, kisha toa sadaka bila kusita."
+},
+{
+"t": "Mwendo wa mfalme wa Réti",
+"i": "Mwaka 1921 Richard Réti alitunga hali inayoonekana haiwezekani: mfalme mweupe hafikii kamwe kitunda cheusi, na bado ni sare.",
+"r": "Mfalme anayetembea mshazari hufuata mipango miwili kwa wakati mmoja."
+},
+{
+"t": "Kinu",
+"i": "Ngome na askofu hufanya kazi pamoja. Ngome huondoka kwa shaha ya kufunua, hula kitu na kurudi kwa shaha.",
+"r": "Ukiendelea kutoa shaha, mpinzani hapati nafasi ya mpango wake."
+},
+{
+"t": "Zawadi ya Kigiriki",
+"i": "Askofu hujitoa sadaka kwenye h7. Mfalme huvutwa nje, na farasi na malkia hufika mara moja.",
+"r": "Je, farasi wako anaweza kufika g5 na malkia h5? Basi hesabu sadaka hiyo."
+},
+{
+"t": "Shahamati ya kusongwa",
+"i": "Mfalme aliyezungukwa na kete zake mwenyewe anaweza kupigwa shahamati na farasi mmoja tu.",
+"r": "Shaha mbili kwa pamoja, sadaka ya malkia, farasi: kumbuka mpangilio huu."
+},
+{
+"t": "Zugzwang",
+"i": "Wakati mwingine kulazimika kucheza ni hasara: kila hatua huharibu hali yako.",
+"r": "Tafuta hatua itakayomwacha mpinzani bila hatua nzuri."
+},
+{
+"t": "Si malkia kila mara",
+"i": "Kitunda si lazima kiwe malkia. Wakati mwingine ni ngome au farasi pekee anayeshinda.",
+"r": "Kabla ya kupandisha, angalia kama kuna pati, na kama farasi atatoa shaha."
+},
+{
+"t": "Kuokolewa kwa pati",
+"i": "Unapoteza na mfalme wako hana pa kwenda? Toa kete zako za mwisho: pati ni sare.",
+"r": "Mfalme wako akishindwa kusogea, toa zilizobaki."
+},
+{
+"t": "Askofu asiyefaa",
+"i": "Askofu na kitunda cha pembeni hawashindi kila mara. Ikiwa askofu halindi mraba wa kupandishia na mlinzi akafika kwenye kona, ni sare.",
+"r": "Mpeleke mfalme wako haraka kwenye kona."
+}
+]
+},
+"ar": {
+"k": "دروس للمتقدّمين",
+"l": [
+{
+"t": "المعارضة بين الملكين",
+"i": "في نهايات البيادق يحسم مربع واحد في الغالب. إذا تقابل الملكان وبينهما مربع واحد، فالمعارضة لمن ليس عليه الدور، وعلى الملك الآخر أن يتنحّى.",
+"r": "تهاجم؟ ضع ملكك أمام بيدقك. تدافع؟ تراجع في خط مستقيم."
+},
+{
+"t": "اختراق البيادق",
+"i": "أحيانًا لا يملك أحد بيدقًا حرًّا، لكن يمكنك صنع واحد بالتضحية ببيادق.",
+"r": "احسب من يترقّى أولًا، ثم ضحِّ بلا تردّد."
+},
+{
+"t": "مسيرة ملك ريتي",
+"i": "في عام 1921 ألّف ريتشارد ريتي وضعًا يبدو مستحيلًا: الملك الأبيض لا يلحق بالبيدق الأسود أبدًا، ومع ذلك تنتهي المباراة بالتعادل.",
+"r": "الملك الذي يسير قطريًّا يتبع خطتين في وقت واحد."
+},
+{
+"t": "الطاحونة",
+"i": "القلعة والفيل يعملان معًا. تنطلق القلعة بكش مكشوف، وتأخذ شيئًا، ثم تعود بكش.",
+"r": "ما دمت تعطي كشًّا فلن يجد خصمك وقتًا لخطته."
+},
+{
+"t": "الهدية الإغريقية",
+"i": "يضحّي الفيل بنفسه على h7، فيُستدرج الملك إلى الخارج ويصل الحصان والوزير فورًا.",
+"r": "هل يستطيع حصانك بلوغ g5 ووزيرك h5؟ إذن احسب التضحية."
+},
+{
+"t": "المات المخنوق",
+"i": "ملك تحاصره قطعه يمكن أن يموت بحصان واحد.",
+"r": "كش مزدوج، تضحية بالوزير، ثم الحصان: احفظ هذا النمط."
+},
+{
+"t": "الاضطرار إلى النقل",
+"i": "أحيانًا يكون واجب النقل عيبًا: كل نقلة تزيد وضعك سوءًا.",
+"r": "ابحث عن النقلة التي لا تترك لخصمك أي نقلة جيدة."
+},
+{
+"t": "ليس وزيرًا دائمًا",
+"i": "لا يلزم أن يصبح البيدق وزيرًا. أحيانًا لا يفوز إلا القلعة أو الحصان.",
+"r": "قبل الترقية تأكّد من عدم وجود جمود، وانظر هل يعطي الحصان كشًّا."
+},
+{
+"t": "النجاة بالجمود",
+"i": "هل أنت خاسر وملكك لا يجد مكانًا؟ تخلَّ عن قطعك الأخيرة: الجمود تعادل.",
+"r": "إذا عجز ملكك عن الحركة فضحِّ بالباقي."
+},
+{
+"t": "الفيل غير المناسب",
+"i": "الفيل مع بيدق الطرف لا يفوز دائمًا. إذا لم يسيطر الفيل على مربع الترقية ووصل المدافع إلى الزاوية فالنتيجة تعادل.",
+"r": "أسرع بملكك إلى الزاوية."
+}
+]
+},
+"zh": {
+"k": "进阶课程",
+"l": [
+{
+"t": "对王",
+"i": "在兵残局里，一个格子常常决定胜负。两王正面相对、中间隔一格时，不轮到走的一方占有对王，另一个王必须让路。",
+"r": "进攻时，把王放在兵的前面；防守时，直着往后退。"
+},
+{
+"t": "兵的突破",
+"i": "有时双方都没有通路兵，但你可以弃兵来制造一个。",
+"r": "先算清谁先升变，然后大胆弃兵。"
+},
+{
+"t": "列蒂的王步",
+"i": "1921年，理查德·列蒂创作了一个看似不可能的局面：白王永远追不上黑兵，结果却是和棋。",
+"r": "斜着走的王可以同时执行两个计划。"
+},
+{
+"t": "风车",
+"i": "车和象互相配合。车离开时闪将，吃掉一个子，再将着军回来。",
+"r": "只要你一直将军，对手就没有时间实施自己的计划。"
+},
+{
+"t": "希腊礼物",
+"i": "象在 h7 弃掉自己，把王引出来，马和后立刻赶到。",
+"r": "你的马能到 g5、后能到 h5 吗？那就计算这个弃子。"
+},
+{
+"t": "闷杀",
+"i": "被自己的棋子围住的王，一个马就能将死。",
+"r": "双将、弃后、跳马：记住这个套路。"
+},
+{
+"t": "楚茨文克",
+"i": "有时必须走棋反而是坏事：每一步都会让局面变差。",
+"r": "找出一步，让对手再也没有好棋可走。"
+},
+{
+"t": "不一定升后",
+"i": "兵不一定要升变成后。有时只有升车或升马才能赢。",
+"r": "升变之前，先看会不会逼和，再看升马能不能将军。"
+},
+{
+"t": "靠逼和脱险",
+"i": "局面输定了，王又无处可走？那就送掉最后的棋子：逼和就是和棋。",
+"r": "王动不了时，就把其余的子弃掉。"
+},
+{
+"t": "错误的象",
+"i": "象加边兵不一定能赢。如果象控制不了升变格，而防守方的王到了角上，就是和棋。",
+"r": "赶快把王走到角上。"
+}
+]
+},
+"yue": {
+"k": "進階課程",
+"l": [
+{
+"t": "對王",
+"i": "喺兵殘局入面，一格往往決定勝負。兩隻王正面相對、中間隔一格嗰陣，唔使行嗰邊就有對王，另一隻王要讓路。",
+"r": "進攻就將王擺喺兵前面；防守就直線向後退。"
+},
+{
+"t": "兵嘅突破",
+"i": "有時大家都冇通路兵，但你可以棄兵嚟製造一隻。",
+"r": "計清楚邊個升變先，然後放膽棄兵。"
+},
+{
+"t": "列蒂嘅王步",
+"i": "1921年，列蒂創作咗一個好似冇可能嘅局面：白王永遠追唔到黑兵，但結果係和棋。",
+"r": "斜住行嘅王可以同時做兩個計劃。"
+},
+{
+"t": "風車",
+"i": "車同象互相配合。車走開嗰陣閃將，食咗隻子，再將軍返嚟。",
+"r": "只要你一直將軍，對手就冇時間做自己嘅計劃。"
+},
+{
+"t": "希臘禮物",
+"i": "象喺 h7 棄咗自己，引隻王出嚟，馬同后即刻趕到。",
+"r": "你隻馬去唔去到 g5、隻后去唔去到 h5？去到就計下呢個棄子。"
+},
+{
+"t": "悶殺",
+"i": "畀自己啲棋圍住嘅王，一隻馬就可以將死。",
+"r": "雙將、棄后、跳馬：記住呢個套路。"
+},
+{
+"t": "迫走劣着",
+"i": "有時一定要行反而蝕底：行邊步都會差咗。",
+"r": "搵一步棋，令對手再冇好棋行。"
+},
+{
+"t": "唔一定升后",
+"i": "隻兵唔一定要升后。有時淨係升車或者升馬先贏到。",
+"r": "升變之前，睇下會唔會逼和，再睇下升馬有冇將軍。"
+},
+{
+"t": "靠逼和脫險",
+"i": "輸硬喇，隻王又冇地方去？咁就送晒最後啲棋：逼和即係和棋。",
+"r": "隻王郁唔到，就棄埋其餘啲棋。"
+},
+{
+"t": "錯嘅象",
+"i": "象加邊兵唔一定贏。如果隻象控制唔到升變格，而防守嗰隻王去到角位，就係和棋。",
+"r": "快啲將隻王行去角位。"
+}
+]
+},
+"hi": {
+"k": "आगे बढ़े खिलाड़ियों के पाठ",
+"l": [
+{
+"t": "आमने-सामने के राजा",
+"i": "प्यादों के अंतिम खेल में अक्सर एक ही खाना फ़ैसला करता है। जब दोनों राजा एक खाने की दूरी पर आमने-सामने हों, तो जिसकी बारी नहीं है उसी का पलड़ा भारी है। दूसरे राजा को हटना पड़ता है।",
+"r": "हमला कर रहे हो? राजा को प्यादे के आगे रखो। बचाव कर रहे हो? सीधे पीछे जाओ।"
+},
+{
+"t": "प्यादों की सेंध",
+"i": "कभी-कभी किसी के पास खुला प्यादा नहीं होता, पर प्यादे क़ुर्बान करके तुम एक बना सकते हो।",
+"r": "पहले गिनो कि किसका प्यादा पहले पहुँचेगा, फिर बेझिझक क़ुर्बानी दो।"
+},
+{
+"t": "रेती के राजा की चाल",
+"i": "1921 में रिचर्ड रेती ने एक ऐसी स्थिति बनाई जो नामुमकिन लगती है: सफ़ेद राजा काले प्यादे तक कभी नहीं पहुँचता, फिर भी बाज़ी बराबर रहती है।",
+"r": "तिरछा चलने वाला राजा एक साथ दो योजनाओं पर चलता है।"
+},
+{
+"t": "पवनचक्की",
+"i": "हाथी और ऊँट मिलकर काम करते हैं। हाथी हटते हुए पीछे से शह खुलवाता है, कुछ मारता है और फिर शह देते हुए लौटता है।",
+"r": "जब तक तुम शह देते रहोगे, सामने वाला अपनी योजना नहीं चला पाएगा।"
+},
+{
+"t": "यूनानी तोहफ़ा",
+"i": "ऊँट h7 पर क़ुर्बान होता है। राजा बाहर खिंच आता है, और घोड़ा व वज़ीर तुरंत पहुँच जाते हैं।",
+"r": "क्या तुम्हारा घोड़ा g5 और वज़ीर h5 जा सकता है? तो इस क़ुर्बानी का हिसाब लगाओ।"
+},
+{
+"t": "घुटन वाली मात",
+"i": "अपने ही मोहरों से घिरे राजा को एक अकेला घोड़ा मात दे सकता है।",
+"r": "दोहरी शह, वज़ीर की क़ुर्बानी, घोड़ा: यह नमूना याद रखो।"
+},
+{
+"t": "मजबूरी की चाल",
+"i": "कभी-कभी चलना ही नुक़सान है: हर चाल स्थिति को बिगाड़ती है।",
+"r": "वह चाल ढूँढो जिसके बाद सामने वाले के पास कोई अच्छी चाल न बचे।"
+},
+{
+"t": "हमेशा वज़ीर नहीं",
+"i": "प्यादे का वज़ीर बनना ज़रूरी नहीं। कभी सिर्फ़ हाथी या घोड़ा बनने से जीत मिलती है।",
+"r": "बदलने से पहले देखो कि कहीं स्टेलमेट तो नहीं, और घोड़ा शह देता है या नहीं।"
+},
+{
+"t": "स्टेलमेट से बचाव",
+"i": "हार रहे हो और राजा कहीं नहीं जा सकता? अपने आख़िरी मोहरे दे दो: स्टेलमेट यानी बराबरी।",
+"r": "राजा हिल न सके तो बाक़ी सब क़ुर्बान कर दो।"
+},
+{
+"t": "ग़लत ऊँट",
+"i": "ऊँट और किनारे का प्यादा हमेशा नहीं जीतते। अगर ऊँट उस आख़िरी खाने पर नज़र नहीं रखता और बचाने वाला राजा कोने में पहुँच जाए, तो बाज़ी बराबर है।",
+"r": "अपने राजा को जल्दी कोने में ले जाओ।"
+}
+]
+},
+"ta": {
+"k": "மேம்பட்ட வீரர்களுக்கான பாடங்கள்",
+"l": [
+{
+"t": "எதிரெதிர் ராஜாக்கள்",
+"i": "சிப்பாய் இறுதியாட்டத்தில் பெரும்பாலும் ஒரே கட்டம் முடிவு செய்யும். இரு ராஜாக்களும் ஒரு கட்ட இடைவெளியில் நேருக்கு நேர் நின்றால், நகர்த்த வேண்டாதவருக்கே நன்மை. மற்ற ராஜா வழிவிட வேண்டும்.",
+"r": "தாக்குகிறாயா? ராஜாவைச் சிப்பாய்க்கு முன்னால் வை. தற்காக்கிறாயா? நேராகப் பின்செல்."
+},
+{
+"t": "சிப்பாய் உடைப்பு",
+"i": "சில நேரம் யாரிடமும் தடையற்ற சிப்பாய் இருக்காது; ஆனால் சிப்பாய்களைத் தியாகம் செய்து ஒன்றை உருவாக்கலாம்.",
+"r": "யார் முதலில் கடைசி வரிசை அடைவார் என்று கணக்கிட்டு, பின் தயங்காமல் தியாகம் செய்."
+},
+{
+"t": "ரேட்டியின் ராஜா நடை",
+"i": "1921-இல் ரிச்சர்ட் ரேட்டி முடியாதது போன்ற ஒரு நிலையை உருவாக்கினார்: வெள்ளை ராஜா கறுப்புச் சிப்பாயை ஒருபோதும் பிடிக்காது, ஆனாலும் ஆட்டம் சமன்.",
+"r": "மூலைவிட்டமாக நடக்கும் ராஜா ஒரே நேரத்தில் இரு திட்டங்களைத் தொடர்கிறது."
+},
+{
+"t": "காற்றாலை",
+"i": "யானையும் மந்திரியும் சேர்ந்து செயல்படுகின்றன. யானை விலகித் திறப்புச் செக் தந்து, ஒன்றை வெட்டி, மீண்டும் செக்குடன் திரும்பும்.",
+"r": "நீ செக் கொடுத்துக்கொண்டே இருக்கும் வரை, எதிராளியால் தன் திட்டத்தைச் செய்ய முடியாது."
+},
+{
+"t": "கிரேக்கப் பரிசு",
+"i": "மந்திரி h7-இல் தன்னைத் தியாகம் செய்கிறது. ராஜா வெளியே இழுக்கப்பட, குதிரையும் ராணியும் உடனே வருகின்றன.",
+"r": "உன் குதிரை g5-க்கும் ராணி h5-க்கும் செல்ல முடியுமா? அப்படியானால் தியாகத்தைக் கணக்கிடு."
+},
+{
+"t": "மூச்சுத்திணறல் செக்மேட்",
+"i": "தன் காய்களாலேயே அடைபட்ட ராஜாவை ஒரே குதிரை செக்மேட் செய்யலாம்.",
+"r": "இரட்டைச் செக், ராணித் தியாகம், குதிரை: இந்த வடிவத்தை நினைவில் வை."
+},
+{
+"t": "நகர்த்தும் கட்டாயம்",
+"i": "சில நேரம் நகர்த்த வேண்டியிருப்பதே பாதகம்: ஒவ்வொரு நகர்வும் நிலையைக் கெடுக்கும்.",
+"r": "எதிராளிக்கு நல்ல நகர்வே இல்லாமல் செய்யும் நகர்வைத் தேடு."
+},
+{
+"t": "எப்போதும் ராணி அல்ல",
+"i": "சிப்பாய் ராணியாகவே மாற வேண்டியதில்லை. சில நேரம் யானையோ குதிரையோ மட்டுமே வெல்லும்.",
+"r": "மாற்றும் முன், ஸ்டேல்மேட் ஆகுமா, குதிரை செக் தருமா என்று பார்."
+},
+{
+"t": "ஸ்டேல்மேட்டால் தப்பித்தல்",
+"i": "தோற்கிறாயா, ராஜா எங்கும் செல்ல முடியவில்லையா? கடைசிக் காய்களைக் கொடுத்துவிடு: ஸ்டேல்மேட் சமன்.",
+"r": "ராஜா நகர முடியாவிட்டால் மீதியைத் தியாகம் செய்."
+},
+{
+"t": "தவறான மந்திரி",
+"i": "மந்திரியும் ஓரச் சிப்பாயும் எப்போதும் வெல்லாது. மந்திரி மாற்றக் கட்டத்தைக் காக்காமல், தற்காப்பவர் மூலையை அடைந்தால் ஆட்டம் சமன்.",
+"r": "ராஜாவை விரைவாக மூலைக்குக் கொண்டு செல்."
+}
+]
+},
+"bn": {
+"k": "অভিজ্ঞদের পাঠ",
+"l": [
+{
+"t": "মুখোমুখি রাজা",
+"i": "বোড়ের শেষ খেলায় প্রায়ই একটি ঘরই ফল ঠিক করে। দুই রাজা এক ঘর দূরে মুখোমুখি থাকলে, যার চাল নয় সে-ই সুবিধায়। অন্য রাজাকে সরতে হয়।",
+"r": "আক্রমণ করছ? রাজাকে বোড়ের সামনে রাখো। রক্ষা করছ? সোজা পিছিয়ে যাও।"
+},
+{
+"t": "বোড়ের ভাঙন",
+"i": "কখনও কারও মুক্ত বোড়ে থাকে না, কিন্তু বোড়ে বিসর্জন দিয়ে তুমি একটি বানাতে পারো।",
+"r": "কে আগে শেষ সারিতে পৌঁছাবে গুনে নাও, তারপর নির্ভয়ে বিসর্জন দাও।"
+},
+{
+"t": "রেতির রাজার হাঁটা",
+"i": "১৯২১ সালে রিচার্ড রেতি এক অসম্ভব মনে হওয়া অবস্থান বানান: সাদা রাজা কালো বোড়েকে কখনও ধরতে পারে না, তবু খেলা ড্র।",
+"r": "কোনাকুনি হাঁটা রাজা একসঙ্গে দুটি পরিকল্পনা চালায়।"
+},
+{
+"t": "হাওয়াকল",
+"i": "নৌকা আর গজ একসঙ্গে কাজ করে। নৌকা সরে গিয়ে পেছনের কিস্তি খুলে দেয়, কিছু খায়, আবার কিস্তি দিয়ে ফেরে।",
+"r": "যতক্ষণ তুমি কিস্তি দিচ্ছ, প্রতিপক্ষ নিজের পরিকল্পনা চালাতে পারে না।"
+},
+{
+"t": "গ্রিক উপহার",
+"i": "গজ h7-এ নিজেকে বিসর্জন দেয়। রাজা বাইরে আসে, আর ঘোড়া ও মন্ত্রী সঙ্গে সঙ্গে হাজির হয়।",
+"r": "তোমার ঘোড়া কি g5-এ আর মন্ত্রী h5-এ যেতে পারে? তাহলে বিসর্জনটা হিসাব করো।"
+},
+{
+"t": "দমবন্ধ কিস্তিমাত",
+"i": "নিজের ঘুঁটিতে ঘেরা রাজাকে একটি ঘোড়াই কিস্তিমাত করতে পারে।",
+"r": "জোড়া কিস্তি, মন্ত্রী বিসর্জন, ঘোড়া: এই ছকটা মনে রাখো।"
+},
+{
+"t": "চালের বাধ্যবাধকতা",
+"i": "কখনও চাল দিতে হওয়াটাই অসুবিধা: প্রতিটি চালে অবস্থা খারাপ হয়।",
+"r": "এমন চাল খোঁজো যার পরে প্রতিপক্ষের আর ভালো চাল থাকে না।"
+},
+{
+"t": "সবসময় মন্ত্রী নয়",
+"i": "বোড়েকে মন্ত্রী হতেই হবে এমন নয়। কখনও শুধু নৌকা বা ঘোড়া হলেই জেতা যায়।",
+"r": "বদলের আগে দেখো স্টেলমেট হয় কি না, আর ঘোড়া কিস্তি দেয় কি না।"
+},
+{
+"t": "স্টেলমেটে রক্ষা",
+"i": "হারছ, আর রাজার যাওয়ার জায়গা নেই? শেষ ঘুঁটিগুলো দিয়ে দাও: স্টেলমেট মানে ড্র।",
+"r": "রাজা নড়তে না পারলে বাকিটা বিসর্জন দাও।"
+},
+{
+"t": "ভুল গজ",
+"i": "গজ আর ধারের বোড়ে সবসময় জেতে না। গজ যদি বদলের ঘরটি পাহারা না দেয় আর রক্ষাকারী রাজা কোণে পৌঁছায়, খেলা ড্র।",
+"r": "রাজাকে তাড়াতাড়ি কোণে নিয়ে যাও।"
+}
+]
+},
+"mr": {
+"k": "प्रगत खेळाडूंसाठी धडे",
+"l": [
+{
+"t": "समोरासमोरचे राजे",
+"i": "प्याद्यांच्या अंतिम खेळात अनेकदा एकच घर निकाल ठरवते. दोन्ही राजे एका घराच्या अंतरावर समोरासमोर असतील, तर ज्याची चाल नाही त्याला फायदा असतो. दुसऱ्या राजाला बाजूला व्हावे लागते.",
+"r": "हल्ला करतोस? राजाला प्याद्याच्या पुढे ठेव. बचाव करतोस? सरळ मागे जा."
+},
+{
+"t": "प्याद्यांची फोड",
+"i": "कधी कोणाकडेच मोकळे प्यादे नसते, पण प्यादी बळी देऊन तू एक तयार करू शकतोस.",
+"r": "कोण आधी पोहोचेल ते मोज, मग न घाबरता बळी दे."
+},
+{
+"t": "रेतीची राजाची चाल",
+"i": "१९२१ मध्ये रिचर्ड रेतीने अशक्य वाटणारी स्थिती रचली: पांढरा राजा काळ्या प्याद्याला कधीच गाठत नाही, तरीही डाव बरोबरीत सुटतो.",
+"r": "तिरका चालणारा राजा एकाच वेळी दोन योजना राबवतो."
+},
+{
+"t": "पवनचक्की",
+"i": "हत्ती आणि उंट मिळून काम करतात. हत्ती बाजूला होऊन मागचा शह उघडतो, काहीतरी मारतो आणि पुन्हा शह देत परततो.",
+"r": "तू शह देत राहशील तोपर्यंत समोरच्याला स्वतःची योजना राबवता येत नाही."
+},
+{
+"t": "ग्रीक भेट",
+"i": "उंट h7 वर बळी जातो. राजा बाहेर ओढला जातो, आणि घोडा व वजीर लगेच येतात.",
+"r": "तुझा घोडा g5 वर आणि वजीर h5 वर जाऊ शकतो का? मग बळीचा हिशोब कर."
+},
+{
+"t": "गुदमरलेली शहमात",
+"i": "स्वतःच्याच सोंगट्यांनी वेढलेल्या राजाला एकटा घोडा शहमात देऊ शकतो.",
+"r": "दुहेरी शह, वजिराचा बळी, घोडा: हा नमुना लक्षात ठेव."
+},
+{
+"t": "चालीची सक्ती",
+"i": "कधी चाल करावी लागणे हाच तोटा असतो: प्रत्येक चालीने स्थिती बिघडते.",
+"r": "अशी चाल शोध जिच्यानंतर समोरच्याकडे चांगली चालच उरत नाही."
+},
+{
+"t": "नेहमी वजीरच नाही",
+"i": "प्याद्याने वजीरच व्हायला हवे असे नाही. कधी फक्त हत्ती किंवा घोडाच जिंकून देतो.",
+"r": "बढतीआधी स्टेलमेट होते का आणि घोडा शह देतो का ते बघ."
+},
+{
+"t": "स्टेलमेटमुळे बचाव",
+"i": "हरत आहेस आणि राजाला जागाच नाही? शेवटच्या सोंगट्या देऊन टाक: स्टेलमेट म्हणजे बरोबरी.",
+"r": "राजा हलू शकत नसेल तर बाकीचे बळी दे."
+},
+{
+"t": "चुकीचा उंट",
+"i": "उंट आणि कडेचे प्यादे नेहमी जिंकत नाहीत. उंट बढतीच्या घरावर नजर ठेवत नसेल आणि बचाव करणारा राजा कोपऱ्यात पोहोचला, तर डाव बरोबरीत.",
+"r": "राजाला पटकन कोपऱ्यात ने."
+}
+]
+},
+"te": {
+"k": "పై స్థాయి ఆటగాళ్లకు పాఠాలు",
+"l": [
+{
+"t": "ఎదురెదురు రాజులు",
+"i": "బంట్ల ముగింపు ఆటలో తరచుగా ఒకే గడి ఫలితాన్ని నిర్ణయిస్తుంది. రాజులు ఒక గడి దూరంలో ఎదురెదురుగా ఉంటే, ఎత్తు వేయాల్సిన అవసరం లేనివారికే పైచేయి. ఇంకో రాజు తప్పుకోవాలి.",
+"r": "దాడి చేస్తున్నావా? రాజును బంటు ముందు ఉంచు. కాపాడుకుంటున్నావా? నేరుగా వెనక్కి వెళ్లు."
+},
+{
+"t": "బంట్ల చొరబాటు",
+"i": "ఒక్కోసారి ఎవరి దగ్గరా అడ్డులేని బంటు ఉండదు, కానీ బంట్లను బలి ఇచ్చి ఒకటి తయారు చేయవచ్చు.",
+"r": "ఎవరు ముందు చివరి వరుస చేరతారో లెక్కించు, తర్వాత భయపడకుండా బలి ఇవ్వు."
+},
+{
+"t": "రేటీ రాజు నడక",
+"i": "1921లో రిచర్డ్ రేటీ అసాధ్యంగా కనిపించే స్థితిని రూపొందించాడు: తెల్ల రాజు నల్ల బంటును ఎప్పటికీ అందుకోలేడు, అయినా ఆట సమం.",
+"r": "ఏటవాలుగా నడిచే రాజు ఒకేసారి రెండు పథకాలు సాగిస్తాడు."
+},
+{
+"t": "గాలిమర",
+"i": "ఏనుగు, శకటు కలిసి పనిచేస్తాయి. ఏనుగు తప్పుకుని వెనుక నుంచి షా తెరుస్తుంది, ఏదో తీసుకుని మళ్లీ షాతో తిరిగి వస్తుంది.",
+"r": "నువ్వు షా ఇస్తూనే ఉంటే, ప్రత్యర్థికి తన పథకానికి సమయం దొరకదు."
+},
+{
+"t": "గ్రీకు కానుక",
+"i": "శకటు h7 వద్ద తనను బలి ఇస్తుంది. రాజు బయటకు వస్తాడు, గుర్రం, మంత్రి వెంటనే చేరుతాయి.",
+"r": "నీ గుర్రం g5కి, మంత్రి h5కి వెళ్లగలవా? అయితే ఆ బలిని లెక్కించు."
+},
+{
+"t": "ఊపిరాడని చెక్‌మేట్",
+"i": "తన సొంత పావుల మధ్య ఇరుక్కున్న రాజును ఒక్క గుర్రం చెక్‌మేట్ చేయగలదు.",
+"r": "జంట షా, మంత్రి బలి, గుర్రం: ఈ నమూనా గుర్తుంచుకో."
+},
+{
+"t": "ఎత్తు వేయక తప్పని స్థితి",
+"i": "ఒక్కోసారి ఎత్తు వేయాల్సి రావడమే నష్టం: ప్రతి ఎత్తూ స్థితిని చెడగొడుతుంది.",
+"r": "ప్రత్యర్థికి మంచి ఎత్తే మిగలని ఎత్తును వెతుకు."
+},
+{
+"t": "ఎప్పుడూ మంత్రే కాదు",
+"i": "బంటు మంత్రిగానే మారాల్సిన పని లేదు. ఒక్కోసారి ఏనుగు లేదా గుర్రం మాత్రమే గెలిపిస్తుంది.",
+"r": "మార్చే ముందు స్టేల్‌మేట్ అవుతుందా, గుర్రం షా ఇస్తుందా చూడు."
+},
+{
+"t": "స్టేల్‌మేట్‌తో రక్షణ",
+"i": "ఓడిపోతున్నావా, రాజుకు వెళ్లే చోటు లేదా? చివరి పావులను ఇచ్చేయి: స్టేల్‌మేట్ అంటే సమం.",
+"r": "రాజు కదలలేకపోతే మిగతావి బలి ఇవ్వు."
+},
+{
+"t": "తప్పు శకటు",
+"i": "శకటు, అంచు బంటు ఎప్పుడూ గెలవవు. శకటు మార్పు గడిని కాపాడకపోతే, రక్షించే రాజు మూలకు చేరితే ఆట సమం.",
+"r": "రాజును త్వరగా మూలకు తీసుకెళ్లు."
+}
+]
+},
+"in": {
+"k": "Lessons for advanced players",
+"l": [
+{
+"t": "The opposition",
+"i": "In a pawn ending a single square often decides. When the kings face each other with one square between them, the side not to move has the opposition. The other king must give way.",
+"r": "Attacking? Put your king in front of your pawn. Defending? Step straight back."
+},
+{
+"t": "The pawn breakthrough",
+"i": "Sometimes nobody has a passed pawn, but you can create one by sacrificing pawns.",
+"r": "Work out who promotes first, then sacrifice without regret."
+},
+{
+"t": "Réti’s king march",
+"i": "In 1921 Richard Réti composed a position that looks impossible: the white king never catches the black pawn, and yet it’s a draw.",
+"r": "A king that walks diagonally follows two plans at once."
+},
+{
+"t": "The windmill",
+"i": "Rook and bishop work together. The rook leaves with a discovered check, captures something and returns with check.",
+"r": "As long as you keep giving check, your opponent never gets to carry out a plan."
+},
+{
+"t": "The Greek gift",
+"i": "The bishop sacrifices itself on h7. The king is lured out, and knight and queen join in at once.",
+"r": "Can your knight reach g5 and your queen h5? Then calculate the sacrifice."
+},
+{
+"t": "Smothered mate",
+"i": "A king boxed in by its own pieces can be mated by a single knight.",
+"r": "Double check, queen sacrifice, knight: remember this pattern."
+},
+{
+"t": "Zugzwang",
+"i": "Sometimes having to move is a disadvantage: every move makes your position worse.",
+"r": "Look for the move after which your opponent has no good move left."
+},
+{
+"t": "Not always a queen",
+"i": "A pawn doesn’t have to become a queen. Sometimes only a rook or a knight wins.",
+"r": "Before you promote, check for stalemate, and see whether a knight gives check."
+},
+{
+"t": "Saved by stalemate",
+"i": "Are you lost, and can your king go nowhere? Then give away your last pieces: stalemate is a draw.",
+"r": "If your king can’t move any more, sacrifice the rest."
+},
+{
+"t": "The wrong bishop",
+"i": "A bishop with a rook’s pawn doesn’t always win. If the bishop doesn’t control the promotion square and the defender reaches the corner, it’s a draw.",
+"r": "Hurry your king to the corner."
+}
+]
+},
+"latam": {
+"k": "Lecciones para avanzados",
+"l": [
+{
+"t": "La oposición",
+"i": "En un final de peones a menudo decide una sola casilla. Si los reyes están frente a frente con una casilla en medio, tiene la oposición quien no mueve. El otro rey debe ceder.",
+"r": "¿Atacas? Pon el rey delante del peón. ¿Defiendes? Retrocede en línea recta."
+},
+{
+"t": "La ruptura de peones",
+"i": "A veces nadie tiene un peón pasado, pero puedes crearlo sacrificando peones.",
+"r": "Calcula quién corona primero y luego sacrifica sin miedo."
+},
+{
+"t": "La marcha del rey de Réti",
+"i": "En 1921 Richard Réti compuso una posición que parece imposible: el rey blanco nunca alcanza al peón negro y, aun así, es tablas.",
+"r": "Un rey que avanza en diagonal sigue dos planes a la vez."
+},
+{
+"t": "El molino",
+"i": "La torre y el alfil trabajan juntos. La torre sale con jaque a la descubierta, captura algo y vuelve con jaque.",
+"r": "Mientras sigas dando jaque, tu rival no puede hacer su plan."
+},
+{
+"t": "El regalo griego",
+"i": "El alfil se sacrifica en h7. El rey sale de su refugio, y el caballo y la dama se suman enseguida.",
+"r": "¿Puede tu caballo ir a g5 y tu dama a h5? Entonces calcula el sacrificio."
+},
+{
+"t": "El mate de la coz",
+"i": "Un rey encerrado por sus propias piezas puede recibir mate de un solo caballo.",
+"r": "Jaque doble, sacrificio de dama, caballo: recuerda este patrón."
+},
+{
+"t": "Zugzwang",
+"i": "A veces tener que mover es una desventaja: cada jugada empeora tu posición.",
+"r": "Busca la jugada tras la cual tu rival ya no tiene ninguna buena."
+},
+{
+"t": "No siempre una dama",
+"i": "Un peón no tiene que convertirse en dama. A veces solo gana una torre o un caballo.",
+"r": "Antes de coronar, mira si hay ahogado y si un caballo da jaque."
+},
+{
+"t": "Salvado por el ahogado",
+"i": "¿Estás perdido y tu rey no puede moverse? Entrega tus últimas piezas: el ahogado es tablas.",
+"r": "Si tu rey ya no puede moverse, sacrifica lo demás."
+},
+{
+"t": "El alfil malo",
+"i": "Un alfil con un peón de torre no siempre gana. Si el alfil no controla la casilla de coronación y el defensor llega a la esquina, es tablas.",
+"r": "Lleva el rey deprisa a la esquina."
+}
+]
+}
+},
+"s": [
+[
+{
+"f": "8/8/4k3/8/5K2/8/4P3/8 w - -",
+"a": [
+"f4e4"
+],
+"e": "1. ♔e4 ♔f6 2. ♔d5 ♔f5 3. e4+ ♔f6 4. ♔d6"
+},
+{
+"f": "4k3/8/8/4K3/4P3/8/8/8 w - -",
+"a": [
+"e5f6",
+"e5e6",
+"e5d6"
+],
+"e": "1. ♔f6 ♔d7 2. e5 ♔e8 3. ♔e6 ♔f8 4. ♔d7"
+},
+{
+"f": "8/5k2/8/4PK2/8/8/8/8 b - -",
+"a": [
+"f7e7"
+],
+"e": "1… ♔e7 2. ♔f4 ♔f7 3. ♔e4 ♔e6 4. ♔d4 ♔f7"
+},
+{
+"f": "8/4k3/4P3/4K3/8/8/8/8 b - -",
+"a": [
+"e7e8"
+],
+"e": "1… ♔e8 2. ♔e4 ♔e7 3. ♔d5 ♔e8"
+},
+{
+"f": "8/8/4k3/8/2KP4/8/8/8 w - -",
+"a": [
+"c4c5"
+],
+"e": "1. ♔c5 ♔d7 2. ♔d5 ♔e8 3. ♔c6 ♔d8 4. d5"
+}
+],
+[
+{
+"f": "8/ppp5/8/PPP5/8/7k/8/7K w - -",
+"a": [
+"b5b6"
+],
+"e": "1. b6 cxb6 2. a6 bxc5 3. axb7 ♔g4 4. b8=♕"
+},
+{
+"f": "8/1pp5/1p6/P1P5/8/7k/8/7K w - -",
+"a": [
+"c5c6"
+],
+"e": "1. c6 bxa5 2. cxb7 a4 3. b8=♕ ♔g4 4. ♕a7"
+},
+{
+"f": "8/1pp5/2P5/p7/8/7k/8/7K w - -",
+"a": [
+"c6b7"
+],
+"e": "1. cxb7 ♔g4 2. ♔g2 a4 3. b8=♕ a3 4. ♕g8+"
+},
+{
+"f": "8/5ppp/8/5PPP/8/k7/8/K7 w - -",
+"a": [
+"g5g6"
+],
+"e": "1. g6 hxg6 2. f6 gxf6 3. h6 ♔b3 4. h7"
+},
+{
+"f": "8/ppp5/4k3/PPP5/8/4K3/8/8 b - -",
+"a": [
+"e6d5"
+],
+"e": "1… ♔d5 2. b6 axb6 3. cxb6 cxb6 4. axb6 ♔c6"
+}
+],
+[
+{
+"f": "7K/8/k1P5/7p/8/8/8/8 w - -",
+"a": [
+"h8g7"
+],
+"e": "1. ♔g7 ♔b6 2. ♔f6 h4 3. ♔e5 ♔xc6 4. ♔f4"
+},
+{
+"f": "8/6K1/k1P5/8/7p/8/8/8 w - -",
+"a": [
+"g7f6"
+],
+"e": "1. ♔f6 ♔b6 2. ♔e5 ♔xc6 3. ♔f4 ♔d5 4. ♔g4"
+},
+{
+"f": "8/8/k1P2K2/8/8/7p/8/8 w - -",
+"a": [
+"f6e6",
+"f6e7"
+],
+"e": "1. ♔e6 ♔b6 2. ♔d6 h2 3. c7 h1=♕ 4. c8=♕"
+},
+{
+"f": "8/8/1kP1K3/8/8/7p/8/8 w - -",
+"a": [
+"e6d6",
+"e6d7"
+],
+"e": "1. ♔d6 h2 2. c7 h1=♕ 3. c8=♕ ♕h2+ 4. ♔d5"
+}
+],
+[
+{
+"f": "r3rnk1/pb3pp1/3pp2p/1q4BQ/1P1P4/4N1R1/P4PPP/4R1K1 w - -",
+"a": [
+"g5f6"
+],
+"e": "1. ♗f6 ♕xh5 2. ♖xg7+ ♔h8 3. ♖xf7+"
+},
+{
+"f": "r3rnk1/pb3pp1/3ppB1p/7q/1P1P4/4N1R1/P4PPP/4R1K1 w - -",
+"a": [
+"g3g7"
+],
+"e": "1. ♖xg7+ ♔h8 2. ♖xf7+ ♔g8 3. ♖g7+"
+},
+{
+"f": "r3rnk1/pb3R2/3ppB1p/7q/1P1P4/4N3/P4PPP/4R1K1 w - -",
+"a": [
+"f7g7"
+],
+"e": "1. ♖g7+ ♔h8 2. ♖xb7+ ♔g8 3. ♖g7+"
+},
+{
+"f": "r3rnk1/pR6/3ppB1p/7q/1P1P4/4N3/P4PPP/4R1K1 w - -",
+"a": [
+"b7g7"
+],
+"e": "1. ♖g7+ ♔h8 2. ♖xa7+ ♔g8 3. ♖g7+"
+},
+{
+"f": "r3rn2/p6k/3ppB1p/6Rq/1P1P4/4N3/P4PPP/4R1K1 w - -",
+"a": [
+"g5g7",
+"g5h5"
+],
+"e": "1. ♖g7+ ♔h8 2. ♖xa7+ ♔g8 3. ♖g7+"
+}
+],
+[
+{
+"f": "rnbq1rk1/pppn1ppp/4p3/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ -",
+"a": [
+"d3h7"
+],
+"e": "1. ♗xh7+ ♔h8 2. ♗d3 ♕e8 3. ♘g5 f5 4. O-O"
+},
+{
+"f": "rnbq1r2/pppn1ppk/4p3/3pP3/1b1P4/2N2N2/PPP2PPP/R1BQK2R w KQ -",
+"a": [
+"f3g5"
+],
+"e": "1. ♘g5+ ♔g8 2. ♕h5 ♕xg5 3. ♗xg5 ♘c6 4. O-O-O"
+},
+{
+"f": "rnbq1rk1/pppn1pp1/4p3/3pP1N1/1b1P4/2N5/PPP2PPP/R1BQK2R w KQ -",
+"a": [
+"d1h5",
+"d1d3"
+],
+"e": "1. ♕h5 ♕xg5 2. ♗xg5 ♘c6 3. O-O-O f6 4. h4"
+},
+{
+"f": "rnb2rk1/pppn1pp1/4p3/3pP1qQ/1b1P4/2N5/PPP2PPP/R1B1K2R w KQ -",
+"a": [
+"c1g5",
+"h5g5"
+],
+"e": "1. ♗xg5 f6 2. h4 ♘c6 3. O-O-O fxe5 4. dxe5"
+},
+{
+"f": "rnbq1r2/pppn1pkB/4p1p1/3pP1N1/1b1P4/2N2Q2/PPP2PPP/R1B1K2R w KQ -",
+"a": [
+"f3h3",
+"f3f4",
+"f3g3",
+"a2a3",
+"f3g4",
+"h2h4"
+],
+"e": "1. ♕h3 ♕e7 2. ♘xe6+ fxe6 3. ♗h6+ ♔f7 4. ♕g3"
+}
+],
+[
+{
+"f": "6rk/6pp/8/4N3/8/2q5/5PPP/6K1 w - -",
+"a": [
+"e5f7"
+],
+"e": "1. ♘f7#"
+},
+{
+"f": "r4rk1/5Npp/8/8/2Q5/8/1q3PPP/6K1 w - -",
+"a": [
+"f7h6"
+],
+"e": "1. ♘h6+ ♔h8 2. ♕g8+ ♖xg8 3. ♘f7#"
+},
+{
+"f": "r4r1k/6pp/7N/8/2Q5/8/1q3PPP/6K1 w - -",
+"a": [
+"c4g8"
+],
+"e": "1. ♕g8+ ♖xg8 2. ♘f7#"
+},
+{
+"f": "r5rk/6pp/7N/8/8/8/1q3PPP/6K1 w - -",
+"a": [
+"h6f7"
+],
+"e": "1. ♘f7#"
+},
+{
+"f": "r1bqkb1r/pp1npppp/2p2n2/8/3PN3/8/PPP1QPPP/R1B1KBNR w KQkq -",
+"a": [
+"e4d6"
+],
+"e": "1. ♘d6#"
+}
+],
+[
+{
+"f": "3k4/8/2P5/3K4/8/8/8/8 w - -",
+"a": [
+"d5d6"
+],
+"e": "1. ♔d6 ♔c8 2. c7 ♔b7 3. ♔d7 ♔b6 4. c8=♕"
+},
+{
+"f": "8/8/6K1/4p3/2k1P3/8/8/8 w - -",
+"a": [
+"g6f6"
+],
+"e": "1. ♔f6 ♔d3 2. ♔xe5 ♔e3 3. ♔f5 ♔d4 4. e5"
+},
+{
+"f": "8/8/5K2/4p3/3kP3/8/8/8 w - -",
+"a": [
+"f6f5"
+],
+"e": "1. ♔f5 ♔c5 2. ♔xe5 ♔c6 3. ♔f6 ♔d7 4. e5"
+},
+{
+"f": "8/8/p1k5/P1P5/2K5/8/8/8 w - -",
+"a": [
+"c4d4"
+],
+"e": "1. ♔d4 ♔c7 2. ♔d5 ♔d7 3. c6+ ♔c8 4. ♔c4"
+}
+],
+[
+{
+"f": "8/2P5/1K6/3r4/8/8/8/1k6 w - -",
+"a": [
+"c7c8q"
+],
+"e": "1. c8=♕ ♖d2 2. ♕f5+ ♔c1 3. ♔c5 ♖e2 4. ♔c4"
+},
+{
+"f": "8/3q1P1k/6p1/8/8/1P6/1P4K1/8 w - -",
+"a": [
+"f7f8n"
+],
+"e": "1. f8=♘+ ♔g7 2. ♘xd7 ♔f7 3. ♘c5 ♔f6 4. ♔f3"
+},
+{
+"f": "8/8/1KP5/3r4/8/8/8/k7 w - -",
+"a": [
+"c6c7"
+],
+"e": "1. c7 ♔b2 2. c8=♕ ♖d3 3. ♕c4 ♖b3+ 4. ♔a5"
+},
+{
+"f": "8/2P5/8/8/3r4/8/2K5/k7 w - -",
+"a": [
+"c7c8r",
+"c2c3",
+"c2b3"
+],
+"e": "1. c8=♖ ♖a4 2. ♔b3 ♔b1 3. ♔xa4 ♔b2 4. ♔b4"
+},
+{
+"f": "2R5/8/8/8/r7/8/2K5/k7 w - -",
+"a": [
+"c2b3"
+],
+"e": "1. ♔b3 ♔b1 2. ♔xa4 ♔b2 3. ♔b4 ♔a2 4. ♔c3"
+}
+],
+[
+{
+"f": "7k/8/8/8/8/8/2q5/K5R1 w - -",
+"a": [
+"g1g8"
+],
+"e": "1. ♖g8+ ♔h7 2. ♖h8+ ♔g6 3. ♖g8+ ♔f6 4. ♖f8+"
+},
+{
+"f": "7k/6p1/7p/3r3P/5Q2/1q6/8/K7 w - -",
+"a": [
+"f4f8"
+],
+"e": "1. ♕f8+ ♔h7 2. ♕xg7+ ♔xg7 ½–½"
+},
+{
+"f": "5Q2/6pk/7p/3r3P/8/1q6/8/K7 w - -",
+"a": [
+"f8h8",
+"f8g8",
+"f8g7",
+"f8f5"
+],
+"e": "1. ♕h8+ ♔xh8 ½–½"
+},
+{
+"f": "8/5p1k/8/7P/3r3p/7q/Q7/K7 w - -",
+"a": [
+"a2f7"
+],
+"e": "1. ♕xf7+ ♔h8 2. ♕f8+ ♔h7"
+},
+{
+"f": "7k/8/6p1/6q1/5Q1p/7P/6r1/K7 w - -",
+"a": [
+"f4f8"
+],
+"e": "1. ♕f8+ ♔h7 2. ♕f7+ ♔h6 3. ♕f8+"
+}
+],
+[
+{
+"f": "8/3k4/8/7P/8/5BK1/8/8 b - -",
+"a": [
+"d7e6",
+"d7e7"
+],
+"e": "1… ♔e6 2. ♗e4 ♔f7 3. h6 ♔g8 4. ♔f2 ♔h8"
+},
+{
+"f": "8/5k2/7P/8/4B1K1/8/8/8 b - -",
+"a": [
+"f7g8"
+],
+"e": "1… ♔g8 2. ♔h4 ♔h8 3. ♔g5 ♔g8 4. ♔g6 ♔h8"
+},
+{
+"f": "8/8/8/6N1/p5k1/5p2/b7/2K5 w - -",
+"a": [
+"g5f3"
+],
+"e": "1. ♘xf3 ♔xf3"
+},
+{
+"f": "8/4N3/8/p1kp4/8/4K3/6b1/8 w - -",
+"a": [
+"e7d5"
+],
+"e": "1. ♘xd5 ♗xd5 2. ♔d2 a4 3. ♔c1 a3 4. ♔b1"
+},
+{
+"f": "8/8/8/7b/p5k1/5p2/8/4K1N1 w - -",
+"a": [
+"g1f3"
+],
+"e": "1. ♘xf3 ♔xf3 2. ♔d2 a3 3. ♔c3 ♗f7 4. ♔c2"
+}
+]
+]
+}
