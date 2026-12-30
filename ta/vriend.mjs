@@ -44,7 +44,7 @@ function einde(s,half,tel){
  if((tel.get(sleutel(s))||0)>=3)return {w:null,r:3};
  return half>=100?{w:null,r:4}:null;
 }
-let P=null,S=null,kies=null,promo=null,gezien=0,ws=null,ref=0,hart=0,klok=0,vraag=false,verstuurd='',wachtTot=1000;
+let P=null,S=null,kies=null,promo=null,gezien=0,ws=null,ref=0,hart=0,klok=0,vraag=false,verstuurd='',getoond='',wachtTot=1000;
 const over=()=>P?.o?{w:opp(P.o),r:5}:S?.over||null,erbij=()=>Date.now()-gezien<36000;
 const zeg=t=>{$('#pz-zeg').textContent=t||''};
 const link=()=>location.origin+location.pathname+'#'+[P.kamer,P.z,opp(P.c),P.o].filter(Boolean).join('.');
@@ -62,7 +62,9 @@ function neem(z,o,eigen){
 }
 function teken(){
  const s=S?S.s:parse(BEGIN),kant=P?P.c:'w',e=over(),beurt=P&&!e&&s.c===P.c,doel=kies===null?[]:legal(s).filter(m=>m.f===kies).map(m=>m.t),schaak=S&&inCheck(s)?s.b.indexOf(s.c==='w'?'K':'k'):-1;
- $('#pz-bord').innerHTML=[...Array(64).keys()].map(k=>{const i=kant==='w'?k:63-k,c=s.b[i];return '<button type="button" data-i="'+i+'" class="'+((i%8+(i>>3))%2?'d':'l')+(kies===i?' k':'')+(S?.laatst.includes(i)?' z':'')+(i===schaak?' s':'')+(doel.includes(i)?(c?' v':' p'):'')+'" aria-label="'+sq(i)+(c?' '+D.stuk[c.toUpperCase()]:'')+'"'+(beurt?'':' tabindex="-1"')+'>'+(c?'<svg viewBox="0 0 64 64" class="'+(c<'a'?'w':'b')+'" aria-hidden="true"><use href="#pz-'+c.toUpperCase()+'"/></svg>':'')+'</button>'}).join('');
+ const bord=[...Array(64).keys()].map(k=>{const i=kant==='w'?k:63-k,c=s.b[i];return '<button type="button" data-i="'+i+'" class="'+((i%8+(i>>3))%2?'d':'l')+(kies===i?' k':'')+(S?.laatst.includes(i)?' z':'')+(i===schaak?' s':'')+(doel.includes(i)?(c?' v':' p'):'')+'" aria-label="'+sq(i)+(c?' '+D.stuk[c.toUpperCase()]:'')+'"'+(beurt?'':' tabindex="-1"')+'>'+(c?'<svg viewBox="0 0 64 64" class="'+(c<'a'?'w':'b')+'" aria-hidden="true"><use href="#pz-'+c.toUpperCase()+'"/></svg>':'')+'</button>'}).join('');
+ /* Enkel hertekenen als er iets veranderd is, anders gaat een klik soms verloren. */
+ if(bord!==getoond){getoond=bord;$('#pz-bord').innerHTML=bord}
  $('#vr-start').hidden=!!P;$('#vr-spel').hidden=!P;$('#vr-promo').hidden=promo===null;
  if(!P)return;
  const samen=erbij(),begonnen=!!P.z||samen;

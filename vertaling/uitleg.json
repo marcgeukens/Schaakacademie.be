@@ -8159,5 +8159,515 @@
     ]
    }
   }
+ },
+ "latam": {
+  "dir": "latam/aprende/",
+  "base": "https://schaakacademie.be/latam/aprende/",
+  "rel": "../",
+  "theme": "#3a1512",
+  "site": "Chesselot Latinoamérica",
+  "logo": [
+   "assets/chesselot-logo.webp",
+   760,
+   180
+  ],
+  "home": "Inicio",
+  "index": [
+   "Reglas del ajedrez",
+   "Reglas del ajedrez: cómo se mueve cada pieza",
+   "Todas las reglas del ajedrez en pocas palabras, cada una con un tablero claro. Para niños y principiantes."
+  ],
+  "about": [
+   "about.html",
+   "Sobre esta página"
+  ],
+  "cta": "Practícalo gratis con Pedro Urdemales",
+  "more": "Sigue leyendo",
+  "p": {
+   "paard": {
+    "s": "caballo",
+    "n": "El caballo",
+    "t": "¿Cómo se mueve el caballo en ajedrez?",
+    "d": "El caballo salta en L: dos casillas rectas y una de lado. Míralo en el tablero y practica gratis.",
+    "x": [
+     "El caballo salta en forma de <strong>L</strong>: dos casillas rectas y después una de lado. En este tablero puede ir a cada punto verde.",
+     "Es la única pieza que puede <strong>saltar por encima de otras</strong>, y siempre cae en una casilla del otro color."
+    ],
+    "q": [
+     [
+      "¿Cuánto vale un caballo?",
+      "Unos 3 puntos, igual que un alfil."
+     ],
+     [
+      "¿Qué es una horquilla de caballo?",
+      "Un salto que ataca dos piezas a la vez. Tu rival muchas veces solo puede salvar una."
+     ]
+    ]
+   },
+   "toren": {
+    "s": "torre",
+    "n": "La torre",
+    "t": "¿Cómo se mueve la torre en ajedrez?",
+    "d": "La torre va en línea recta, tan lejos como quiera. Mírala en el tablero y practica gratis.",
+    "x": [
+     "La torre se mueve en <strong>línea recta</strong>: adelante, atrás, a la izquierda y a la derecha, mientras el camino esté libre.",
+     "Nunca va en diagonal y no puede saltar por encima de otras piezas."
+    ],
+    "q": [
+     [
+      "¿Cuánto vale una torre?",
+      "Unos 5 puntos, más que un caballo o un alfil."
+     ],
+     [
+      "¿Dónde empiezan las torres?",
+      "En las esquinas: a1 y h1 para las blancas, a8 y h8 para las negras."
+     ]
+    ]
+   },
+   "loper": {
+    "s": "alfil",
+    "n": "El alfil",
+    "t": "¿Cómo se mueve el alfil en ajedrez?",
+    "d": "El alfil va en diagonal y siempre se queda en el mismo color. Míralo en el tablero y practica gratis.",
+    "x": [
+     "El alfil se mueve en <strong>diagonal</strong>, tan lejos como quiera.",
+     "Pasa toda la partida en <strong>un solo color</strong>. Por eso tienes dos: uno para las casillas claras y otro para las oscuras."
+    ],
+    "q": [
+     [
+      "¿Cuánto vale un alfil?",
+      "Unos 3 puntos, igual que un caballo."
+     ],
+     [
+      "¿Puede saltar el alfil?",
+      "No. Si hay una pieza en medio, tiene que parar, o capturarla si es del rival."
+     ]
+    ]
+   },
+   "dame": {
+    "s": "dama",
+    "n": "La dama",
+    "t": "¿Cómo se mueve la dama (reina) en ajedrez?",
+    "d": "La dama o reina es la pieza más fuerte: recto y en diagonal, tan lejos como quiera. Mírala en el tablero.",
+    "x": [
+     "La dama, o reina, es la <strong>pieza más fuerte</strong>. Va recto como una torre y en diagonal como un alfil.",
+     "No puede saltar. No la saques demasiado pronto: la perseguirán por todo el tablero."
+    ],
+    "q": [
+     [
+      "¿Cuánto vale la dama?",
+      "Unos 9 puntos."
+     ],
+     [
+      "¿Dónde empieza la dama?",
+      "En su propio color: la dama blanca en d1 y la negra en d8."
+     ]
+    ]
+   },
+   "koning": {
+    "s": "rey",
+    "n": "El rey",
+    "t": "¿Cómo se mueve el rey en ajedrez?",
+    "d": "El rey se mueve una casilla en cualquier dirección, pero nunca a una casilla atacada. Míralo en el tablero.",
+    "x": [
+     "El rey se mueve <strong>una casilla</strong> en cualquier dirección, recta o diagonal.",
+     "Nunca puede ir a una casilla donde lo podrían capturar. Por eso dos reyes nunca pueden estar uno al lado del otro."
+    ],
+    "q": [
+     [
+      "¿Y si atacan al rey?",
+      "Eso es jaque. Tienes que resolverlo enseguida: mueve el rey, captura al atacante o pon una pieza en medio."
+     ],
+     [
+      "¿Puede moverse dos casillas?",
+      "Sí, una vez: al <a href=\"./enroque.html\">enrocar</a>."
+     ]
+    ]
+   },
+   "pion": {
+    "s": "peon",
+    "n": "El peón",
+    "t": "¿Cómo se mueve el peón en ajedrez?",
+    "d": "El peón avanza una casilla, a veces dos en su primera jugada, y captura en diagonal. Míralo en el tablero.",
+    "x": [
+     "El peón avanza <strong>una casilla</strong>. Desde su casilla inicial también puede avanzar dos. Nunca va hacia atrás.",
+     "Captura de otra forma: <strong>una casilla en diagonal hacia delante</strong>. Aquí el peón de d4 puede ir a d5 o capturar en c5 o e5."
+    ],
+    "q": [
+     [
+      "¿Qué pasa cuando un peón llega al otro lado?",
+      "Se corona: lo conviertes en dama, torre, alfil o caballo. Casi siempre se elige dama."
+     ],
+     [
+      "¿Cuánto vale un peón?",
+      "1 punto."
+     ]
+    ]
+   },
+   "rokade": {
+    "s": "enroque",
+    "n": "El enroque",
+    "t": "¿Qué es el enroque en ajedrez?",
+    "d": "El enroque mueve el rey y una torre en una sola jugada. Aprende cuándo se puede hacer.",
+    "x": [
+     "El enroque mueve <strong>dos piezas en una jugada</strong>. El rey va dos casillas hacia una torre, y esa torre pasa al otro lado.",
+     "Pone a salvo a tu rey y despierta a tu torre. El enroque corto va a g1 y el largo a c1."
+    ],
+    "q": [
+     [
+      "¿Cuándo se puede enrocar?",
+      "Si ni el rey ni esa torre se han movido y no hay nada entre ellos. El rey no puede estar en jaque, ni pasar por una casilla atacada, ni terminar en ella."
+     ],
+     [
+      "¿Se puede enrocar si atacan a la torre?",
+      "Sí. Esas reglas solo cuentan para el rey."
+     ]
+    ]
+   },
+   "enpassant": {
+    "s": "captura-al-paso",
+    "n": "La captura al paso",
+    "t": "¿Qué es la captura al paso?",
+    "d": "La captura al paso es una jugada especial del peón, justo después de un avance de dos casillas.",
+    "x": [
+     "Si un peón rival avanza dos casillas y queda al lado del tuyo, puedes capturarlo <strong>al paso</strong>, como si solo hubiera avanzado una.",
+     "Aquí las negras acaban de jugar d7-d5. El peón blanco de e5 captura en diagonal a d6, y el peón negro de d5 sale del tablero."
+    ],
+    "q": [
+     [
+      "¿Cuándo se puede?",
+      "Solo en la jugada siguiente. Si esperas un turno, ya no se puede."
+     ],
+     [
+      "¿Es obligatorio?",
+      "No, salvo que sea tu única jugada legal."
+     ]
+    ]
+   },
+   "schaakmat": {
+    "s": "jaque-mate",
+    "n": "El jaque mate",
+    "t": "¿Qué es el jaque mate?",
+    "d": "Jaque mate significa que atacan al rey y no puede escapar. Mira un ejemplo y practica gratis.",
+    "x": [
+     "Jaque mate significa que el rey está <strong>atacado y no puede escapar</strong>. Ahí termina la partida.",
+     "Aquí la torre blanca da jaque en la última fila. El rey negro no puede salir, porque sus propios peones le cierran el paso."
+    ],
+    "q": [
+     [
+      "¿Qué diferencia hay entre jaque y jaque mate?",
+      "En el jaque todavía se puede salvar al rey. En el jaque mate, no."
+     ],
+     [
+      "¿Se captura al rey?",
+      "No. La partida se acaba en cuanto hay jaque mate."
+     ]
+    ]
+   },
+   "pat": {
+    "s": "ahogado",
+    "n": "El ahogado",
+    "t": "¿Qué es el rey ahogado en ajedrez?",
+    "d": "En el ahogado el rey no está en jaque, pero no hay ninguna jugada legal. Son tablas. Mira un ejemplo.",
+    "x": [
+     "En el ahogado el rey <strong>no está en jaque</strong>, pero el jugador que mueve <strong>no tiene ninguna jugada legal</strong>. La partida acaba en tablas.",
+     "Aquí juegan las negras. Nadie ataca al rey de h8, pero todas las casillas de alrededor están atacadas."
+    ],
+    "q": [
+     [
+      "¿Quién gana?",
+      "Nadie. Son tablas, medio punto para cada uno."
+     ],
+     [
+      "¿Cómo se evita si vas ganando?",
+      "Antes de cada jugada, comprueba que tu rival todavía podrá mover algo."
+     ]
+    ]
+   },
+   "opstelling": {
+    "s": "colocar-tablero",
+    "n": "Colocar el tablero",
+    "t": "¿Cómo se colocan las piezas de ajedrez?",
+    "d": "Casilla clara a la derecha y la dama en su color. Mira cómo se colocan las piezas al empezar.",
+    "x": [
+     "Pon el tablero con una <strong>casilla clara abajo a la derecha</strong>. En la última fila, de fuera hacia dentro: torre, caballo, alfil. La dama y el rey van en el centro.",
+     "La <strong>dama va en su propio color</strong>: la blanca en casilla clara, la negra en casilla oscura. Los ocho peones van delante."
+    ],
+    "q": [
+     [
+      "¿Quién empieza?",
+      "Siempre empiezan las blancas."
+     ],
+     [
+      "¿Cuántas piezas tiene cada uno?",
+      "Dieciséis: ocho peones, dos torres, dos caballos, dos alfiles, una dama y un rey."
+     ]
+    ]
+   },
+   "waarde": {
+    "s": "valor-piezas",
+    "n": "El valor de las piezas",
+    "t": "¿Cuánto valen las piezas de ajedrez?",
+    "d": "Peón 1, caballo 3, alfil 3, torre 5, dama 9. Aprende cuándo te conviene un cambio.",
+    "x": [
+     "Para valorar un cambio contamos puntos: <strong>peón 1, caballo 3, alfil 3, torre 5 y dama 9</strong>. El rey no tiene valor en puntos, porque sin él se acaba la partida.",
+     "Los puntos no deciden quién gana, pero ayudan a elegir. Dar una torre por un caballo suele ser mal negocio."
+    ],
+    "q": [
+     [
+      "¿Es mejor un alfil que un caballo?",
+      "Valen más o menos lo mismo. Al alfil le gustan los tableros abiertos; al caballo, los llenos."
+     ],
+     [
+      "¿Puedo ver los puntos durante la partida?",
+      "Sí. Junto a nuestro tablero ves quién lleva ventaja, por ejemplo +3."
+     ]
+    ]
+   },
+   "herdersmat": {
+    "s": "mate-pastor",
+    "n": "El mate pastor",
+    "t": "¿Qué es el mate pastor?",
+    "d": "El mate pastor es un jaque mate en cuatro jugadas en f7. Mira cómo funciona y, sobre todo, cómo se evita.",
+    "x": [
+     "En el mate pastor, la dama y el alfil atacan juntos <strong>f7</strong>, el punto más débil de las negras. Las jugadas: 1.e4 e5 2.Ac4 Cc6 3.Dh5 Cf6? 4.Dxf7 mate.",
+     "El alfil de c4 protege a la dama. Por eso el rey no puede capturarla."
+    ],
+    "q": [
+     [
+      "¿Cómo se evita el mate pastor?",
+      "Después de 3.Dh5, juega primero 3...g6. Atacas a la dama y f7 queda a salvo. Luego ya puedes jugar Cf6."
+     ],
+     [
+      "¿Es un buen plan?",
+      "A veces funciona contra principiantes. Si tu rival lo conoce, tu dama sale demasiado pronto y pierdes tiempo."
+     ]
+    ]
+   },
+   "vork": {
+    "s": "horquilla",
+    "n": "La horquilla",
+    "t": "¿Qué es una horquilla en ajedrez?",
+    "d": "Una horquilla, o ataque doble, es una pieza que ataca dos a la vez. Mírala en el tablero y practica gratis.",
+    "x": [
+     "En una horquilla, <strong>una pieza ataca dos a la vez</strong>. Tu rival muchas veces solo puede salvar una.",
+     "Aquí el caballo de c7 da jaque al rey y ataca también la torre de a8. El rey tiene que moverse, y después la torre es tuya."
+    ],
+    "q": [
+     [
+      "¿Qué pieza hace las mejores horquillas?",
+      "El caballo es famoso por ellas, porque salta. Pero cualquier pieza puede hacerlas, incluso un peón."
+     ],
+     [
+      "¿Cómo se encuentra una horquilla?",
+      "Busca piezas sin protección y una casilla desde la que ataques dos a la vez."
+     ]
+    ]
+   },
+   "penning": {
+    "s": "clavada",
+    "n": "La clavada",
+    "t": "¿Qué es una clavada en ajedrez?",
+    "d": "Una pieza clavada no puede moverse porque detrás hay otra más importante. Mírala en el tablero.",
+    "x": [
+     "Una pieza clavada está <strong>atrapada</strong>, porque detrás hay una pieza más importante.",
+     "Aquí el caballo negro está entre tu torre y el rey negro. El caballo no puede moverse, porque el rey quedaría en jaque."
+    ],
+    "q": [
+     [
+      "¿Qué piezas pueden clavar?",
+      "El alfil, la torre y la dama, porque atacan por líneas largas."
+     ],
+     [
+      "¿Qué se hace con una pieza clavada?",
+      "Atacarla otra vez, si puede ser con un peón. No puede escapar."
+     ]
+    ]
+   },
+   "openingsregels": {
+    "s": "como-empezar",
+    "n": "Empezar bien",
+    "t": "¿Cómo se empieza una partida de ajedrez?",
+    "d": "Tres reglas sencillas para una buena apertura: centro, sacar piezas y enrocar. Con un tablero claro.",
+    "x": [
+     "No hace falta memorizar aperturas. Bastan tres reglas: <strong>pon un peón en el centro, saca caballos y alfiles, y enroca</strong>.",
+     "En este tablero las blancas ya lo han hecho: un peón en e4, un caballo en f3, un alfil en c4 y el rey a salvo."
+    ],
+    "q": [
+     [
+      "¿Cuál es la mejor primera jugada?",
+      "1.e4 y 1.d4 son las más populares. Las dos ganan espacio en el centro."
+     ],
+     [
+      "¿Qué conviene evitar?",
+      "Sacar pronto la dama, mover dos veces la misma pieza y dejar el rey en el centro."
+     ]
+    ]
+   },
+   "italiaans": {
+    "s": "apertura-italiana",
+    "n": "La apertura italiana",
+    "t": "¿Qué es la apertura italiana?",
+    "d": "1.e4 e5 2.Cf3 Cc6 3.Ac4: la apertura italiana es ideal para empezar. Mira las jugadas en el tablero.",
+    "x": [
+     "La apertura italiana empieza con <strong>1.e4 e5 2.Cf3 Cc6 3.Ac4</strong>. El alfil mira directamente a f7.",
+     "Las negras suelen responder Ac5. Los dos sacan sus piezas rápido y pronto pueden enrocar."
+    ],
+    "q": [
+     [
+      "¿Es buena para principiantes?",
+      "Sí. Cada jugada tiene un objetivo claro y aprendes a desarrollar bien."
+     ],
+     [
+      "¿Qué juegan después las blancas?",
+      "A menudo c3 y d3, o directamente el enroque."
+     ]
+    ]
+   },
+   "spaans": {
+    "s": "apertura-espanola",
+    "n": "La apertura española",
+    "t": "¿Qué es la apertura española o Ruy López?",
+    "d": "1.e4 e5 2.Cf3 Cc6 3.Ab5: la apertura española, también llamada Ruy López. Mira las jugadas en el tablero.",
+    "x": [
+     "La apertura española empieza con <strong>1.e4 e5 2.Cf3 Cc6 3.Ab5</strong>. El alfil ataca el caballo que protege el peón de e5.",
+     "También se llama <strong>Ruy López</strong>, por el clérigo de Zafra que escribió sobre ella en 1561."
+    ],
+    "q": [
+     [
+      "¿Ganan las blancas enseguida el peón de e5?",
+      "No. Tras 3...a6 4.Axc6 dxc6 5.Cxe5, las negras lo recuperan con Dd4."
+     ],
+     [
+      "¿En qué se diferencia de la italiana?",
+      "El alfil va a b5 en lugar de c4."
+     ]
+    ]
+   },
+   "siciliaans": {
+    "s": "defensa-siciliana",
+    "n": "La defensa siciliana",
+    "t": "¿Qué es la defensa siciliana?",
+    "d": "1.e4 c5: las negras buscan pelea desde el principio. Mira por qué tantos jugadores eligen la siciliana.",
+    "x": [
+     "La defensa siciliana es la respuesta <strong>1...c5</strong> a 1.e4. Las negras vigilan d4 sin copiar a las blancas.",
+     "Tras 2.Cf3 y 3.d4, las negras cambian su peón de c por el de d. Así salen partidas muy vivas."
+    ],
+    "q": [
+     [
+      "¿Es buena para principiantes?",
+      "Se puede jugar, pero tiene muchas variantes. Al empezar es más fácil 1...e5."
+     ],
+     [
+      "¿Qué es la Najdorf?",
+      "Una variante famosa en la que las negras juegan pronto a6 para vigilar b5."
+     ]
+    ]
+   }
+  },
+  "puzzel": {
+   "s": "problema-del-dia",
+   "n": "Problema del día",
+   "t": "Problema de ajedrez del día",
+   "d": "Un problema de ajedrez nuevo cada día: encuentra el jaque mate en tres intentos y reta a tus amigos. Gratis y sin cuenta.",
+   "i": "Tres intentos. Hoy todo el mundo tiene el mismo problema.",
+   "m": "Mañana te espera otro.",
+   "k": "Más ajedrez",
+   "T": {
+    "naam": "Problema de ajedrez del día",
+    "wit": "Juegan blancas:",
+    "zwart": "Juegan negras:",
+    "mat1": "mate en una.",
+    "mat2": "mate en dos.",
+    "goed": [
+     "¡Olé, a la primera!",
+     "¡Lo tienes!",
+     "¡Uf, por los pelos!"
+    ],
+    "mis": "Hoy no ha podido ser. ¡Mañana, otra oportunidad!",
+    "oplossing": "Solución:",
+    "fout": "No es esa. Mira otra vez.",
+    "nog": "¡Muy bien! Ahora remata.",
+    "gekopieerd": "Copiado. ¡Pégalo en un mensaje!",
+    "deel": "Comparte tu resultado",
+    "stuk": {
+     "P": "peón",
+     "N": "caballo",
+     "B": "alfil",
+     "R": "torre",
+     "Q": "dama",
+     "K": "rey"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "fichas",
+   "n": "Fichas para imprimir",
+   "t": "Fichas de ajedrez para niños, gratis y para imprimir",
+   "d": "Cuatro fichas de ajedrez gratis para imprimir, con soluciones. Para clase, el club o la mesa de la cocina.",
+   "i": "Cuatro fichas y una hoja de soluciones. De uso libre en clase, en el club y en casa.",
+   "p": "Imprimir las fichas",
+   "b": [
+    "Mate en una",
+    "¿Adónde puede ir esta pieza?"
+   ],
+   "o": [
+    "Dibuja una flecha con la jugada que da jaque mate.",
+    "Pon una cruz en cada casilla a la que puede ir la pieza."
+   ],
+   "w": "Juegan blancas",
+   "z": "Juegan negras",
+   "naam": "Nombre",
+   "a": "Soluciones",
+   "blad": "Ficha"
+  },
+  "meld": [
+   "¿Algo no funciona?",
+   "¿Qué ha pasado?"
+  ],
+  "vriend": {
+   "s": "jugar-con-un-amigo",
+   "n": "Juega con un amigo",
+   "t": "Jugar al ajedrez con un amigo",
+   "d": "Envía un enlace y jueguen ajedrez juntos. Gratis, sin cuenta y sin chat.",
+   "i": "Elige tu color, envía el enlace y a jugar. Así de fácil.",
+   "let": "No hay chat ni se ven nombres. Envía el enlace solo a alguien que conozcas.",
+   "kort": "Tu amigo",
+   "opgaf": "Tu amigo se ha rendido.",
+   "T": {
+    "ik_speel": "Juego con",
+    "wit": "Blancas",
+    "zwart": "Negras",
+    "toeval": "Sorpréndeme",
+    "stuur": "Envía el enlace",
+    "stuurzet": "Envía tu jugada",
+    "bericht": "¿Echamos una partida de ajedrez? Abre el enlace y empezamos:",
+    "zetbericht": "Te toca mover:",
+    "wacht": "Envía el enlace y espera a que tu amigo lo abra.",
+    "jij": "Te toca mover.",
+    "zij": "Le toca a tu amigo.",
+    "online": "Tu amigo está aquí",
+    "weg": "Tu amigo no está en este momento. Envíale tu jugada en un mensaje.",
+    "op": "Rendirse",
+    "zeker": "¿Seguro que quieres rendirte?",
+    "win": "¡Ganaste!",
+    "verlies": "Gana tu amigo.",
+    "remise": "Tablas.",
+    "opnieuw": "Otra partida",
+    "vraag": "¡Tu amigo quiere otra partida!",
+    "kijk": "Repasa la partida con tu maestro",
+    "fout": "Este enlace no es correcto. Pide a tu amigo que lo envíe otra vez o empieza tú una partida.",
+    "schaak": "¡Jaque!",
+    "promo": "Elige una pieza",
+    "reden": [
+     "Jaque mate.",
+     "Rey ahogado.",
+     "No quedan piezas suficientes para dar mate.",
+     "La misma posición tres veces.",
+     "Cincuenta jugadas sin mover peón ni capturar.",
+     "Abandono."
+    ]
+   }
+  }
  }
 }
