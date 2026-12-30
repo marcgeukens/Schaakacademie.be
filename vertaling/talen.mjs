@@ -1,0 +1,9 @@
+/* Alle talen op één plaats: code, naam, korte knop, map, hreflang voor Google. */
+export const TALEN=[['nl','Nederlands','NL','','nl'],['en','English','EN','en/','en'],['es','Español','ES','es/','es'],['zh','简体中文','简','zh/','zh-Hans'],['yue','廣東話（香港）','粵','yue/','zh-HK'],['hi','हिन्दी','हि','hi/','hi']];
+const B='https://schaakacademie.be/';
+export const hrefl=l=>TALEN.find(t=>t[0]===l)[4];
+export const koppen=()=>TALEN.map(t=>'<link rel="alternate" hreflang="'+t[4]+'" href="'+B+t[3]+'">').join('')+'<link rel="alternate" hreflang="x-default" href="'+B+'en/">';
+/* rel: relatieve links (hoofdsite) of volledige links (losse sites) */
+export const menu=(nu,rel=false)=>{const c=TALEN.find(t=>t[0]===nu);return '<details class="lang-pick"><summary aria-label="Taal / Language: '+c[1]+'"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span lang="'+c[4]+'">'+c[1]+'</span><b>'+c[2]+'</b></summary><div class="lang-list">'+TALEN.map(t=>t===c?'<span class="lang-now" aria-current="true">'+t[1]+'</span>':'<a class="lang-switch" href="'+(rel?'./':B)+t[3]+'" hreflang="'+t[4]+'" lang="'+t[4]+'">'+t[1]+'</a>').join('')+'</div></details>'};
+export const zetTaal=(h,nu,rel)=>{const a=/<(div|details) class="lang-pick"[\s\S]*?<\/\1>(?=\s*<nav)/;if(!a.test(h))throw Error('taalmenu');h=h.replace(a,()=>menu(nu,rel));const k=/(<link rel="alternate" hreflang="[^>]*>\s*)+/;if(!k.test(h))throw Error('hreflang');return h.replace(k,()=>koppen())};
+if(process.argv[1]?.endsWith('talen.mjs')){const fs=await import('node:fs'),f=new URL('../index.html',import.meta.url);fs.writeFileSync(f,zetTaal(fs.readFileSync(f,'utf8'),'nl',true))}

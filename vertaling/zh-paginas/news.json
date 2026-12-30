@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-29",
+ "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-28",
+   "section": "世界快棋赛",
+   "title": "雷挺婕：先输一盘，再当冠军",
+   "summary": "中国棋手雷挺婕输掉了第一盘，但她没有放弃，最后四盘全胜。决胜局里拉格诺超时，雷挺婕成为女子世界快棋冠军！",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-28",
+   "section": "世界快棋赛",
+   "title": "普拉纳夫（20岁）力压卡尔森",
+   "summary": "没人能赢他：20岁的印度棋手普拉纳夫·文卡特什13盘拿下10分，成为世界快棋冠军。赛前他只排在第45位。卡尔森只差半分。",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-10",
+   "section": "世界冠军",
+   "title": "辛达罗夫（21岁）成为新的世界冠军",
+   "summary": "21岁的贾沃希尔·辛达罗夫以7½–5½战胜古克什。把最后一盘走一遍，找找哪一步你会走得不一样。",
+   "source": "FIDE",
+   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
+   "extra": {
+    "label": "回放第13盘",
+    "url": "https://worldchampionship.fide.com/game13"
+   }
+  }
+ ]
+}

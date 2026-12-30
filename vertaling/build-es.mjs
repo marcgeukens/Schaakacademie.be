@@ -1,7 +1,7 @@
 /* Bouwt de Spaanse site in /es (straks chesselot.com/es/) uit de Nederlandse bronbestanden.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-es.mjs
    Nieuwe Nederlandse zinnen zonder vertaling worden op het einde gemeld: zet ze in nl-es.json en bouw opnieuw. */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';
+import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal} from './talen.mjs';
 const R=new URL('../',import.meta.url).pathname,D=JSON.parse(fs.readFileSync(R+'vertaling/nl-es.json','utf8')),missing=new Map();
 const EN={pion:'peón',paard:'caballo',loper:'alfil',toren:'torre',dame:'dama',koning:'rey'};
 /* el torre -> la torre, dama negro -> dama negra. Zelfde regel tijdens het bouwen en op de pagina zelf. */
@@ -86,6 +86,7 @@ function build(){
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
  {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · Ajedrez en hindi</small></a></div>'`)}
  const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
+ h=zetTaal(h,'es');{const m2=/<script type="module">([\s\S]*?)<\/script>/.exec(h);m.index=m2.index}
  let top=h.slice(0,m.index),end=h.slice(m.index+m[0].length);
  top=top.replace(/'sha256-[^']+'/,"'"+hash+"'").replace('<html lang="nl">','<html lang="es">')
   .replace(/Gratis leren schaken in het Nederlands \| Schaakacademie\.be/g,'Chesselot en español | Aprende ajedrez gratis con Don Quijote')
@@ -97,8 +98,7 @@ function build(){
   .replace('Leer gratis schaken met De Ridder</h1>','Aprende ajedrez gratis con Don Quijote</h1>').replace('Leer schaken in het Nederlands. Speel op je eigen niveau, oefen tactiek en ontdek stap voor stap hoe je beter wordt.','Juega a tu nivel, practica y descubre paso a paso cómo mejorar.')
   .replace('./leren-schaken.html','./aprende/').replace('Lees de schaakregels voor beginners','Lee las reglas del ajedrez para principiantes')
   .replace('./over.html','./about.html').replace('Over deze site','Sobre esta página')
-  .replace(/<span class="lang-now"[^>]*>[^<]*<\/span>/,'<span class="lang-now" aria-current="true">Español</span>')
-  .replace(/<a class="lang-switch"[\s\S]*?<\/a>/,'<a class="lang-switch" href="../" hreflang="nl" lang="nl" aria-label="Nederlands"><span>Nederlands</span><b>NL</b></a>').replace('href="./hi/"','href="https://schaakacademie.be/hi/"').replace(/<a class="lang-switch" href=".\/es\/"[\s\S]*?<\/a>/,'<a class="lang-switch" href="https://schaakacademie.be/en/" hreflang="en" lang="en" aria-label="English"><span>English</span><b>EN</b></a>').replace('<a href="./uitleg/">Schaakregels</a>','<a href="./aprende/">Reglas del ajedrez</a>').replace('./privacy.html">Privacy<','./privacy.html">Privacidad<').replace('info@schaakacademie.be">Contact<','info@schaakacademie.be">Contacto<');
+  .replace('<a href="./uitleg/">Schaakregels</a>','<a href="./aprende/">Reglas del ajedrez</a>').replace('./privacy.html">Privacy<','./privacy.html">Privacidad<').replace('info@schaakacademie.be">Contact<','info@schaakacademie.be">Contacto<');
  top=top.replace('content="Schaakacademie.be"','content="Chesselot"').replace('"name":"Schaakacademie.be"','"name":"Chesselot"').replace('content="Schaakacademie"','content="Chesselot"')
   .replace('src="../assets/schaakacademie-wapen.webp" width="1000" height="131" alt="schaakacademie.be"','src="../assets/chesselot-logo.webp" width="760" height="180" alt="Chesselot"')
   .replace('</head>','<style id="chesselot-es">'+fs.readFileSync(R+'vertaling/chesselot-es.css','utf8')+'</style>\n</head>');
@@ -114,7 +114,7 @@ function recolor(css){return css.replace(/#([0-9a-f]{6}|[0-9a-f]{3})([0-9a-f]{2}
 build();
 /* ZELFSTANDIG: /en gebruikt niets buiten zijn eigen map, zodat ze zo in een eigen repository (chesselot.com) past. */
 {const E=R+'es/',NLS='https://schaakacademie.be/';fs.rmSync(E+'assets',{recursive:true,force:true});fs.rmSync(E+'vendor',{recursive:true,force:true});
- fs.cpSync(R+'assets',E+'assets',{recursive:true,filter:f=>!/schaakacademie-(?!schild)|burcht|ridder-logo|ridder-icon\.png/.test(f)});fs.cpSync(R+'vendor',E+'vendor',{recursive:true});fs.copyFileSync(R+'vertaling/hi-assets/paleis.svg',E+'assets/mahal.svg');
+ fs.cpSync(R+'assets',E+'assets',{recursive:true,filter:f=>!/schaakacademie-(?!schild)|pion\.webp|ridder-logo|ridder-icon\.png/.test(f)});fs.cpSync(R+'vendor',E+'vendor',{recursive:true});fs.copyFileSync(R+'vertaling/hi-assets/paleis.svg',E+'assets/mahal.svg');
  fs.rmSync(E+'assets/chesselot-kasteel.svg',{force:true});fs.cpSync(R+'vertaling/es-assets',E+'assets',{recursive:true});
  for(const f of ['about.html','privacy.html'])fs.copyFileSync(R+'vertaling/es-paginas/'+f,E+f);
  /* Het nieuws wordt elke dag buiten deze bouw bijgewerkt: een bestaand bestand blijft staan. */
