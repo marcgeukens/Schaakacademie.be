@@ -1615,6 +1615,8 @@ html[lang=nl] #main .welcome-art{width:clamp(96px,28%,132px);align-self:end;just
 body{background:#2e161d radial-gradient(circle at 50% -10%,#6c3143 0,transparent 60%) no-repeat;line-height:1.6}
 h1,h2,h3,.pic-tile strong,.welcome h1{letter-spacing:0!important;line-height:1.35!important}
 h1,h2,#main .journey-rank h2,.pic-tile strong{font-family:Almendra,serif!important;font-weight:700!important}
+/* Aanmelden onderaan, ook als de taalbalk bovenaan staat */
+@media(min-width:721px){body:has(.mahal-hero,.hof-hero) .sidebar{height:calc(100dvh - 66px)}}
 .brand.brand-logo img{aspect-ratio:760/180!important;width:100%;max-width:200px}
 .nav-symbol{font-family:"Apple Color Emoji","Noto Color Emoji","Segoe UI Emoji",sans-serif!important;color:#ffd98a}
 /* start */
