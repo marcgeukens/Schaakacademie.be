@@ -9,7 +9,7 @@ const BRON = 'https://schaakacademie.be/';
 const MENU_NAAR_EIGEN_DOMEIN = true;
 const UITGAVEN = new Map([
  ['en', 'https://chesselot.com/'],
- ...['es', 'latam', 'fr', 'de', 'pt', 'tr', 'ar', 'zh', 'yue'].map(taal => [taal, `https://chesselot.com/${taal}/`]),
+ ...['es', 'latam', 'fr', 'de', 'pt', 'tr', 'sw', 'ar', 'zh', 'yue'].map(taal => [taal, `https://chesselot.com/${taal}/`]),
  ['in', 'https://chessmahal.com/'],
  ...['hi', 'ta', 'bn', 'mr', 'te'].map(taal => [taal, `https://chessmahal.com/${taal}/`]),
 ]);

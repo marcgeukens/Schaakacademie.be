@@ -8542,6 +8542,540 @@
    }
   }
  },
+ "sw": {
+  "dir": "sw/jifunze/",
+  "base": "https://schaakacademie.be/sw/jifunze/",
+  "rel": "../",
+  "theme": "#12464d",
+  "site": "Chesselot Kiswahili",
+  "logo": [
+   "assets/chesselot-logo.webp",
+   760,
+   180
+  ],
+  "home": "Mwanzo",
+  "index": [
+   "Sheria za sataranji",
+   "Sheria za sataranji (chess): jinsi kila kete inavyosogea",
+   "Sheria zote za sataranji kwa ufupi, kila moja na ubao wazi. Kwa watoto na wanaoanza."
+  ],
+  "about": [
+   "about.html",
+   "Kuhusu tovuti hii"
+  ],
+  "cta": "Fanya mazoezi bure na Abunuwasi",
+  "more": "Soma zaidi",
+  "p": {
+   "paard": {
+    "s": "farasi",
+    "n": "Farasi",
+    "t": "Farasi husogeaje kwenye sataranji?",
+    "d": "Farasi huruka kwa umbo la L: miraba miwili moja kwa moja na mmoja pembeni. Tazama ubaoni na ufanye mazoezi bure.",
+    "x": [
+     "Farasi huruka kwa umbo la <strong>L</strong>: miraba miwili moja kwa moja, kisha mraba mmoja pembeni. Kwenye ubao huu anaweza kwenda kwenye kila kitone cha kijani.",
+     "Ni kete pekee inayoweza <strong>kuruka juu ya kete nyingine</strong>, na kila mara hutua kwenye rangi nyingine."
+    ],
+    "q": [
+     [
+      "Farasi ana thamani gani?",
+      "Takriban pointi 3, sawa na askofu."
+     ],
+     [
+      "Uma wa farasi ni nini?",
+      "Mruko mmoja unaoshambulia kete mbili kwa pamoja. Mara nyingi mpinzani anaweza kuokoa moja tu."
+     ]
+    ]
+   },
+   "toren": {
+    "s": "ngome",
+    "n": "Ngome",
+    "t": "Ngome husogeaje kwenye sataranji?",
+    "d": "Ngome husogea moja kwa moja, mbali itakavyo. Tazama ubaoni na ufanye mazoezi bure.",
+    "x": [
+     "Ngome husogea <strong>moja kwa moja</strong>: mbele, nyuma, kushoto na kulia. Inaweza kwenda mbali itakavyo mradi njia iko wazi.",
+     "Haiendi kamwe kwa mshazari na haiwezi kuruka juu ya kete."
+    ],
+    "q": [
+     [
+      "Ngome ina thamani gani?",
+      "Takriban pointi 5, zaidi ya farasi au askofu."
+     ],
+     [
+      "Ngome huanza wapi?",
+      "Kwenye kona: a1 na h1 kwa Nyeupe, a8 na h8 kwa Nyeusi."
+     ]
+    ]
+   },
+   "loper": {
+    "s": "askofu",
+    "n": "Askofu",
+    "t": "Askofu husogeaje kwenye sataranji?",
+    "d": "Askofu husogea kwa mshazari na hubaki kila mara kwenye rangi ileile. Tazama ubaoni na ufanye mazoezi bure.",
+    "x": [
+     "Askofu husogea <strong>kwa mshazari</strong>, mbali atakavyo.",
+     "Askofu hubaki mchezo mzima kwenye <strong>rangi moja</strong>. Ndiyo maana una wawili: mmoja kwa miraba nyeupe na mmoja kwa miraba nyeusi."
+    ],
+    "q": [
+     [
+      "Askofu ana thamani gani?",
+      "Takriban pointi 3, kama farasi."
+     ],
+     [
+      "Askofu anaweza kuruka?",
+      "Hapana. Kete ikiwa njiani, askofu lazima asimame, au aile ikiwa ni ya mpinzani."
+     ]
+    ]
+   },
+   "dame": {
+    "s": "malkia",
+    "n": "Malkia",
+    "t": "Malkia husogeaje kwenye sataranji?",
+    "d": "Malkia ndiye kete yenye nguvu zaidi: moja kwa moja na kwa mshazari, mbali atakavyo. Tazama ubaoni na ufanye mazoezi bure.",
+    "x": [
+     "Malkia ndiye <strong>kete yenye nguvu zaidi</strong>. Husogea moja kwa moja kama ngome na kwa mshazari kama askofu, mbali atakavyo.",
+     "Hawezi kuruka. Usimtoe mapema mno: mara nyingi atafukuzwa ubao mzima."
+    ],
+    "q": [
+     [
+      "Malkia ana thamani gani?",
+      "Takriban pointi 9."
+     ],
+     [
+      "Malkia huanza wapi?",
+      "Kwenye rangi yake: malkia mweupe kwenye d1, malkia mweusi kwenye d8."
+     ]
+    ]
+   },
+   "koning": {
+    "s": "mfalme",
+    "n": "Mfalme",
+    "t": "Mfalme husogeaje kwenye sataranji?",
+    "d": "Mfalme husogea mraba mmoja kila upande, lakini kamwe si kwenye shambulio. Tazama ubaoni na ufanye mazoezi bure.",
+    "x": [
+     "Mfalme husogea <strong>mraba mmoja</strong> kila upande, moja kwa moja au kwa mshazari.",
+     "Haruhusiwi kamwe kukanyaga mraba anapoweza kuliwa. Ndiyo maana wafalme wawili hawawezi kusimama kando kwa kando."
+    ],
+    "q": [
+     [
+      "Mfalme akishambuliwa?",
+      "Hiyo ni shaha. Lazima uitatue mara moja: hamisha mfalme, kula mshambuliaji au weka kete katikati."
+     ],
+     [
+      "Mfalme anaweza kusogea miraba miwili?",
+      "Ndiyo, mara moja: wakati wa <a href=\"./rokadi.html\">rokadi</a>."
+     ]
+    ]
+   },
+   "pion": {
+    "s": "kitunda",
+    "n": "Kitunda",
+    "t": "Kitunda husogeaje kwenye sataranji?",
+    "d": "Kitunda husogea mraba mmoja mbele, wakati mwingine miwili kwenye hatua ya kwanza, na hula kwa mshazari. Tazama ubaoni.",
+    "x": [
+     "Kitunda husogea <strong>mraba mmoja mbele</strong>. Kutoka mraba wake wa mwanzo kinaweza pia kwenda miwili. Vitunda havirudi nyuma kamwe.",
+     "Hula kwa njia nyingine: <strong>mraba mmoja mbele kwa mshazari</strong>. Hapa kitunda kwenye d4 kinaweza kwenda d5 au kula kwenye c5 au e5."
+    ],
+    "q": [
+     [
+      "Kitunda kikifika ng’ambo inakuwaje?",
+      "Kinapandishwa cheo: unakigeuza kuwa malkia, ngome, askofu au farasi. Wengi huchagua malkia."
+     ],
+     [
+      "Kitunda kina thamani gani?",
+      "Pointi 1."
+     ]
+    ]
+   },
+   "rokade": {
+    "s": "rokadi",
+    "n": "Rokadi",
+    "t": "Rokadi (castling) ni nini kwenye sataranji?",
+    "d": "Rokadi husogeza mfalme na ngome kwa zamu moja. Jifunze ni lini inaruhusiwa, kwa ubao wazi.",
+    "x": [
+     "Rokadi husogeza <strong>kete mbili kwa zamu moja</strong>. Mfalme huenda miraba miwili kuelekea ngome, na ngome hiyo hutua upande wake wa pili.",
+     "Inamweka mfalme wako salama na kuamsha ngome yako. Rokadi fupi huenda g1, rokadi ndefu huenda c1."
+    ],
+    "q": [
+     [
+      "Ni lini unaweza kufanya rokadi?",
+      "Ikiwa mfalme na ngome hiyo hawajasogea bado na hakuna kitu kati yao. Mfalme asiwe kwenye shaha, asipite mraba unaoshambuliwa wala asiishie hapo."
+     ],
+     [
+      "Unaweza kufanya rokadi ngome ikishambuliwa?",
+      "Ndiyo. Kanuni hizo zinamhusu mfalme tu."
+     ]
+    ]
+   },
+   "enpassant": {
+    "s": "en-passant",
+    "n": "En passant",
+    "t": "En passant ni nini kwenye sataranji?",
+    "d": "En passant ni njia maalumu ya kitunda kula, mara baada ya kitunda kusogea miraba miwili. Tazama inavyofanya kazi ubaoni.",
+    "x": [
+     "En passant ni Kifaransa, maana yake <strong>njiani</strong>. Kitunda cha adui kikisogea miraba miwili na kutua kando ya chako, unaweza kukila kana kwamba kilisogea mraba mmoja tu.",
+     "Hapa Nyeusi amecheza d7 hadi d5 sasa hivi. Kitunda cheupe kwenye e5 kinakula kwa mshazari hadi d6, na kitunda cheusi kwenye d5 kinaondoka ubaoni."
+    ],
+    "q": [
+     [
+      "Inaruhusiwa lini?",
+      "Kwenye hatua inayofuata mara moja tu. Ukisubiri zamu moja, nafasi imepita."
+     ],
+     [
+      "Ni lazima kula en passant?",
+      "Hapana, isipokuwa kama ni hatua yako halali pekee."
+     ]
+    ]
+   },
+   "schaakmat": {
+    "s": "shahamati",
+    "n": "Shahamati",
+    "t": "Shahamati (checkmate) ni nini?",
+    "d": "Shahamati maana yake mfalme anashambuliwa na hawezi kukimbia. Tazama mfano na ufanye mazoezi bure.",
+    "x": [
+     "Shahamati maana yake mfalme <strong>anashambuliwa na hawezi kukimbia</strong>. Mchezo unaisha papo hapo.",
+     "Hapa ngome nyeupe inatoa shaha kwenye mstari wa nyuma. Mfalme mweusi hawezi kuondoka, kwa sababu vitunda vyake vimemziba."
+    ],
+    "q": [
+     [
+      "Tofauti kati ya shaha na shahamati ni ipi?",
+      "Kwenye shaha mfalme bado anaweza kuokolewa. Kwenye shahamati hawezi."
+     ],
+     [
+      "Je, mfalme huliwa kweli?",
+      "Hapana. Mchezo unasimama mara tu ni shahamati."
+     ]
+    ]
+   },
+   "pat": {
+    "s": "pati",
+    "n": "Pati",
+    "t": "Pati (stalemate) ni nini kwenye sataranji?",
+    "d": "Kwenye pati mfalme hayuko kwenye shaha, lakini hakuna hatua halali. Mchezo ni sare. Tazama mfano.",
+    "x": [
+     "Kwenye pati mfalme <strong>hayuko kwenye shaha</strong>, lakini mwenye zamu <strong>hana hatua halali</strong>. Mchezo unaisha kwa sare.",
+     "Hapa ni zamu ya Nyeusi. Mfalme kwenye h8 hashambuliwi, lakini kila mraba unaomzunguka unashambuliwa."
+    ],
+    "q": [
+     [
+      "Nani hushinda kwenye pati?",
+      "Hakuna. Ni sare, na kila mchezaji hupata nusu pointi."
+     ],
+     [
+      "Unaiepukaje ukiwa unashinda?",
+      "Kabla ya kila hatua, angalia kama mpinzani wako bado ataweza kucheza kitu."
+     ]
+    ]
+   },
+   "opstelling": {
+    "s": "kupanga-ubao",
+    "n": "Kupanga ubao",
+    "t": "Unapangaje ubao wa sataranji?",
+    "d": "Mraba mweupe upande wa kulia, malkia kwenye rangi yake. Tazama kete za sataranji zinavyopangwa mwanzoni.",
+    "x": [
+     "Weka ubao ili kila mchezaji awe na <strong>mraba mweupe kwenye kona ya chini kulia</strong>. Mstari wa nyuma, kutoka nje kuingia ndani: ngome, farasi, askofu. Malkia na mfalme hukaa katikati.",
+     "<strong>Malkia husimama kwenye rangi yake</strong>: malkia mweupe kwenye mraba mweupe, malkia mweusi kwenye mraba mweusi. Vitunda vinane hukaa mbele."
+    ],
+    "q": [
+     [
+      "Nani huanza?",
+      "Nyeupe hucheza hatua ya kwanza kila mara."
+     ],
+     [
+      "Kila mchezaji ana kete ngapi?",
+      "Kumi na sita: vitunda vinane, ngome mbili, farasi wawili, maaskofu wawili, malkia na mfalme."
+     ]
+    ]
+   },
+   "waarde": {
+    "s": "thamani-ya-kete",
+    "n": "Thamani ya kete",
+    "t": "Kete za sataranji zina thamani gani?",
+    "d": "Kitunda 1, farasi 3, askofu 3, ngome 5, malkia 9. Jifunze ni lini kubadilishana kunakufaa.",
+    "x": [
+     "Ili kupima mabadilishano tunahesabu pointi: <strong>kitunda 1, farasi 3, askofu 3, ngome 5 na malkia 9</strong>. Mfalme hana pointi, kwa sababu huwezi kucheza bila yeye.",
+     "Pointi haziamui nani anashinda, lakini zinakusaidia kuchagua. Kutoa ngome kwa farasi kwa kawaida ni biashara mbaya."
+    ],
+    "q": [
+     [
+      "Askofu ni bora kuliko farasi?",
+      "Wana thamani karibu sawa. Maaskofu hupenda ubao ulio wazi, farasi hupenda ubao uliojaa."
+     ],
+     [
+      "Naweza kuona pointi wakati wa mchezo?",
+      "Ndiyo. Kando ya ubao wetu unaona nani yuko mbele, kwa mfano +3."
+     ]
+    ]
+   },
+   "herdersmat": {
+    "s": "mati-ya-hatua-nne",
+    "n": "Mati ya hatua nne",
+    "t": "Mati ya hatua nne (scholar’s mate) ni nini?",
+    "d": "Shahamati kwa hatua nne kwenye f7. Tazama inavyofanya kazi na, muhimu zaidi, jinsi ya kuizuia.",
+    "x": [
+     "Kwenye mati hii malkia na askofu wanashirikiana dhidi ya <strong>f7</strong>, mahali dhaifu zaidi pa Nyeusi. Hatua: 1.e4 e5 2.Bc4 Nc6 3.Qh5 Nf6? 4.Qxf7 mati.",
+     "Askofu kwenye c4 anamlinda malkia. Ndiyo maana mfalme hawezi kumla."
+    ],
+    "q": [
+     [
+      "Unaizuiaje?",
+      "Baada ya 3.Qh5, cheza kwanza 3...g6. Unamshambulia malkia na f7 iko salama. Kisha Nf6 ni sawa."
+     ],
+     [
+      "Je, ni mpango mzuri?",
+      "Wakati mwingine hufaa dhidi ya wanaoanza. Mpinzani akiijua, malkia wako ametoka mapema mno na unapoteza muda."
+     ]
+    ]
+   },
+   "vork": {
+    "s": "uma",
+    "n": "Uma",
+    "t": "Uma (fork) ni nini kwenye sataranji?",
+    "d": "Uma ni kete moja inayoshambulia kete mbili kwa pamoja. Tazama uma wa farasi ubaoni na ufanye mazoezi bure.",
+    "x": [
+     "Kwenye uma <strong>kete moja inashambulia kete mbili kwa pamoja</strong>. Mara nyingi mpinzani anaweza kuokoa moja tu.",
+     "Hapa farasi kwenye c7 anatoa shaha kwa mfalme na pia anashambulia ngome kwenye a8. Mfalme lazima aondoke, kisha ngome ni yako."
+    ],
+    "q": [
+     [
+      "Ni kete ipi hodari wa uma?",
+      "Farasi anajulikana sana, kwa sababu anaruka na kete anazoshambulia kawaida haziwezi kumjibu. Lakini kete yoyote inaweza, hata kitunda."
+     ],
+     [
+      "Unapataje uma?",
+      "Tafuta kete zisizo na ulinzi, kisha tafuta mraba unaogusa mbili kwa pamoja."
+     ]
+    ]
+   },
+   "penning": {
+    "s": "kifungo",
+    "n": "Kifungo",
+    "t": "Kifungo (pin) ni nini kwenye sataranji?",
+    "d": "Kete iliyofungwa haiwezi kuondoka kwa sababu nyuma yake kuna kitu muhimu zaidi. Tazama ubaoni.",
+    "x": [
+     "Kete iliyofungwa <strong>imekwama</strong>, kwa sababu kete muhimu zaidi iko nyuma yake.",
+     "Hapa farasi mweusi yuko kati ya ngome yako na mfalme mweusi. Farasi hawezi kusogea, kwa sababu mfalme angekuwa kwenye shaha."
+    ],
+    "q": [
+     [
+      "Ni kete zipi zinaweza kufunga?",
+      "Askofu, ngome na malkia, kwa sababu hushambulia kwenye mistari mirefu."
+     ],
+     [
+      "Ufanye nini na kete iliyofungwa?",
+      "Ishambulie tena, ikiwezekana kwa kitunda. Haiwezi kukimbia."
+     ]
+    ]
+   },
+   "openingsregels": {
+    "s": "jinsi-ya-kuanza",
+    "n": "Jinsi ya kuanza",
+    "t": "Unaanzaje mchezo wa sataranji?",
+    "d": "Kanuni tatu rahisi za mwanzo mzuri: katikati, kete nje, rokadi. Kwa ubao wazi.",
+    "x": [
+     "Huhitaji kukariri funguzi. Kanuni tatu zinatosha: <strong>weka kitunda katikati, toa farasi na maaskofu wako, na ufanye rokadi</strong>.",
+     "Kwenye ubao huu Nyeupe amefanya hivyo hasa: kitunda kwenye e4, farasi kwenye f3, askofu kwenye c4 na mfalme aliye salama."
+    ],
+    "q": [
+     [
+      "Hatua bora ya kwanza ni ipi?",
+      "1.e4 na 1.d4 ndizo maarufu zaidi. Zote huchukua nafasi katikati."
+     ],
+     [
+      "Uepuke nini?",
+      "Kumtoa malkia mapema, kusogeza kete ileile mara mbili na kumwacha mfalme katikati."
+     ]
+    ]
+   },
+   "italiaans": {
+    "s": "ufunguzi-wa-kiitaliano",
+    "n": "Ufunguzi wa Kiitaliano",
+    "t": "Ufunguzi wa Kiitaliano ni nini?",
+    "d": "1.e4 e5 2.Nf3 Nc6 3.Bc4: ufunguzi mzuri sana wa kwanza. Tazama hatua ubaoni.",
+    "x": [
+     "Ufunguzi wa Kiitaliano huanza na <strong>1.e4 e5 2.Nf3 Nc6 3.Bc4</strong>. Askofu anatazama moja kwa moja f7.",
+     "Mara nyingi Nyeusi hujibu Bc5. Pande zote mbili hutoa kete zao haraka na zinaweza kufanya rokadi mapema."
+    ],
+    "q": [
+     [
+      "Unawafaa wanaoanza?",
+      "Ndiyo. Kila hatua ina lengo wazi, na unajifunza kuendeleza vizuri mara moja."
+     ],
+     [
+      "Nyeupe anacheza nini baadaye?",
+      "Mara nyingi c3 na d3, au rokadi tu."
+     ]
+    ]
+   },
+   "spaans": {
+    "s": "ruy-lopez",
+    "n": "Ufunguzi wa Kihispania",
+    "t": "Ufunguzi wa Kihispania (Ruy Lopez) ni nini?",
+    "d": "1.e4 e5 2.Nf3 Nc6 3.Bb5: Ruy Lopez, uitwao pia ufunguzi wa Kihispania. Tazama hatua ubaoni.",
+    "x": [
+     "Ruy Lopez huanza na <strong>1.e4 e5 2.Nf3 Nc6 3.Bb5</strong>. Askofu anamshambulia farasi anayelinda kitunda kwenye e5.",
+     "Umepewa jina la padri Mhispania aliyeandika kuuhusu mwaka 1561. Ndiyo maana huitwa pia <strong>ufunguzi wa Kihispania</strong>."
+    ],
+    "q": [
+     [
+      "Je, Nyeupe anashinda kitunda cha e5 mara moja?",
+      "Hapana. Baada ya 3...a6 4.Bxc6 dxc6 5.Nxe5, Nyeusi anakirudisha kwa Qd4."
+     ],
+     [
+      "Tofauti na ufunguzi wa Kiitaliano ni ipi?",
+      "Askofu huenda b5 badala ya c4."
+     ]
+    ]
+   },
+   "siciliaans": {
+    "s": "ulinzi-wa-sisilia",
+    "n": "Ulinzi wa Sisilia",
+    "t": "Ulinzi wa Sisilia ni nini?",
+    "d": "1.e4 c5: Nyeusi anataka mapambano mara moja. Tazama kwa nini wachezaji wengi huchagua Sisilia.",
+    "x": [
+     "Ulinzi wa Sisilia ni jibu <strong>1...c5</strong> kwa 1.e4. Nyeusi analinda d4 bila kumwiga Nyeupe.",
+     "Baada ya 2.Nf3 na 3.d4, Nyeusi anabadilisha kitunda cha c kwa kitunda cha d cha Nyeupe. Hilo huleta michezo ya kusisimua."
+    ],
+    "q": [
+     [
+      "Unawafaa wanaoanza?",
+      "Unaweza kuucheza, lakini una mifuatano mingi. 1...e5 ni rahisi zaidi ukiwa unaanza."
+     ],
+     [
+      "Najdorf ni nini?",
+      "Lahaja maarufu ambapo Nyeusi hucheza a6 mapema kulinda b5."
+     ]
+    ]
+   }
+  },
+  "puzzel": {
+   "s": "fumbo-la-siku",
+   "n": "Fumbo la siku",
+   "t": "Fumbo la sataranji la siku",
+   "d": "Fumbo jipya la sataranji kila siku: tafuta shahamati kwa majaribio matatu na uwape rafiki zako changamoto. Bure, bila akaunti.",
+   "i": "Majaribio matatu. Leo kila mtu anapata fumbo lilelile.",
+   "m": "Jipya linakusubiri kesho.",
+   "k": "Sataranji zaidi",
+   "T": {
+    "naam": "Fumbo la sataranji la siku",
+    "wit": "Zamu ya Nyeupe:",
+    "zwart": "Zamu ya Nyeusi:",
+    "mat1": "shahamati kwa hatua moja.",
+    "mat2": "shahamati kwa hatua mbili.",
+    "goed": [
+     "Ajabu, jaribio la kwanza!",
+     "Umeipata!",
+     "Lo, dakika ya mwisho!"
+    ],
+    "mis": "Si leo. Fumbo jipya, nafasi mpya kesho!",
+    "oplossing": "Jibu:",
+    "fout": "Bado. Tazama tena.",
+    "nog": "Vizuri! Sasa malizia.",
+    "gekopieerd": "Imenakiliwa. Ibandike kwenye ujumbe!",
+    "deel": "Shiriki matokeo yako",
+    "stuk": {
+     "P": "kitunda",
+     "N": "farasi",
+     "B": "askofu",
+     "R": "ngome",
+     "Q": "malkia",
+     "K": "mfalme"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "karatasi-za-kazi",
+   "n": "Karatasi za kazi",
+   "t": "Karatasi za kazi za sataranji kwa watoto, bure",
+   "d": "Karatasi nne za sataranji za kuchapisha, pamoja na majibu. Kwa darasa, klabu ya sataranji au nyumbani.",
+   "i": "Karatasi nne na karatasi ya majibu. Zitumie bure darasani, kwenye klabu yako na nyumbani.",
+   "p": "Chapisha karatasi za kazi",
+   "b": [
+    "Shahamati kwa hatua moja",
+    "Kete hii inaweza kwenda wapi?"
+   ],
+   "o": [
+    "Chora mshale wa hatua inayotoa shahamati.",
+    "Weka alama ya x kwenye kila mraba ambao kete inaweza kwenda."
+   ],
+   "w": "Zamu ya Nyeupe",
+   "z": "Zamu ya Nyeusi",
+   "naam": "Jina",
+   "a": "Majibu",
+   "blad": "Karatasi"
+  },
+  "meld": [
+   "Kuna tatizo?",
+   "Nini kimeharibika?"
+  ],
+  "vriend": {
+   "s": "cheza-na-rafiki",
+   "n": "Cheza na rafiki",
+   "t": "Cheza sataranji na rafiki",
+   "d": "Tuma kiungo na mcheze sataranji pamoja. Bure, bila akaunti na bila mazungumzo.",
+   "i": "Chagua rangi yako, tuma kiungo na mcheze. Ni hayo tu.",
+   "let": "Hakuna mazungumzo. Tumia jina la utani, si jina lako halisi. Tuma kiungo kwa mtu unayemjua tu.",
+   "kort": "Rafiki yako",
+   "opgaf": "Rafiki yako amekubali kushindwa.",
+   "T": {
+    "ik_speel": "Ninacheza",
+    "wit": "Nyeupe",
+    "zwart": "Nyeusi",
+    "toeval": "Nishangaze",
+    "stuur": "Tuma kiungo",
+    "stuurzet": "Tuma hatua yako",
+    "bericht": "Tucheze sataranji? Bofya kiungo na tuanze:",
+    "zetbericht": "Ni zamu yako:",
+    "wacht": "Tuma kiungo na usubiri rafiki yako akifungue.",
+    "jij": "Ni zamu yako.",
+    "zij": "Ni zamu ya rafiki yako.",
+    "online": "Rafiki yako yupo",
+    "weg": "Rafiki yako hayupo. Tuma hatua yako kwa ujumbe.",
+    "op": "Kubali kushindwa",
+    "zeker": "Unataka kweli kukubali kushindwa?",
+    "win": "Umeshinda!",
+    "verlies": "Rafiki yako ameshinda.",
+    "remise": "Sare.",
+    "opnieuw": "Cheza tena",
+    "vraag": "Rafiki yako anataka mchezo mwingine!",
+    "kijk": "Tazama mchezo na kocha wako",
+    "fout": "Kiungo hiki si sahihi. Mwombe rafiki yako akitume tena, au anzisha mchezo mwenyewe.",
+    "schaak": "Shaha!",
+    "promo": "Chagua kete",
+    "reden": [
+     "Shahamati.",
+     "Pati.",
+     "Kete hazitoshi kutoa mati.",
+     "Mpangilio uleule mara tatu.",
+     "Hatua hamsini bila hatua ya kitunda wala kula.",
+     "Kukubali kushindwa."
+    ]
+   },
+   "deel": {
+    "stuur": "Tuma kiungo kwa",
+    "stuurzet": "Tuma hatua yako kwa",
+    "meer": "Programu nyingine",
+    "kopieer": "Nakili",
+    "qr": "Msimbo wa QR",
+    "qrt": "Mwache rafiki yako achanganue msimbo huu.",
+    "kies": "Chagua mhusika wako",
+    "alias": "Jina la utani",
+    "apps": "TikTok, Instagram…",
+    "lijst": [
+     "whatsapp",
+     "messenger",
+     "telegram",
+     "sms"
+    ],
+    "hier": "Pamoja kwenye kifaa hiki",
+    "vast": "Ubao haugeuki",
+    "bord": "Ubao hugeuka kila hatua",
+    "stukken": "Mkikaa uso kwa uso",
+    "ww": "Nyeupe ameshinda!",
+    "zw": "Nyeusi ameshinda!",
+    "ver": "Dhidi ya rafiki kwa kiungo"
+   }
+  }
+ },
  "latam": {
   "dir": "latam/aprende/",
   "base": "https://schaakacademie.be/latam/aprende/",

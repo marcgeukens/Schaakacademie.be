@@ -12,6 +12,7 @@ es:`Don Quijote · tu maestro de ajedrez|¿Preparas tu próxima jugada?|Una buen
 fr:`Cyrano · ton coach d’échecs|Prêt pour ton prochain coup ?|Un bon coup par jour suffit.|D’abord regarder, ensuite jouer.|Ici, on prend le temps de réfléchir.|Jouer une partie|Reprendre la partie|Problème du jour|Apprendre|De l’ouverture à la finale|Jouer|Contre Cyrano ou sa cour|Problèmes|Cinq par jour, à ton niveau|Jeux|Pour une petite pause`,
 de:`Baron Münchhausen · dein Schachcoach|Bereit für deinen nächsten Zug?|Ein guter Zug am Tag genügt.|Erst schauen, dann ziehen.|Hier darf man in Ruhe nachdenken.|Partie spielen|Weiterspielen|Rätsel des Tages|Lernen|Von der Eröffnung bis zum Endspiel|Spielen|Gegen den Baron oder seinen Hof|Aufgaben|Fünf am Tag, auf deinem Niveau|Spielchen|Für zwischendurch`,
 pt:`Pedro Malasartes · seu coach de xadrez|Pronto para o próximo lance?|Um bom lance por dia já basta.|Primeiro olhe, depois jogue.|Aqui dá para pensar com calma.|Jogar uma partida|Continuar a partida|Desafio do dia|Aprender|Da abertura ao final|Jogar|Contra Pedro ou sua corte|Desafios|Cinco por dia, no seu nível|Joguinhos|Para uma pausa`,
+sw:`Abunuwasi · kocha wako wa sataranji|Uko tayari kwa hatua yako ijayo?|Hatua moja nzuri kwa siku inatosha.|Tazama kwanza, kisha cheza.|Hapa tunafikiri kwa utulivu.|Cheza mchezo|Endelea na mchezo|Fumbo la siku|Jifunze|Kutoka ufunguzi hadi mwisho|Cheza|Dhidi ya Abunuwasi au baraza lake|Mafumbo|Matano kwa siku, kwa kiwango chako|Michezo|Kwa mapumziko mafupi`,
 tr:`Nasreddin Hoca · satranç koçun|Bir sonraki hamlene hazır mısın?|Günde bir iyi hamle yeter.|Önce bak, sonra oyna.|Burada sakin sakin düşünülür.|Bir oyun oyna|Oyuna devam et|Günün bulmacası|Öğren|Açılıştan oyunsonuna|Oyna|Hoca’ya ya da sarayına karşı|Bulmacalar|Günde beş tane, senin seviyende|Oyunlar|Kısa bir mola için`,
 ar:`السندباد · مدربك في الشطرنج|مستعد لنقلتك القادمة؟|نقلة جيدة كل يوم تكفي.|انظر أولًا، ثم انقل.|هنا نفكّر على مهل.|العب مباراة|أكمل المباراة|لغز اليوم|تعلّم|من الافتتاح إلى النهاية|العب|ضد السندباد أو بلاطه|ألغاز|خمسة كل يوم بمستواك|ألعاب|لاستراحة قصيرة`,
 zh:`诸葛骑士 · 你的国际象棋军师|准备好走下一步了吗？|每天一步好棋，就够了。|先看，再走。|在这里，可以慢慢想。|下一盘棋|继续对局|每日一题|学棋|从开局到残局|下棋|挑战诸葛骑士或他的朝臣|谜题|每天五题，适合你的水平|小游戏|休息一下`,
@@ -31,6 +32,7 @@ es|Nunca juegas solo. Miro contigo y te explico por qué una jugada es buena o m
 fr|Tu ne joues jamais seul. Je regarde avec toi et j’explique pourquoi un coup est bon ou mauvais.|Joue ! Je t’explique comment faire mieux.
 de|Du spielst nie allein. Ich schaue mit und erkläre, warum ein Zug gut oder schlecht ist.|Spiel los! Ich erkläre dir, was besser geht.
 pt|Você nunca joga sozinho. Eu acompanho e explico por que um lance é bom ou ruim.|Pode jogar! Eu explico como melhorar.
+sw|Huchezi peke yako kamwe. Niko kando yako na ninaeleza kwa nini hatua ni nzuri, au si nzuri.|Wewe cheza tu! Nitakuonyesha cha kuboresha.
 tr|Asla yalnız oynamazsın. Yanında olur, bir hamlenin neden iyi ya da kötü olduğunu anlatırım.|Sen oyna! Neyi daha iyi yapacağını ben anlatırım.
 ar|لن تلعب وحدك أبدًا. أتابع معك وأشرح لماذا كانت النقلة جيدة أو سيئة.|هيا العب! وأنا أشرح لك كيف تتحسّن.
 zh|你不是一个人在下棋。我会陪你看棋，告诉你这步为什么好，为什么不好。|放心下！我来教你怎么下得更好。
@@ -47,6 +49,7 @@ es|La misma cuenta sirve en schaakacademie.be, chesselot.com y chessmahal.com.
 fr|Le même compte fonctionne sur schaakacademie.be, chesselot.com et chessmahal.com.
 de|Dasselbe Konto gilt auf schaakacademie.be, chesselot.com und chessmahal.com.
 pt|A mesma conta funciona em schaakacademie.be, chesselot.com e chessmahal.com.
+sw|Akaunti ileile inafanya kazi kwenye schaakacademie.be, chesselot.com na chessmahal.com.
 tr|Aynı hesap schaakacademie.be, chesselot.com ve chessmahal.com sitelerinde geçerlidir.
 ar|الحساب نفسه يعمل على schaakacademie.be وchesselot.com وchessmahal.com.
 zh|同一个账号可以在 schaakacademie.be、chesselot.com 和 chessmahal.com 登录。
@@ -64,6 +67,7 @@ es|Juega una partida tranquila. No hace falta ganar, yo te ayudo.
 fr|Joue une partie tranquille. Pas besoin de gagner, je t’aide en chemin.
 de|Spiel eine ruhige Partie. Du musst nicht gewinnen, ich helfe dir unterwegs.
 pt|Jogue uma partida tranquila. Não precisa ganhar, eu ajudo no caminho.
+sw|Cheza mchezo tulivu. Si lazima ushinde, nitakusaidia njiani.
 tr|Sakin bir oyun oyna. Kazanman gerekmiyor, yol boyunca yardım ederim.
 ar|العب مباراة هادئة. ليس عليك أن تفوز، وسأساعدك في الطريق.
 zh|安心下一盘。不一定要赢，我会一路帮你。
