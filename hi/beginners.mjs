@@ -208,7 +208,7 @@ const hiFix=t=>String(t).replace(/(प्याद|घोड़|काल)ा(?=
 const esc=s=>hiFix(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const key='schaakacademie-beginners-v1';
 const pieceNames={K:'राजा',Q:'वज़ीर',R:'हाथी',B:'ऊँट',N:'घोड़ा',P:'प्यादा'};
-export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,go,showTop,mate,mentorStrip,sfx=()=>{},party=()=>{}}){
+export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,go,showTop,mate,mentorStrip,sfx=()=>{},party=()=>{},gedaan=()=>{}}){
  let game=null;
  let progress={done:{},last:null},l=null,j=0,selected=-1,hint=0,solved=false,assisted=false,feedback=null,position=null,lastMove=null,chosen=null,theoryOpen=true,storage=true;
  try{const p=JSON.parse(localStorage.getItem(key)||'null');if(p&&typeof p.done==='object'&&p.done)progress=p;}catch{storage=false;}
@@ -251,7 +251,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  function openLesson(i,n=0){l=i;j=n;load();render();showTop()}
  function load(){position=null;selected=-1;hint=0;solved=false;assisted=j===0;theoryOpen=j===0;feedback=null;lastMove=null;chosen=null;game=null;const q=lessons[l].items[j];if(isGame(q)){theoryOpen=false;newGame(q)}if(q.fen)position=parse(q.fen);progress.last={l,j};save()}
  function mark(help){const id=lessons[l].id+'-'+j;if(progress.done[id]!=='self')progress.done[id]=help?'help':'self';progress.last=j+1<lessons[l].items.length?{l,j:j+1}:l+1<lessons.length?{l:l+1,j:0}:{l,j};save()}
- function solvedNow(q,help=false){solved=true;sfx('good');assisted=assisted||help;mark(assisted);feedback={kind:'good',heading:help?'ऐसे होता है':j===0?'वाह, यही है!':['शाबाश!','बहुत ख़ूब ढूँढा!','बिल्कुल!','एकदम सही!'][(l+j)%4],body:q.why||''};}
+ function solvedNow(q,help=false){gedaan();solved=true;sfx('good');assisted=assisted||help;mark(assisted);feedback={kind:'good',heading:help?'ऐसे होता है':j===0?'वाह, यही है!':['शाबाश!','बहुत ख़ूब ढूँढा!','बिल्कुल!','एकदम सही!'][(l+j)%4],body:q.why||''};}
  function focusSquare(i){document.querySelector('[data-bs="'+i+'"]')?.focus({preventScroll:true})}
  /* Laat een stuk zichtbaar naar zijn nieuwe veld glijden. */
  function slide(from,to){
@@ -415,5 +415,6 @@ function gamesHTML(){
  function playGame(i,finish){l=i;j=lessons[l].items.length-1;range={list:[l],at:0,finish};load();go('beginner')}
  /* Een willekeurig spelletje, liefst een dat nog geen kroontjes heeft. */
  function openGame(finish){const list=lessons.map((x,i)=>i).filter(i=>!lessons[i].pro&&['hunt','series'].includes(lessons[i].items.at(-1).kind)),fresh=list.filter(i=>!progress.crowns?.[lessons[i].id]),pool=fresh.length?fresh.slice(0,4):list;playGame(pool[Math.floor(Math.random()*pool.length)],finish)}
- return {openGame,playGame,gamesHTML,render,startOrResume,reset:()=>{l=null;range=null},erase(){progress={done:{},last:null};l=null;range=null;save()},rangeProgress,openRange,pathButtons,openPath};
+ const crownTotal=()=>Object.values(progress.crowns||{}).reduce((a,b)=>a+b,0);
+ return {crownTotal,openGame,playGame,gamesHTML,render,startOrResume,reset:()=>{l=null;range=null},erase(){progress={done:{},last:null};l=null;range=null;save()},rangeProgress,openRange,pathButtons,openPath};
 }

@@ -1,5 +1,6 @@
 /* De volwassen versie: dezelfde site en knoppen, maar strak vormgegeven en met de geschilderde Ridder.
    De Ridder draagt een harnas aan het bord en een middeleeuwse tuniek bij de oefeningen. Actief als <html> de klasse "hof" heeft. */
+import {TERUG,terugLijst} from './terugkeer.mjs';
 import fs from 'node:fs';
 const V=new URL('./',import.meta.url).pathname;
 export const HOFTEKST={
@@ -73,10 +74,10 @@ ta|நிதானமாக ஒரு ஆட்டம் ஆடு. வெல்
 bn|ধীরেসুস্থে একটা খেলা খেলো। জিততেই হবে এমন নয়, আমি সঙ্গে সাহায্য করব।
 mr|शांतपणे एक डाव खेळ. जिंकायलाच हवं असं नाही, मी सोबत मदत करते.
 te|నిదానంగా ఒక ఆట ఆడు. గెలవాల్సిన అవసరం లేదు, నేను తోడుగా సాయం చేస్తాను.`.split('\n').map(r=>r.split('|')));
-for(const l in HOFTEKST){HOFTEKST[l].overal=OVERAL[l];HOFTEKST[l].eerste=EERSTE[l]}
+for(const l in HOFTEKST){HOFTEKST[l].overal=OVERAL[l];HOFTEKST[l].eerste=EERSTE[l];HOFTEKST[l].terug=TERUG[l]}
 /* Wijzigingen in de code, na die van de eenvoudige indeling. */
-const plat=t=>[t.kop,...t.titel,t.speel,t.verder,t.puzzel,...t.tegels.flat(),t.coach,t.kind,t.overal,t.eerste];
-const genummerd=()=>{let n=0;const w=()=>'\uE102'+n+++'\uE103';return {kop:w(),titel:[w(),w(),w(),w()],speel:w(),verder:w(),puzzel:w(),tegels:[0,1,2,3].map(()=>[w(),w()]),coach:w(),kind:w(),overal:w(),eerste:w()}};
+const plat=t=>[t.kop,...t.titel,t.speel,t.verder,t.puzzel,...t.tegels.flat(),t.coach,t.kind,t.overal,t.eerste,...t.terug];
+const genummerd=()=>{let n=0;const w=()=>'\uE102'+n+++'\uE103';return {kop:w(),titel:[w(),w(),w(),w()],speel:w(),verder:w(),puzzel:w(),tegels:[0,1,2,3].map(()=>[w(),w()]),coach:w(),kind:w(),overal:w(),eerste:w(),terug:TERUG.nl.map(()=>w())}};
 /* Zet na het vertalen van de rest de echte woorden op hun plaats. */
 /* Clubs: buiten het Nederlands geen Belgische en Nederlandse clubs, wel de eigen bond en de wereldlijst van FIDE. */
 const AICF=['https://aicf.in/','All India Chess Federation'],BOND={en:[['https://new.uschess.org/club-search-and-affiliate-directory','Clubs in the USA'],['https://www.englishchess.org.uk/','English Chess Federation']],es:[['https://feda.org/','Federación Española de Ajedrez']],fr:[['http://www.echecs.asso.fr/','Fédération Française des Échecs']],de:[['https://www.schachbund.de/','Deutscher Schachbund']],in:[AICF],hi:[AICF],ta:[AICF],bn:[AICF],mr:[AICF],te:[AICF]};
@@ -99,6 +100,7 @@ function mahalHTML(){
  if(isKnight())return hofHTML();`],
  ["<p class=\"mahal-say\">'+hello+'</p>",`<p class="mahal-say"><b>'+hello+'</b><small>${q(t.kind).slice(1,-1)}</small></p>`],
  ["Je oefeningen en partijlessen worden gesynchroniseerd met je account.'","Je oefeningen en partijlessen worden gesynchroniseerd met je account.'+' '+${q(t.overal)}"].map(x=>x.replace('${q(t.overal)}',q(t.overal))),
+ ...terugLijst(t.terug,q),
  ["'Speel een rustige partij. Winnen hoeft niet, ik help je onderweg.'",q(t.eerste)],
  ["Dan kun je je hier aanmelden.'","Dan kun je je hier aanmelden.'+' '+"+q(t.overal)],
  ["(theme?roleFace('adventure '+theme)","(theme&&!isKnight()?roleFace('adventure '+theme)"],

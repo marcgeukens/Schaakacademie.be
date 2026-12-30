@@ -162,7 +162,7 @@ export const HOME=[
 ["else if(view==='news')newsPage()","else if(view==='mela')melaPage();else if(view==='news')newsPage()"],
 ["function trackEvent(event,once=true){","function trackEvent(){}\nfunction trackEventOff(event,once=true){"],
 ["function home(){\n knightLook();","COACHHOME"],
-["$('#main').innerHTML='<div class=\"club-home\">'+foeTabsHTML(true)+coachHTML()+","$('#main').innerHTML='<div class=\"club-home\">'+foeTabsHTML(true)+mahalHTML()+'<a class=\"day-strip\" href=\"./uitleg/puzzel-van-de-dag.html\"><b aria-hidden=\"true\">♟</b><span><strong>आज की पहेली</strong><small>तीन कोशिशें। कर पाओगे?</small></span><i aria-hidden=\"true\">›</i></a>'+helpHTML()+"],
+["$('#main').innerHTML='<div class=\"club-home\">'+foeTabsHTML(true)+coachHTML()+","$('#main').innerHTML='<div class=\"club-home\">'+foeTabsHTML(true)+mahalHTML()+'<a class=\"day-strip\" href=\"./uitleg/puzzel-van-de-dag.html\"><b aria-hidden=\"true\">♟</b><span><strong>आज की पहेली</strong><small>तीन कोशिशें। कर पाओगे?</small></span><i aria-hidden=\"true\">›</i></a>'+weekHTML()+helpHTML()+"],
 ["bindCoach();bind('ridderPlay',()=>go('duel'));bind('gameGo',()=>beginner.openGame(()=>go('home')));","bindMahal();"],
 ["duel=null;duelOpponent=x.dataset.homeBot;go('duel');","duel=null;duelOpponent=x.dataset.homeBot;duelStart(0,'w',playPace,'',duelOpponent);nav();"],
 ["$('#main').innerHTML='<h1 class=\"duel-a11y-title\">Speel en leer met je coach</h1><div class=\"gamegrid duel-setup-grid\">'+opponentPickerHTML()+","if(playPage())return;$('#main').innerHTML='<h1 class=\"duel-a11y-title\">Speel en leer met je coach</h1><div class=\"gamegrid duel-setup-grid\">'+opponentPickerHTML()+"],
@@ -174,11 +174,13 @@ export const HOME=[
 ];
 const own=`
 /* ---- Chess Mahal ---- */
-let playColor='w',playPace='auto';try{const v=localStorage.getItem('schaak-uitleg');if(['manual','off'].includes(v))playPace=v}catch{}
+let playColor='w',playPace='manual';try{const v=localStorage.getItem('schaak-uitleg');if(['auto','off'].includes(v))playPace=v}catch{}
 /* Hoeveel uitleg: dezelfde drie keuzes als elders, kort opgeschreven en onthouden. */
 function paceHTML(){
  const h=duelSetupChoices(),t=/aria-label="([^"]*)"/.exec(h)[1];
- return '<div class="color-pick pace-pick" role="group" aria-label="'+t+'"><span>'+t+'</span>'+[...h.matchAll(/value="(\\w+)"[^>]*>([^<(]+)/g)].map(m=>'<button data-pace="'+m[1]+'" aria-pressed="'+(playPace===m[1])+'" title="'+esc(duelSetupExplanation(m[1]))+'">'+m[2].trim()+'</button>').join('')+'</div>';
+ const naam=Object.fromEntries([...h.matchAll(/value="(\\w+)"[^>]*>([^<(（]+)/g)].map(m=>[m[1],m[2].trim()]));
+ const knop=(v,inhoud,k)=>'<button class="'+k+'" data-pace="'+v+'" aria-pressed="'+(playPace===v)+'">'+inhoud+'</button>',klein=v=>knop(v,'<strong>'+naam[v]+'</strong>','coach-klein');
+ return '<section class="coach-kies" role="group" aria-label="'+t+'">'+knop('manual',ridderPortrait('listen','coach-beeld')+'<span><strong>'+naam.manual+'</strong><small>'+'Ik onderbreek je bij een grote fout, vóór ik ze afstraf. Zo leer je op het moment zelf.'+'</small></span>','coach-groot')+'<div>'+klein('auto')+klein('off')+'</div></section>';
 }
 /* Rij onder de grote knoppen: eigen partijen en een vraag aan de coach. */
 function helpHTML(){
@@ -216,9 +218,10 @@ HOME.find(x=>x[1]==='COACHHOME')[1]=own;
 /* De weg: elk soort stap krijgt een echt plaatje. */
 HOME.push(["if(modules.some(m=>m.id===s.theme))return roleFace('adventure '+s.theme);","if(s.theme)return pathPic(s,'♟');"],[/return '<span class="path-glyph" aria-hidden="true">'\+glyph\+'<\/span>';/,"return pathPic(s,glyph);"],["function journeyPathHTML(own,next){",`
 function pathPic(s,glyph){
- const P=p=>'<span class="path-piece">'+pieceMarkup(p)+'</span>',stuk={schaak:'K',speuren:'Q',redden:'R',penning:'B',toets:'Q',eigen:'P',combia:'N',combib:'n',koningsaanval:'Q',opening:'P',repertoire:'p',kentekens:'K'}[s.id]||'r',E=e=>isKnight()?P(stuk):'<span class="path-emoji" aria-hidden="true">'+e+'</span>';
+ const P=p=>'<span class="path-piece">'+pieceMarkup(p)+'</span>',sid=!/^[kv]/.test(s.id)||s.id==='vork'||s.id==='verborgen'?s.id:s.opening?(isKnight()?'repertoire':'opening'):s.own?'eigen':{vision:'speuren',defense:'redden',fork:'vork',pin:'penning',mate:'matin1',endgame:'eindspel',mate2:'mat2a',tactic:'combia'}[s.theme]||s.id,
+  stuk={schaak:'K',speuren:'Q',redden:'R',penning:'B',toets:'Q',eigen:'P',combia:'N',combib:'n',koningsaanval:'Q',opening:'P',repertoire:'p',kentekens:'K'}[sid]||(s.steek?'N':'K'),E=e=>isKnight()?P(stuk):'<span class="path-emoji" aria-hidden="true">'+e+'</span>';
  const by={bord:P('K'),stukken:P('R'),slaan:P('B'),schaak:E('🛡️'),mat:P('k'),start:P('N'),speuren:E('🔍'),redden:E('🛟'),matin1:P('q'),vork:P('n'),penning:E('📌'),eindspel:P('P'),toets:E('🏛️'),eigen:E('🩹'),mat2a:P('k'),combia:E('🧠'),mat2b:P('K'),combib:E('🚀'),verborgen:P("b"),lokwegneem:P("q"),tussenrij:P("r"),koningsaanval:E("🔥"),koningpion:P("K"),opening:E('🚪'),repertoire:E('🗝️'),kentekens:E('🏅')};
- return by[s.id]||(s.review?E('🔁'):'<span class="path-glyph" aria-hidden="true">'+glyph+'</span>');
+ return s.steek?E('🐎'):s.kroon?E('👑'):by[sid]||(s.review?E('🔁'):'<span class="path-glyph" aria-hidden="true">'+glyph+'</span>');
 }
 function journeyPathHTML(own,next){`]);
 /* Kermis: een klein bordje toont meteen wat je moet doen. */
@@ -233,3 +236,7 @@ export const KERMIS=[["function gamesHTML(){",`function gamePic(id,q){
  return '<span class="mini-board" aria-hidden="true">'+cells.map((c,i)=>'<span class="'+(i%2?'d':'l')+'">'+c+'</span>').join('')+'</span>';
 }
 function gamesHTML(){`],["<img src=\"assets/bots/'+guests[x.id][0]+(full?'-blij':'')+'.svg\" alt=\"\" width=\"200\" height=\"200\" loading=\"lazy\">","'+gamePic(x.id,q)+'"]];
+
+/* Uitdaging van de dag en partijen op de weg beginnen meteen, met de juiste tegenstander en sterkte. */
+HOME.push(["duel=null;go('duel');duelOpponent=id;duelOpponentPick(id);","duel=null;duelOpponent=id;duelStart(0,playColor,playPace,'',id);nav();showTop();"],
+ ["  duel=null;go('duel');\n  duelOpponent=s.foe?","  if(s){const foe=s.foe?foeLike(s.foe):'',want=s.win||s.min||0;duel=null;duelOpponent=foe||'ridder';duelStart(foe?0:s.proof?recommendedDuelLevel():duelOrder[want],playColor,s.coach?'manual':playPace,'',foe);nav();showTop();return}\n  duel=null;go('duel');\n  duelOpponent=s.foe?"]);

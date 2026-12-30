@@ -43,8 +43,9 @@ html.hof #main .opponent-grid.big button{border-radius:10px;border:1px solid var
 html.hof #main .pic-tile{border-radius:10px;background:var(--hof-vlak)!important;border:1px solid var(--hof-lijn);box-shadow:none}html.hof .pic-tile strong{font-family:Georgia,"Times New Roman",serif!important;font-weight:400!important;text-shadow:none}
 html.hof #main :is(.find-card,.find-fact){background:var(--hof-vlak);border:1px solid var(--hof-lijn);box-shadow:none}
 html.hof .pic-emoji.strijd,html.hof #main .final-foe .ridder-sprite{background:#111f31 url(HOFMAP/ridder-harnas-gezichten.webp) 100% 0/300% 300% no-repeat!important;border-radius:10px!important}
-html.hof .role-face:not(.adventure,.newsreader){background:#121f31 url(HOFMAP/ridder-armour.webp) 0 0/300% 200% no-repeat!important;border-color:var(--hof-lijn)}html.hof .role-face.sports{background-position:50% 0!important}html.hof .role-face.strategist{background:#121f31 url(HOFMAP/ridder-rollen.webp) 100% 0/200% 200% no-repeat!important}
-/* Bij training en openingen draagt de coach zijn lokale lesoutfit. */
+html.hof .role-face:not(.adventure,.newsreader){background:#121f31 url(HOFMAP/ridder-rollen.webp) 0 0/200% 200% no-repeat!important;border-color:var(--hof-lijn)}html.hof .role-face.strategist{background-position:100% 0!important}html.hof .role-face.sports{background-position:100% 100%!important}
+/* Lesgeven in hofkledij, spelen in harnas. */
+html.hof body .mentor-strip .ridder-sprite.ridder-sprite.ridder-sprite.ridder-sprite[data-mood]{background-image:url(HOFMAP/ridder-rollen.webp)!important;background-size:200% 200%!important;background-position:0 100%!important}
 html.hof body .mentor-strip:has(#trainRound,.training-round-actions) .ridder-sprite.ridder-sprite.ridder-sprite.ridder-sprite[data-mood]{background-image:url(HOFMAP/ridder-rollen.webp)!important;background-size:200% 200%!important;background-position:100% 0!important}
 html.hof .mentor-strip{background:#111f31!important;border:1px solid var(--hof-lijn)!important;border-radius:12px}
 html.hof .role-face.teacher{background-position:0 0!important}
@@ -72,3 +73,21 @@ html.hof .home-bots,html.hof .foe-quote{box-shadow:none}
 }
 
 .hof-stuk{position:relative;display:grid;place-items:center;grid-row:1/3;width:48px;height:48px}.hof-stuk>*,.hof-stuk svg{position:static!important;width:100%!important;height:100%!important;transform:none!important}
+
+/* jouw week */
+#main .week{margin-top:16px}.week-kop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.week-kop h2{margin:0!important}.week-tel{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#ffd98d}
+.week-tel i,.week-rij i{display:grid;place-items:center;width:42px;height:48px;background:#ffffff1c;clip-path:polygon(0 0,100% 0,100% 58%,50% 100%,0 58%);font:700 20px/1 sans-serif;color:#1b2434;padding-bottom:8px;box-sizing:border-box}.week-tel i{width:20px;height:23px;background:#efc05c;padding:0}
+#main .week-rij{display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px!important;list-style:none;margin:14px 0 12px!important;padding:0!important}.week-rij li{display:grid;justify-items:center;gap:5px;margin:0;font-size:14px;color:#c5cfdd}.week-rij .klaar i{background:#efc05c}.week-rij .nu{color:#fff;font-weight:700}.week-rij .nu:not(.klaar) i{background:#ffffff40}
+.week>p{margin:0 0 14px;max-width:46em}.week-knoppen{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}#main .week-duel{display:flex;align-items:center;gap:12px;flex:1 1 260px;min-height:64px;padding:8px 14px 8px 8px;border:1px solid #ffffff33;border-radius:12px;background:#ffffff0f;color:inherit;text-align:start}#main .week-duel .bot-face,.week-duel img{width:52px!important;height:52px!important;min-width:0;border-radius:10px;margin:0}.week-duel>span:not([aria-hidden]){flex:1;min-width:0}.week-duel small{display:block;font-size:14px;color:#ffd98d}.week-duel strong{display:block;font-size:17px}.week-knoppen>button:last-child{flex:0 1 auto;min-height:64px}
+/* rangen open- en dichtklappen */
+summary.rank-head{cursor:pointer;list-style:none;margin:0}summary.rank-head::-webkit-details-marker{display:none}.rank-pijl{font-size:26px;transition:transform .15s}[open]>summary .rank-pijl{transform:rotate(90deg)}details[open]>summary.rank-head{margin-bottom:10px}
+@media(max-width:480px){.week-rij i{width:36px;height:41px;font-size:17px}.week-knoppen>button:last-child{flex:1 1 100%}}
+
+/* de live coach: het hart van de site, dus groot in beeld */
+.coach-kies{display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,230px);gap:12px;margin:0 0 16px}.coach-kies>div{display:grid;gap:10px}
+#main .coach-kies button{border:2px solid #ffffff2b;border-radius:14px;background:#ffffff0c;color:#f3f0e8;text-align:start;box-shadow:none}
+#main .coach-kies .coach-groot{position:relative;display:flex;align-items:center;gap:18px;min-height:124px;padding:0 22px 0 14px;overflow:hidden}.coach-groot .ridder-sprite.coach-beeld{align-self:flex-end;flex:none;width:122px!important;height:122px!important;min-width:0;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background-color:transparent!important}
+.coach-groot>span:last-child{min-width:0;padding:12px 0}.coach-groot strong{display:block;font-size:24px;line-height:1.2;color:#ffd98d}.coach-groot small{display:block;margin-top:5px;max-width:36em;font-size:16px;font-weight:400;line-height:1.42;color:#dbe2ec}
+#main .coach-kies .coach-klein{min-height:52px;padding:8px 16px}.coach-klein strong{font-size:16px;font-weight:600}
+#main .coach-kies button[aria-pressed=true]{border-color:#efc05c;background:#efc05c21}#main .coach-kies button:hover{border-color:#efc05c99}
+@media(max-width:720px){.coach-kies{grid-template-columns:1fr;gap:8px;margin-bottom:12px}.coach-kies>div{grid-template-columns:1fr 1fr;gap:8px}#main .coach-kies .coach-groot{min-height:96px;gap:10px;padding:0 12px 0 6px}.coach-groot .ridder-sprite.coach-beeld{width:92px!important;height:92px!important}.coach-groot strong{font-size:20px}.coach-groot small{font-size:14.5px;line-height:1.35}#main .coach-kies .coach-klein{min-height:46px;padding:6px 10px;text-align:center}.coach-klein strong{font-size:15px}}
