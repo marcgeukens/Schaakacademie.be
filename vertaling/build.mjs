@@ -93,7 +93,7 @@ function build(){
   .replace('./leren-schaken.html','./learn-chess.html').replace('Lees de schaakregels voor beginners','Read the rules of chess for beginners')
   .replace('./over.html','./about.html').replace('Over deze site','About this site')
   .replace(/<span class="lang-now"[^>]*>[^<]*<\/span>/,'<span class="lang-now" aria-current="true">English</span>')
-  .replace(/<a class="lang-switch"[\s\S]*?<\/a>/,'<a class="lang-switch" href="../" hreflang="nl" lang="nl" aria-label="Nederlands"><span>Nederlands</span><b>NL</b></a>');
+  .replace(/<a class="lang-switch"[\s\S]*?<\/a>/,'<a class="lang-switch" href="../" hreflang="nl" lang="nl" aria-label="Nederlands"><span>Nederlands</span><b>NL</b></a>').replace('href="./hi/"','href="https://schaakacademie.be/hi/"').replace('<a href="./uitleg/">Schaakregels</a>','<a href="./learn/">Chess rules</a>');
  top=top.replace('content="Schaakacademie.be"','content="Chesselot"').replace('"name":"Schaakacademie.be"','"name":"Chesselot"').replace('content="Schaakacademie"','content="Chesselot"')
   .replace('src="../assets/schaakacademie-wapen.webp" width="1000" height="131" alt="schaakacademie.be"','src="../assets/chesselot-logo.webp" width="760" height="180" alt="Chesselot"')
   .replace('</head>','<style id="chesselot">'+fs.readFileSync(R+'vertaling/chesselot.css','utf8')+'</style>\n</head>');
@@ -102,4 +102,14 @@ function build(){
  fs.writeFileSync(R+'en/index.html',top+'<script type="module">'+s+'</script>'+end);
 }
 build();
+/* ZELFSTANDIG: /en gebruikt niets buiten zijn eigen map, zodat ze zo in een eigen repository (chesselot.com) past. */
+{const E=R+'en/',NLS='https://schaakacademie.be/';fs.rmSync(E+'assets',{recursive:true,force:true});fs.rmSync(E+'vendor',{recursive:true,force:true});
+ fs.cpSync(R+'assets',E+'assets',{recursive:true,filter:f=>!/schaakacademie-(?!schild)|ridder-logo|ridder-icon\.png/.test(f)});fs.cpSync(R+'vendor',E+'vendor',{recursive:true});
+ for(const f of ['config.mjs','lesspellen.mjs','beginner.css','site-info.css'])fs.copyFileSync(R+f,E+f);
+ const own=t=>t.replace(/\.\.\/(assets|vendor)\//g,'./$1/').replace(/\.\.\/(config\.mjs|engine\.mjs|lesspellen\.mjs|beginner\.css|site-info\.css)/g,'./$1').replace(/\.\.\/(statistieken|wachtwoord)\.html/g,NLS+'$1.html').replace(/href="\.\.\/"/g,'href="'+NLS+'"');
+ for(const f of fs.readdirSync(E))if(/\.(html|mjs)$/.test(f)&&f!=='index.html')fs.writeFileSync(E+f,own(fs.readFileSync(E+f,'utf8')));
+ fs.writeFileSync(E+'cloud.mjs',fs.readFileSync(E+'cloud.mjs','utf8').replace(/import \{mergeRun\} from '[^']*';/,'const mergeRun=a=>a;'));
+ let h=own(fs.readFileSync(E+'index.html','utf8'));const js=/<script type="module">([\s\S]*?)<\/script>/.exec(h)[1];h=h.replace(/'sha256-[^']+'/,"'sha256-"+crypto.createHash('sha256').update(js).digest('base64')+"'");
+ h=h.replace(/https:\/\/schaakacademie\.be\/assets\/schaakacademie-domain-logo\.webp/g,NLS+'en/assets/chesselot-logo.webp').replace(/<link rel="apple-touch-icon"[^>]*>/,'<link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa-icon-180.png">').replace('content="Schaakacademie"','content="Chesselot"').replace(/<script defer src="\/pwa-install\.js"><\/script>/,'');
+ fs.writeFileSync(E+'index.html',h)}
 console.log('Klaar.',missing.size,'teksten zonder vertaling');for(const [k,a] of missing)console.log('  -',a,JSON.stringify(k));

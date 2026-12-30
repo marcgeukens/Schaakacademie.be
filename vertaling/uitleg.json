@@ -1,0 +1,800 @@
+{
+ "nl": {
+  "dir": "uitleg/",
+  "base": "https://schaakacademie.be/uitleg/",
+  "rel": "../",
+  "theme": "#162336",
+  "site": "Schaakacademie.be",
+  "logo": [
+   "assets/schaakacademie-wapen.webp",
+   1000,
+   131
+  ],
+  "home": "Start",
+  "index": [
+   "Schaakregels",
+   "Schaakregels: zo beweegt elk stuk",
+   "Alle schaakregels kort uitgelegd, elk met een duidelijk bord. Voor kinderen en beginners."
+  ],
+  "about": [
+   "over.html",
+   "Over deze site"
+  ],
+  "cta": "Oefen dit gratis met De Ridder",
+  "more": "Lees verder",
+  "p": {
+   "paard": {
+    "s": "paard",
+    "n": "Het paard",
+    "t": "Hoe beweegt het paard in schaken?",
+    "d": "Het paard springt in een L: twee velden recht en één opzij. Zie op het bord waar het heen kan en oefen gratis.",
+    "x": [
+     "Het paard springt in de vorm van een <strong>L</strong>: twee velden recht en dan één veld opzij. Op dit bord kan het paard naar elk groen punt.",
+     "Het paard is het enige stuk dat <strong>over andere stukken heen mag springen</strong>. Het landt altijd op een veld van de andere kleur."
+    ],
+    "q": [
+     [
+      "Hoeveel is een paard waard?",
+      "Een paard is ongeveer 3 punten waard, evenveel als een loper."
+     ],
+     [
+      "Wat is een paardvork?",
+      "Bij een vork valt je paard met één sprong twee stukken tegelijk aan. Je tegenstander kan er vaak maar één redden."
+     ]
+    ]
+   },
+   "toren": {
+    "s": "toren",
+    "n": "De toren",
+    "t": "Hoe beweegt de toren in schaken?",
+    "d": "De toren gaat recht vooruit, achteruit, naar links of naar rechts, zo ver hij wil. Bekijk het bord en oefen gratis.",
+    "x": [
+     "De toren beweegt in <strong>rechte lijnen</strong>: vooruit, achteruit, naar links en naar rechts. Hij mag zo ver als hij wil, zolang er niets in de weg staat.",
+     "Schuin bewegen kan de toren nooit. Hij mag ook niet over andere stukken springen."
+    ],
+    "q": [
+     [
+      "Hoeveel is een toren waard?",
+      "Een toren is ongeveer 5 punten waard. Dat is meer dan een paard of een loper."
+     ],
+     [
+      "Waar staan de torens aan het begin?",
+      "In de vier hoeken van het bord: voor wit op a1 en h1, voor zwart op a8 en h8."
+     ]
+    ]
+   },
+   "loper": {
+    "s": "loper",
+    "n": "De loper",
+    "t": "Hoe beweegt de loper in schaken?",
+    "d": "De loper beweegt schuin, zo ver hij wil, en blijft altijd op dezelfde kleur. Bekijk het bord en oefen gratis.",
+    "x": [
+     "De loper beweegt <strong>schuin</strong> over het bord, zo ver als hij wil. Zo’n schuine lijn heet een diagonaal.",
+     "Een loper blijft het hele spel op <strong>dezelfde kleur</strong>. Daarom heb je er twee: één voor de lichte en één voor de donkere velden."
+    ],
+    "q": [
+     [
+      "Hoeveel is een loper waard?",
+      "Een loper is ongeveer 3 punten waard, net als een paard."
+     ],
+     [
+      "Mag een loper over stukken springen?",
+      "Nee. Staat er een stuk in de weg, dan moet de loper ervoor stoppen, of hij slaat het als het van je tegenstander is."
+     ]
+    ]
+   },
+   "dame": {
+    "s": "dame",
+    "n": "De dame",
+    "t": "Hoe beweegt de dame in schaken?",
+    "d": "De dame is het sterkste stuk: ze gaat recht en schuin, zo ver ze wil. Bekijk het bord en oefen gratis.",
+    "x": [
+     "De dame is het <strong>sterkste stuk</strong> op het bord. Ze beweegt recht zoals een toren én schuin zoals een loper, zo ver als ze wil.",
+     "Springen kan ze niet. Wees dus voorzichtig: een dame die te vroeg naar buiten komt, wordt vaak opgejaagd."
+    ],
+    "q": [
+     [
+      "Hoeveel is de dame waard?",
+      "De dame is ongeveer 9 punten waard."
+     ],
+     [
+      "Op welk veld begint de dame?",
+      "Op een veld van haar eigen kleur: de witte dame op d1, de zwarte dame op d8."
+     ]
+    ]
+   },
+   "koning": {
+    "s": "koning",
+    "n": "De koning",
+    "t": "Hoe beweegt de koning in schaken?",
+    "d": "De koning gaat één veld in elke richting, maar nooit naar een aangevallen veld. Bekijk het bord en oefen gratis.",
+    "x": [
+     "De koning mag <strong>één veld</strong> verzetten, in elke richting: recht of schuin.",
+     "Hij mag nooit naar een veld gaan waar hij kan worden geslagen. Daarom kunnen twee koningen ook nooit naast elkaar staan."
+    ],
+    "q": [
+     [
+      "Wat als de koning wordt aangevallen?",
+      "Dan sta je schaak. Je moet dat meteen oplossen: de koning wegzetten, de aanvaller slaan of er een stuk tussen zetten."
+     ],
+     [
+      "Mag de koning ooit twee velden gaan?",
+      "Ja, één keer: bij de <a href=\"./rokade.html\">rokade</a>."
+     ]
+    ]
+   },
+   "pion": {
+    "s": "pion",
+    "n": "De pion",
+    "t": "Hoe beweegt de pion in schaken?",
+    "d": "De pion gaat één veld vooruit, bij de eerste zet soms twee, en slaat schuin. Bekijk het bord en oefen gratis.",
+    "x": [
+     "Een pion gaat <strong>één veld vooruit</strong>. Vanaf zijn beginveld mag hij ook twee velden vooruit. Achteruit gaat een pion nooit.",
+     "Slaan doet hij anders: <strong>één veld schuin vooruit</strong>. De pion op d4 kan hier dus naar d5, maar ook slaan op c5 of e5."
+    ],
+    "q": [
+     [
+      "Wat gebeurt er als een pion de overkant haalt?",
+      "Dan promoveert hij: je mag er een dame, toren, loper of paard van maken. Meestal kies je een dame."
+     ],
+     [
+      "Hoeveel is een pion waard?",
+      "Een pion is 1 punt waard."
+     ]
+    ]
+   },
+   "rokade": {
+    "s": "rokade",
+    "n": "De rokade",
+    "t": "Wat is rokade in schaken?",
+    "d": "Bij de rokade zet je koning en toren in één beurt. Lees wanneer het mag, met een duidelijk bord erbij.",
+    "x": [
+     "Bij de rokade verzet je <strong>twee stukken in één beurt</strong>. De koning gaat twee velden naar een toren toe, en die toren komt aan de andere kant naast hem te staan.",
+     "Rokeren brengt je koning in veiligheid en zet je toren in het spel. De korte rokade gaat naar g1, de lange naar c1."
+    ],
+    "q": [
+     [
+      "Wanneer mag je rokeren?",
+      "Als de koning en die toren nog niet bewogen hebben en er geen stukken tussen staan. Je koning mag niet schaak staan, niet over een aangevallen veld gaan en er ook niet op eindigen."
+     ],
+     [
+      "Mag je rokeren als de toren wordt aangevallen?",
+      "Ja. Alleen voor de koning gelden die regels."
+     ]
+    ]
+   },
+   "enpassant": {
+    "s": "en-passant",
+    "n": "En passant",
+    "t": "Wat is en passant slaan?",
+    "d": "En passant is een speciale pionzet: je slaat een pion die net twee velden vooruitging. Zo werkt het, met bord.",
+    "x": [
+     "En passant is Frans voor <strong>in het voorbijgaan</strong>. Gaat een pion van je tegenstander twee velden vooruit en komt hij naast jouw pion te staan, dan mag je hem slaan alsof hij maar één veld ging.",
+     "Op dit bord speelde zwart net van d7 naar d5. De witte pion op e5 slaat schuin naar d6, en de zwarte pion op d5 gaat van het bord."
+    ],
+    "q": [
+     [
+      "Wanneer mag het?",
+      "Alleen meteen in de volgende beurt. Wacht je één zet, dan kan het niet meer."
+     ],
+     [
+      "Is en passant verplicht?",
+      "Nee, tenzij het je enige geldige zet is."
+     ]
+    ]
+   },
+   "schaakmat": {
+    "s": "schaakmat",
+    "n": "Schaakmat",
+    "t": "Wat is schaakmat?",
+    "d": "Schaakmat betekent dat de koning wordt aangevallen en niet meer kan ontsnappen. Bekijk een voorbeeld en oefen gratis.",
+    "x": [
+     "Schaakmat betekent dat de koning <strong>wordt aangevallen en niet meer kan ontsnappen</strong>. De partij is dan meteen afgelopen.",
+     "In dit voorbeeld geeft de witte toren schaak op de achterste rij. De zwarte koning kan niet weg, want zijn eigen pionnen staan in de weg."
+    ],
+    "q": [
+     [
+      "Wat is het verschil tussen schaak en schaakmat?",
+      "Bij schaak kan de koning nog gered worden. Bij schaakmat niet meer."
+     ],
+     [
+      "Wordt de koning echt geslagen?",
+      "Nee. De partij stopt zodra het schaakmat is."
+     ]
+    ]
+   },
+   "pat": {
+    "s": "pat",
+    "n": "Pat",
+    "t": "Wat is pat in schaken?",
+    "d": "Bij pat staat de koning niet schaak, maar is er geen enkele zet mogelijk. Dan is het gelijkspel. Bekijk een voorbeeld.",
+    "x": [
+     "Bij pat staat de koning <strong>niet schaak</strong>, maar de speler die aan zet is, kan <strong>geen enkele geldige zet</strong> doen. De partij eindigt dan gelijk.",
+     "Op dit bord is zwart aan zet. De koning op h8 wordt niet aangevallen, maar elk veld rondom hem wel."
+    ],
+    "q": [
+     [
+      "Wie wint er bij pat?",
+      "Niemand. Het is remise, en elke speler krijgt een half punt."
+     ],
+     [
+      "Hoe vermijd je pat als je wint?",
+      "Kijk vóór elke zet of je tegenstander daarna nog iets kan spelen."
+     ]
+    ]
+   },
+   "opstelling": {
+    "s": "schaakbord-opstellen",
+    "n": "Het bord opstellen",
+    "t": "Hoe zet je een schaakbord klaar?",
+    "d": "Zo staan de schaakstukken aan het begin: wit veld rechtsonder, dame op haar eigen kleur. Met duidelijk bord.",
+    "x": [
+     "Leg het bord zo dat iedere speler <strong>rechtsonder een licht veld</strong> heeft. Op de achterste rij staan van buiten naar binnen: toren, paard, loper. In het midden komen de dame en de koning.",
+     "De <strong>dame staat op haar eigen kleur</strong>: de witte op een licht veld, de zwarte op een donker veld. De acht pionnen komen ervoor."
+    ],
+    "q": [
+     [
+      "Wie mag beginnen?",
+      "Wit doet altijd de eerste zet."
+     ],
+     [
+      "Hoeveel stukken heeft elke speler?",
+      "Zestien: acht pionnen, twee torens, twee paarden, twee lopers, één dame en één koning."
+     ]
+    ]
+   },
+   "waarde": {
+    "s": "waarde-schaakstukken",
+    "n": "De waarde van de stukken",
+    "t": "Hoeveel zijn schaakstukken waard?",
+    "d": "Pion 1, paard 3, loper 3, toren 5, dame 9. Zo weet je of een ruil goed is.",
+    "x": [
+     "Om te weten of een ruil goed is, tellen we punten: <strong>pion 1, paard 3, loper 3, toren 5 en dame 9</strong>. De koning heeft geen punten, want hem kun je niet missen.",
+     "De punten bepalen niet wie er wint, maar ze helpen je kiezen. Een toren weggeven voor een paard is meestal geen goed idee."
+    ],
+    "q": [
+     [
+      "Is een loper beter dan een paard?",
+      "Ze zijn ongeveer evenveel waard. Op een open bord is een loper vaak sterker, op een vol bord een paard."
+     ],
+     [
+      "Zie je de punten tijdens een partij?",
+      "Ja. Bij ons staat er naast het bord wie voorstaat, bijvoorbeeld +3."
+     ]
+    ]
+   }
+  }
+ },
+ "en": {
+  "dir": "en/learn/",
+  "base": "https://schaakacademie.be/en/learn/",
+  "rel": "../",
+  "theme": "#162336",
+  "site": "Chesselot",
+  "logo": [
+   "assets/chesselot-logo.webp",
+   760,
+   180
+  ],
+  "home": "Home",
+  "index": [
+   "Chess rules",
+   "Chess rules: how every piece moves",
+   "All the chess rules in short, each with a clear board. For kids and beginners."
+  ],
+  "about": [
+   "about.html",
+   "About this site"
+  ],
+  "cta": "Practise for free with Sir Chesselot",
+  "more": "Read more",
+  "p": {
+   "paard": {
+    "s": "knight",
+    "n": "The knight",
+    "t": "How does the knight move in chess?",
+    "d": "The knight jumps in an L: two squares straight and one to the side. See it on the board and practise for free.",
+    "x": [
+     "The knight jumps in the shape of an <strong>L</strong>: two squares straight, then one square to the side. On this board it can go to every green dot.",
+     "It is the only piece that can <strong>jump over other pieces</strong>, and it always lands on the other colour."
+    ],
+    "q": [
+     [
+      "How much is a knight worth?",
+      "About 3 points, the same as a bishop."
+     ],
+     [
+      "What is a knight fork?",
+      "One jump that attacks two pieces at the same time. Your opponent can often save only one of them."
+     ]
+    ]
+   },
+   "toren": {
+    "s": "rook",
+    "n": "The rook",
+    "t": "How does the rook move in chess?",
+    "d": "The rook moves in straight lines, as far as it likes. See it on the board and practise for free.",
+    "x": [
+     "The rook moves in <strong>straight lines</strong>: forwards, backwards, left and right. It can go as far as it likes while the way is clear.",
+     "It never moves diagonally and it can’t jump over pieces."
+    ],
+    "q": [
+     [
+      "How much is a rook worth?",
+      "About 5 points, more than a knight or a bishop."
+     ],
+     [
+      "Where do the rooks start?",
+      "In the corners: a1 and h1 for White, a8 and h8 for Black."
+     ]
+    ]
+   },
+   "loper": {
+    "s": "bishop",
+    "n": "The bishop",
+    "t": "How does the bishop move in chess?",
+    "d": "The bishop moves diagonally and always stays on the same colour. See it on the board and practise for free.",
+    "x": [
+     "The bishop moves <strong>diagonally</strong>, as far as it likes.",
+     "A bishop spends the whole game on <strong>one colour</strong>. That’s why you have two: one for the light squares and one for the dark squares."
+    ],
+    "q": [
+     [
+      "How much is a bishop worth?",
+      "About 3 points, just like a knight."
+     ],
+     [
+      "Can a bishop jump?",
+      "No. If a piece is in the way, the bishop has to stop, or capture it if it belongs to the opponent."
+     ]
+    ]
+   },
+   "dame": {
+    "s": "queen",
+    "n": "The queen",
+    "t": "How does the queen move in chess?",
+    "d": "The queen is the strongest piece: straight and diagonal, as far as she likes. See it on the board and practise for free.",
+    "x": [
+     "The queen is the <strong>strongest piece</strong>. She moves straight like a rook and diagonally like a bishop, as far as she likes.",
+     "She can’t jump. Be careful with an early queen: she often gets chased around the board."
+    ],
+    "q": [
+     [
+      "How much is the queen worth?",
+      "About 9 points."
+     ],
+     [
+      "Where does the queen start?",
+      "On her own colour: the white queen on d1, the black queen on d8."
+     ]
+    ]
+   },
+   "koning": {
+    "s": "king",
+    "n": "The king",
+    "t": "How does the king move in chess?",
+    "d": "The king moves one square in any direction, but never into attack. See it on the board and practise for free.",
+    "x": [
+     "The king moves <strong>one square</strong> in any direction, straight or diagonal.",
+     "He may never step onto a square where he could be captured. That’s why two kings can never stand next to each other."
+    ],
+    "q": [
+     [
+      "What if the king is attacked?",
+      "That’s check. You must fix it at once: move the king, capture the attacker or put a piece in between."
+     ],
+     [
+      "Can the king ever move two squares?",
+      "Yes, once: when <a href=\"./castling.html\">castling</a>."
+     ]
+    ]
+   },
+   "pion": {
+    "s": "pawn",
+    "n": "The pawn",
+    "t": "How does the pawn move in chess?",
+    "d": "A pawn moves one square forward, sometimes two on its first move, and captures diagonally. See it on the board.",
+    "x": [
+     "A pawn moves <strong>one square forward</strong>. From its starting square it may also move two. Pawns never go backwards.",
+     "They capture differently: <strong>one square diagonally forward</strong>. Here the pawn on d4 can move to d5 or capture on c5 or e5."
+    ],
+    "q": [
+     [
+      "What happens when a pawn reaches the other side?",
+      "It is promoted: you turn it into a queen, rook, bishop or knight. Most players choose a queen."
+     ],
+     [
+      "How much is a pawn worth?",
+      "1 point."
+     ]
+    ]
+   },
+   "rokade": {
+    "s": "castling",
+    "n": "Castling",
+    "t": "What is castling in chess?",
+    "d": "Castling moves the king and a rook in one turn. Learn when it’s allowed, with a clear board.",
+    "x": [
+     "Castling moves <strong>two pieces in one turn</strong>. The king goes two squares towards a rook, and that rook lands on the other side of him.",
+     "It brings your king to safety and wakes up your rook. Castling short goes to g1, castling long to c1."
+    ],
+    "q": [
+     [
+      "When can you castle?",
+      "When the king and that rook haven’t moved yet and nothing stands between them. The king may not be in check, pass over an attacked square or end up on one."
+     ],
+     [
+      "Can you castle when the rook is attacked?",
+      "Yes. Those rules only count for the king."
+     ]
+    ]
+   },
+   "enpassant": {
+    "s": "en-passant",
+    "n": "En passant",
+    "t": "What is en passant in chess?",
+    "d": "En passant is a special pawn capture, right after a two-square pawn move. See how it works on the board.",
+    "x": [
+     "En passant is French for <strong>in passing</strong>. If an enemy pawn moves two squares and lands next to yours, you may capture it as if it had moved only one.",
+     "Here Black has just played d7 to d5. The white pawn on e5 captures diagonally onto d6, and the black pawn on d5 leaves the board."
+    ],
+    "q": [
+     [
+      "When is it allowed?",
+      "Only on the very next move. Wait one turn and it’s gone."
+     ],
+     [
+      "Do you have to capture en passant?",
+      "No, unless it’s your only legal move."
+     ]
+    ]
+   },
+   "schaakmat": {
+    "s": "checkmate",
+    "n": "Checkmate",
+    "t": "What is checkmate?",
+    "d": "Checkmate means the king is attacked and can’t escape. See an example and practise for free.",
+    "x": [
+     "Checkmate means the king is <strong>under attack and can’t escape</strong>. The game ends right there.",
+     "Here the white rook gives check on the back rank. The black king can’t get away, because his own pawns are in the way."
+    ],
+    "q": [
+     [
+      "What’s the difference between check and checkmate?",
+      "In check the king can still be saved. In checkmate he can’t."
+     ],
+     [
+      "Is the king really captured?",
+      "No. The game stops as soon as it’s checkmate."
+     ]
+    ]
+   },
+   "pat": {
+    "s": "stalemate",
+    "n": "Stalemate",
+    "t": "What is stalemate in chess?",
+    "d": "In stalemate the king isn’t in check, but there is no legal move. The game is a draw. See an example.",
+    "x": [
+     "In stalemate the king is <strong>not in check</strong>, but the player to move has <strong>no legal move</strong>. The game ends in a draw.",
+     "Here it’s Black’s turn. The king on h8 isn’t attacked, but every square around him is."
+    ],
+    "q": [
+     [
+      "Who wins in stalemate?",
+      "Nobody. It’s a draw, and each player gets half a point."
+     ],
+     [
+      "How do you avoid it when you’re winning?",
+      "Before every move, check that your opponent will still be able to play something."
+     ]
+    ]
+   },
+   "opstelling": {
+    "s": "set-up-chessboard",
+    "n": "Setting up the board",
+    "t": "How do you set up a chessboard?",
+    "d": "Light square on the right, queen on her own colour. See how the chess pieces are placed at the start.",
+    "x": [
+     "Place the board so that each player has a <strong>light square in the bottom right corner</strong>. On the back row, from the outside in: rook, knight, bishop. The queen and king go in the middle.",
+     "The <strong>queen stands on her own colour</strong>: the white queen on a light square, the black queen on a dark one. The eight pawns go in front."
+    ],
+    "q": [
+     [
+      "Who goes first?",
+      "White always makes the first move."
+     ],
+     [
+      "How many pieces does each player have?",
+      "Sixteen: eight pawns, two rooks, two knights, two bishops, a queen and a king."
+     ]
+    ]
+   },
+   "waarde": {
+    "s": "piece-values",
+    "n": "Piece values",
+    "t": "How much are chess pieces worth?",
+    "d": "Pawn 1, knight 3, bishop 3, rook 5, queen 9. Learn when a trade is good for you.",
+    "x": [
+     "To judge a trade we count points: <strong>pawn 1, knight 3, bishop 3, rook 5 and queen 9</strong>. The king has no value in points, because you can’t do without him.",
+     "Points don’t decide who wins, but they help you choose. Giving up a rook for a knight is usually a bad deal."
+    ],
+    "q": [
+     [
+      "Is a bishop better than a knight?",
+      "They’re worth about the same. Bishops often like open boards, knights like crowded ones."
+     ],
+     [
+      "Can I see the points during a game?",
+      "Yes. Next to our board you can see who is ahead, for example +3."
+     ]
+    ]
+   }
+  }
+ },
+ "hi": {
+  "dir": "hi/seekho/",
+  "base": "https://schaakacademie.be/hi/seekho/",
+  "rel": "../",
+  "theme": "#3a1230",
+  "site": "Chess Mahal",
+  "logo": [
+   "assets/chessmahal-logo.webp",
+   760,
+   162
+  ],
+  "home": "होम",
+  "index": [
+   "शतरंज के नियम",
+   "शतरंज के नियम हिंदी में",
+   "शतरंज के सारे नियम आसान हिंदी में, हर एक बिसात के साथ। बच्चों और नए खिलाड़ियों के लिए।"
+  ],
+  "about": [
+   "about.html",
+   "हमारे बारे में"
+  ],
+  "cta": "शेरू उस्ताद के साथ मुफ़्त अभ्यास करो",
+  "more": "और पढ़ो",
+  "p": {
+   "paard": {
+    "s": "ghoda",
+    "n": "घोड़ा",
+    "t": "शतरंज में घोड़ा कैसे चलता है?",
+    "d": "घोड़ा ढाई घर चलता है: दो खाने सीधे और एक बगल में। बिसात पर देखो और मुफ़्त में अभ्यास करो।",
+    "x": [
+     "घोड़ा <strong>ढाई घर</strong> चलता है: दो खाने सीधे और फिर एक खाना बगल में, अंग्रेज़ी के L की तरह। इस बिसात पर वह हर हरे बिंदु पर जा सकता है।",
+     "सिर्फ़ घोड़ा ही <strong>दूसरे मोहरों के ऊपर से कूद सकता है</strong>। वह हमेशा दूसरे रंग के खाने पर पहुँचता है।"
+    ],
+    "q": [
+     [
+      "घोड़ा कितने अंक का होता है?",
+      "लगभग 3 अंक का, ऊँट के बराबर।"
+     ],
+     [
+      "घोड़े का फोर्क क्या है?",
+      "जब घोड़ा एक ही छलाँग में दो मोहरों पर हमला करे, तो उसे फोर्क कहते हैं। सामने वाला अक्सर एक ही बचा पाता है।"
+     ]
+    ]
+   },
+   "toren": {
+    "s": "hathi",
+    "n": "हाथी",
+    "t": "शतरंज में हाथी कैसे चलता है?",
+    "d": "हाथी सीधी लाइन में चलता है: आगे, पीछे, बाएँ और दाएँ। बिसात पर देखो और मुफ़्त में अभ्यास करो।",
+    "x": [
+     "हाथी <strong>सीधी लाइन</strong> में चलता है: आगे, पीछे, बाएँ और दाएँ। रास्ता ख़ाली हो तो वह जितना चाहे उतना दूर जा सकता है।",
+     "हाथी तिरछा कभी नहीं चलता, और दूसरे मोहरों के ऊपर से कूद भी नहीं सकता।"
+    ],
+    "q": [
+     [
+      "हाथी कितने अंक का होता है?",
+      "लगभग 5 अंक का, घोड़े और ऊँट से ज़्यादा।"
+     ],
+     [
+      "शुरुआत में हाथी कहाँ रखते हैं?",
+      "बिसात के चारों कोनों में: सफ़ेद के a1 और h1 पर, काले के a8 और h8 पर।"
+     ]
+    ]
+   },
+   "loper": {
+    "s": "oont",
+    "n": "ऊँट",
+    "t": "शतरंज में ऊँट कैसे चलता है?",
+    "d": "ऊँट तिरछा चलता है और हमेशा एक ही रंग पर रहता है। बिसात पर देखो और मुफ़्त में अभ्यास करो।",
+    "x": [
+     "ऊँट <strong>तिरछा</strong> चलता है, जितना चाहे उतना दूर।",
+     "ऊँट पूरी बाज़ी में <strong>एक ही रंग के खानों</strong> पर रहता है। इसीलिए तुम्हारे पास दो ऊँट होते हैं: एक हल्के खानों के लिए और एक गहरे खानों के लिए।"
+    ],
+    "q": [
+     [
+      "ऊँट कितने अंक का होता है?",
+      "लगभग 3 अंक का, घोड़े के बराबर।"
+     ],
+     [
+      "क्या ऊँट कूद सकता है?",
+      "नहीं। रास्ते में कोई मोहरा हो तो उसे रुकना पड़ता है। वह मोहरा सामने वाले का हो, तो ऊँट उसे मार सकता है।"
+     ]
+    ]
+   },
+   "dame": {
+    "s": "wazir",
+    "n": "वज़ीर (रानी)",
+    "t": "शतरंज में वज़ीर कैसे चलता है?",
+    "d": "वज़ीर सबसे ताक़तवर मोहरा है: सीधा भी चलता है और तिरछा भी। बिसात पर देखो और मुफ़्त में अभ्यास करो।",
+    "x": [
+     "वज़ीर, जिसे <strong>रानी</strong> भी कहते हैं, सबसे ताक़तवर मोहरा है। वह हाथी की तरह सीधा और ऊँट की तरह तिरछा चलता है, जितना चाहे उतना दूर।",
+     "वह कूद नहीं सकता। वज़ीर को बहुत जल्दी बाहर मत निकालो, नहीं तो सामने वाला उसके पीछे पड़ जाता है।"
+    ],
+    "q": [
+     [
+      "वज़ीर कितने अंक का होता है?",
+      "लगभग 9 अंक का।"
+     ],
+     [
+      "शुरुआत में वज़ीर कहाँ रखते हैं?",
+      "अपने ही रंग के खाने पर: सफ़ेद वज़ीर d1 पर, काला वज़ीर d8 पर।"
+     ]
+    ]
+   },
+   "koning": {
+    "s": "raja",
+    "n": "राजा",
+    "t": "शतरंज में राजा कैसे चलता है?",
+    "d": "राजा हर दिशा में एक खाना चलता है, पर हमले वाले खाने पर कभी नहीं। बिसात पर देखो और अभ्यास करो।",
+    "x": [
+     "राजा हर दिशा में <strong>एक खाना</strong> चल सकता है, सीधा या तिरछा।",
+     "वह ऐसे खाने पर कभी नहीं जा सकता जहाँ उसे मारा जा सके। इसीलिए दो राजा कभी अगल-बगल खड़े नहीं हो सकते।"
+    ],
+    "q": [
+     [
+      "राजा पर हमला हो तो क्या करें?",
+      "इसे शह कहते हैं। तुरंत राजा को हटाओ, हमला करने वाले को मारो या बीच में कोई मोहरा रखो।"
+     ],
+     [
+      "क्या राजा कभी दो खाने चल सकता है?",
+      "हाँ, एक बार: <a href=\"./castling.html\">कैसलिंग</a> में।"
+     ]
+    ]
+   },
+   "pion": {
+    "s": "pyada",
+    "n": "प्यादा",
+    "t": "शतरंज में प्यादा कैसे चलता है?",
+    "d": "प्यादा एक खाना आगे चलता है, पहली चाल में दो भी, और तिरछा मारता है। बिसात पर देखो।",
+    "x": [
+     "प्यादा <strong>एक खाना आगे</strong> चलता है। अपनी शुरुआती जगह से वह दो खाने भी जा सकता है। प्यादा कभी पीछे नहीं जाता।",
+     "मारने का तरीका अलग है: <strong>एक खाना तिरछा आगे</strong>। यहाँ d4 वाला प्यादा d5 पर जा सकता है, या c5 और e5 पर मार सकता है।"
+    ],
+    "q": [
+     [
+      "प्यादा उस पार पहुँच जाए तो क्या होता है?",
+      "उसकी तरक़्क़ी होती है: वह वज़ीर, हाथी, ऊँट या घोड़ा बन सकता है। ज़्यादातर लोग वज़ीर चुनते हैं।"
+     ],
+     [
+      "प्यादा कितने अंक का होता है?",
+      "1 अंक का।"
+     ]
+    ]
+   },
+   "rokade": {
+    "s": "castling",
+    "n": "कैसलिंग",
+    "t": "शतरंज में कैसलिंग क्या है?",
+    "d": "कैसलिंग में राजा और हाथी एक ही बारी में चलते हैं। जानो कि यह कब कर सकते हैं, बिसात के साथ।",
+    "x": [
+     "कैसलिंग में <strong>एक ही बारी में दो मोहरे</strong> चलते हैं। राजा हाथी की ओर दो खाने जाता है, और वह हाथी उसके दूसरी ओर बगल में आ जाता है।",
+     "इससे राजा सुरक्षित हो जाता है और हाथी खेल में आ जाता है। छोटी कैसलिंग में राजा g1 पर जाता है, लंबी में c1 पर।"
+    ],
+    "q": [
+     [
+      "कैसलिंग कब कर सकते हैं?",
+      "जब राजा और वह हाथी पहले न चले हों और उनके बीच कोई मोहरा न हो। राजा को शह नहीं होनी चाहिए, और वह हमले वाले खाने से न गुज़र सकता है, न वहाँ रुक सकता है।"
+     ],
+     [
+      "हाथी पर हमला हो तो भी कैसलिंग हो सकती है?",
+      "हाँ। ये नियम सिर्फ़ राजा के लिए हैं।"
+     ]
+    ]
+   },
+   "enpassant": {
+    "s": "en-passant",
+    "n": "आँ पासाँ",
+    "t": "शतरंज में आँ पासाँ (En passant) क्या है?",
+    "d": "आँ पासाँ प्यादे की एक ख़ास चाल है, सामने वाले के दो खाने चलने के ठीक बाद। बिसात पर देखो।",
+    "x": [
+     "आँ पासाँ फ़्रेंच शब्द है, मतलब <strong>गुज़रते हुए</strong>। अगर सामने वाले का प्यादा दो खाने चलकर तुम्हारे प्यादे के बगल में आ जाए, तो तुम उसे ऐसे मार सकते हो मानो वह एक ही खाना चला हो।",
+     "यहाँ काले ने अभी-अभी d7 से d5 चला है। e5 वाला सफ़ेद प्यादा तिरछा d6 पर जाता है, और d5 वाला काला प्यादा बिसात से हट जाता है।"
+    ],
+    "q": [
+     [
+      "यह कब कर सकते हैं?",
+      "सिर्फ़ ठीक अगली चाल में। एक चाल रुके, तो मौक़ा गया।"
+     ],
+     [
+      "क्या आँ पासाँ करना ज़रूरी है?",
+      "नहीं, जब तक कि वही तुम्हारी अकेली सही चाल न हो।"
+     ]
+    ]
+   },
+   "schaakmat": {
+    "s": "shah-aur-maat",
+    "n": "शह और मात",
+    "t": "शह और मात क्या है?",
+    "d": "शह और मात का मतलब है कि राजा पर हमला है और वह बच नहीं सकता। उदाहरण देखो और मुफ़्त में अभ्यास करो।",
+    "x": [
+     "शह और मात का मतलब है कि राजा पर <strong>हमला है और बचने का कोई रास्ता नहीं</strong>। बाज़ी वहीं ख़त्म हो जाती है।",
+     "इस उदाहरण में सफ़ेद हाथी आख़िरी पंक्ति पर शह दे रहा है। काला राजा भाग नहीं सकता, क्योंकि उसके अपने प्यादे रास्ता रोके खड़े हैं।"
+    ],
+    "q": [
+     [
+      "शह और मात में क्या फ़र्क़ है?",
+      "शह में राजा को अब भी बचाया जा सकता है। मात में नहीं।"
+     ],
+     [
+      "क्या राजा को सचमुच मारा जाता है?",
+      "नहीं। मात होते ही बाज़ी रुक जाती है।"
+     ]
+    ]
+   },
+   "pat": {
+    "s": "stalemate",
+    "n": "स्टेलमेट",
+    "t": "शतरंज में स्टेलमेट क्या है?",
+    "d": "स्टेलमेट में राजा को शह नहीं होती, पर चलने को कोई चाल नहीं बचती। बाज़ी बराबर रहती है।",
+    "x": [
+     "स्टेलमेट में राजा को <strong>शह नहीं होती</strong>, पर जिसकी बारी है उसके पास <strong>कोई सही चाल नहीं बचती</strong>। बाज़ी बराबर मानी जाती है।",
+     "यहाँ काले की बारी है। h8 पर खड़े राजा पर हमला नहीं है, पर उसके चारों ओर के हर खाने पर है।"
+    ],
+    "q": [
+     [
+      "स्टेलमेट में कौन जीतता है?",
+      "कोई नहीं। दोनों को आधा-आधा अंक मिलता है।"
+     ],
+     [
+      "जीतते समय इससे कैसे बचें?",
+      "हर चाल से पहले देखो कि सामने वाले के पास चलने को कुछ बचेगा या नहीं।"
+     ]
+    ]
+   },
+   "opstelling": {
+    "s": "bisat-kaise-lagayen",
+    "n": "बिसात लगाना",
+    "t": "शतरंज की बिसात कैसे लगाते हैं?",
+    "d": "दाईं ओर नीचे हल्का खाना, वज़ीर अपने रंग पर। देखो कि शुरुआत में मोहरे कहाँ रखते हैं।",
+    "x": [
+     "बिसात ऐसे रखो कि हर खिलाड़ी के <strong>दाईं ओर नीचे हल्का खाना</strong> हो। पिछली पंक्ति में किनारे से अंदर की ओर: हाथी, घोड़ा, ऊँट। बीच में वज़ीर और राजा।",
+     "<strong>वज़ीर अपने ही रंग के खाने पर</strong> रहता है: सफ़ेद वज़ीर हल्के खाने पर, काला वज़ीर गहरे खाने पर। आठों प्यादे आगे वाली पंक्ति में रखो।"
+    ],
+    "q": [
+     [
+      "पहली चाल कौन चलता है?",
+      "हमेशा सफ़ेद।"
+     ],
+     [
+      "हर खिलाड़ी के पास कितने मोहरे होते हैं?",
+      "सोलह: आठ प्यादे, दो हाथी, दो घोड़े, दो ऊँट, एक वज़ीर और एक राजा।"
+     ]
+    ]
+   },
+   "waarde": {
+    "s": "mohron-ke-ank",
+    "n": "मोहरों के अंक",
+    "t": "शतरंज के मोहरे कितने अंक के होते हैं?",
+    "d": "प्यादा 1, घोड़ा 3, ऊँट 3, हाथी 5, वज़ीर 9। जानो कि कौन-सी अदला-बदली फ़ायदे की है।",
+    "x": [
+     "अदला-बदली अच्छी है या नहीं, यह जानने के लिए हम अंक गिनते हैं: <strong>प्यादा 1, घोड़ा 3, ऊँट 3, हाथी 5 और वज़ीर 9</strong>। राजा के अंक नहीं होते, क्योंकि उसके बिना खेल ही नहीं।",
+     "अंक जीत तय नहीं करते, पर सही फ़ैसला लेने में मदद करते हैं। घोड़े के बदले हाथी देना ज़्यादातर घाटे का सौदा है।"
+    ],
+    "q": [
+     [
+      "ऊँट बेहतर है या घोड़ा?",
+      "दोनों लगभग बराबर हैं। खुली बिसात पर ऊँट अक्सर बेहतर होता है, भरी हुई बिसात पर घोड़ा।"
+     ],
+     [
+      "क्या खेलते समय अंक दिखते हैं?",
+      "हाँ। हमारी बिसात के पास दिखता है कि कौन आगे है, जैसे +3।"
+     ]
+    ]
+   }
+  }
+ }
+}

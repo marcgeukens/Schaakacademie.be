@@ -1,6 +1,6 @@
 // Automatisch gebouwd met vertaling/build.mjs. Pas het Nederlandse bestand of nl-en.json aan.
 /* Schaakacademie.be — rustige, originele basislessen. Geen effecten op XP of toetsen. */
-import {huntLevels,huntMoves,huntStart,huntStep,danger,par} from '../lesspellen.mjs?v=1';
+import {huntLevels,huntMoves,huntStart,huntStep,danger,par} from './lesspellen.mjs?v=1';
 const P=(pieces,turn='w',rights='-')=>{
   const b=Array(64).fill(''); for(const [a,p] of Object.entries(pieces)) b[(8-Number(a[1]))*8+'abcdefgh'.indexOf(a[0])]=p;
   return Array.from({length:8},(_,r)=>b.slice(r*8,r*8+8).map(x=>x||'1').join('').replace(/1+/g,x=>x.length)).join('/')+' '+turn+' '+rights+' - 0 1';
@@ -257,7 +257,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  function guestHTML(){
   if(j!==0)return '';
   const [bot,ask,answer]=guests[lessons[l].id];
-  return '<section class="panel lesson-talk"><div class="lesson-guest"><img src="../assets/bots/'+bot+(solved?'-blij':'-denk')+'.svg" alt="" width="200" height="200"><q class="bot-say">'+esc(ask)+'</q></div><div class="lesson-guest answer"><q class="bot-say">'+esc(answer)+'</q><span class="begin-ridder ridder-sprite" data-mood="approve" aria-hidden="true"></span></div></section>';
+  return '<section class="panel lesson-talk"><div class="lesson-guest"><img src="./assets/bots/'+bot+(solved?'-blij':'-denk')+'.svg" alt="" width="200" height="200"><q class="bot-say">'+esc(ask)+'</q></div><div class="lesson-guest answer"><q class="bot-say">'+esc(answer)+'</q><span class="begin-ridder ridder-sprite" data-mood="approve" aria-hidden="true"></span></div></section>';
  }
  function seriesBoard(){
   const flip=position.c==='b'&&!game.done||game.done&&position.c==='w',to=selected<0?[]:legal(position).filter(m=>m.f===selected).map(m=>m.t);
@@ -270,7 +270,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  function gameHTML(q){
   const ser=q.kind==='series',hunt=q.kind==='hunt'||ser,bot=guests[lessons[l].id][0],f=feedback;
   return '<div class="begin-exercise"><section class="panel begin-boardpanel">'+gameBoard(q)+'</section><section class="panel begin-task"><div class="eyebrow">Game'+(hunt?' · round '+(game.round+1)+' of '+q.rounds:' · '+game.at+' of '+q.n)+'</div><h2>'+esc(q.title)+'</h2><p class="begin-goal">'+esc(q.prompt)+'</p>'
-   +'<div class="lesson-guest"><img src="../assets/bots/'+bot+(game.mood==='rest'?'':'-'+game.mood)+'.svg" alt="" width="200" height="200"><q class="bot-say" aria-live="polite">'+esc(game.say||'Hmm…')+'</q></div>'
+   +'<div class="lesson-guest"><img src="./assets/bots/'+bot+(game.mood==='rest'?'':'-'+game.mood)+'.svg" alt="" width="200" height="200"><q class="bot-say" aria-live="polite">'+esc(game.say||'Hmm…')+'</q></div>'
    +(hunt&&!ser?'<p class="hunt-count"><strong>'+game.moves+'</strong> '+(game.moves===1?'move':'moves')+' · possible in <strong>'+game.par+'</strong></p>':'')
    +(solved?'<div class="feedback good begin-feedback" role="status"><strong>'+(hunt&&!assisted?'Game complete!':esc(f.heading))+'</strong>'+esc(hunt?(ser?game.why+' ':'')+'Your crowns per round:':f.body)+(hunt?'<div class="hunt-crowns">'+game.crowns.map(crownRow).join('')+'</div>':'')+'</div>'
      :hunt&&game.done?'<div class="feedback good begin-feedback" role="status"><strong>Round won!</strong><div class="hunt-crowns">'+crownRow(game.crowns[game.round])+'</div>'+(ser?esc(game.why):game.crowns[game.round]===3?'It can\'t be done faster!':game.crowns[game.round]?'Can you also do it in '+game.par+' moves?':'Now try it yourself.')+'</div>'
@@ -327,7 +327,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
   const games=lessons.map((x,i)=>({x,i,q:x.items.at(-1)})),max=games.reduce((n,g)=>n+(g.q.rounds||0)*3,0),won=games.reduce((n,g)=>n+(progress.crowns?.[g.x.id]||0),0);
   return '<div class="games-head"><h2 id="gamesTitle">The Village Fair</h2><span>♛ '+won+' of '+max+' crowns</span></div><p class="games-intro">The fewer moves or mistakes, the more crowns.</p><div class="games-grid">'
    +games.map(({x,i,q})=>{const n=progress.crowns?.[x.id]||0,top=(q.rounds||0)*3,done=!!progress.done[x.id+'-'+(x.items.length-1)],full=top?n===top:done;
-    return '<button type="button" class="game-card'+(full?' full':'')+'" data-game="'+i+'"><img src="../assets/bots/'+guests[x.id][0]+(full?'-blij':'')+'.svg" alt="" width="200" height="200" loading="lazy"><span><strong>'+esc(q.title)+'</strong><small>'+(top?'♛ '+n+' / '+top:done?'✓ played':'not played yet')+'</small></span></button>'}).join('')+'</div>';
+    return '<button type="button" class="game-card'+(full?' full':'')+'" data-game="'+i+'"><img src="./assets/bots/'+guests[x.id][0]+(full?'-blij':'')+'.svg" alt="" width="200" height="200" loading="lazy"><span><strong>'+esc(q.title)+'</strong><small>'+(top?'♛ '+n+' / '+top:done?'✓ played':'not played yet')+'</small></span></button>'}).join('')+'</div>';
  }
  function playGame(i,finish){l=i;j=lessons[l].items.length-1;range={list:[l],at:0,finish};load();go('beginner')}
  /* Een willekeurig spelletje, liefst een dat nog geen kroontjes heeft. */
