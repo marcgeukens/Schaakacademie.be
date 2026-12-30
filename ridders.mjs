@@ -102,9 +102,9 @@ export const ridders={
 };
 /*LIAM*/
 /* Schildknaap Liam speelt mee in het Nederlands en het Engels, in beide groepen. */
-export const liam={stars:5,level:1,wild:0,miss:0,slip:0,missMate:0,style:'fire',his:'zijn',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Schildknaap',
+export const liam={stars:2,level:0,wild:.22,miss:.5,slip:.35,missMate:.4,his:'zijn',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Schildknaap',
  about:'Liam is de schildknaap van De Ridder en heeft de grootste grijns van de hele burcht. Zijn zwaard is van hout, zijn plannen zijn van goud.',
- tip:'Liam valt graag aan en is slimmer dan zijn grapjes doen vermoeden. Hou je koning veilig en laat je niet afleiden.',
+ tip:'Liam speelt snel en laat soms iets staan omdat hij moet lachen. Kijk bij elke zet of je een stuk veilig kunt slaan.',
  hello:['Hoi! Ik ben Liam. Ik word ridder, jij ook?','Mag ik wit? Ach, het maakt niet uit. Ik win toch. Misschien.','Mijn zwaard is van hout, maar mijn schaakzetten zijn echt!'],
  take:['Hebbes! Jouw {stuk} gaat in mijn broekzak!','Yes! Een {stuk}! Heb je dat gezien?','Eén {stuk} voor het team van Liam!','Boem! Dag {stuk}!'],
  lost:['Hé! Mijn {stuk}! Ik was net even aan het lachen!','Oké, die {stuk} mag je lenen.','Dat telde niet. Of wel? Oké, het telde.','Mijn {stuk}! Wacht maar, ik heb nog een geheim plan.'],

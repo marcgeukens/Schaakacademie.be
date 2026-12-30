@@ -103,9 +103,9 @@ export const ridders={
 };
 /*LIAM*/
 /* Schildknaap Liam speelt mee in het Nederlands en het Engels, in beide groepen. */
-export const liam={stars:5,level:1,wild:0,miss:0,slip:0,missMate:0,style:'fire',his:'his',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Squire',
+export const liam={stars:2,level:0,wild:.22,miss:.5,slip:.35,missMate:.4,his:'his',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Squire',
  about:'Liam is Sir Chesselot\'s squire and has the biggest grin in the whole castle. His sword is made of wood, but his plans are pure gold.',
- tip:'Liam loves to attack, and he\'s smarter than his jokes suggest. Keep your king safe and don\'t get distracted.',
+ tip:'Liam plays fast and sometimes leaves a piece hanging because he\'s laughing. On every move, check whether you can safely capture something.',
  hello:['Hi! I\'m Liam. I\'m going to be a knight. You too?','Can I be White? Oh, never mind. I\'ll win anyway. Maybe.','My sword is made of wood, but my chess moves are real!'],
  take:['Gotcha! Your {stuk} goes in my pocket!','Yes! A {stuk}! Did you see that?','One {stuk} for Team Liam!','Boom! Bye-bye, {stuk}!'],
  lost:['Hey! My {stuk}! I was busy laughing!','OK, you can borrow that {stuk}.','That didn\'t count. Or did it? OK, it counted.','My {stuk}! Just you wait, I\'ve got a secret plan.'],
