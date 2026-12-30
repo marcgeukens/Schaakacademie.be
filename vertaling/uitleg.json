@@ -5590,5 +5590,471 @@
    "Stimmt etwas nicht?",
    "Was ist passiert?"
   ]
+ },
+ "pt": {
+  "dir": "pt/aprender/",
+  "base": "https://schaakacademie.be/pt/aprender/",
+  "rel": "../",
+  "theme": "#0c3a2a",
+  "site": "Chesselot em português",
+  "logo": [
+   "assets/chesselot-logo.webp",
+   760,
+   180
+  ],
+  "home": "Início",
+  "index": [
+   "Regras do xadrez",
+   "Regras do xadrez: como cada peça anda",
+   "Todas as regras do xadrez em poucas palavras, cada uma com um tabuleiro bem claro. Para crianças e iniciantes."
+  ],
+  "about": [
+   "about.html",
+   "Sobre"
+  ],
+  "cta": "Treine de graça com o Pedro",
+  "more": "Leia também",
+  "p": {
+   "paard": {
+    "s": "cavalo",
+    "n": "O cavalo",
+    "t": "Como o cavalo anda no xadrez?",
+    "d": "O cavalo pula em L: duas casas reto e uma para o lado. Veja no tabuleiro e treine de graça.",
+    "x": [
+     "O cavalo pula em forma de <strong>L</strong>: duas casas reto, depois uma para o lado. Neste tabuleiro ele pode ir a qualquer ponto verde.",
+     "É a única peça que pode <strong>pular por cima das outras</strong>, e sempre cai na outra cor."
+    ],
+    "q": [
+     [
+      "Quanto vale um cavalo?",
+      "Uns 3 pontos, o mesmo que um bispo."
+     ],
+     [
+      "O que é um garfo de cavalo?",
+      "Um pulo que ataca duas peças ao mesmo tempo. O adversário muitas vezes só consegue salvar uma."
+     ]
+    ]
+   },
+   "toren": {
+    "s": "torre",
+    "n": "A torre",
+    "t": "Como a torre anda no xadrez?",
+    "d": "A torre anda reto, até onde quiser. Veja no tabuleiro e treine de graça.",
+    "x": [
+     "A torre anda <strong>reto</strong>: para a frente, para trás, para a esquerda e para a direita. Vai até onde quiser, desde que o caminho esteja livre.",
+     "Ela nunca anda na diagonal e não pula peças."
+    ],
+    "q": [
+     [
+      "Quanto vale uma torre?",
+      "Uns 5 pontos, mais que um cavalo ou um bispo."
+     ],
+     [
+      "Onde as torres começam?",
+      "Nos cantos: a1 e h1 para as brancas, a8 e h8 para as pretas."
+     ]
+    ]
+   },
+   "loper": {
+    "s": "bispo",
+    "n": "O bispo",
+    "t": "Como o bispo anda no xadrez?",
+    "d": "O bispo anda na diagonal e fica sempre na mesma cor. Veja no tabuleiro e treine de graça.",
+    "x": [
+     "O bispo anda <strong>na diagonal</strong>, até onde quiser.",
+     "Um bispo passa a partida inteira em <strong>uma cor só</strong>. Por isso você tem dois: um para as casas claras e outro para as escuras."
+    ],
+    "q": [
+     [
+      "Quanto vale um bispo?",
+      "Uns 3 pontos, como um cavalo."
+     ],
+     [
+      "O bispo pode pular?",
+      "Não. Se há uma peça no caminho, ele precisa parar, ou capturá-la se for do adversário."
+     ]
+    ]
+   },
+   "dame": {
+    "s": "dama",
+    "n": "A dama",
+    "t": "Como a dama anda no xadrez?",
+    "d": "A dama é a peça mais forte: anda reto e na diagonal, até onde quiser. Veja no tabuleiro.",
+    "x": [
+     "A dama é a <strong>peça mais forte</strong>. Anda reto como uma torre e na diagonal como um bispo, até onde quiser.",
+     "Ela não pula. Não tire a dama cedo demais: ela acaba sendo perseguida pelo tabuleiro todo."
+    ],
+    "q": [
+     [
+      "É dama ou rainha?",
+      "Quem joga em clube diz dama. Em casa muita gente diz rainha, e é a mesma peça."
+     ],
+     [
+      "Quanto vale a dama e onde ela começa?",
+      "Uns 9 pontos. Ela começa na própria cor: a dama branca em d1, a dama preta em d8."
+     ]
+    ]
+   },
+   "koning": {
+    "s": "rei",
+    "n": "O rei",
+    "t": "Como o rei anda no xadrez?",
+    "d": "O rei anda uma casa em qualquer direção, mas nunca para uma casa atacada. Veja no tabuleiro.",
+    "x": [
+     "O rei anda <strong>uma casa só</strong>, em qualquer direção.",
+     "Ele nunca pode ir para uma casa onde poderia ser capturado. Por isso dois reis nunca ficam lado a lado."
+    ],
+    "q": [
+     [
+      "O que fazer se o rei for atacado?",
+      "Ele está em xeque. É preciso reagir na hora: fugir, capturar o atacante ou colocar algo no meio."
+     ],
+     [
+      "O rei pode andar duas casas às vezes?",
+      "Pode, uma única vez: quando ele faz o <a href=\"./roque.html\">roque</a>."
+     ]
+    ]
+   },
+   "pion": {
+    "s": "peao",
+    "n": "O peão",
+    "t": "Como o peão anda no xadrez?",
+    "d": "O peão anda uma casa, às vezes duas no primeiro lance, e captura na diagonal. Veja no tabuleiro.",
+    "x": [
+     "O peão anda <strong>uma casa para a frente</strong>. Da casa inicial também pode andar duas. Ele nunca volta.",
+     "Para capturar é diferente: <strong>uma casa na diagonal, para a frente</strong>. Aqui o peão em d4 pode ir para d5 ou capturar em c5 ou e5."
+    ],
+    "q": [
+     [
+      "O que acontece quando um peão chega ao outro lado?",
+      "Ele é promovido: vira dama, torre, bispo ou cavalo. Quase sempre se escolhe a dama."
+     ],
+     [
+      "Quanto vale um peão?",
+      "1 ponto."
+     ]
+    ]
+   },
+   "rokade": {
+    "s": "roque",
+    "n": "O roque",
+    "t": "O que é o roque no xadrez?",
+    "d": "No roque, o rei e a torre andam em um lance só. Aprenda quando ele é permitido, com um tabuleiro bem claro.",
+    "x": [
+     "O roque move <strong>duas peças em um lance só</strong>. O rei anda duas casas em direção a uma torre, e essa torre passa para o outro lado.",
+     "Seu rei fica seguro e a sua torre acorda. No roque pequeno o rei vai para g1; no roque grande, para c1."
+    ],
+    "q": [
+     [
+      "Quando se pode fazer o roque?",
+      "Quando o rei e aquela torre ainda não se mexeram e não há nada entre eles. O rei não pode estar em xeque, nem passar por uma casa atacada ou parar em uma."
+     ],
+     [
+      "Dá para fazer o roque com a torre atacada?",
+      "Dá. Essas regras valem só para o rei."
+     ]
+    ]
+   },
+   "enpassant": {
+    "s": "en-passant",
+    "n": "En passant",
+    "t": "O que é en passant no xadrez?",
+    "d": "En passant é uma captura especial do peão, logo depois de um avanço de duas casas. Veja como funciona.",
+    "x": [
+     "Se um peão adversário anda duas casas e para ao lado do seu, você pode capturá-lo <strong>como se ele tivesse andado só uma</strong>.",
+     "Aqui as pretas acabaram de jogar d7-d5. O peão branco em e5 captura na diagonal em d6, e o peão preto em d5 sai do tabuleiro."
+    ],
+    "q": [
+     [
+      "Quando isso é permitido?",
+      "Só no lance seguinte. Um lance depois já é tarde."
+     ],
+     [
+      "É obrigatório capturar en passant?",
+      "Não, a não ser que seja o seu único lance permitido."
+     ]
+    ]
+   },
+   "schaakmat": {
+    "s": "xeque-mate",
+    "n": "Xeque-mate",
+    "t": "O que é xeque-mate?",
+    "d": "Xeque-mate é quando o rei está atacado e não tem mais como escapar. Veja um exemplo e treine.",
+    "x": [
+     "É xeque-mate quando o rei está <strong>atacado e não tem mais como escapar</strong>. A partida acaba na hora.",
+     "Aqui a torre branca dá xeque na última fileira. O rei preto não consegue fugir porque os próprios peões atrapalham."
+    ],
+    "q": [
+     [
+      "Qual é a diferença entre xeque e xeque-mate?",
+      "No xeque, o rei ainda pode ser salvo. No xeque-mate, não."
+     ],
+     [
+      "O rei é capturado de verdade?",
+      "Não. Com o mate, a partida acaba na hora."
+     ]
+    ]
+   },
+   "pat": {
+    "s": "afogamento",
+    "n": "Rei afogado",
+    "t": "O que é rei afogado no xadrez?",
+    "d": "Afogamento é quando o rei não está em xeque, mas não existe nenhum lance permitido. A partida empata.",
+    "x": [
+     "É afogamento quando o rei <strong>não está em xeque</strong>, mas o jogador <strong>não tem nenhum lance permitido</strong>. A partida empata.",
+     "Aqui as pretas jogam. O rei em h8 não está atacado, mas todas as casas em volta dele estão."
+    ],
+    "q": [
+     [
+      "Quem ganha no afogamento?",
+      "Ninguém. É empate, e cada um leva meio ponto."
+     ],
+     [
+      "Como evitar o afogamento quando estou ganhando?",
+      "Antes de cada lance, veja se o adversário ainda vai ter alguma coisa para jogar."
+     ]
+    ]
+   },
+   "opstelling": {
+    "s": "arrumar-o-tabuleiro",
+    "n": "Arrumar o tabuleiro",
+    "t": "Como arrumar as peças no tabuleiro de xadrez?",
+    "d": "Casa clara à direita, dama na própria cor. Veja como arrumar o tabuleiro no começo da partida.",
+    "x": [
+     "Vire o tabuleiro de modo que cada jogador tenha uma <strong>casa clara embaixo, à direita</strong>. Na última fileira, de fora para dentro: torre, cavalo, bispo. No meio ficam a dama e o rei.",
+     "A <strong>dama fica na própria cor</strong>: a dama branca em uma casa clara, a dama preta em uma escura. Na frente vão os oito peões."
+    ],
+    "q": [
+     [
+      "Quem começa?",
+      "As brancas sempre fazem o primeiro lance."
+     ],
+     [
+      "Quantas peças tem cada jogador?",
+      "Dezesseis: oito peões, duas torres, dois cavalos, dois bispos, uma dama e um rei."
+     ]
+    ]
+   },
+   "waarde": {
+    "s": "valor-das-pecas",
+    "n": "O valor das peças",
+    "t": "Quanto valem as peças de xadrez?",
+    "d": "Peão 1, cavalo 3, bispo 3, torre 5, dama 9. Aprenda quando uma troca é boa para você.",
+    "x": [
+     "Para saber se uma troca vale a pena, contamos pontos: <strong>peão 1, cavalo 3, bispo 3, torre 5 e dama 9</strong>. O rei não tem valor em pontos, porque sem ele não há jogo.",
+     "Os pontos não decidem quem ganha, mas ajudam a escolher. Dar uma torre por um cavalo costuma ser mau negócio."
+    ],
+    "q": [
+     [
+      "Um bispo vale mais que um cavalo?",
+      "Valem mais ou menos o mesmo. O bispo gosta de posições abertas, o cavalo de posições cheias."
+     ],
+     [
+      "Dá para ver os pontos durante a partida?",
+      "Dá. Ao lado do nosso tabuleiro aparece quem está na frente, por exemplo +3."
+     ]
+    ]
+   },
+   "herdersmat": {
+    "s": "mate-pastor",
+    "n": "O mate pastor",
+    "t": "O que é o mate pastor?",
+    "d": "O mate pastor é um mate em quatro lances em f7. Veja como funciona e, principalmente, como evitar.",
+    "x": [
+     "No mate pastor, a dama e o bispo atacam juntos <strong>f7</strong>, o ponto mais fraco das pretas. Os lances: 1.e4 e5 2.Bc4 Cc6 3.Dh5 Cf6? 4.Dxf7 mate.",
+     "O bispo em c4 protege a dama. Por isso o rei não pode capturá-la."
+    ],
+    "q": [
+     [
+      "Como evitar o mate pastor?",
+      "Depois de 3.Dh5, jogue primeiro 3...g6. Você ataca a dama e f7 fica seguro. Em seguida, Cf6 é um bom lance."
+     ],
+     [
+      "É um bom plano?",
+      "Às vezes funciona contra iniciantes. Se o adversário conhece o truque, a sua dama saiu cedo demais e você perde tempo."
+     ]
+    ]
+   },
+   "vork": {
+    "s": "garfo",
+    "n": "O garfo",
+    "t": "O que é um garfo no xadrez?",
+    "d": "No garfo, uma peça ataca duas ao mesmo tempo. Veja um garfo de cavalo no tabuleiro.",
+    "x": [
+     "No garfo, <strong>uma peça ataca duas ao mesmo tempo</strong>. O adversário muitas vezes só consegue salvar uma.",
+     "Aqui o cavalo em c7 dá xeque no rei e também ataca a torre em a8. O rei precisa sair, e a torre é sua."
+    ],
+    "q": [
+     [
+      "Qual peça faz os melhores garfos?",
+      "O cavalo é temido, porque pula e as vítimas quase nunca podem capturá-lo. Mas qualquer peça consegue, até um peão."
+     ],
+     [
+      "Como achar um garfo?",
+      "Procure peças sem proteção e depois uma casa de onde você ataque duas de uma vez."
+     ]
+    ]
+   },
+   "penning": {
+    "s": "cravada",
+    "n": "A cravada",
+    "t": "O que é uma cravada no xadrez?",
+    "d": "Uma peça cravada não pode sair, porque atrás dela há algo mais importante. Veja no tabuleiro.",
+    "x": [
+     "Uma peça cravada <strong>está presa</strong>, porque atrás dela há uma peça mais importante.",
+     "Aqui o cavalo preto está entre a sua torre e o rei preto. Ele não pode sair, senão o rei ficaria em xeque."
+    ],
+    "q": [
+     [
+      "Quais peças podem cravar?",
+      "O bispo, a torre e a dama, porque atacam em linhas longas."
+     ],
+     [
+      "O que fazer com uma peça cravada?",
+      "Ataque-a de novo, de preferência com um peão. Fugir ela não pode."
+     ]
+    ]
+   },
+   "openingsregels": {
+    "s": "comecar-bem",
+    "n": "Começar bem",
+    "t": "Como começar bem uma partida de xadrez?",
+    "d": "Três regras simples para a abertura: centro, peças, roque. Com um tabuleiro bem claro.",
+    "x": [
+     "Não precisa decorar nada. Três regras bastam: <strong>coloque um peão no centro, tire cavalos e bispos e faça o roque</strong>.",
+     "Foi o que as brancas fizeram neste tabuleiro: um peão em e4, um cavalo em f3, um bispo em c4 e o rei seguro."
+    ],
+    "q": [
+     [
+      "Qual é o melhor primeiro lance?",
+      "1.e4 e 1.d4 são os mais populares. Os dois ocupam espaço no centro."
+     ],
+     [
+      "O que evitar?",
+      "Tirar a dama cedo demais, mexer duas vezes a mesma peça e deixar o rei no meio."
+     ]
+    ]
+   },
+   "italiaans": {
+    "s": "abertura-italiana",
+    "n": "A abertura Italiana",
+    "t": "O que é a abertura Italiana?",
+    "d": "1.e4 e5 2.Cf3 Cc6 3.Bc4: a Italiana é uma primeira abertura perfeita. Veja os lances no tabuleiro.",
+    "x": [
+     "A Italiana começa com <strong>1.e4 e5 2.Cf3 Cc6 3.Bc4</strong>. O bispo olha direto para f7.",
+     "As pretas costumam responder Bc5. Os dois lados tiram as peças rápido e logo podem fazer o roque."
+    ],
+    "q": [
+     [
+      "É boa para iniciantes?",
+      "Sim. Cada lance tem um objetivo claro, e você já aprende a desenvolver bem as peças."
+     ],
+     [
+      "O que as brancas jogam depois?",
+      "Muitas vezes c3 e d3, ou simplesmente o roque."
+     ]
+    ]
+   },
+   "spaans": {
+    "s": "abertura-espanhola",
+    "n": "A abertura Espanhola",
+    "t": "O que é a abertura Espanhola?",
+    "d": "1.e4 e5 2.Cf3 Cc6 3.Bb5: a Espanhola, também chamada Ruy Lopez. Veja os lances no tabuleiro.",
+    "x": [
+     "A Espanhola começa com <strong>1.e4 e5 2.Cf3 Cc6 3.Bb5</strong>. O bispo ataca o cavalo que protege o peão em e5.",
+     "Ela também se chama <strong>Ruy Lopez</strong>, nome de um padre espanhol que tratou dela em seu livro de 1561."
+    ],
+    "q": [
+     [
+      "As brancas ganham logo o peão de e5?",
+      "Não. Depois de 3...a6 4.Bxc6 dxc6 5.Cxe5, as pretas o recuperam com Dd4."
+     ],
+     [
+      "Qual é a diferença para a Italiana?",
+      "O bispo vai para b5 em vez de c4."
+     ]
+    ]
+   },
+   "siciliaans": {
+    "s": "defesa-siciliana",
+    "n": "A defesa Siciliana",
+    "t": "O que é a defesa Siciliana?",
+    "d": "1.e4 c5: as pretas já partem para a briga. Veja por que tanta gente escolhe a Siciliana.",
+    "x": [
+     "A Siciliana é a resposta <strong>1...c5</strong> a 1.e4. As pretas vigiam d4 sem copiar as brancas.",
+     "Depois de 2.Cf3 e 3.d4, as pretas trocam o peão c pelo peão d das brancas. Daí saem partidas emocionantes."
+    ],
+    "q": [
+     [
+      "É boa para iniciantes?",
+      "Dá para jogar, mas há muitas variantes. No começo, 1...e5 é mais simples."
+     ],
+     [
+      "O que é a Najdorf?",
+      "Uma variante famosa em que as pretas jogam cedo a6 para controlar b5."
+     ]
+    ]
+   }
+  },
+  "puzzel": {
+   "s": "desafio-do-dia",
+   "n": "Desafio do dia",
+   "t": "Desafio de xadrez do dia",
+   "d": "Todo dia um novo desafio de xadrez: ache o mate em três tentativas e desafie os amigos. Grátis e sem conta.",
+   "i": "Três tentativas. Hoje todo mundo tem o mesmo desafio.",
+   "m": "Amanhã tem outro esperando você.",
+   "k": "Mais xadrez",
+   "T": {
+    "naam": "Desafio de xadrez do dia",
+    "wit": "As brancas jogam:",
+    "zwart": "As pretas jogam:",
+    "mat1": "mate em um lance.",
+    "mat2": "mate em dois lances.",
+    "goed": [
+     "Golaço, logo de primeira!",
+     "Achou!",
+     "Ufa, no último minuto!"
+    ],
+    "mis": "Hoje não deu. Amanhã tem desafio novo e nova chance!",
+    "oplossing": "Solução:",
+    "fout": "Ainda não. Olhe de novo.",
+    "nog": "Que lindo! Agora termine o serviço.",
+    "gekopieerd": "Copiado. Cole em uma mensagem!",
+    "deel": "Compartilhar o resultado",
+    "stuk": {
+     "P": "peão",
+     "N": "cavalo",
+     "B": "bispo",
+     "R": "torre",
+     "Q": "dama",
+     "K": "rei"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "folhas-para-imprimir",
+   "n": "Folhas para imprimir",
+   "t": "Atividades de xadrez para imprimir grátis",
+   "d": "Quatro folhas de atividades de xadrez grátis, com respostas. Para a escola, o clube e a mesa da cozinha.",
+   "i": "Quatro folhas e uma de respostas. Use à vontade na escola, no clube e em casa.",
+   "p": "Imprimir as folhas",
+   "b": [
+    "Mate em um lance",
+    "Aonde esta peça pode ir?"
+   ],
+   "o": [
+    "Desenhe uma seta para o lance que dá xeque-mate.",
+    "Faça um X em cada casa aonde a peça pode ir."
+   ],
+   "w": "As brancas jogam",
+   "z": "As pretas jogam",
+   "naam": "Nome",
+   "a": "Respostas",
+   "blad": "Folha"
+  },
+  "meld": [
+   "Algo errado?",
+   "O que aconteceu?"
+  ]
  }
 }

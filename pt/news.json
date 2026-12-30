@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-29",
+ "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-28",
+   "section": "Mundial de rápidas",
+   "title": "Pranav (20) termina à frente de Magnus Carlsen",
+   "summary": "Ninguém conseguiu vencê-lo: Pranav Venkatesh, indiano de 20 anos, fez 10 pontos em 13 partidas e é campeão mundial de xadrez rápido. E olha que ele era só o 45º da lista inicial. Magnus Carlsen ficou a meio ponto.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-28",
+   "section": "Mundial de rápidas",
+   "title": "Começou perdendo, terminou campeã",
+   "summary": "Lei Tingjie perdeu a primeira partida, mas não desistiu. Ganhou as quatro últimas em sequência. Na partida decisiva, o tempo de Kateryna Lagno acabou, e Lei levou o título mundial feminino.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-10",
+   "section": "Campeão mundial",
+   "title": "Sindarov (21) é o novo campeão mundial",
+   "summary": "Javokhir Sindarov, de 21 anos, venceu Gukesh por 7½–5½. Reproduza a última partida e procure um momento em que você jogaria diferente.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
+   "extra": {
+    "label": "Reproduza a partida 13",
+    "url": "https://worldchampionship.fide.com/game13"
+   }
+  }
+ ]
+}
