@@ -114,9 +114,17 @@ export const liam={stars:3,level:0,wild:.1,miss:.3,slip:.25,missMate:.1,his:'zij
  win:['GEWONNEN! Highfive! Nog eens? Nog eens? Nog eens?'],lose:['Wauw, jij bent goed! Leer je me dat trucje?','Verloren? Nee hoor, ik heb geoefend!'],draw:['Gelijk! Dan zijn we samen de beste!'],
  big:['WAT?! Je DAME?! Dit is de mooiste dag van mijn leven!'],ouch:['Mijn dame! Neeee! Oké… plan B!'],
  castle:['Mijn koning zit in zijn fort. Net als mijn kamp van kussens!'],crown:['Mijn pion is een dame geworden! En ik word straks ridder!'],youcrown:['Jouw pion kan toveren! Mag ik dat ook?'],
- dino:{idle:['Mijn dinopak is géén pyjama. Het is een harnas met een staart.','Met deze korte armpjes kan ik net bij de pionnen.','Dino’s konden niet schaken. Ik wel. Daarom ben ik er nog!'],poke:['ROAR! Schrok je?','Hé, niet aan mijn staart trekken!']},
+ /* Bij de vrolijke bende is hij een dino. */
+ dino:{name:'Liamo­saurus',title:'Dino met een rits',
+  about:'De Liamosaurus is de enige dino die nog niet uitgestorven is. Hij eet pannenkoeken en pionnen, in die volgorde.',
+  tip:'De Liamosaurus stampt soms door zijn eigen stukken heen. Kijk bij elke zet of je iets veilig kunt slaan.',
+  hello:['ROAR! Ik bedoel: hallo! Ik ben de Liamosaurus.','Pas op, wilde dino! Gelukkig voor jou heb ik al gegeten.','Ik kom uit het Krijt. Daarom teken ik ook graag op de stoep.'],
+  take:['HAP! Weg is je {stuk}!','Mmm, een {stuk}. Smaakt naar kip.','Stamp, stamp, hap! Dag {stuk}!'],
+  idle:['Mijn dinopak is géén pyjama. Het is een harnas met een staart.','Met deze korte armpjes kan ik net bij de pionnen.','Dino’s konden niet schaken. Ik wel. Daarom ben ik er nog!','Hoor je dat stampen? Dat ben ik. Ik zit nochtans stil.'],poke:['ROAR! Schrok je?','Hé, niet aan mijn staart trekken!','Voorzichtig met de rits!']},
  undo:['Doe maar opnieuw. Eerlijk is eerlijk.'],ahead:['Ik sta voor! Dat ga ik aan iedereen vertellen!'],behind:['Ik sta een beetje achter. Maar ridders houden van spannend.'],
  poke:['Haha, dat kietelt!','Hé, afblijven van mijn zwaard!','Wil je een geheim weten? De dame is de baas.']};
+/* Enkel in het Nederlands en het Engels: de prinses heeft hier een eigen naam. */
+export const prinses={name:'Prinses van Ghisteren',short:'Van Ghisteren',hello:['Van Ghisteren is de naam. Maar ik ben niet van gisteren.'],idle:['Van Ghisteren vandaag, en morgen win ik ook.','Ik lach vriendelijk. Dat betekent niet dat u wint.']};
 /*LIAM-EINDE*/
 export const ridderMoods={
  joris:{lose:'blij',lost:'sip',poke:'blij',big:'schrik',youcrown:'schrik'},

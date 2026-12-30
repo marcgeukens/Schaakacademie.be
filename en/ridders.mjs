@@ -115,9 +115,17 @@ export const liam={stars:3,level:0,wild:.1,miss:.3,slip:.25,missMate:.1,his:'his
  win:['I WON! High five! Again? Again? Again?'],lose:['Wow, you\'re good! Will you teach me that trick?','Lost? No way, I was practising!'],draw:['A draw! So we\'re both the best!'],
  big:['WHAT?! Your QUEEN?! This is the best day of my life!'],ouch:['My queen! Nooo! OK… plan B!'],
  castle:['My king is in his fort. Just like my pillow fort!'],crown:['My pawn became a queen! And soon I\'ll be a knight!'],youcrown:['Your pawn can do magic! Can I try?'],
- dino:{idle:['My dino suit is NOT pyjamas. It\'s armour with a tail.','With these tiny arms I can only just reach the pawns.','Dinosaurs couldn\'t play chess. I can. That\'s why I\'m still here!'],poke:['ROAR! Did I scare you?','Hey, no pulling my tail!']},
+ /* Bij de vrolijke bende is hij een dino. */
+ dino:{name:'Liamo­saurus',title:'Dino with a zip',
+  about:'The Liamosaurus is the only dino that hasn\'t gone extinct yet. He eats pancakes and pawns, in that order.',
+  tip:'The Liamosaurus sometimes stomps right through his own pieces. On every move, look for something you can safely take.',
+  hello:['ROAR! I mean: hello! I\'m the Liamosaurus.','Careful, wild dino! Lucky for you, I\'ve already eaten.','I\'m a Jurassic kid. My bedtime is 65 million years ago.'],
+  take:['CHOMP! There goes your {stuk}!','Mmm, a {stuk}. Tastes like chicken.','Stomp, stomp, chomp! Bye, {stuk}!'],
+  idle:['My dino suit is NOT pyjamas. It\'s armour with a tail.','With these tiny arms I can only just reach the pawns.','Dinosaurs couldn\'t play chess. I can. That\'s why I\'m still here!','Hear that stomping? That\'s me. And I\'m sitting still.'],poke:['ROAR! Did I scare you?','Hey, no pulling my tail!','Mind the zip!']},
  undo:['Go on, try again. Fair\'s fair.'],ahead:['I\'m ahead! I\'m telling everybody!'],behind:['I\'m a bit behind. But knights like it exciting.'],
  poke:['Haha, that tickles!','Hey, hands off my sword!','Want to know a secret? The queen is the boss.']};
+/* Enkel in het Nederlands en het Engels: de prinses heeft hier een eigen naam. */
+export const prinses={name:'Princess Evangeline',short:'Evangeline',hello:['Evangeline is the name. But I\'m no angel on the chessboard.'],idle:['I won yesterday, I win today, and tomorrow is looking good too.','I\'m smiling nicely. That doesn\'t mean you\'re winning.']};
 /*LIAM-EINDE*/
 export const ridderMoods={
  joris:{lose:'blij',lost:'sip',poke:'blij',big:'schrik',youcrown:'schrik'},

@@ -6989,5 +6989,471 @@
    "هل يوجد خطأ؟",
    "ماذا حدث؟"
   ]
+ },
+ "in": {
+  "dir": "in/learn/",
+  "base": "https://schaakacademie.be/in/learn/",
+  "rel": "../",
+  "theme": "#3a1230",
+  "site": "Chess Mahal",
+  "logo": [
+   "assets/chessmahal-logo.webp",
+   760,
+   162
+  ],
+  "home": "Home",
+  "index": [
+   "Chess rules",
+   "Chess rules for kids, with Indian piece names",
+   "All the rules of chess in simple English, with names you know: ghoda, haathi, oont and wazir. Every rule has its own board."
+  ],
+  "about": [
+   "about.html",
+   "About us"
+  ],
+  "cta": "Practise free with Vikram Ustad",
+  "more": "Read more",
+  "p": {
+   "paard": {
+    "s": "knight",
+    "n": "The knight (ghoda)",
+    "t": "How does the knight move in chess? The ghoda explained",
+    "d": "The knight, or ghoda, moves in an L: two and a half steps, as we say at home. See every square on the board and practise free.",
+    "x": [
+     "Many of us learned it from Dada or Nani: the ghoda moves <strong>dhai ghar</strong>, two and a half houses. In chess-book language: two squares straight, then one to the side. Every green dot on this board is one jump away.",
+     "Nothing can block it. The knight <strong>jumps over everybody</strong>, and each jump takes it from a light square to a dark one, or back."
+    ],
+    "q": [
+     [
+      "How many points is a knight?",
+      "About 3, the same as a bishop."
+     ],
+     [
+      "Why is the knight so dangerous for beginners?",
+      "Because it attacks around corners. One jump can hit your king and queen together, and that is called a fork."
+     ]
+    ]
+   },
+   "toren": {
+    "s": "rook",
+    "n": "The rook (haathi)",
+    "t": "How does the rook move? Meet the haathi of chess",
+    "d": "The rook, called haathi in India, goes straight as far as it likes. See it on the board and practise for free.",
+    "x": [
+     "Books say rook, we say <strong>haathi</strong>. On Chess Mahal we even draw it as an elephant. It walks <strong>straight</strong>: forward, back, left or right, for as many squares as are free.",
+     "It never walks diagonally and it never jumps. If a piece stands in the way, the elephant has to stop, or capture it if it belongs to the other side."
+    ],
+    "q": [
+     [
+      "How many points is a rook?",
+      "About 5. Only the queen is stronger."
+     ],
+     [
+      "Where does the rook start?",
+      "In the corners: a1 and h1 for White, a8 and h8 for Black."
+     ]
+    ]
+   },
+   "loper": {
+    "s": "bishop",
+    "n": "The bishop (oont)",
+    "t": "How does the bishop move? The oont explained",
+    "d": "The bishop, or oont, moves diagonally and stays on one colour for the whole game. See it on the board.",
+    "x": [
+     "The bishop is our <strong>oont</strong>, the camel. It walks <strong>diagonally</strong>, as far as the road is open.",
+     "Look at the colour under its feet. A camel that starts on a light square <strong>never touches a dark one</strong>. That's why you get two: one for each colour."
+    ],
+    "q": [
+     [
+      "How many points is a bishop?",
+      "About 3, just like the knight."
+     ],
+     [
+      "Can the bishop jump?",
+      "No. Only the knight can do that."
+     ]
+    ]
+   },
+   "dame": {
+    "s": "queen",
+    "n": "The queen (wazir)",
+    "t": "How does the queen move? Why we call her wazir",
+    "d": "The queen is the strongest piece: rook and bishop in one. In India many people call her wazir or rani.",
+    "x": [
+     "The queen can do what the <strong>rook and the bishop</strong> can do together: straight or diagonal, any distance. No other piece reaches this many squares.",
+     "A tip from Vikram Ustad: don't bring her out in the first few moves. Everybody will chase her, and your other pieces will still be sleeping."
+    ],
+    "q": [
+     [
+      "Wazir or queen?",
+      "Same piece. In the old Indian game a minister stood next to the king. Later, in Europe, the minister became a queen."
+     ],
+     [
+      "How many points is the queen and where does she start?",
+      "About 9 points. She starts on her own colour: the white queen on d1, the black queen on d8."
+     ]
+    ]
+   },
+   "koning": {
+    "s": "king",
+    "n": "The king (raja)",
+    "t": "How does the king move in chess?",
+    "d": "The king, or raja, takes one step in any direction but never onto an attacked square. See it on the board.",
+    "x": [
+     "The raja is not in a hurry. He takes <strong>one step</strong> at a time, in any direction.",
+     "There's one strict rule: he may never step onto a square where he could be captured. So two kings can never stand side by side."
+    ],
+    "q": [
+     [
+      "What does check (shah) mean?",
+      "Somebody is attacking your king. You must do something right now: move him, block the way or capture the attacker."
+     ],
+     [
+      "Does the king ever move two squares?",
+      "Yes, once in a game, when you <a href=\"./castling.html\">castle</a>."
+     ]
+    ]
+   },
+   "pion": {
+    "s": "pawn",
+    "n": "The pawn (pyada)",
+    "t": "How does the pawn move and capture?",
+    "d": "The pawn, or pyada, walks straight but captures diagonally. See both on one board and practise for free.",
+    "x": [
+     "The pyada walks <strong>one square forward</strong>. From its starting square it may take two. It never walks back.",
+     "Capturing is different, and that surprises everybody at first: <strong>one square diagonally forward</strong>. Here the pawn on d4 can walk to d5, or capture on c5 or e5."
+    ],
+    "q": [
+     [
+      "I learned that pawns can't move two squares. Who is right?",
+      "Both! In old Indian home rules pawns often took just one step. In tournaments all over the world, the first move may be two."
+     ],
+     [
+      "What happens on the last row?",
+      "Your pawn is promoted. Choose a queen, rook, bishop or knight. Nearly everybody takes the queen."
+     ]
+    ]
+   },
+   "rokade": {
+    "s": "castling",
+    "n": "Castling",
+    "t": "How to castle in chess, and when you may not",
+    "d": "Castling moves your king and rook in one turn. Learn when it's allowed, with a clear board.",
+    "x": [
+     "Castling is the only move where <strong>two pieces move together</strong>. The king goes two squares towards a rook, and that rook hops to his other side.",
+     "Your king gets a safe room and your rook wakes up. Short castling: king to g1. Long castling: king to c1."
+    ],
+    "q": [
+     [
+      "When may I castle?",
+      "When this king and this rook haven't moved, nothing stands between them, and the king is not in check. He also may not cross or land on an attacked square."
+     ],
+     [
+      "My uncle plays without castling. Is that allowed?",
+      "At home you can agree on any rules you like. In school and club tournaments, castling is part of the game."
+     ]
+    ]
+   },
+   "enpassant": {
+    "s": "en-passant",
+    "n": "En passant",
+    "t": "What is en passant? The strangest pawn move",
+    "d": "En passant lets your pawn capture a pawn that has just run past it. See it step by step.",
+    "x": [
+     "A pawn takes two steps and lands right next to your pawn. Did it want to sneak past? You may capture it <strong>as if it had taken only one step</strong>.",
+     "Here Black has just played d7 to d5. The white pawn on e5 goes to d6 and the black pawn on d5 leaves the board."
+    ],
+    "q": [
+     [
+      "Until when can I do it?",
+      "Only on the very next move. Wait one turn and the chance is gone."
+     ],
+     [
+      "Do I have to?",
+      "No, you may choose. Unless it's the only legal move you have."
+     ]
+    ]
+   },
+   "schaakmat": {
+    "s": "checkmate",
+    "n": "Checkmate (shah maat)",
+    "t": "What is checkmate? Shah maat explained",
+    "d": "Checkmate, or shah maat, means the king is attacked and has no way out. See an example and try it yourself.",
+    "x": [
+     "<strong>Shah maat!</strong> The king is under attack and there is <strong>no way out</strong>: he can't run, nobody can block, nobody can capture. The game is over.",
+     "Here the white rook gives check along the last row. The black king wants to escape, but his own three pawns are standing at the door."
+    ],
+    "q": [
+     [
+      "What's the difference between check and checkmate?",
+      "After check you can still save yourself. After checkmate you can't."
+     ],
+     [
+      "Do we take the king off the board?",
+      "No. We stop at checkmate and shake hands."
+     ]
+    ]
+   },
+   "pat": {
+    "s": "stalemate",
+    "n": "Stalemate",
+    "t": "What is stalemate? No check, no moves, no winner",
+    "d": "Stalemate means you're not in check but have no legal move. The game is a draw. See how it happens.",
+    "x": [
+     "In stalemate the king is <strong>not in check</strong>, but the player whose turn it is has <strong>no legal move at all</strong>. Result: a draw.",
+     "It's Black's turn here. The king on h8 is not attacked, but every square around him is. White was winning, and now it's only half a point!"
+    ],
+    "q": [
+     [
+      "Who wins?",
+      "Nobody. Both players get half a point."
+     ],
+     [
+      "How do I stop myself from giving stalemate?",
+      "When you're far ahead, ask before each move: does the other side still have something to play?"
+     ]
+    ]
+   },
+   "opstelling": {
+    "s": "set-up-chessboard",
+    "n": "Setting up the board",
+    "t": "How to set up a chessboard, step by step",
+    "d": "Light square on the right, queen on her own colour. Set up your chessboard in one minute.",
+    "x": [
+     "Turn the board so both players have a <strong>light square in the right-hand corner</strong>. Back row, from the outside in: rook, knight, bishop. The queen and king stand in the middle.",
+     "Mixed up the king and queen? Remember: <strong>the queen matches her square</strong>. White queen on light, black queen on dark. The eight pawns stand in front."
+    ],
+    "q": [
+     [
+      "Who goes first?",
+      "White, always."
+     ],
+     [
+      "How many pieces do I get?",
+      "Sixteen: eight pawns, two rooks, two knights, two bishops, a queen and a king."
+     ]
+    ]
+   },
+   "waarde": {
+    "s": "piece-values",
+    "n": "Piece values",
+    "t": "Points in chess: what is each piece worth?",
+    "d": "Pawn 1, knight 3, bishop 3, rook 5, queen 9. Learn when a trade is a good deal.",
+    "x": [
+     "Think of a market. <strong>Pawn 1, knight 3, bishop 3, rook 5, queen 9.</strong> The king has no price, because without him there's no game.",
+     "Giving a rook for a knight? You paid 5 for something that costs 3. A bad deal, unless you get checkmate for it."
+    ],
+    "q": [
+     [
+      "Knight or bishop, which is better?",
+      "Nearly equal. The bishop loves open roads, the knight loves crowds."
+     ],
+     [
+      "Does the player with the most points win?",
+      "No. Only checkmate wins. Points just tell you who has the bigger army."
+     ]
+    ]
+   },
+   "herdersmat": {
+    "s": "scholars-mate",
+    "n": "Scholar's mate",
+    "t": "Scholar's mate: checkmate in 4 moves and how to stop it",
+    "d": "Everybody at school tries it once: checkmate in four moves on f7. Learn the trick, and how to stop it.",
+    "x": [
+     "The queen and bishop team up against <strong>f7</strong>, the weakest spot in Black's camp. The moves: 1.e4 e5 2.Bc4 Nc6 3.Qh5 Nf6? 4.Qxf7#.",
+     "The king can't capture the queen, because the bishop on c4 is protecting her."
+    ],
+    "q": [
+     [
+      "How do I stop it?",
+      "After 3.Qh5, play 3...g6. The queen must go and f7 is safe. Next move, bring out your knight to f6."
+     ],
+     [
+      "Should I try it myself?",
+      "It works once per friend. After that your queen is out too early and you lose time."
+     ]
+    ]
+   },
+   "vork": {
+    "s": "fork",
+    "n": "The fork",
+    "t": "What is a fork in chess?",
+    "d": "One piece, two targets. See a knight fork on the board and learn how to spot one.",
+    "x": [
+     "A fork means <strong>one piece attacks two at the same time</strong>. The other side has only one move, so you usually win something.",
+     "Here the knight on c7 gives check and also looks at the rook on a8. The king has to move. Thank you for the rook!"
+    ],
+    "q": [
+     [
+      "Which piece forks best?",
+      "The knight, because nobody sees it coming. But even a pawn can do it."
+     ],
+     [
+      "How do I find a fork?",
+      "Look for pieces without a bodyguard. Then find one square that attacks two of them."
+     ]
+    ]
+   },
+   "penning": {
+    "s": "pin",
+    "n": "The pin",
+    "t": "What is a pin in chess?",
+    "d": "A pinned piece can't move, because something more important stands behind it. See it on the board.",
+    "x": [
+     "A pinned piece is <strong>stuck</strong>, like a scooter in traffic. If it moves, something more valuable behind it gets hit.",
+     "Here the black knight stands between your rook and the black king. It may not move, because then the king would be in check."
+    ],
+    "q": [
+     [
+      "Which pieces can pin?",
+      "Bishop, rook and queen, because they look along long lines."
+     ],
+     [
+      "What do I do with a pinned piece?",
+      "Attack it again, if possible with a pawn. It can't run away."
+     ]
+    ]
+   },
+   "openingsregels": {
+    "s": "how-to-start",
+    "n": "A good start",
+    "t": "How to start a chess game: 3 simple rules",
+    "d": "Centre, pieces, castle. Three easy rules for a good opening, with a clear board.",
+    "x": [
+     "No need to learn twenty moves by heart. <strong>Put a pawn in the centre, bring out your knights and bishops, and castle.</strong>",
+     "White has done exactly that here: pawn on e4, knight on f3, bishop on c4, king in his safe room."
+    ],
+    "q": [
+     [
+      "What's the best first move?",
+      "1.e4 and 1.d4 are the favourites. Both take space in the middle."
+     ],
+     [
+      "What should I not do?",
+      "Bring the queen out too soon, move one piece again and again, or leave the king in the middle."
+     ]
+    ]
+   },
+   "italiaans": {
+    "s": "italian-game",
+    "n": "Italian Game",
+    "t": "The Italian Game for beginners",
+    "d": "1.e4 e5 2.Nf3 Nc6 3.Bc4: a friendly first opening. See the moves on the board.",
+    "x": [
+     "Three easy moves: <strong>1.e4 e5 2.Nf3 Nc6 3.Bc4</strong>. The bishop is already looking at f7.",
+     "Black usually answers with Bc5. Both sides bring out their pieces fast and castle soon."
+    ],
+    "q": [
+     [
+      "Is it good for beginners?",
+      "Yes. You can explain every move, and that's the best way to learn."
+     ],
+     [
+      "What does White play next?",
+      "Mostly c3 and d3, or castle first."
+     ]
+    ]
+   },
+   "spaans": {
+    "s": "ruy-lopez",
+    "n": "Ruy Lopez",
+    "t": "The Ruy Lopez, a favourite of world champions",
+    "d": "1.e4 e5 2.Nf3 Nc6 3.Bb5: the Spanish opening. See the moves and the idea behind them.",
+    "x": [
+     "The Ruy Lopez, or Spanish, starts with <strong>1.e4 e5 2.Nf3 Nc6 3.Bb5</strong>. The bishop annoys the knight that protects e5.",
+     "It carries the name of a Spanish priest who wrote about it in <strong>1561</strong>. World champions still play it today."
+    ],
+    "q": [
+     [
+      "Does White win the pawn on e5?",
+      "Not yet. After 3...a6 4.Bxc6 dxc6 5.Nxe5, Black plays Qd4 and gets it back."
+     ],
+     [
+      "How is it different from the Italian?",
+      "One square: the bishop goes to b5, not c4."
+     ]
+    ]
+   },
+   "siciliaans": {
+    "s": "sicilian-defence",
+    "n": "Sicilian Defence",
+    "t": "The Sicilian Defence for beginners",
+    "d": "1.e4 c5: Black doesn't copy White but starts a fight. See the idea on the board.",
+    "x": [
+     "White plays 1.e4 and Black answers <strong>1...c5</strong>. No copying: Black watches d4 from the side.",
+     "After 2.Nf3 and 3.d4, Black swaps the c-pawn for White's d-pawn. Then the fireworks start."
+    ],
+    "q": [
+     [
+      "Is it good for beginners?",
+      "You can try it, but there's a lot to know. 1...e5 is easier in the beginning."
+     ],
+     [
+      "What is the Najdorf?",
+      "A famous line where Black plays an early a6 to guard b5."
+     ]
+    ]
+   }
+  },
+  "puzzel": {
+   "s": "daily-puzzle",
+   "n": "Puzzle of the day",
+   "t": "Chess puzzle of the day for kids",
+   "d": "One new chess puzzle every day. Find the checkmate in three tries and challenge your cousins. Free, no account.",
+   "i": "Three tries. Everybody gets the same puzzle today, so no excuses.",
+   "m": "A fresh one comes tomorrow.",
+   "k": "More chess",
+   "T": {
+    "naam": "Chess Mahal puzzle",
+    "wit": "White to move:",
+    "zwart": "Black to move:",
+    "mat1": "checkmate in one.",
+    "mat2": "checkmate in two.",
+    "goed": [
+     "Shabash, first try!",
+     "Got it!",
+     "Uff, just in time!"
+    ],
+    "mis": "Not today. New puzzle, new chance tomorrow!",
+    "oplossing": "Solution:",
+    "fout": "Not quite. Look once more.",
+    "nog": "Wah! Now finish it.",
+    "gekopieerd": "Copied. Paste it in the family group!",
+    "deel": "Share your result",
+    "stuk": {
+     "P": "pawn",
+     "N": "knight",
+     "B": "bishop",
+     "R": "rook",
+     "Q": "queen",
+     "K": "king"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "worksheets",
+   "n": "Worksheets",
+   "t": "Free printable chess worksheets for schools and homes",
+   "d": "Four chess worksheets with answers, free to print. For the classroom, tuition or a rainy afternoon.",
+   "i": "Four sheets and one answer sheet. Free to use at school, in your chess club and at home.",
+   "p": "Print the worksheets",
+   "b": [
+    "Checkmate in one",
+    "Where can this piece go?"
+   ],
+   "o": [
+    "Draw an arrow for the move that gives checkmate.",
+    "Put a cross on every square this piece can move to."
+   ],
+   "w": "White to move",
+   "z": "Black to move",
+   "naam": "Name",
+   "a": "Answers",
+   "blad": "Sheet"
+  },
+  "meld": [
+   "Something wrong?",
+   "What went wrong?"
+  ]
  }
 }

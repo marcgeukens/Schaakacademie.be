@@ -1,7 +1,7 @@
 /* Bouwt een taaleditie van Chesselot uit de Nederlandse bronbestanden: /fr, /de, /pt, /tr, /ar, …
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-taal.mjs fr
    Per taal: nl-XX.json (teksten), taal-XX.json (site, losse woorden, taalregels en samengestelde zinnen; nummers = plaats in hi-zinnen.mjs), chesselot-XX.css, XX-assets en XX-paginas. ω² of §² = tweede stuk of veld. */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
+import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks,mahalTalen} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
 const L=process.argv[2],conf=new URL('taal-'+L+'.json',import.meta.url);if(!L||!fs.existsSync(conf))throw Error('onbekende taal');const T=JSON.parse(fs.readFileSync(conf,'utf8')),Z=T.zinnen;
 /* Een los woord in een vertaalde zin mag niet nog eens als Nederlands woord vertaald worden (Frans 'en' is geen Nederlands 'en'): U+E000 houdt het vast. */
 const vast=t=>t.replace(new RegExp("(['`}]\\s?)("+['van','en','de','op','een','was','bij','kan','ze','mijn','zet','zijn','aan','het','hij','uit','wit'].join('|')+")(?=\\s?['`$])",'g'),'$1\uE000$2');
@@ -69,7 +69,7 @@ function build(){
  if(T.punt)s=s.replace("esc(bot.title)+'.</strong>","esc(bot.title)+'"+T.punt+"</strong>").replace("turn+'. '+","turn+'"+T.punt+" '+").replace("esc(progress)+'.</p>","esc(progress)+'"+T.punt+"</p>").replace("d.hintMove)+'. '","d.hintMove)+'"+T.punt+" '");
  s=s.replace(/(src=\\?"|src="|url\()assets\//g,'$1../assets/').replace(/\.\/vendor\/stockfish\/NOTICE/g,'../vendor/stockfish/NOTICE').replace(/\.\/leren-schaken\.html/g,'./'+T.map+'/').replace(/\.\/statistieken\.html/g,'../statistieken.html').replace(/\.\/wachtwoord\.html/g,'../wachtwoord.html');
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
- if(T.hindi){const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · ${T.hindi}</small></a></div>'`)}
+ if(T.hindi){const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/in/" hreflang="en-IN"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · ${T.hindi}</small></a></div>'`)}
  s=dagLinks(s,L);
  const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
  h=zetTaal(h,L);{const m2=/<script type="module">([\s\S]*?)<\/script>/.exec(h);m.index=m2.index}
@@ -118,6 +118,6 @@ build();
   {const oud="(color(p)==='w'?'الأبيض ':'الأسود ')+names[type(p)]";if(T.lang==='ar'){if(!h.includes(oud))throw Error('stuktitel');h=h.replace(oud,()=>"names[type(p)]+' '+(color(p)==='w'?(type(p)==='R'?'بيضاء':'أبيض'):(type(p)==='R'?'سوداء':'أسود'))")}}
   const j3=/<script type="module">([\s\S]*?)<\/script>/.exec(h)[1];h=h.replace(/'sha256-[^']+'/,"'sha256-"+crypto.createHash('sha256').update(j3).digest('base64')+"'")}
  /* Editie onder een ander merk, bijvoorbeeld Chess Mahal voor de Indiase talen. */
- if(T.merk){const M=T.merk;h=h.replace(/chesselot-logo\.webp" width="760" height="180"/g,M.logo+'" width="'+M.w+'" height="'+M.h+'"').replace(/chesselot-logo\.webp/g,M.logo).replace(/\bChesselot\b/g,M.naam);const j2=/<script type="module">([\s\S]*?)<\/script>/.exec(h)[1];h=h.replace(/'sha256-[^']+'/,"'sha256-"+crypto.createHash('sha256').update(j2).digest('base64')+"'")}
+ if(T.merk){const M=T.merk;h=h.replace(/<body[^>]*>/,x=>x+mahalTalen(L)).replace('<style id="chesselot-taal">',()=>'<style id="chesselot-taal">'+fs.readFileSync(R+'vertaling/mahal-talen.css','utf8'));h=h.replace(/chesselot-logo\.webp" width="760" height="180"/g,M.logo+'" width="'+M.w+'" height="'+M.h+'"').replace(/chesselot-logo\.webp/g,M.logo).replace(/\bChesselot\b/g,M.naam);const j2=/<script type="module">([\s\S]*?)<\/script>/.exec(h)[1];h=h.replace(/'sha256-[^']+'/,"'sha256-"+crypto.createHash('sha256').update(j2).digest('base64')+"'")}
  fs.writeFileSync(E+'index.html',h)}
 console.log('Klaar.',missing.size,'teksten zonder vertaling');const nlBron=['index.html','beginners.mjs','openings.mjs','ridders.mjs','cloud.mjs','stockfish-client.mjs'].map(f=>fs.readFileSync(R+f,'utf8').replace(/\\'/g,"'")).join('');for(const k of [...missing.keys()])if(!nlBron.includes(k))missing.delete(k);console.log('waarvan Nederlands:',missing.size);for(const [k,a] of missing)console.log('  -',a,JSON.stringify(k));

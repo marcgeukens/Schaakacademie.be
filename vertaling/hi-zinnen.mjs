@@ -162,7 +162,7 @@ export const HOME=[
 ["else if(view==='news')newsPage()","else if(view==='mela')melaPage();else if(view==='news')newsPage()"],
 ["function trackEvent(event,once=true){","function trackEvent(){}\nfunction trackEventOff(event,once=true){"],
 ["function home(){\n knightLook();","COACHHOME"],
-["$('#main').innerHTML='<div class=\"club-home\">'+coachHTML()+","$('#main').innerHTML='<div class=\"club-home\">'+mahalHTML()+'<a class=\"day-strip\" href=\"./uitleg/puzzel-van-de-dag.html\"><b aria-hidden=\"true\">♟</b><span><strong>आज की पहेली</strong><small>तीन कोशिशें। कर पाओगे?</small></span><i aria-hidden=\"true\">›</i></a>'+"],
+["$('#main').innerHTML='<div class=\"club-home\">'+foeTabsHTML(true)+coachHTML()+","$('#main').innerHTML='<div class=\"club-home\">'+foeTabsHTML(true)+mahalHTML()+'<a class=\"day-strip\" href=\"./uitleg/puzzel-van-de-dag.html\"><b aria-hidden=\"true\">♟</b><span><strong>आज की पहेली</strong><small>तीन कोशिशें। कर पाओगे?</small></span><i aria-hidden=\"true\">›</i></a>'+"],
 ["bindCoach();bind('ridderPlay',()=>go('duel'));bind('gameGo',()=>beginner.openGame(()=>go('home')));","bindMahal();"],
 ["duel=null;duelOpponent=x.dataset.homeBot;go('duel');","duel=null;duelOpponent=x.dataset.homeBot;duelStart(0,'w','auto','',duelOpponent);nav();"],
 ["$('#main').innerHTML='<h1 class=\"duel-a11y-title\">Speel en leer met je coach</h1><div class=\"gamegrid duel-setup-grid\">'+opponentPickerHTML()+","if(playPage())return;$('#main').innerHTML='<h1 class=\"duel-a11y-title\">Speel en leer met je coach</h1><div class=\"gamegrid duel-setup-grid\">'+opponentPickerHTML()+"],

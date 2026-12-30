@@ -1,7 +1,7 @@
 
 /* Chesselot: het kasteel van de Engelse editie. */
 .brand.brand-logo img{aspect-ratio:760/180!important;width:100%;max-width:190px}
-#main .welcome{background:linear-gradient(90deg,#0b1631 0,#0b1631e8 34%,#0b163170 58%,transparent 76%),url(../assets/chesselot-kasteel.svg) 42% 100%/cover no-repeat;border-color:#8a6b2c;min-height:clamp(430px,50cqw,590px)}
+#main .welcome{background:linear-gradient(90deg,#0b1631 0,#0b1631e8 34%,#0b163170 58%,transparent 76%),url(../assets/chesselot-kasteel.svg) 42% 100%/cover no-repeat;border-color:#8a6b2c;min-height:clamp(300px,33cqw,400px)}
 #main .welcome:before{display:none}
 #main .welcome h1{font-size:clamp(34px,4.6cqw,54px)!important;text-shadow:0 2px 14px #050b1c}#main .welcome h1 em{font-size:1.85em;line-height:1;font-style:normal;color:#ffd477;letter-spacing:0}
 #main .welcome p,#main .welcome-info,#main .welcome-links{text-shadow:0 1px 8px #050b1c}
@@ -12,8 +12,8 @@
  html[lang=en] #main .welcome h1{font-size:28px!important;margin:3cqw 0 5cqw}
 }
 @container(max-width:719px){
- #main .welcome{min-height:0;padding-top:62cqw;background:linear-gradient(180deg,transparent 0,transparent 42cqw,#0b1631 66cqw),url(../assets/chesselot-kasteel.svg) 78% 0/auto 68cqw no-repeat,#0b1631}
- #main .welcome-art{width:23%;top:52cqw;right:5%;margin:0}
+ #main .welcome{min-height:0;padding-top:44cqw;background:linear-gradient(180deg,transparent 0,transparent 29cqw,#0b1631 48cqw),url(../assets/chesselot-kasteel.svg) 78% 0/auto 50cqw no-repeat,#0b1631}
+ #main .welcome-art{width:23%;top:34cqw;right:5%;margin:0}
 }
 
 /* Kaartje naar Chess Mahal */
