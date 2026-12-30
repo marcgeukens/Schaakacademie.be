@@ -1,7 +1,7 @@
 /* Bouwt de twee Chinese sites: /zh (vereenvoudigd Chinees, vasteland) en /yue (Kantonees, Hongkong), uit de Nederlandse bronbestanden.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-zh.mjs zh  en  node vertaling/build-zh.mjs yue
    Teksten: nl-zh.json / nl-yue.json, samengestelde zinnen: zh-zinnen.json (nummers = plaats in hi-zinnen.mjs). ω² of §² = tweede stuk of veld. */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks,lokaalCoachportret} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
+import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
 const L=process.argv[2];if(!['zh','yue'].includes(L))throw Error('kies zh of yue');const Z=JSON.parse(fs.readFileSync(new URL('zh-zinnen.json',import.meta.url),'utf8'))[L];
 const T=JSON.parse(fs.readFileSync(new URL('zh-site.json',import.meta.url),'utf8'))[L];
 const rij=(P,n)=>P.map((x,i)=>Z[n+i]===undefined?null:[x[0],Z[n+i]]).filter(Boolean);
@@ -91,7 +91,7 @@ function build(){
   .replace('</head>','<style id="chesselot-zh">'+fs.readFileSync(R+'vertaling/'+T.css,'utf8')+'</style>\n</head>');
  s=s.replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chesselot</p>');
  const h2='sha256-'+crypto.createHash('sha256').update(s).digest('base64');top=top.replace(hash,h2);
- fs.writeFileSync(R+L+'/index.html',lokaalCoachportret(top)+'<script type="module">'+s+'</script>'+end);
+ fs.writeFileSync(R+L+'/index.html',top+'<script type="module">'+s+'</script>'+end);
 }
 /* Nachtblauw wordt jadegroen of havenpaars; goud, bord en stukken blijven. */
 function recolor(css){return css.replace(/#([0-9a-f]{6}|[0-9a-f]{3})([0-9a-f]{2})?\b/gi,(all,h,al='')=>{
