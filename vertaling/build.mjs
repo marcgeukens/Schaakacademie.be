@@ -107,7 +107,7 @@ function build(){
 build();
 /* ZELFSTANDIG: /en gebruikt niets buiten zijn eigen map, zodat ze zo in een eigen repository (chesselot.com) past. */
 {const E=R+'en/',NLS='https://schaakacademie.be/';fs.rmSync(E+'assets',{recursive:true,force:true});fs.rmSync(E+'vendor',{recursive:true,force:true});
- fs.cpSync(R+'assets',E+'assets',{recursive:true,filter:f=>!/schaakacademie-(?!schild)|pion\.webp|ridder-logo|ridder-icon\.png/.test(f)});fs.cpSync(R+'vendor',E+'vendor',{recursive:true});fs.copyFileSync(R+'vertaling/hi-assets/paleis.svg',E+'assets/mahal.svg');
+ fs.cpSync(R+'assets',E+'assets',{recursive:true,filter:f=>!/schaakacademie-(?!schild)|pion\.webp|ridder-logo|ridder-icon\.png/.test(f)});/* De Engelse coach is een getekende versie van De Ridder. */fs.cpSync(R+'vertaling/en-assets',E+'assets',{recursive:true});fs.cpSync(R+'vendor',E+'vendor',{recursive:true});fs.copyFileSync(R+'vertaling/hi-assets/paleis.svg',E+'assets/mahal.svg');
  for(const f of ['config.mjs','lesspellen.mjs','beginner.css','site-info.css'])fs.copyFileSync(R+f,E+f);
  const own=t=>t.replace(/\.\.\/(assets|vendor)\//g,'./$1/').replace(/\.\.\/(config\.mjs|engine\.mjs|lesspellen\.mjs|beginner\.css|site-info\.css)/g,'./$1').replace(/\.\.\/(statistieken|wachtwoord)\.html/g,NLS+'$1.html').replace(/href="\.\.\/"/g,'href="'+NLS+'"');
  for(const f of fs.readdirSync(E))if(/\.(html|mjs)$/.test(f)&&f!=='index.html')fs.writeFileSync(E+f,own(fs.readFileSync(E+f,'utf8')));

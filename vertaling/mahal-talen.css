@@ -4,5 +4,6 @@
 .mahal-talen>span{font-size:22px;line-height:1}
 .mahal-talen a,.mahal-talen b{display:grid;place-items:center;min-height:44px;padding:2px 20px;border:2px solid #a0437f;border-radius:14px;background:#561c48;color:#fff6e4;font-size:18px;font-weight:700;line-height:1.3;text-decoration:none}
 .mahal-talen a:hover{background:#7a2a60;border-color:#ffd467}.mahal-talen b{background:#ffd467;border-color:#ffd467;color:#3a1230}
-@media(max-width:720px){.mahal-talen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px 10px}.mahal-talen>span{display:none}.mahal-talen a,.mahal-talen b{padding:2px 4px;font-size:17px}
- body:not(:has(.mahal-hero,#main .welcome)) .mahal-talen{display:none}}
+@media(max-width:720px){.mahal-talen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px 10px}.mahal-talen>span{display:none}.mahal-talen a,.mahal-talen b{padding:2px 4px;font-size:17px}}
+/* Alleen op de startpagina, want tijdens het spelen is elke hoogte welkom. */
+body:not(:has(.mahal-hero,#main .welcome)) .mahal-talen{display:none}

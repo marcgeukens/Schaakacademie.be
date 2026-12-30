@@ -86,3 +86,6 @@ h1,h2,#main .journey-rank h2,.pic-tile strong{font-family:'Yatra One',"Noto Sans
 .find-title{margin:22px 0 10px!important}.find-stars{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}#main .find-stars .find-card{display:grid;justify-items:center;text-align:center;margin:0}.find-stars span{font-size:40px;line-height:1.2}.find-stars strong{font-size:17px}.find-stars small{font-size:14px;color:#ffe2a6}
 .find-news{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}#main .find-news .find-card{margin:0}.find-news strong{font-size:18px}.find-news p{margin:6px 0 10px;font-size:16px}.find-news a{color:#ffd467;font-weight:700}
 @media(max-width:720px){.find-stars{grid-template-columns:1fr 1fr}}
+/* Borden passen altijd op het scherm */
+#main .begin-boardarea{max-width:min(100%,max(216px,calc(100svh - 215px)))}#main .gamegrid>.boardpanel .boardwrap{max-width:min(100%,max(215px,calc(100svh - 195px)))}
+@media(max-width:859px) and (orientation:portrait),(max-width:699px){#main .begin-boardarea{max-width:min(100%,max(216px,calc(100svh - 370px)))}#main .begin-mobileprompt{font-size:17px!important;margin:0 0 4px!important}#main .gamegrid>.boardpanel .boardwrap{max-width:min(100%,max(216px,calc(100svh - 300px)))}}
