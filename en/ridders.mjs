@@ -103,7 +103,7 @@ export const ridders={
 };
 /*LIAM*/
 /* Schildknaap Liam speelt mee in het Nederlands en het Engels, in beide groepen. */
-export const liam={stars:2.5,level:0,wild:.22,miss:.5,slip:.35,missMate:.4,his:'his',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Squire',
+export const liam={stars:3,level:0,wild:.1,miss:.3,slip:.25,missMate:.1,his:'his',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Squire',
  about:'Liam is Sir Chesselot\'s squire and has the biggest grin in the whole castle. His sword is made of wood, but his plans are pure gold.',
  tip:'Liam plays fast and sometimes leaves a piece hanging because he\'s laughing. On every move, check whether you can safely capture something.',
  hello:['Hi! I\'m Liam. I\'m going to be a knight. You too?','Can I be White? Oh, never mind. I\'ll win anyway. Maybe.','My sword is made of wood, but my chess moves are real!'],

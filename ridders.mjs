@@ -102,7 +102,7 @@ export const ridders={
 };
 /*LIAM*/
 /* Schildknaap Liam speelt mee in het Nederlands en het Engels, in beide groepen. */
-export const liam={stars:2.5,level:0,wild:.22,miss:.5,slip:.35,missMate:.4,his:'zijn',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Schildknaap',
+export const liam={stars:3,level:0,wild:.1,miss:.3,slip:.25,missMate:.1,his:'zijn',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Schildknaap',
  about:'Liam is de schildknaap van De Ridder en heeft de grootste grijns van de hele burcht. Zijn zwaard is van hout, zijn plannen zijn van goud.',
  tip:'Liam speelt snel en laat soms iets staan omdat hij moet lachen. Kijk bij elke zet of je een stuk veilig kunt slaan.',
  hello:['Hoi! Ik ben Liam. Ik word ridder, jij ook?','Mag ik wit? Ach, het maakt niet uit. Ik win toch. Misschien.','Mijn zwaard is van hout, maar mijn schaakzetten zijn echt!'],
