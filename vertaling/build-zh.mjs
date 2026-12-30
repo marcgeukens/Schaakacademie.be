@@ -1,7 +1,7 @@
 /* Bouwt de twee Chinese sites: /zh (vereenvoudigd Chinees, vasteland) en /yue (Kantonees, Hongkong), uit de Nederlandse bronbestanden.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-zh.mjs zh  en  node vertaling/build-zh.mjs yue
    Teksten: nl-zh.json / nl-yue.json, samengestelde zinnen: zh-zinnen.json (nummers = plaats in hi-zinnen.mjs). ω² of §² = tweede stuk of veld. */
-import fs from 'node:fs';import {eigenLetter} from './start.mjs';import {hofLijst,hofStijl,hofWoorden} from './hof.mjs';import {startLijst,startWoorden,startStijl,SPELLETJES} from './start.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
+import {VERVALLEN} from './vervallen.mjs';import fs from 'node:fs';import {eigenLetter} from './start.mjs';import {hofLijst,hofStijl,hofWoorden} from './hof.mjs';import {startLijst,startWoorden,startStijl,SPELLETJES} from './start.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
 const L=process.argv[2];if(!['zh','yue'].includes(L))throw Error('kies zh of yue');const Z=JSON.parse(fs.readFileSync(new URL('zh-zinnen.json',import.meta.url),'utf8'))[L];
 const T=JSON.parse(fs.readFileSync(new URL('zh-site.json',import.meta.url),'utf8'))[L];
 const rij=(P,n)=>P.map((x,i)=>Z[n+i]===undefined?null:[x[0],Z[n+i]]).filter(Boolean);
@@ -48,7 +48,7 @@ function code(s){
  return o+s.slice(i);
 }
 /* Plaatsen waar het Engels een andere zinsbouw of taalinstelling nodig heeft. */
-function patch(s,list,f){for(const [a,b] of list){const n=typeof a==='string'?s.split(a).length-1:(s.match(a)||[]).length;if(!n)throw Error(f+': niet gevonden: '+a);s=typeof a==='string'?s.split(a).join(b):s.replace(a,b)}return s}
+function patch(s,list,f){for(const [a,b] of list){const n=typeof a==='string'?s.split(a).length-1:(s.match(a)||[]).length;if(!n){if(VERVALLEN.has(String(a)))continue;throw Error(f+': niet gevonden: '+a)};s=typeof a==='string'?s.split(a).join(b):s.replace(a,b)}return s}
 const coachEN='function coachTalk(d,text){return esFix(text)}\n';
 const head=(t,d,url,nl)=>({t,d,url,nl});
 function build(){

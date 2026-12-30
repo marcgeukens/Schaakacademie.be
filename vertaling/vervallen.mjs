@@ -1,0 +1,26 @@
+/* Oude zinnen die niet meer in bron.html staan (vervangen door uitleg-zet.mjs). De vertaallijsten houden hun nummering; deze sleutels worden overgeslagen. */
+export const VERVALLEN=new Set([
+ "article=t=>(t==='N'?'het ':'de ')+names[t],capArticle=t=>article(t)[0].toUpperCase()+article(t).slice(1)",
+ "side(own)+' brengt de koning naar '+to+' en activeert tegelijk de toren.'",
+ "'De pion bereikt '+to+' en wordt '+(type(m.p)==='Q'?'een dame':'een '+names[type(m.p)])+'.'",
+ "side(own)+' slaat '+article(captured)+' op '+(m.ep?sq(m.t+(own==='w'?8:-8)):to)+' ('+val[captured]+' '+(val[captured]===1?'punt':'punten')+').'",
+ "side(own)+' ontwikkelt '+article(piece)+' van '+from+' naar '+to+'. Het stuk komt actief in het spel.'",
+ "'De pion op '+to+' neemt een centraal veld in en beheerst '+attacks(next.b,m.t).map(sq).join(' en ')+'.'",
+ "capArticle(piece)+' stond op '+from+' aangevallen en kan nu op '+to+' niet direct worden geslagen.'",
+ "capArticle(piece)+' gaat naar '+to+'; '+(after>before",
+ "targetName=i=>article(type(next.b[i]))+' op '+sq(i)",
+ "'Het paard valt tegelijk de koning en '+targetName(targets[0])+' aan. '+side(op)+' moet eerst het schaak opheffen.'",
+ "'Na elk legaal antwoord kan '+side(own).toLowerCase()+' '+article(type(fork.piece))+' op '+sq(fork.t)+' slaan.'",
+ "side(op)+' moet eerst het schaak opheffen. Er '+(replies.length===1?'is één legaal antwoord: '+describem(next,replies[0]):'zijn '+replies.length+' legale antwoorden')+'.'",
+ "'Vanaf '+to+' valt het stuk '+targets.slice(0,2).map(targetName).join(' en ')+' aan.'",
+ "'Let op: '+side(op)+' kan '+describem(next,forced.m)+' met schaak spelen en vervolgens '+article(type(forced.piece))+' op '+sq(forced.t)+' slaan, ongeacht het legale antwoord.'",
+ "'Let op: '+side(op)+' kan '+describem(next,danger.r)+'. '+(danger.recaptures.length?'In die directe ruil verliest '+side(own).toLowerCase()+' mogelijk '+danger.loss+' '+(danger.loss===1?'punt':'punten')+'.'",
+ "'Het stuk controleert '+center.map(sq).join(' en ')+' in het centrum.'",
+ "cap=t=>t[0].toUpperCase()+t.slice(1);\n let head='Zet gespeeld'",
+ "'De pion is gepromoveerd tot '+names[type(m.p)]+'.'",
+ "'Er is een '+names[captured]+' geslagen ('+val[captured]+' '+(val[captured]===1?'punt':'punten')+').'",
+ "cap(withArticle(piece))+' komt van de achterste rij in het spel.'",
+ "cap(withArticle(piece))+(now>old",
+ "cap(withArticle(piece))",
+ "side=c=>c==='w'?'Wit':'Zwart'"
+]);

@@ -132,7 +132,7 @@
   "A38": "duelThreatText(threats){\n return threats.slice(0,2).map(x=>'o '+names[x.piece]+' em '+sq(x.i)).join(' e ');",
   "A39": "`Seu peão atravessou o tabuleiro inteiro e virou ${names[type(m.p)]}. Nem eu faria melhor!`",
   "A40": "`Boa visão. Você ganha um ${names[captured]} sem devolver nada logo depois.`",
-  "A41": "`Era uma chance, e você aproveitou: o ${names[captured]} é seu.`",
+  "A41": "`Era uma chance, e você aproveitou: ganhou um ${names[captured]}.`",
   "A42": "`Que beleza, você ganha um ${names[captured]}. A cada lance, procure peças mal protegidas.`",
   "A43": "coachVary('Você captura um '+names[captured]+'. Em uma troca, conte também o que você entrega.'",
   "A44": "`Pronto, lá se foi um ${names[captured]}. Já olhe quem pode recapturar.`",

@@ -1,6 +1,6 @@
 /* Bouwt Chess Mahal (Hindi) in /hi. De map is volledig zelfstandig: kopieer ze naar een eigen repository om ze op chessmahal.com te zetten.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-hi.mjs   (teksten: nl-hi.json, regels: hi-zinnen.mjs, stijl: chessmahal.css, tekeningen: hi-assets/) */
-import fs from 'node:fs';import {hofLijst,hofStijl,hofWoorden} from './hof.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {koppen,dagLinks,menu,mahalTalen} from './talen.mjs';import {P1,P2,HOME,KERMIS} from './hi-zinnen.mjs';
+import {VERVALLEN} from './vervallen.mjs';import fs from 'node:fs';import {hofLijst,hofStijl,hofWoorden} from './hof.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {koppen,dagLinks,menu,mahalTalen} from './talen.mjs';import {P1,P2,HOME,KERMIS} from './hi-zinnen.mjs';
 /* Zet dit op https://chessmahal.com/ zodra het domein naar de site wijst. */
 const BASE='https://schaakacademie.be/hi/';
 const R=new URL('../',import.meta.url).pathname,O=R+'hi/',N=t=>t.normalize('NFC'),missing=new Map(),glue=new Map();
@@ -37,7 +37,7 @@ function code(s){
   o+=s.slice(i,l.a)+(l.t?r.replace(/\\/g,'\\\\').replace(/`/g,'\\`').replace(/\$\{/g,'\\${'):data?JSON.stringify(r):q(r));i=l.b}
  return o+s.slice(i);
 }
-function patch(s,list,f){const bad=[];for(const [a,b] of list){const n=typeof a==='string'?s.split(a).length-1:(s.match(a)||[]).length;if(!n){bad.push(String(a).slice(0,140));continue}s=typeof a==='string'?s.split(a).join(N(b)):s.replace(a,N(b))}if(bad.length)throw Error(f+' niet gevonden:\n'+bad.join('\n'));return s}
+function patch(s,list,f){const bad=[];for(const [a,b] of list){const n=typeof a==='string'?s.split(a).length-1:(s.match(a)||[]).length;if(!n){if(VERVALLEN.has(String(a)))continue;bad.push(String(a));continue}s=typeof a==='string'?s.split(a).join(N(b)):s.replace(a,N(b))}if(bad.length)throw Error(f+' niet gevonden:\n'+bad.join('\n;;\n'));return s}
 /* Nachtblauw wordt aubergine en paars; goud, bord en stukken blijven. */
 function recolor(css){return css.replace(/#([0-9a-f]{6}|[0-9a-f]{3})([0-9a-f]{2})?\b/gi,(all,h,al='')=>{
  if(h.length===3)h=[...h].map(x=>x+x).join('');const [r,g,b]=[0,2,4].map(i=>parseInt(h.slice(i,i+2),16)/255),mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn;if(d<.02)return all;

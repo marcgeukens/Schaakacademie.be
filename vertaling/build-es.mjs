@@ -1,7 +1,7 @@
 /* Bouwt de Spaanse site in /es (straks chesselot.com/es/) uit de Nederlandse bronbestanden.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-es.mjs
    Nieuwe Nederlandse zinnen zonder vertaling worden op het einde gemeld: zet ze in nl-es.json en bouw opnieuw. */
-import fs from 'node:fs';import {hofLijst,hofStijl,hofWoorden} from './hof.mjs';import {startLijst,startWoorden,startStijl,SPELLETJES} from './start.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';
+import {VERVALLEN} from './vervallen.mjs';import fs from 'node:fs';import {hofLijst,hofStijl,hofWoorden} from './hof.mjs';import {startLijst,startWoorden,startStijl,SPELLETJES} from './start.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';
 const R=new URL('../',import.meta.url).pathname,D=JSON.parse(fs.readFileSync(R+'vertaling/nl-es.json','utf8')),missing=new Map();
 const EN={pion:'peón',paard:'caballo',loper:'alfil',toren:'torre',dame:'dama',koning:'rey'};
 /* el torre -> la torre, dama negro -> dama negra. Zelfde regel tijdens het bouwen en op de pagina zelf. */
@@ -45,7 +45,7 @@ function code(s){
  return o+s.slice(i);
 }
 /* Plaatsen waar het Engels een andere zinsbouw of taalinstelling nodig heeft. */
-function patch(s,list,f){for(const [a,b] of list){const n=typeof a==='string'?s.split(a).length-1:(s.match(a)||[]).length;if(!n)throw Error(f+': niet gevonden: '+a);s=typeof a==='string'?s.split(a).join(b):s.replace(a,b)}return s}
+function patch(s,list,f){for(const [a,b] of list){const n=typeof a==='string'?s.split(a).length-1:(s.match(a)||[]).length;if(!n){if(VERVALLEN.has(String(a)))continue;throw Error(f+': niet gevonden: '+a)};s=typeof a==='string'?s.split(a).join(b):s.replace(a,b)}return s}
 const coachEN=`function coachTalk(d,text){
  const bot=botOf(d);if(!bot||!text)return text;
  const n=foeShort(d),de='de '+n,V={Enroco:'enroca',Capturo:'captura',Saco:'saca',Gano:'gana',Avanzo:'avanza',Muevo:'mueve',Ataco:'ataca','Jugué':'jugó'};
@@ -74,7 +74,13 @@ function build(){
  const a=s.indexOf('function coachTalk(d,text){'),b=s.indexOf('function coachTalkAll(',a);
  s=patch(s,[
   ...startLijst('es'),...hofLijst('es',undefined,true),
-  ["(names[captured]==='paard'?'het':'de')+' '+names[captured]","names[captured]"],
+  ["'Je '+name+' staat actiever: '+(piece==='N'?'het':piece==='Q'?'ze':'hij')+' bestrijkt nu meer velden.'","'Tu '+name+' es ahora más útil y controla más casillas.'"],
+  ["' in het spel. Kijk ook of '+(piece==='N'?'het':'hij')+' van daaruit voldoende invloed heeft.'","' al juego. Mira también si desde ahí tiene bastante que hacer.'"],
+  ["je pakte ze: '+(names[captured]==='paard'?'het':'de')+' '+names[captured]+' is voor jou.'","je pakte ze: '+'te quedas con un '+names[captured]+'.'"],
+  ["'. Staat '+pronoun(loose.piece)+' daar veilig?'","'. ¿Está a salvo ahí?'"],["'. Staat '+pronoun(type(hit))+' daar veilig?'","'. ¿Está a salvo ahí?'"],
+  ["' kan straks in de problemen komen. Heeft '+pronoun(hurt[0].piece)+' nog een goed veld?'","' puede tener problemas pronto. ¿Le queda todavía una buena casilla?'"],
+  ["'Op de '+FILES[openFile]+'-lijn staat geen enkele pion meer. Daar voelt een toren zich thuis.'","'En la columna '+FILES[openFile]+' ya no queda ningún peón. Ahí una torre se siente como en casa.'"],
+  ["'Let op je '+names[threat.piece]+'!'","'¡Cuidado con tu '+names[threat.piece]+'!'"],
   ["(names[captured]==='paard'?'Dat ':'Die ')","'That '"],
   ["(good.text[2]?'is '+good.text[2]","(good.text[2]?good.text[2]"],
   [".toFixed(1).replace('.',',')",".toFixed(1).replace('.',',')"],

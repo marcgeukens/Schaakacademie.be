@@ -10,14 +10,22 @@ for(const [a,b] of [...startLijst('nl'),...hofLijst('nl','./uitleg/puzzel-van-de
 s=reactieWoorden(s,'nl');
 /* Vlottere zinnen, enkel in het Nederlands: de bronzinnen blijven staan omdat de vertalingen eraan vasthangen. */
 for(const [a,b] of [
- ["'is één legaal antwoord: '","'is maar één zet mogelijk: '"],["' legale antwoorden'","' mogelijke zetten'"],
- ["'Na elk legaal antwoord kan '","'Wat de ander ook doet, daarna kan '"],[" slaan, ongeacht het legale antwoord.'"," slaan, wat je ook doet.'"],
- ["'Het geslagen stuk kan niet onmiddellijk worden teruggewonnen met een slag op dat veld.'","'Terugslaan kan daar niet.'"],
- ["'In die directe ruil verliest '","'In die ruil verliest '"],
- ["'De koning staat schaak en heeft geen enkele legale uitweg.'","'De koning staat schaak en kan nergens meer heen.'"],
- ["'De koning is verplaatst en de toren is tegelijk geactiveerd.'","'De koning staat veiliger en de toren doet meteen mee.'"],
- ["' brengt de koning naar '+to+' en activeert tegelijk de toren.'","' zet de koning veilig op '+to+' en brengt de toren in het spel.'"],
- ["'De pion schuift op en verandert de controle over de diagonalen.'","'De pion schuift op en bewaakt nu andere velden.'"]
+ ["Wat verandert er?","Een stille zet"],
+ ["Een concrete aanval","Aanval!"],
+ ["Let op: materiaalrisico","Let op: hier dreigt iets"],
+ ["'Slagzet'","'Geslagen!'"],
+ ["Stukactiviteit","Een stuk verplaatst"],
+ ["Stuk uit de aanval","In veiligheid"],
+ ["Centrumcontrole","Pion in het midden"],
+ ["Je keuze is verdedigbaar. Blijf wel aandachtig voor de dreigingen op het bord.","Daar valt iets voor te zeggen. Hou wel de dreigingen op het bord in de gaten."],
+ ["Hou bij een ruil ook rekening met wat je zelf opgeeft.","Kijk bij een ruil ook wat je zelf kwijtraakt."],
+ [" zonder die winst meteen weer uit handen te geven."," zonder er meteen iets voor terug te geven."],
+ ["Had je voldoende rekening gehouden met de hele ruil?","Had je de hele ruil uitgerekend?"],
+ [" van daaruit voldoende invloed heeft."," daar genoeg te doen heeft."],
+ ["Was er een stuk dat die beurt beter kon gebruiken?","Had een ander stuk die beurt niet harder nodig?"],
+ ["Welk stuk heeft het meest nood aan een betere plaats?","Welk stuk kan het best naar een betere plek?"],
+ ["'Er staan nog '+minor+' paarden en lopers op hun beginveld.","'Je hebt nog '+minor+' paarden en lopers op hun beginveld staan."],
+ ["Controleer bij je volgende zet eerst de veiligheid van je stukken en mogelijke dreigingen.","Kijk bij je volgende zet eerst of je stukken veilig staan en of er iets dreigt."]
 ]){if(!s.includes(a))throw Error('Vlottere zin niet gevonden: '+a);s=s.split(a).join(b)}
 s=s.split('Vraag het De Ridder').join('Vraag het aan de Ridder');s=startWoorden(s,'nl',new Proxy({},{get:(_,k)=>k}));
 h=h.slice(0,m.index)+'<script type="module">'+s+'</script>'+h.slice(m.index+m[0].length);

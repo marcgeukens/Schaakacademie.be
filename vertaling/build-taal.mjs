@@ -1,7 +1,7 @@
 /* Bouwt een taaleditie van Chesselot uit de Nederlandse bronbestanden: /fr, /de, /pt, /tr, /ar, …
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-taal.mjs fr
    Per taal: nl-XX.json (teksten), taal-XX.json (site, losse woorden, taalregels en samengestelde zinnen; nummers = plaats in hi-zinnen.mjs), chesselot-XX.css, XX-assets en XX-paginas. ω² of §² = tweede stuk of veld. */
-import fs from 'node:fs';import {eigenLetter} from './start.mjs';import {hofLijst,hofStijl,hofWoorden} from './hof.mjs';import {startLijst,startWoorden,startStijl,SPELLETJES} from './start.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks,mahalTalen} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
+import {VERVALLEN} from './vervallen.mjs';import fs from 'node:fs';import {eigenLetter} from './start.mjs';import {hofLijst,hofStijl,hofWoorden} from './hof.mjs';import {startLijst,startWoorden,startStijl,SPELLETJES} from './start.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks,mahalTalen} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
 const L=process.argv[2],conf=new URL('taal-'+L+'.json',import.meta.url);if(!L||!fs.existsSync(conf))throw Error('onbekende taal');const T=JSON.parse(fs.readFileSync(conf,'utf8')),Z=T.zinnen;
 /* Een los woord in een vertaalde zin mag niet nog eens als Nederlands woord vertaald worden (Frans 'en' is geen Nederlands 'en'): U+E000 houdt het vast. */
 const vast=t=>t.replace(new RegExp("(['`}]\\s?)("+['van','en','de','op','een','was','bij','kan','ze','mijn','zet','zijn','aan','het','hij','uit','wit'].join('|')+")(?=\\s?['`$])",'g'),'$1\uE000$2');
@@ -46,7 +46,7 @@ function code(s){
  return o+s.slice(i);
 }
 /* Plaatsen waar het Engels een andere zinsbouw of taalinstelling nodig heeft. */
-function patch(s,list,f){for(const [a,b] of list){const n=typeof a==='string'?s.split(a).length-1:(s.match(a)||[]).length;if(!n)throw Error(f+': niet gevonden: '+a);s=typeof a==='string'?s.split(a).join(b):s.replace(a,b)}return s}
+function patch(s,list,f){for(const [a,b] of list){const n=typeof a==='string'?s.split(a).length-1:(s.match(a)||[]).length;if(!n){if(VERVALLEN.has(String(a)))continue;throw Error(f+': niet gevonden: '+a)};s=typeof a==='string'?s.split(a).join(b):s.replace(a,b)}return s}
 const coachEN='function coachTalk(d,text){return esFix(text)}\n';
 const head=(t,d,url,nl)=>({t,d,url,nl});
 function build(){
