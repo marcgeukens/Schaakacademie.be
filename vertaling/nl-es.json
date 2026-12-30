@@ -126,7 +126,7 @@
 "Ga ze in deze volgorde af: schaakzetten, slagzetten, dreigingen.": "Sigue este orden: jaques, capturas, amenazas.",
 "Reken elke zet tot het einde uit.": "Calcula cada jugada hasta el final.",
 "Mijn account": "Mi cuenta",
-"Aanmelden": "Iniciar sesión",
+"Aanmelden": "Entrar",
 "Aangemeld": "Sesión iniciada",
 "Gast": "Invitado",
 "Alleen op dit toestel": "Solo en este dispositivo",
@@ -967,7 +967,7 @@
 "momenten rond": "momentos de",
 ". Daar valt voor jou het meest te winnen.": ". Ahí es donde más puedes ganar.",
 "Oefen dit thema": "Practica este tema",
-"Tik": "Toca a",
+"Tik": "Toca:",
 "Jouw coach": "Tu maestro",
 "Analyseer deze partij": "Analizar esta partida",
 "Nieuwe partij": "Nueva partida",
@@ -1133,7 +1133,7 @@
 "Ik ben je coach. Leer je nog, dan neem ik je mee van je allereerste zet tot je ridderproef. Kun je al schaken, dan slaan we de basis over en zoeken we wat jou beter maakt. Je hebt geen account nodig.": "Soy tu maestro. Si estás aprendiendo, te llevo de tu primera jugada a tu gran prueba. Si ya sabes jugar, nos saltamos lo básico y buscamos lo que te hace mejorar. No necesitas cuenta.",
 "Stap": "Etapa",
 "Je hebt dit traject helemaal afgelegd. Knap werk!": "Has recorrido todo este camino. ¡Bravo!",
-"Jouw schaakcoach": "Tu maestro de ajedrez",
+"Jouw schaakcoach": "Tu maestro",
 "Sta op,": "¡En pie,",
 "ridder!": "noble andante!",
 "Klaar voor je": "Esto es",
@@ -2641,5 +2641,6 @@
 "Zelfs Magnus himself zou dit niet winnen!": "¡Ni el mismísimo Magnus ganaría esto!",
 "Het hele hof daagt je uit. Wie neem jij eerst?": "Toda la corte te desafía. ¿Con quién empiezas?",
 "Van je eerste zet tot je ridderproef. Gratis en zonder account.": "De tu primera jugada a tu gran prueba. Gratis y sin cuenta.",
-"Drie levens. Hoe ver kom jij?": "Tres vidas. ¿Hasta dónde llegas?"
+"Drie levens. Hoe ver kom jij?": "Tres vidas. ¿Hasta dónde llegas?",
+"de la": "de la"
 }

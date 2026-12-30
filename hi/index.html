@@ -1,4 +1,4 @@
-<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#3a1230"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-KYTlOHlAOmv3uoO+Rc76eS//EBujqhGhGE440v0EsNI='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Chess Mahal · शतरंज महल | बच्चों के लिए मुफ़्त शतरंज</title><meta name="description" content="विक्रम उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।"><link rel="canonical" href="https://schaakacademie.be/hi/"><meta property="og:type" content="website"><meta property="og:site_name" content="Chess Mahal"><meta property="og:locale" content="hi_IN"><meta property="og:title" content="Chess Mahal · शतरंज महल | बच्चों के लिए मुफ़्त शतरंज"><meta property="og:description" content="विक्रम उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।"><meta property="og:image" content="https://schaakacademie.be/hi/assets/pwa-icon-512.png"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Chess Mahal"><link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/fonts/yatra-one-devanagari.woff2"><link rel="icon" type="image/png" sizes="96x96" href="./assets/ridder-icon-blue.png"><style>
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#3a1230"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-3ARoiWi9VDAQsUi+30N9zH8Nk+wLjLjXoYgpF0i4SOU='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Chess Mahal · शतरंज महल | बच्चों के लिए मुफ़्त शतरंज</title><meta name="description" content="विक्रम उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।"><link rel="canonical" href="https://schaakacademie.be/hi/"><link rel="alternate" hreflang="nl" href="https://schaakacademie.be/"><link rel="alternate" hreflang="en" href="https://schaakacademie.be/en/"><link rel="alternate" hreflang="es" href="https://schaakacademie.be/es/"><link rel="alternate" hreflang="hi" href="https://schaakacademie.be/hi/"><link rel="alternate" hreflang="x-default" href="https://schaakacademie.be/en/"><meta property="og:type" content="website"><meta property="og:site_name" content="Chess Mahal"><meta property="og:locale" content="hi_IN"><meta property="og:title" content="Chess Mahal · शतरंज महल | बच्चों के लिए मुफ़्त शतरंज"><meta property="og:description" content="विक्रम उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।"><meta property="og:image" content="https://schaakacademie.be/hi/assets/pwa-icon-512.png"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Chess Mahal"><link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/fonts/yatra-one-devanagari.woff2"><link rel="icon" type="image/png" sizes="96x96" href="./assets/ridder-icon-blue.png"><style>
 
 :root{
  --paper:#271722;--nav:#1e111a;--surface:#362230;--surface2:#412939;--ink:#f2f0eb;--muted:#bcacb4;--line:#513649;
@@ -1553,7 +1553,23 @@ button.ghost:hover{background:#672a55;color:#ffe1a0}
 
 .joust-record:empty{display:none}.mentor-tile{align-items:center}
 @media(max-width:699px){#main .mentor-dock{display:grid;grid-template-columns:1fr 1fr;gap:10px}#main .mentor-dock .mentor-tile{padding:10px;gap:9px;margin:0;min-height:64px}.mentor-dock .mentor-tile>span:last-child{display:none}.mentor-dock .mentor-tile strong{font-size:15px;line-height:1.25}}
-@media(max-width:379px){html[lang=nl] #main .welcome-art{width:22%;right:4%}}
+
+/* Vier talen: twee aan twee op een groot scherm, kleine knoppen op gsm. */
+@media(min-width:721px){.lang-pick{grid-template-columns:1fr 1fr!important}}
+@media(max-width:720px){.lang-pick .lang-switch{padding:6px 2px!important}.lang-pick .lang-switch b{display:grid;place-items:center;min-width:34px;min-height:36px;box-sizing:border-box;padding:0 5px!important;font-size:13px!important}}
+
+@media(max-width:430px){.sidefoot #identity,#identity{font-size:0!important;min-width:36px;padding:0 4px!important}#identity:before{content:'👤';font-size:19px;line-height:1}}
+
+.foe-says{margin:12px 0!important}@media(hover:none){.foe-says{display:none}}.home-bots .home-bot-say{min-height:3.2em}
+/* Decor van de Nederlandse startpagina: een burcht aan het water. */
+html[lang=nl] #main .welcome{background:linear-gradient(90deg,#310d26 0,#310d26ec 36%,#310d2680 58%,transparent 78%),url(assets/burcht.svg) 60% 100%/cover no-repeat;min-height:clamp(400px,46cqw,560px)}
+html[lang=nl] #main .welcome:before{display:none}
+html[lang=nl] #main .welcome h1,html[lang=nl] #main .welcome p,html[lang=nl] #main .welcome-name,html[lang=nl] #main .welcome-links{text-shadow:0 1px 10px #24091c}
+html[lang=nl] #main .welcome-art{width:clamp(110px,40%,190px);align-self:end;justify-self:end;margin:0 4cqw 4cqw 0;border:3px solid #e6b557}
+@container(max-width:719px){
+ html[lang=nl] #main .welcome{min-height:0;padding-top:58cqw;background:linear-gradient(180deg,transparent 0,transparent 38cqw,#3d1230 62cqw),url(assets/burcht.svg) 72% 0/auto 64cqw no-repeat,#3d1230}
+ html[lang=nl] #main .welcome-art{width:24%;top:46cqw;right:5%;margin:0}
+}
 </style><link rel="stylesheet" href="./beginner.css"><link rel="stylesheet" href="./site-info.css"><style id="chessmahal">/* Chess Mahal: groot, kleurrijk en weinig tekst. Eerst gsm. */
 @font-face{font-family:'Yatra One';font-weight:400 700;font-display:swap;src:url(assets/fonts/yatra-one-devanagari.woff2) format('woff2');unicode-range:U+0900-097F,U+200C-200D,U+20B9,U+25CC}
 body,button,input,select{font-family:"Mukta","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,sans-serif;letter-spacing:0!important}
@@ -3733,14 +3749,14 @@ function coachHTML(){
   :btn('journeyGo',st.next?'सफ़र जारी रखो':'अपना सफ़र देखो')+btn('ridderPlay','विक्रम उस्ताद से खेलो','secondary');
  const knight=!!journeyBook().knight,dubbed=knight&&justDubbed;justDubbed=false;
  const words=dubbed?'पूरा दरबार तुम्हें ललकार रहा है। पहले किससे भिड़ोगे?':fresh?'पहली चाल से महारथी तक। मुफ़्त, बिना खाते के।'
-  :st.next?'क़दम '+(st.next.i+1)+' / '+st.steps.length+': '+st.next.title:'तुमने यह पूरा सफ़र तय कर लिया। शाबाश!';
+  :st.next?'':'तुमने यह पूरा सफ़र तय कर लिया। शाबाश!';
  const tile=(id,icon,title,text)=>'<button id="'+id+'" class="mentor-tile"><span class="mentor-icon" aria-hidden="true">'+icon+'</span><span><strong>'+title+'</strong>'+(text?'<small>'+text+'</small>':'')+'</span><span aria-hidden="true">›</span></button>';
  return `<section class="mentor-room">
  <div class="welcome">
   <div class="welcome-copy">
    <div class="welcome-name">विक्रम उस्ताद <span>·</span> तुम्हारा शतरंज कोच</div>
    <h1>${dubbed?'उठो, <em>महारथी!</em>':'आओ, स्वागत है! <em>शतरंज महल</em>'}</h1>
-   <p>${esc(words)}</p>
+   ${words?'<p>'+esc(words)+'</p>':''}
    <div class="welcome-actions">${actions}</div>
    ${fresh?'<div class="welcome-links">'+btn('ridderPlay','या बस एक बाज़ी खेलो ›','ghost')+'</div>':'<div class="welcome-links">'+(knight?btn('knightOff','मस्त टोली पर लौटो','ghost'):btn('chooseKnight','मुझे खेलना आता है ›','ghost'))+'</div>'}
   </div>
@@ -4022,6 +4038,22 @@ function homeKnightHTML(){
   +'<p class="joust-record">'+(best?'तुम्हारा रिकॉर्ड: <strong>'+best+'</strong>':'')+'</p>'+btn('joustStart','पतंग उड़ाओ!')+'</section>'
   +'<section class="panel parchment"><h2>महामुक़ाबला</h2><div class="final-foe">'+ridderPortrait(ridderBeaten()?'impressed':'listen','begin-ridder')+'<p>'+(ridderBeaten()?'तुमने मुझे पूरी ताक़त पर हरा दिया!':'इसे तो ख़ुद मैग्नस भी न जीत पाएँ!')+'</p></div>'+btn('finalStart',ridderBeaten()?'मुझे फिर ललकारो':'विक्रम उस्ताद को ललकारो')+'</section></div>';
 }
+/* Wijs een figuur aan (of ga er met Tab naartoe) en het zegt zelf iets. */
+let saidBy='';
+function foeSays(e){
+ if(e.type==='pointerover'&&e.pointerType!=='mouse')return;
+ const b=e.target?.closest?.('[data-home-bot],[data-opponent]'),id=b?(b.dataset.homeBot||b.dataset.opponent):'';
+ if(id===saidBy)return;saidBy=id;const bot=bots[id];if(!bot)return;
+ const lines=[...bot.hello,...bot.idle],line=lines[Math.floor(Math.random()*lines.length)],row=b.closest('.home-bots');
+ if(row){
+  const say=row.querySelector('.home-bot-say');if(say)say.innerHTML='<strong>'+esc(bot.short||bot.name)+':</strong> <q>'+esc(line)+'</q>';
+  row.querySelectorAll('[data-home-bot]').forEach(x=>{const on=x===b,face=x.querySelector('.bot-face');x.classList.toggle('host',on);if(face)face.src=botSrc(x.dataset.homeBot,on?'blij':'rest')});return;
+ }
+ const grid=b.closest('.opponent-grid');if(!grid)return;
+ let say=grid.nextElementSibling;if(!say?.classList.contains('foe-says')){say=document.createElement('p');say.className='foe-says home-bot-say';grid.after(say)}
+ say.innerHTML='<strong>'+esc(bot.short||bot.name)+':</strong> <q>'+esc(line)+'</q>';
+}
+if(typeof document!=='undefined'&&document.addEventListener)for(const t of ['pointerover','focusin'])document.addEventListener(t,foeSays);
 /* Altijd zichtbaar: wisselen tussen de bots en het hof, zonder je weg of voortgang te veranderen. */
 function foeTabsHTML(){return '<div class="foe-tabs" role="group" aria-label="अपने मुक़ाबले चुनो">'+[[false,'blub','मस्त टोली','शोर, शरारत और मस्ती'],[true,'zwart','शाही दरबार','तमीज़, शांति और जल्दी सोना']].map(([k,id,t,sub])=>'<button type="button" data-foes="'+(k?1:0)+'" aria-pressed="'+(k===isKnight())+'">'+botFace(id)+'<span>'+t+'<small>'+sub+'</small></span></button>').join('')+'</div>'}
 function bindFoeTabs(redraw){document.querySelectorAll('[data-foes]').forEach(x=>x.onclick=()=>{
@@ -4045,7 +4077,7 @@ function mahalHTML(){
  const st=journeyState(),hello=['आओ, खेलते हैं!','आज क्या सीखें?','तैयार हो?','शाबाश, तुम आ गए!'][Math.floor(Math.random()*4)];
  const p=(id,img,t,s,k)=>'<button id="'+id+'" class="pic-tile '+k+'"><span class="pic-art">'+img+'</span><strong>'+t+'</strong><small>'+s+'</small></button>',b=x=>'<img src="assets/bots/'+x+'-blij.svg" alt="" width="200" height="200">';
  return '<section class="mahal-hero"><h1>शतरंज महल</h1><div class="mahal-coach">'+ridderPortrait('pleased','mentor-portrait')+'<p class="mahal-say">'+hello+'</p></div></section>'
-  +'<div class="pic-grid">'+p('mLearn',b('oehoe'),'सीखो',st.started&&st.next?'क़दम '+(st.next.i+1)+' / '+st.steps.length:'पहली चाल से','k1')+p('mPlay','<span class="sheru">'+ridderPortrait('pleased','begin-ridder')+'</span>','खेलो',duel&&!duel.over?'बाज़ी जारी है':'विक्रम और दोस्त','k2')+p('mPuzzle',b('bliep'),'पहेली','रोज़ की पाँच','k3')+p('mMela',b('kwak'),'मेला','छोटे खेल','k4')+'</div>';
+  +'<div class="pic-grid">'+p('mLearn',b('oehoe'),'सीखो',st.started?'आगे बढ़ो':'पहली चाल से','k1')+p('mPlay','<span class="sheru">'+ridderPortrait('pleased','begin-ridder')+'</span>','खेलो',duel&&!duel.over?'बाज़ी जारी है':'विक्रम और दोस्त','k2')+p('mPuzzle',b('bliep'),'पहेली','रोज़ की पाँच','k3')+p('mMela',b('kwak'),'मेला','छोटे खेल','k4')+'</div>';
 }
 function bindMahal(){bind('mLearn',()=>{beginner.reset();go('journey')});bind('mPlay',()=>go('duel'));bind('mPuzzle',()=>continuation()?resume():startDaily());bind('mMela',()=>go('mela'))}
 function melaPage(){

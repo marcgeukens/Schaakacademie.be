@@ -6,6 +6,8 @@
   <url><loc>https://schaakacademie.be/en/</loc></url>
   <url><loc>https://schaakacademie.be/en/learn-chess.html</loc></url>
   <url><loc>https://schaakacademie.be/en/about.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/</loc></url>
+  <url><loc>https://schaakacademie.be/es/about.html</loc></url>
   <url><loc>https://schaakacademie.be/hi/</loc></url>
   <url><loc>https://schaakacademie.be/hi/about.html</loc></url>
   <url><loc>https://schaakacademie.be/uitleg/paard.html</loc></url>
@@ -20,6 +22,13 @@
   <url><loc>https://schaakacademie.be/uitleg/pat.html</loc></url>
   <url><loc>https://schaakacademie.be/uitleg/schaakbord-opstellen.html</loc></url>
   <url><loc>https://schaakacademie.be/uitleg/waarde-schaakstukken.html</loc></url>
+  <url><loc>https://schaakacademie.be/uitleg/herdersmat.html</loc></url>
+  <url><loc>https://schaakacademie.be/uitleg/vork.html</loc></url>
+  <url><loc>https://schaakacademie.be/uitleg/penning.html</loc></url>
+  <url><loc>https://schaakacademie.be/uitleg/goed-beginnen.html</loc></url>
+  <url><loc>https://schaakacademie.be/uitleg/italiaanse-opening.html</loc></url>
+  <url><loc>https://schaakacademie.be/uitleg/spaanse-opening.html</loc></url>
+  <url><loc>https://schaakacademie.be/uitleg/siciliaanse-verdediging.html</loc></url>
   <url><loc>https://schaakacademie.be/uitleg/</loc></url>
   <url><loc>https://schaakacademie.be/en/learn/knight.html</loc></url>
   <url><loc>https://schaakacademie.be/en/learn/rook.html</loc></url>
@@ -33,7 +42,34 @@
   <url><loc>https://schaakacademie.be/en/learn/stalemate.html</loc></url>
   <url><loc>https://schaakacademie.be/en/learn/set-up-chessboard.html</loc></url>
   <url><loc>https://schaakacademie.be/en/learn/piece-values.html</loc></url>
+  <url><loc>https://schaakacademie.be/en/learn/scholars-mate.html</loc></url>
+  <url><loc>https://schaakacademie.be/en/learn/fork.html</loc></url>
+  <url><loc>https://schaakacademie.be/en/learn/pin.html</loc></url>
+  <url><loc>https://schaakacademie.be/en/learn/how-to-start.html</loc></url>
+  <url><loc>https://schaakacademie.be/en/learn/italian-game.html</loc></url>
+  <url><loc>https://schaakacademie.be/en/learn/ruy-lopez.html</loc></url>
+  <url><loc>https://schaakacademie.be/en/learn/sicilian-defence.html</loc></url>
   <url><loc>https://schaakacademie.be/en/learn/</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/caballo.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/torre.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/alfil.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/dama.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/rey.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/peon.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/enroque.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/captura-al-paso.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/jaque-mate.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/ahogado.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/colocar-tablero.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/valor-piezas.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/mate-pastor.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/horquilla.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/clavada.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/como-empezar.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/apertura-italiana.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/apertura-espanola.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/defensa-siciliana.html</loc></url>
+  <url><loc>https://schaakacademie.be/es/aprende/</loc></url>
   <url><loc>https://schaakacademie.be/hi/seekho/ghoda.html</loc></url>
   <url><loc>https://schaakacademie.be/hi/seekho/hathi.html</loc></url>
   <url><loc>https://schaakacademie.be/hi/seekho/oont.html</loc></url>
@@ -46,5 +82,12 @@
   <url><loc>https://schaakacademie.be/hi/seekho/stalemate.html</loc></url>
   <url><loc>https://schaakacademie.be/hi/seekho/bisat-kaise-lagayen.html</loc></url>
   <url><loc>https://schaakacademie.be/hi/seekho/mohron-ke-ank.html</loc></url>
+  <url><loc>https://schaakacademie.be/hi/seekho/char-chaal-mein-maat.html</loc></url>
+  <url><loc>https://schaakacademie.be/hi/seekho/dohra-hamla.html</loc></url>
+  <url><loc>https://schaakacademie.be/hi/seekho/pin.html</loc></url>
+  <url><loc>https://schaakacademie.be/hi/seekho/shuruaat-kaise-karein.html</loc></url>
+  <url><loc>https://schaakacademie.be/hi/seekho/italian-opening.html</loc></url>
+  <url><loc>https://schaakacademie.be/hi/seekho/ruy-lopez.html</loc></url>
+  <url><loc>https://schaakacademie.be/hi/seekho/sicilian-defence.html</loc></url>
   <url><loc>https://schaakacademie.be/hi/seekho/</loc></url>
 </urlset>

@@ -262,6 +262,146 @@
       "Ja. Bij ons staat er naast het bord wie voorstaat, bijvoorbeeld +3."
      ]
     ]
+   },
+   "herdersmat": {
+    "s": "herdersmat",
+    "n": "Herdersmat",
+    "t": "Wat is herdersmat?",
+    "d": "Herdersmat is schaakmat in vier zetten op f7. Zie hoe het werkt en vooral hoe je het tegenhoudt.",
+    "x": [
+     "Bij herdersmat werken dame en loper samen tegen <strong>f7</strong>, het zwakste punt van zwart. De zetten: 1.e4 e5 2.Lc4 Pc6 3.Dh5 Pf6? 4.Dxf7 mat.",
+     "De loper op c4 beschermt de dame. Daarom kan de koning haar niet slaan."
+    ],
+    "q": [
+     [
+      "Hoe voorkom je herdersmat?",
+      "Speel na 3.Dh5 eerst 3...g6. Je valt de dame aan en f7 is veilig. Daarna kun je rustig Pf6 spelen."
+     ],
+     [
+      "Is herdersmat een goed plan?",
+      "Tegen beginners lukt het soms. Kent je tegenstander het, dan staat je dame te vroeg in het veld en verlies je tijd."
+     ]
+    ]
+   },
+   "vork": {
+    "s": "vork",
+    "n": "De vork",
+    "t": "Wat is een vork in schaken?",
+    "d": "Een vork is een aanval op twee stukken tegelijk met één stuk. Bekijk een paardvork op het bord en oefen gratis.",
+    "x": [
+     "Bij een vork valt <strong>één stuk twee stukken tegelijk</strong> aan. Je tegenstander kan er vaak maar één redden.",
+     "Hier geeft het paard op c7 schaak aan de koning en valt het ook de toren op a8 aan. De koning moet weg, en daarna is de toren van jou."
+    ],
+    "q": [
+     [
+      "Welk stuk maakt de beste vork?",
+      "Het paard is berucht, omdat het over stukken springt en zelf niet teruggepakt wordt door wat het aanvalt. Maar elk stuk kan het, zelfs een pion."
+     ],
+     [
+      "Hoe vind je een vork?",
+      "Zoek stukken die niet beschermd zijn, en kijk vanaf welk veld je er twee tegelijk raakt."
+     ]
+    ]
+   },
+   "penning": {
+    "s": "penning",
+    "n": "De penning",
+    "t": "Wat is een penning in schaken?",
+    "d": "Een gepend stuk kan niet weg, omdat er een belangrijker stuk achter staat. Bekijk het op het bord en oefen gratis.",
+    "x": [
+     "Bij een penning staat een stuk <strong>vast</strong>, omdat er een belangrijker stuk achter staat.",
+     "Hier staat het zwarte paard tussen jouw toren en de zwarte koning. Het paard mag niet weg, want dan staat de koning schaak."
+    ],
+    "q": [
+     [
+      "Welke stukken kunnen pennen?",
+      "De loper, de toren en de dame, omdat zij langs lange lijnen aanvallen."
+     ],
+     [
+      "Wat doe je met een gepend stuk?",
+      "Val het nog een keer aan, het liefst met een pion. Weglopen kan het toch niet."
+     ]
+    ]
+   },
+   "openingsregels": {
+    "s": "goed-beginnen",
+    "n": "Goed beginnen",
+    "t": "Hoe begin je een schaakpartij?",
+    "d": "Drie eenvoudige regels voor een goede opening: centrum, stukken eruit en rokeren. Met een duidelijk bord.",
+    "x": [
+     "Je hoeft geen openingen uit je hoofd te kennen. Drie regels volstaan: <strong>zet een pion in het midden, haal je paarden en lopers eruit, en rokeer</strong>.",
+     "Op dit bord heeft wit dat al gedaan: een pion op e4, een paard op f3, een loper op c4 en een koning die veilig staat."
+    ],
+    "q": [
+     [
+      "Wat is de beste eerste zet?",
+      "1.e4 en 1.d4 zijn het populairst. Allebei nemen ze plaats in het midden."
+     ],
+     [
+      "Wat vermijd je best?",
+      "Vroeg met je dame spelen, twee keer met hetzelfde stuk zetten en je koning in het midden laten staan."
+     ]
+    ]
+   },
+   "italiaans": {
+    "s": "italiaanse-opening",
+    "n": "De Italiaanse opening",
+    "t": "Wat is de Italiaanse opening?",
+    "d": "1.e4 e5 2.Pf3 Pc6 3.Lc4: de Italiaanse opening is ideaal om mee te beginnen. Bekijk de zetten op het bord.",
+    "x": [
+     "De Italiaanse opening begint met <strong>1.e4 e5 2.Pf3 Pc6 3.Lc4</strong>. De loper kijkt recht naar f7.",
+     "Zwart antwoordt vaak met Lc5. Beide spelers halen hun stukken snel naar buiten en kunnen gauw rokeren."
+    ],
+    "q": [
+     [
+      "Is ze goed voor beginners?",
+      "Ja. Elke zet heeft een duidelijk doel, en je leert meteen goed ontwikkelen."
+     ],
+     [
+      "Wat speelt wit daarna?",
+      "Vaak c3 en d3, of meteen rokeren."
+     ]
+    ]
+   },
+   "spaans": {
+    "s": "spaanse-opening",
+    "n": "De Spaanse opening",
+    "t": "Wat is de Spaanse opening?",
+    "d": "1.e4 e5 2.Pf3 Pc6 3.Lb5: de Spaanse opening, ook Ruy Lopez genoemd. Bekijk de zetten op het bord.",
+    "x": [
+     "De Spaanse opening begint met <strong>1.e4 e5 2.Pf3 Pc6 3.Lb5</strong>. De loper valt het paard aan dat de pion op e5 beschermt.",
+     "Ze heet ook <strong>Ruy Lopez</strong>, naar de Spaanse priester die er in 1561 over schreef."
+    ],
+    "q": [
+     [
+      "Wint wit meteen de pion op e5?",
+      "Nee. Na 3...a6 4.Lxc6 dxc6 5.Pxe5 krijgt zwart hem terug met Dd4."
+     ],
+     [
+      "Wat is het verschil met de Italiaanse opening?",
+      "De loper gaat naar b5 in plaats van c4."
+     ]
+    ]
+   },
+   "siciliaans": {
+    "s": "siciliaanse-verdediging",
+    "n": "De Siciliaanse verdediging",
+    "t": "Wat is de Siciliaanse verdediging?",
+    "d": "1.e4 c5: zwart kiest meteen voor strijd. Bekijk waarom zoveel spelers de Siciliaanse verdediging kiezen.",
+    "x": [
+     "De Siciliaanse verdediging is het antwoord <strong>1...c5</strong> op 1.e4. Zwart bewaakt d4 zonder wit na te doen.",
+     "Na 2.Pf3 en 3.d4 ruilt zwart zijn c-pion voor de d-pion van wit. Zo ontstaat een spannende partij."
+    ],
+    "q": [
+     [
+      "Is ze geschikt voor beginners?",
+      "Het kan, maar er zijn veel varianten. Begin liever met 1...e5 als je nog maar pas speelt."
+     ],
+     [
+      "Wat is de Najdorf?",
+      "Een bekende variant waarin zwart vroeg a6 speelt om b5 te bewaken."
+     ]
+    ]
    }
   }
  },
@@ -528,6 +668,552 @@
       "Yes. Next to our board you can see who is ahead, for example +3."
      ]
     ]
+   },
+   "herdersmat": {
+    "s": "scholars-mate",
+    "n": "Scholar’s mate",
+    "t": "What is scholar’s mate?",
+    "d": "Scholar’s mate is checkmate in four moves on f7. See how it works and, above all, how to stop it.",
+    "x": [
+     "In scholar’s mate the queen and bishop team up against <strong>f7</strong>, Black’s weakest spot. The moves: 1.e4 e5 2.Bc4 Nc6 3.Qh5 Nf6? 4.Qxf7 mate.",
+     "The bishop on c4 protects the queen. That’s why the king can’t take her."
+    ],
+    "q": [
+     [
+      "How do you stop scholar’s mate?",
+      "After 3.Qh5, play 3...g6 first. You attack the queen and f7 is safe. Then Nf6 is fine."
+     ],
+     [
+      "Is it a good plan?",
+      "It sometimes works against beginners. If your opponent knows it, your queen is out too early and you lose time."
+     ]
+    ]
+   },
+   "vork": {
+    "s": "fork",
+    "n": "The fork",
+    "t": "What is a fork in chess?",
+    "d": "A fork is one piece attacking two pieces at once. See a knight fork on the board and practise for free.",
+    "x": [
+     "In a fork, <strong>one piece attacks two pieces at once</strong>. Your opponent can often save only one.",
+     "Here the knight on c7 checks the king and also attacks the rook on a8. The king has to move, and then the rook is yours."
+    ],
+    "q": [
+     [
+      "Which piece makes the best forks?",
+      "The knight is notorious, because it jumps and the pieces it attacks usually can’t hit back. But any piece can do it, even a pawn."
+     ],
+     [
+      "How do you find a fork?",
+      "Look for unprotected pieces, then find a square that hits two of them at once."
+     ]
+    ]
+   },
+   "penning": {
+    "s": "pin",
+    "n": "The pin",
+    "t": "What is a pin in chess?",
+    "d": "A pinned piece can’t move away because something more important stands behind it. See it on the board.",
+    "x": [
+     "A pinned piece is <strong>stuck</strong>, because a more important piece stands behind it.",
+     "Here the black knight stands between your rook and the black king. The knight can’t move, because the king would be in check."
+    ],
+    "q": [
+     [
+      "Which pieces can pin?",
+      "The bishop, the rook and the queen, because they attack along long lines."
+     ],
+     [
+      "What do you do with a pinned piece?",
+      "Attack it again, ideally with a pawn. It can’t run away."
+     ]
+    ]
+   },
+   "openingsregels": {
+    "s": "how-to-start",
+    "n": "How to start",
+    "t": "How do you start a chess game?",
+    "d": "Three simple rules for a good opening: centre, pieces out, castle. With a clear board.",
+    "x": [
+     "You don’t have to memorise openings. Three rules will do: <strong>put a pawn in the centre, bring out your knights and bishops, and castle</strong>.",
+     "On this board White has done just that: a pawn on e4, a knight on f3, a bishop on c4 and a king who is safe."
+    ],
+    "q": [
+     [
+      "What is the best first move?",
+      "1.e4 and 1.d4 are the most popular. Both take space in the centre."
+     ],
+     [
+      "What should you avoid?",
+      "Bringing the queen out early, moving the same piece twice and leaving your king in the middle."
+     ]
+    ]
+   },
+   "italiaans": {
+    "s": "italian-game",
+    "n": "The Italian Game",
+    "t": "What is the Italian Game?",
+    "d": "1.e4 e5 2.Nf3 Nc6 3.Bc4: the Italian Game is a perfect first opening. See the moves on the board.",
+    "x": [
+     "The Italian Game starts with <strong>1.e4 e5 2.Nf3 Nc6 3.Bc4</strong>. The bishop looks straight at f7.",
+     "Black often replies Bc5. Both sides bring their pieces out quickly and can castle soon."
+    ],
+    "q": [
+     [
+      "Is it good for beginners?",
+      "Yes. Every move has a clear purpose, and you learn to develop well right away."
+     ],
+     [
+      "What does White play next?",
+      "Often c3 and d3, or simply castling."
+     ]
+    ]
+   },
+   "spaans": {
+    "s": "ruy-lopez",
+    "n": "The Ruy Lopez",
+    "t": "What is the Ruy Lopez?",
+    "d": "1.e4 e5 2.Nf3 Nc6 3.Bb5: the Ruy Lopez, also called the Spanish Opening. See the moves on the board.",
+    "x": [
+     "The Ruy Lopez starts with <strong>1.e4 e5 2.Nf3 Nc6 3.Bb5</strong>. The bishop attacks the knight that protects the pawn on e5.",
+     "It is named after a Spanish priest who wrote about it in 1561. That’s why it is also called the <strong>Spanish Opening</strong>."
+    ],
+    "q": [
+     [
+      "Does White win the e5 pawn straight away?",
+      "No. After 3...a6 4.Bxc6 dxc6 5.Nxe5, Black wins it back with Qd4."
+     ],
+     [
+      "How is it different from the Italian Game?",
+      "The bishop goes to b5 instead of c4."
+     ]
+    ]
+   },
+   "siciliaans": {
+    "s": "sicilian-defence",
+    "n": "The Sicilian Defence",
+    "t": "What is the Sicilian Defence?",
+    "d": "1.e4 c5: Black goes for a fight straight away. See why so many players choose the Sicilian.",
+    "x": [
+     "The Sicilian Defence is the reply <strong>1...c5</strong> to 1.e4. Black guards d4 without copying White.",
+     "After 2.Nf3 and 3.d4, Black trades the c-pawn for White’s d-pawn. That leads to exciting games."
+    ],
+    "q": [
+     [
+      "Is it good for beginners?",
+      "You can play it, but there are many variations. 1...e5 is easier when you’re just starting."
+     ],
+     [
+      "What is the Najdorf?",
+      "A famous variation in which Black plays an early a6 to guard b5."
+     ]
+    ]
+   }
+  }
+ },
+ "es": {
+  "dir": "es/aprende/",
+  "base": "https://schaakacademie.be/es/aprende/",
+  "rel": "../",
+  "theme": "#3a1512",
+  "site": "Chesselot en español",
+  "logo": [
+   "assets/chesselot-logo.webp",
+   760,
+   180
+  ],
+  "home": "Inicio",
+  "index": [
+   "Reglas del ajedrez",
+   "Reglas del ajedrez: cómo se mueve cada pieza",
+   "Todas las reglas del ajedrez en pocas palabras, cada una con un tablero claro. Para niños y principiantes."
+  ],
+  "about": [
+   "about.html",
+   "Sobre esta página"
+  ],
+  "cta": "Practícalo gratis con Don Quijote",
+  "more": "Sigue leyendo",
+  "p": {
+   "paard": {
+    "s": "caballo",
+    "n": "El caballo",
+    "t": "¿Cómo se mueve el caballo en ajedrez?",
+    "d": "El caballo salta en L: dos casillas rectas y una de lado. Míralo en el tablero y practica gratis.",
+    "x": [
+     "El caballo salta en forma de <strong>L</strong>: dos casillas rectas y después una de lado. En este tablero puede ir a cada punto verde.",
+     "Es la única pieza que puede <strong>saltar por encima de otras</strong>, y siempre cae en una casilla del otro color."
+    ],
+    "q": [
+     [
+      "¿Cuánto vale un caballo?",
+      "Unos 3 puntos, igual que un alfil."
+     ],
+     [
+      "¿Qué es una horquilla de caballo?",
+      "Un salto que ataca dos piezas a la vez. Tu rival muchas veces solo puede salvar una."
+     ]
+    ]
+   },
+   "toren": {
+    "s": "torre",
+    "n": "La torre",
+    "t": "¿Cómo se mueve la torre en ajedrez?",
+    "d": "La torre va en línea recta, tan lejos como quiera. Mírala en el tablero y practica gratis.",
+    "x": [
+     "La torre se mueve en <strong>línea recta</strong>: adelante, atrás, a la izquierda y a la derecha, mientras el camino esté libre.",
+     "Nunca va en diagonal y no puede saltar por encima de otras piezas."
+    ],
+    "q": [
+     [
+      "¿Cuánto vale una torre?",
+      "Unos 5 puntos, más que un caballo o un alfil."
+     ],
+     [
+      "¿Dónde empiezan las torres?",
+      "En las esquinas: a1 y h1 para las blancas, a8 y h8 para las negras."
+     ]
+    ]
+   },
+   "loper": {
+    "s": "alfil",
+    "n": "El alfil",
+    "t": "¿Cómo se mueve el alfil en ajedrez?",
+    "d": "El alfil va en diagonal y siempre se queda en el mismo color. Míralo en el tablero y practica gratis.",
+    "x": [
+     "El alfil se mueve en <strong>diagonal</strong>, tan lejos como quiera.",
+     "Pasa toda la partida en <strong>un solo color</strong>. Por eso tienes dos: uno para las casillas claras y otro para las oscuras."
+    ],
+    "q": [
+     [
+      "¿Cuánto vale un alfil?",
+      "Unos 3 puntos, igual que un caballo."
+     ],
+     [
+      "¿Puede saltar el alfil?",
+      "No. Si hay una pieza en medio, tiene que parar, o capturarla si es del rival."
+     ]
+    ]
+   },
+   "dame": {
+    "s": "dama",
+    "n": "La dama",
+    "t": "¿Cómo se mueve la dama (reina) en ajedrez?",
+    "d": "La dama o reina es la pieza más fuerte: recto y en diagonal, tan lejos como quiera. Mírala en el tablero.",
+    "x": [
+     "La dama, o reina, es la <strong>pieza más fuerte</strong>. Va recto como una torre y en diagonal como un alfil.",
+     "No puede saltar. No la saques demasiado pronto: la perseguirán por todo el tablero."
+    ],
+    "q": [
+     [
+      "¿Cuánto vale la dama?",
+      "Unos 9 puntos."
+     ],
+     [
+      "¿Dónde empieza la dama?",
+      "En su propio color: la dama blanca en d1 y la negra en d8."
+     ]
+    ]
+   },
+   "koning": {
+    "s": "rey",
+    "n": "El rey",
+    "t": "¿Cómo se mueve el rey en ajedrez?",
+    "d": "El rey se mueve una casilla en cualquier dirección, pero nunca a una casilla atacada. Míralo en el tablero.",
+    "x": [
+     "El rey se mueve <strong>una casilla</strong> en cualquier dirección, recta o diagonal.",
+     "Nunca puede ir a una casilla donde lo podrían capturar. Por eso dos reyes nunca pueden estar uno al lado del otro."
+    ],
+    "q": [
+     [
+      "¿Y si atacan al rey?",
+      "Eso es jaque. Tienes que resolverlo enseguida: mueve el rey, captura al atacante o pon una pieza en medio."
+     ],
+     [
+      "¿Puede moverse dos casillas?",
+      "Sí, una vez: al <a href=\"./enroque.html\">enrocar</a>."
+     ]
+    ]
+   },
+   "pion": {
+    "s": "peon",
+    "n": "El peón",
+    "t": "¿Cómo se mueve el peón en ajedrez?",
+    "d": "El peón avanza una casilla, a veces dos en su primera jugada, y captura en diagonal. Míralo en el tablero.",
+    "x": [
+     "El peón avanza <strong>una casilla</strong>. Desde su casilla inicial también puede avanzar dos. Nunca va hacia atrás.",
+     "Captura de otra forma: <strong>una casilla en diagonal hacia delante</strong>. Aquí el peón de d4 puede ir a d5 o capturar en c5 o e5."
+    ],
+    "q": [
+     [
+      "¿Qué pasa cuando un peón llega al otro lado?",
+      "Se corona: lo conviertes en dama, torre, alfil o caballo. Casi siempre se elige dama."
+     ],
+     [
+      "¿Cuánto vale un peón?",
+      "1 punto."
+     ]
+    ]
+   },
+   "rokade": {
+    "s": "enroque",
+    "n": "El enroque",
+    "t": "¿Qué es el enroque en ajedrez?",
+    "d": "El enroque mueve el rey y una torre en una sola jugada. Aprende cuándo se puede hacer.",
+    "x": [
+     "El enroque mueve <strong>dos piezas en una jugada</strong>. El rey va dos casillas hacia una torre, y esa torre pasa al otro lado.",
+     "Pone a salvo a tu rey y despierta a tu torre. El enroque corto va a g1 y el largo a c1."
+    ],
+    "q": [
+     [
+      "¿Cuándo se puede enrocar?",
+      "Si ni el rey ni esa torre se han movido y no hay nada entre ellos. El rey no puede estar en jaque, ni pasar por una casilla atacada, ni terminar en ella."
+     ],
+     [
+      "¿Se puede enrocar si atacan a la torre?",
+      "Sí. Esas reglas solo cuentan para el rey."
+     ]
+    ]
+   },
+   "enpassant": {
+    "s": "captura-al-paso",
+    "n": "La captura al paso",
+    "t": "¿Qué es la captura al paso?",
+    "d": "La captura al paso es una jugada especial del peón, justo después de un avance de dos casillas.",
+    "x": [
+     "Si un peón rival avanza dos casillas y queda al lado del tuyo, puedes capturarlo <strong>al paso</strong>, como si solo hubiera avanzado una.",
+     "Aquí las negras acaban de jugar d7-d5. El peón blanco de e5 captura en diagonal a d6, y el peón negro de d5 sale del tablero."
+    ],
+    "q": [
+     [
+      "¿Cuándo se puede?",
+      "Solo en la jugada siguiente. Si esperas un turno, ya no se puede."
+     ],
+     [
+      "¿Es obligatorio?",
+      "No, salvo que sea tu única jugada legal."
+     ]
+    ]
+   },
+   "schaakmat": {
+    "s": "jaque-mate",
+    "n": "El jaque mate",
+    "t": "¿Qué es el jaque mate?",
+    "d": "Jaque mate significa que atacan al rey y no puede escapar. Mira un ejemplo y practica gratis.",
+    "x": [
+     "Jaque mate significa que el rey está <strong>atacado y no puede escapar</strong>. Ahí termina la partida.",
+     "Aquí la torre blanca da jaque en la última fila. El rey negro no puede salir, porque sus propios peones le cierran el paso."
+    ],
+    "q": [
+     [
+      "¿Qué diferencia hay entre jaque y jaque mate?",
+      "En el jaque todavía se puede salvar al rey. En el jaque mate, no."
+     ],
+     [
+      "¿Se captura al rey?",
+      "No. La partida se acaba en cuanto hay jaque mate."
+     ]
+    ]
+   },
+   "pat": {
+    "s": "ahogado",
+    "n": "El ahogado",
+    "t": "¿Qué es el rey ahogado en ajedrez?",
+    "d": "En el ahogado el rey no está en jaque, pero no hay ninguna jugada legal. Son tablas. Mira un ejemplo.",
+    "x": [
+     "En el ahogado el rey <strong>no está en jaque</strong>, pero el jugador que mueve <strong>no tiene ninguna jugada legal</strong>. La partida acaba en tablas.",
+     "Aquí juegan las negras. Nadie ataca al rey de h8, pero todas las casillas de alrededor están atacadas."
+    ],
+    "q": [
+     [
+      "¿Quién gana?",
+      "Nadie. Son tablas, medio punto para cada uno."
+     ],
+     [
+      "¿Cómo se evita si vas ganando?",
+      "Antes de cada jugada, comprueba que tu rival todavía podrá mover algo."
+     ]
+    ]
+   },
+   "opstelling": {
+    "s": "colocar-tablero",
+    "n": "Colocar el tablero",
+    "t": "¿Cómo se colocan las piezas de ajedrez?",
+    "d": "Casilla clara a la derecha y la dama en su color. Mira cómo se colocan las piezas al empezar.",
+    "x": [
+     "Pon el tablero con una <strong>casilla clara abajo a la derecha</strong>. En la última fila, de fuera hacia dentro: torre, caballo, alfil. La dama y el rey van en el centro.",
+     "La <strong>dama va en su propio color</strong>: la blanca en casilla clara, la negra en casilla oscura. Los ocho peones van delante."
+    ],
+    "q": [
+     [
+      "¿Quién empieza?",
+      "Siempre empiezan las blancas."
+     ],
+     [
+      "¿Cuántas piezas tiene cada uno?",
+      "Dieciséis: ocho peones, dos torres, dos caballos, dos alfiles, una dama y un rey."
+     ]
+    ]
+   },
+   "waarde": {
+    "s": "valor-piezas",
+    "n": "El valor de las piezas",
+    "t": "¿Cuánto valen las piezas de ajedrez?",
+    "d": "Peón 1, caballo 3, alfil 3, torre 5, dama 9. Aprende cuándo te conviene un cambio.",
+    "x": [
+     "Para valorar un cambio contamos puntos: <strong>peón 1, caballo 3, alfil 3, torre 5 y dama 9</strong>. El rey no tiene valor en puntos, porque sin él se acaba la partida.",
+     "Los puntos no deciden quién gana, pero ayudan a elegir. Dar una torre por un caballo suele ser mal negocio."
+    ],
+    "q": [
+     [
+      "¿Es mejor un alfil que un caballo?",
+      "Valen más o menos lo mismo. Al alfil le gustan los tableros abiertos; al caballo, los llenos."
+     ],
+     [
+      "¿Puedo ver los puntos durante la partida?",
+      "Sí. Junto a nuestro tablero ves quién lleva ventaja, por ejemplo +3."
+     ]
+    ]
+   },
+   "herdersmat": {
+    "s": "mate-pastor",
+    "n": "El mate pastor",
+    "t": "¿Qué es el mate pastor?",
+    "d": "El mate pastor es un jaque mate en cuatro jugadas en f7. Mira cómo funciona y, sobre todo, cómo se evita.",
+    "x": [
+     "En el mate pastor, la dama y el alfil atacan juntos <strong>f7</strong>, el punto más débil de las negras. Las jugadas: 1.e4 e5 2.Ac4 Cc6 3.Dh5 Cf6? 4.Dxf7 mate.",
+     "El alfil de c4 protege a la dama. Por eso el rey no puede capturarla."
+    ],
+    "q": [
+     [
+      "¿Cómo se evita el mate pastor?",
+      "Después de 3.Dh5, juega primero 3...g6. Atacas a la dama y f7 queda a salvo. Luego ya puedes jugar Cf6."
+     ],
+     [
+      "¿Es un buen plan?",
+      "A veces funciona contra principiantes. Si tu rival lo conoce, tu dama sale demasiado pronto y pierdes tiempo."
+     ]
+    ]
+   },
+   "vork": {
+    "s": "horquilla",
+    "n": "La horquilla",
+    "t": "¿Qué es una horquilla en ajedrez?",
+    "d": "Una horquilla, o ataque doble, es una pieza que ataca dos a la vez. Mírala en el tablero y practica gratis.",
+    "x": [
+     "En una horquilla, <strong>una pieza ataca dos a la vez</strong>. Tu rival muchas veces solo puede salvar una.",
+     "Aquí el caballo de c7 da jaque al rey y ataca también la torre de a8. El rey tiene que moverse, y después la torre es tuya."
+    ],
+    "q": [
+     [
+      "¿Qué pieza hace las mejores horquillas?",
+      "El caballo es famoso por ellas, porque salta. Pero cualquier pieza puede hacerlas, incluso un peón."
+     ],
+     [
+      "¿Cómo se encuentra una horquilla?",
+      "Busca piezas sin protección y una casilla desde la que ataques dos a la vez."
+     ]
+    ]
+   },
+   "penning": {
+    "s": "clavada",
+    "n": "La clavada",
+    "t": "¿Qué es una clavada en ajedrez?",
+    "d": "Una pieza clavada no puede moverse porque detrás hay otra más importante. Mírala en el tablero.",
+    "x": [
+     "Una pieza clavada está <strong>atrapada</strong>, porque detrás hay una pieza más importante.",
+     "Aquí el caballo negro está entre tu torre y el rey negro. El caballo no puede moverse, porque el rey quedaría en jaque."
+    ],
+    "q": [
+     [
+      "¿Qué piezas pueden clavar?",
+      "El alfil, la torre y la dama, porque atacan por líneas largas."
+     ],
+     [
+      "¿Qué se hace con una pieza clavada?",
+      "Atacarla otra vez, si puede ser con un peón. No puede escapar."
+     ]
+    ]
+   },
+   "openingsregels": {
+    "s": "como-empezar",
+    "n": "Empezar bien",
+    "t": "¿Cómo se empieza una partida de ajedrez?",
+    "d": "Tres reglas sencillas para una buena apertura: centro, sacar piezas y enrocar. Con un tablero claro.",
+    "x": [
+     "No hace falta memorizar aperturas. Bastan tres reglas: <strong>pon un peón en el centro, saca caballos y alfiles, y enroca</strong>.",
+     "En este tablero las blancas ya lo han hecho: un peón en e4, un caballo en f3, un alfil en c4 y el rey a salvo."
+    ],
+    "q": [
+     [
+      "¿Cuál es la mejor primera jugada?",
+      "1.e4 y 1.d4 son las más populares. Las dos ganan espacio en el centro."
+     ],
+     [
+      "¿Qué conviene evitar?",
+      "Sacar pronto la dama, mover dos veces la misma pieza y dejar el rey en el centro."
+     ]
+    ]
+   },
+   "italiaans": {
+    "s": "apertura-italiana",
+    "n": "La apertura italiana",
+    "t": "¿Qué es la apertura italiana?",
+    "d": "1.e4 e5 2.Cf3 Cc6 3.Ac4: la apertura italiana es ideal para empezar. Mira las jugadas en el tablero.",
+    "x": [
+     "La apertura italiana empieza con <strong>1.e4 e5 2.Cf3 Cc6 3.Ac4</strong>. El alfil mira directamente a f7.",
+     "Las negras suelen responder Ac5. Los dos sacan sus piezas rápido y pronto pueden enrocar."
+    ],
+    "q": [
+     [
+      "¿Es buena para principiantes?",
+      "Sí. Cada jugada tiene un objetivo claro y aprendes a desarrollar bien."
+     ],
+     [
+      "¿Qué juegan después las blancas?",
+      "A menudo c3 y d3, o directamente el enroque."
+     ]
+    ]
+   },
+   "spaans": {
+    "s": "apertura-espanola",
+    "n": "La apertura española",
+    "t": "¿Qué es la apertura española o Ruy López?",
+    "d": "1.e4 e5 2.Cf3 Cc6 3.Ab5: la apertura española, también llamada Ruy López. Mira las jugadas en el tablero.",
+    "x": [
+     "La apertura española empieza con <strong>1.e4 e5 2.Cf3 Cc6 3.Ab5</strong>. El alfil ataca el caballo que protege el peón de e5.",
+     "También se llama <strong>Ruy López</strong>, por el clérigo de Zafra que escribió sobre ella en 1561."
+    ],
+    "q": [
+     [
+      "¿Ganan las blancas enseguida el peón de e5?",
+      "No. Tras 3...a6 4.Axc6 dxc6 5.Cxe5, las negras lo recuperan con Dd4."
+     ],
+     [
+      "¿En qué se diferencia de la italiana?",
+      "El alfil va a b5 en lugar de c4."
+     ]
+    ]
+   },
+   "siciliaans": {
+    "s": "defensa-siciliana",
+    "n": "La defensa siciliana",
+    "t": "¿Qué es la defensa siciliana?",
+    "d": "1.e4 c5: las negras buscan pelea desde el principio. Mira por qué tantos jugadores eligen la siciliana.",
+    "x": [
+     "La defensa siciliana es la respuesta <strong>1...c5</strong> a 1.e4. Las negras vigilan d4 sin copiar a las blancas.",
+     "Tras 2.Cf3 y 3.d4, las negras cambian su peón de c por el de d. Así salen partidas muy vivas."
+    ],
+    "q": [
+     [
+      "¿Es buena para principiantes?",
+      "Se puede jugar, pero tiene muchas variantes. Al empezar es más fácil 1...e5."
+     ],
+     [
+      "¿Qué es la Najdorf?",
+      "Una variante famosa en la que las negras juegan pronto a6 para vigilar b5."
+     ]
+    ]
    }
   }
  },
@@ -792,6 +1478,146 @@
      [
       "क्या खेलते समय अंक दिखते हैं?",
       "हाँ। हमारी बिसात के पास दिखता है कि कौन आगे है, जैसे +3।"
+     ]
+    ]
+   },
+   "herdersmat": {
+    "s": "char-chaal-mein-maat",
+    "n": "चार चाल में मात",
+    "t": "चार चाल में शह और मात कैसे होती है?",
+    "d": "वज़ीर और ऊँट मिलकर f7 पर मात देते हैं। देखो यह कैसे होता है और इसे कैसे रोकें।",
+    "x": [
+     "इसमें वज़ीर और ऊँट मिलकर <strong>f7</strong> पर हमला करते हैं। चालें: 1.e4 e5 2.Bc4 Nc6 3.Qh5 Nf6? 4.Qxf7 मात।",
+     "c4 वाला ऊँट वज़ीर को बचाता है, इसलिए राजा उसे मार नहीं सकता।"
+    ],
+    "q": [
+     [
+      "इसे कैसे रोकें?",
+      "3.Qh5 के बाद पहले 3...g6 खेलो। वज़ीर पर हमला होगा और f7 सुरक्षित रहेगा।"
+     ],
+     [
+      "क्या यह अच्छी योजना है?",
+      "नए खिलाड़ियों पर कभी-कभी चल जाती है। पर सामने वाला जानता हो, तो तुम्हारा समय बेकार जाता है।"
+     ]
+    ]
+   },
+   "vork": {
+    "s": "dohra-hamla",
+    "n": "दोहरा हमला",
+    "t": "शतरंज में दोहरा हमला क्या होता है?",
+    "d": "एक मोहरा एक साथ दो मोहरों पर हमला करे, तो उसे फ़ोर्क कहते हैं। बिसात पर देखो।",
+    "x": [
+     "दोहरे हमले में <strong>एक मोहरा एक साथ दो मोहरों</strong> पर हमला करता है। सामने वाला अक्सर एक ही बचा पाता है।",
+     "यहाँ c7 का घोड़ा राजा को शह देता है और a8 के हाथी पर भी हमला करता है। राजा हटेगा, और हाथी तुम्हारा!"
+    ],
+    "q": [
+     [
+      "सबसे अच्छा दोहरा हमला कौन करता है?",
+      "घोड़ा, क्योंकि वह कूदता है। पर हर मोहरा कर सकता है, प्यादा भी।"
+     ],
+     [
+      "इसे कैसे ढूँढें?",
+      "बिना बचाव वाले मोहरे देखो। फिर ऐसा खाना ढूँढो जहाँ से दो पर हमला हो।"
+     ]
+    ]
+   },
+   "penning": {
+    "s": "pin",
+    "n": "पिन",
+    "t": "शतरंज में पिन क्या होता है?",
+    "d": "पिन हुआ मोहरा हट नहीं सकता, क्योंकि उसके पीछे बड़ा मोहरा होता है। बिसात पर देखो।",
+    "x": [
+     "पिन में मोहरा <strong>फँस जाता है</strong>, क्योंकि उसके पीछे ज़्यादा क़ीमती मोहरा खड़ा होता है।",
+     "यहाँ काला घोड़ा तुम्हारे हाथी और काले राजा के बीच है। घोड़ा हटे तो राजा को शह लगेगी, इसलिए वह नहीं हट सकता।"
+    ],
+    "q": [
+     [
+      "कौन-से मोहरे पिन कर सकते हैं?",
+      "ऊँट, हाथी और वज़ीर, क्योंकि वे लंबी लाइन में हमला करते हैं।"
+     ],
+     [
+      "पिन हुए मोहरे का क्या करें?",
+      "उस पर एक और हमला करो, हो सके तो प्यादे से।"
+     ]
+    ]
+   },
+   "openingsregels": {
+    "s": "shuruaat-kaise-karein",
+    "n": "अच्छी शुरुआत",
+    "t": "शतरंज की बाज़ी कैसे शुरू करें?",
+    "d": "अच्छी शुरुआत के तीन आसान नियम: बीच में प्यादा, मोहरे बाहर, और कैसलिंग।",
+    "x": [
+     "तीन नियम काफ़ी हैं: <strong>बीच में प्यादा रखो, घोड़े और ऊँट निकालो, और कैसलिंग करो</strong>।",
+     "इस बिसात पर सफ़ेद यह सब कर चुका है। उसका राजा भी सुरक्षित है।"
+    ],
+    "q": [
+     [
+      "पहली चाल कौन-सी अच्छी है?",
+      "1.e4 और 1.d4 सबसे मशहूर हैं। दोनों बीच में जगह बनाती हैं।"
+     ],
+     [
+      "क्या न करें?",
+      "वज़ीर को जल्दी मत निकालो, और राजा को बीच में मत छोड़ो।"
+     ]
+    ]
+   },
+   "italiaans": {
+    "s": "italian-opening",
+    "n": "इटैलियन ओपनिंग",
+    "t": "इटैलियन ओपनिंग क्या है?",
+    "d": "1.e4 e5 2.Nf3 Nc6 3.Bc4: सीखने के लिए सबसे अच्छी पहली ओपनिंग। बिसात पर देखो।",
+    "x": [
+     "इसकी चालें हैं <strong>1.e4 e5 2.Nf3 Nc6 3.Bc4</strong>। ऊँट सीधे f7 को देखता है।",
+     "काला अक्सर Bc5 खेलता है। दोनों के मोहरे जल्दी बाहर आते हैं।"
+    ],
+    "q": [
+     [
+      "क्या यह नए खिलाड़ियों के लिए अच्छी है?",
+      "हाँ। हर चाल का साफ़ मतलब है।"
+     ],
+     [
+      "इसके बाद सफ़ेद क्या खेलता है?",
+      "अक्सर c3 और d3, या सीधे कैसलिंग।"
+     ]
+    ]
+   },
+   "spaans": {
+    "s": "ruy-lopez",
+    "n": "रुय लोपेज़",
+    "t": "रुय लोपेज़ ओपनिंग क्या है?",
+    "d": "1.e4 e5 2.Nf3 Nc6 3.Bb5: रुय लोपेज़, जिसे स्पैनिश ओपनिंग भी कहते हैं।",
+    "x": [
+     "इसकी चालें हैं <strong>1.e4 e5 2.Nf3 Nc6 3.Bb5</strong>। ऊँट उस घोड़े पर हमला करता है जो e5 के प्यादे को बचा रहा है।",
+     "इसका नाम स्पेन के एक पादरी पर है, जिन्होंने 1561 में इस पर लिखा था।"
+    ],
+    "q": [
+     [
+      "क्या सफ़ेद e5 का प्यादा तुरंत जीत लेता है?",
+      "नहीं। 3...a6 4.Bxc6 dxc6 5.Nxe5 के बाद काला Qd4 से उसे वापस ले लेता है।"
+     ],
+     [
+      "इटैलियन से क्या फ़र्क़ है?",
+      "ऊँट c4 की जगह b5 पर जाता है।"
+     ]
+    ]
+   },
+   "siciliaans": {
+    "s": "sicilian-defence",
+    "n": "सिसिलियन डिफ़ेंस",
+    "t": "सिसिलियन डिफ़ेंस क्या है?",
+    "d": "1.e4 c5: काला शुरू से ही मुक़ाबला करता है। बिसात पर देखो।",
+    "x": [
+     "1.e4 के जवाब में <strong>1...c5</strong> को सिसिलियन डिफ़ेंस कहते हैं। काला d4 पर नज़र रखता है।",
+     "2.Nf3 और 3.d4 के बाद काला अपना c-प्यादा सफ़ेद के d-प्यादे से बदलता है। बाज़ी रोमांचक हो जाती है।"
+    ],
+    "q": [
+     [
+      "क्या यह नए खिलाड़ियों के लिए है?",
+      "खेल सकते हो, पर शुरुआत में 1...e5 ज़्यादा आसान है।"
+     ],
+     [
+      "नाइडॉर्फ़ क्या है?",
+      "इसका एक मशहूर रूप, जिसमें काला जल्दी a6 खेलता है।"
      ]
     ]
    }

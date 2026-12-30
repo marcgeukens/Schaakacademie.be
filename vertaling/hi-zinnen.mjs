@@ -109,7 +109,7 @@ export const P2=[
 ["l.first+' van '+l.cards.length+' meteen gevonden'","l.cards.length+' में से '+l.first+' पहली बार में मिल गए'"],
 ["'Probeer het stuk op '+sq(best.f)+'.'","sq(best.f)+' वाला मोहरा आज़माओ।'"],
 ["'Stockfish verwacht '+describem(next,reply)+'.'","'Stockfish को यह जवाब लगता है: '+describem(next,reply)+'।'"],
-["'Stap '+(st.next.i+1)+' van '+st.steps.length+': '+st.next.title","'क़दम '+(st.next.i+1)+' / '+st.steps.length+': '+st.next.title"],
+
 ["'Je hebt '+n+' stellingen om opnieuw te proberen. Kijk eerst naar dreigingen en ongedekte stukken.'","'तुम्हारे पास फिर से आज़माने को '+n+' स्थितियाँ हैं। पहले धमकियाँ और बिना बचाव वाले मोहरे देखो।'"],
 ["' Nu ben je op weg naar de rang van '+st.T.ranks[st.next.rank].name.toLowerCase()+'! '","' अब तुम्हारा अगला पद: '+st.T.ranks[st.next.rank].name+'! '"],
 ["'Vanaf vandaag ben je '+rank.name+'!'","'आज से तुम '+rank.name+' हो!'"],
@@ -179,7 +179,7 @@ function mahalHTML(){
  const st=journeyState(),hello=['आओ, खेलते हैं!','आज क्या सीखें?','तैयार हो?','शाबाश, तुम आ गए!'][Math.floor(Math.random()*4)];
  const p=(id,img,t,s,k)=>'<button id="'+id+'" class="pic-tile '+k+'"><span class="pic-art">'+img+'</span><strong>'+t+'</strong><small>'+s+'</small></button>',b=x=>'<img src="assets/bots/'+x+'-blij.svg" alt="" width="200" height="200">';
  return '<section class="mahal-hero"><h1>शतरंज महल</h1><div class="mahal-coach">'+ridderPortrait('pleased','mentor-portrait')+'<p class="mahal-say">'+hello+'</p></div></section>'
-  +'<div class="pic-grid">'+p('mLearn',b('oehoe'),'सीखो',st.started&&st.next?'क़दम '+(st.next.i+1)+' / '+st.steps.length:'पहली चाल से','k1')+p('mPlay','<span class="sheru">'+ridderPortrait('pleased','begin-ridder')+'</span>','खेलो',duel&&!duel.over?'बाज़ी जारी है':'विक्रम और दोस्त','k2')+p('mPuzzle',b('bliep'),'पहेली','रोज़ की पाँच','k3')+p('mMela',b('kwak'),'मेला','छोटे खेल','k4')+'</div>';
+  +'<div class="pic-grid">'+p('mLearn',b('oehoe'),'सीखो',st.started?'आगे बढ़ो':'पहली चाल से','k1')+p('mPlay','<span class="sheru">'+ridderPortrait('pleased','begin-ridder')+'</span>','खेलो',duel&&!duel.over?'बाज़ी जारी है':'विक्रम और दोस्त','k2')+p('mPuzzle',b('bliep'),'पहेली','रोज़ की पाँच','k3')+p('mMela',b('kwak'),'मेला','छोटे खेल','k4')+'</div>';
 }
 function bindMahal(){bind('mLearn',()=>{beginner.reset();go('journey')});bind('mPlay',()=>go('duel'));bind('mPuzzle',()=>continuation()?resume():startDaily());bind('mMela',()=>go('mela'))}
 function melaPage(){

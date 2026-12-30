@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Chesselot"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-IZcmCIc5Z8oIBE35V5gxGTXNGGADW9IuYstADJ1fZB0='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Chesselot | Learn chess for free with Sir Chesselot</title><meta name="description" content="Enter Chesselot, the castle where you learn chess for free. Lessons for beginners and kids, tactics training, a grand tournament and your own coach: Sir Chesselot."><link rel="canonical" href="https://schaakacademie.be/en/"><link rel="alternate" hreflang="nl" href="https://schaakacademie.be/"><link rel="alternate" hreflang="en" href="https://schaakacademie.be/en/"><link rel="alternate" hreflang="hi" href="https://schaakacademie.be/hi/"><meta property="og:type" content="website"><meta property="og:site_name" content="Chesselot"><meta property="og:locale" content="en_GB"><meta property="og:title" content="Chesselot | Learn chess for free with Sir Chesselot"><meta property="og:description" content="Enter Chesselot, the castle where you learn chess for free. Lessons for beginners and kids, tactics training, a grand tournament and your own coach: Sir Chesselot."><meta property="og:url" content="https://schaakacademie.be/en/"><meta property="og:image" content="https://schaakacademie.be/en/assets/chesselot-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Chesselot","url":"https://schaakacademie.be/en/","inLanguage":"en","description":"Enter Chesselot, the castle where you learn chess for free. Lessons for beginners and kids, tactics training, a grand tournament and your own coach: Sir Chesselot."}</script>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="google-site-verification" content="k_DTVWZWCnjrM0TaVwzWafBr7Wz0xx6BG2dkdmxPstc" /><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#162336"><link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Chesselot"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-dnLQEzukJdBY0kBXgCIaFOcGxNTysJy7SFd5o+hc6fE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Chesselot | Learn chess for free with Sir Chesselot</title><meta name="description" content="Enter Chesselot, the castle where you learn chess for free. Lessons for beginners and kids, tactics training, a grand tournament and your own coach: Sir Chesselot."><link rel="canonical" href="https://schaakacademie.be/en/"><link rel="alternate" hreflang="nl" href="https://schaakacademie.be/"><link rel="alternate" hreflang="en" href="https://schaakacademie.be/en/"><link rel="alternate" hreflang="es" href="https://schaakacademie.be/es/"><link rel="alternate" hreflang="hi" href="https://schaakacademie.be/hi/"><link rel="alternate" hreflang="x-default" href="https://schaakacademie.be/en/"><meta property="og:type" content="website"><meta property="og:site_name" content="Chesselot"><meta property="og:locale" content="en_GB"><meta property="og:title" content="Chesselot | Learn chess for free with Sir Chesselot"><meta property="og:description" content="Enter Chesselot, the castle where you learn chess for free. Lessons for beginners and kids, tactics training, a grand tournament and your own coach: Sir Chesselot."><meta property="og:url" content="https://schaakacademie.be/en/"><meta property="og:image" content="https://schaakacademie.be/en/assets/chesselot-logo.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Chesselot","url":"https://schaakacademie.be/en/","inLanguage":"en","description":"Enter Chesselot, the castle where you learn chess for free. Lessons for beginners and kids, tactics training, a grand tournament and your own coach: Sir Chesselot."}</script>
 <style>
 
 :root{
@@ -1554,7 +1554,23 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 
 .joust-record:empty{display:none}.mentor-tile{align-items:center}
 @media(max-width:699px){#main .mentor-dock{display:grid;grid-template-columns:1fr 1fr;gap:10px}#main .mentor-dock .mentor-tile{padding:10px;gap:9px;margin:0;min-height:64px}.mentor-dock .mentor-tile>span:last-child{display:none}.mentor-dock .mentor-tile strong{font-size:15px;line-height:1.25}}
-@media(max-width:379px){html[lang=nl] #main .welcome-art{width:22%;right:4%}}
+
+/* Vier talen: twee aan twee op een groot scherm, kleine knoppen op gsm. */
+@media(min-width:721px){.lang-pick{grid-template-columns:1fr 1fr!important}}
+@media(max-width:720px){.lang-pick .lang-switch{padding:6px 2px!important}.lang-pick .lang-switch b{display:grid;place-items:center;min-width:34px;min-height:36px;box-sizing:border-box;padding:0 5px!important;font-size:13px!important}}
+
+@media(max-width:430px){.sidefoot #identity,#identity{font-size:0!important;min-width:36px;padding:0 4px!important}#identity:before{content:'👤';font-size:19px;line-height:1}}
+
+.foe-says{margin:12px 0!important}@media(hover:none){.foe-says{display:none}}.home-bots .home-bot-say{min-height:3.2em}
+/* Decor van de Nederlandse startpagina: een burcht aan het water. */
+html[lang=nl] #main .welcome{background:linear-gradient(90deg,#0f1c2e 0,#0f1c2eec 36%,#0f1c2e80 58%,transparent 78%),url(./assets/burcht.svg) 60% 100%/cover no-repeat;min-height:clamp(400px,46cqw,560px)}
+html[lang=nl] #main .welcome:before{display:none}
+html[lang=nl] #main .welcome h1,html[lang=nl] #main .welcome p,html[lang=nl] #main .welcome-name,html[lang=nl] #main .welcome-links{text-shadow:0 1px 10px #0a1422}
+html[lang=nl] #main .welcome-art{width:clamp(110px,40%,190px);align-self:end;justify-self:end;margin:0 4cqw 4cqw 0;border:3px solid #e6b557}
+@container(max-width:719px){
+ html[lang=nl] #main .welcome{min-height:0;padding-top:58cqw;background:linear-gradient(180deg,transparent 0,transparent 38cqw,#14233a 62cqw),url(./assets/burcht.svg) 72% 0/auto 64cqw no-repeat,#14233a}
+ html[lang=nl] #main .welcome-art{width:24%;top:46cqw;right:5%;margin:0}
+}
 </style>
 <link rel="stylesheet" href="./site-info.css">
 <style id="chesselot">
@@ -1579,7 +1595,7 @@ button.ghost:hover{background:#2c4662;color:#ffe1a0}
 <body><div class="layout">
 <aside class="sidebar">
  <div class="brand brand-logo"><img src="./assets/chesselot-logo.webp" width="760" height="180" alt="Chesselot" fetchpriority="high"></div>
- <div class="lang-pick" role="group" aria-label="Taal / Language"><span class="lang-now" aria-current="true">English</span><a class="lang-switch" href="https://schaakacademie.be/" hreflang="nl" lang="nl" aria-label="Nederlands"><span>Nederlands</span><b>NL</b></a><a class="lang-switch" href="https://schaakacademie.be/hi/" hreflang="hi" lang="hi" aria-label="हिन्दी"><span>हिन्दी</span><b>हि</b></a></div>
+ <div class="lang-pick" role="group" aria-label="Taal / Language"><span class="lang-now" aria-current="true">English</span><a class="lang-switch" href="https://schaakacademie.be/" hreflang="nl" lang="nl" aria-label="Nederlands"><span>Nederlands</span><b>NL</b></a><a class="lang-switch" href="https://schaakacademie.be/es/" hreflang="es" lang="es" aria-label="Español"><span>Español</span><b>ES</b></a><a class="lang-switch" href="https://schaakacademie.be/hi/" hreflang="hi" lang="hi" aria-label="हिन्दी"><span>हिन्दी</span><b>हि</b></a></div>
  <nav class="navlinks" id="nav" aria-label="Main navigation"></nav>
  <div class="sidefoot">
   <span id="profile-state"></span>
@@ -3691,14 +3707,14 @@ function coachHTML(){
   :btn('journeyGo',st.next?'Continue your quest':'View your quest')+btn('ridderPlay','Play Sir Chesselot','secondary');
  const knight=!!journeyBook().knight,dubbed=knight&&justDubbed;justDubbed=false;
  const words=dubbed?'The whole Round Table is waiting. Who\'s first?':fresh?'From your first move to your knighthood. Free, no account needed.'
-  :st.next?'Step '+(st.next.i+1)+' of '+st.steps.length+': '+st.next.title:'You\'ve completed this whole quest. Bravo!';
+  :st.next?'':'You\'ve completed this whole quest. Bravo!';
  const tile=(id,icon,title,text)=>'<button id="'+id+'" class="mentor-tile"><span class="mentor-icon" aria-hidden="true">'+icon+'</span><span><strong>'+title+'</strong>'+(text?'<small>'+text+'</small>':'')+'</span><span aria-hidden="true">›</span></button>';
  return `<section class="mentor-room">
  <div class="welcome">
   <div class="welcome-copy">
    <div class="welcome-name">Sir Chesselot <span>·</span> Your chess coach</div>
    <h1>${dubbed?'Arise, <em>Sir Knight!</em>':'Welcome to <em>Chesselot</em>'}</h1>
-   <p>${esc(words)}</p>
+   ${words?'<p>'+esc(words)+'</p>':''}
    <div class="welcome-actions">${actions}</div>
    ${fresh?'<div class="welcome-links">'+btn('ridderPlay','Or just play a game ›','ghost')+'</div>':'<div class="welcome-links">'+(knight?btn('knightOff','Back to the Merry Band','ghost'):btn('chooseKnight','I\'m already a knight ›','ghost'))+'</div>'}
   </div>
@@ -3974,6 +3990,22 @@ function homeKnightHTML(){
   +'<p class="joust-record">'+(best?'<strong>'+best+'</strong> is your record':'')+'</p>'+btn('joustStart','Mount up!')+'</section>'
   +'<section class="panel parchment"><h2>The Final Battle</h2><div class="final-foe">'+ridderPortrait(ridderBeaten()?'impressed':'listen','begin-ridder')+'<p>'+(ridderBeaten()?'You beat me at full strength!':'Even Magnus himself wouldn\'t win this!')+'</p></div>'+btn('finalStart',ridderBeaten()?'Challenge me again':'Challenge Sir Chesselot')+'</section></div>';
 }
+/* Wijs een figuur aan (of ga er met Tab naartoe) en het zegt zelf iets. */
+let saidBy='';
+function foeSays(e){
+ if(e.type==='pointerover'&&e.pointerType!=='mouse')return;
+ const b=e.target?.closest?.('[data-home-bot],[data-opponent]'),id=b?(b.dataset.homeBot||b.dataset.opponent):'';
+ if(id===saidBy)return;saidBy=id;const bot=bots[id];if(!bot)return;
+ const lines=[...bot.hello,...bot.idle],line=lines[Math.floor(Math.random()*lines.length)],row=b.closest('.home-bots');
+ if(row){
+  const say=row.querySelector('.home-bot-say');if(say)say.innerHTML='<strong>'+esc(bot.short||bot.name)+':</strong> <q>'+esc(line)+'</q>';
+  row.querySelectorAll('[data-home-bot]').forEach(x=>{const on=x===b,face=x.querySelector('.bot-face');x.classList.toggle('host',on);if(face)face.src=botSrc(x.dataset.homeBot,on?'blij':'rest')});return;
+ }
+ const grid=b.closest('.opponent-grid');if(!grid)return;
+ let say=grid.nextElementSibling;if(!say?.classList.contains('foe-says')){say=document.createElement('p');say.className='foe-says home-bot-say';grid.after(say)}
+ say.innerHTML='<strong>'+esc(bot.short||bot.name)+':</strong> <q>'+esc(line)+'</q>';
+}
+if(typeof document!=='undefined'&&document.addEventListener)for(const t of ['pointerover','focusin'])document.addEventListener(t,foeSays);
 /* Altijd zichtbaar: wisselen tussen de bots en het hof, zonder je weg of voortgang te veranderen. */
 function foeTabsHTML(){return '<div class="foe-tabs" role="group" aria-label="Choose your opponents">'+[[false,'blub','The Merry Band','Loud, silly and never boring'],[true,'zwart','The Round Table','Polite, serious and in bed by ten']].map(([k,id,t,sub])=>'<button type="button" data-foes="'+(k?1:0)+'" aria-pressed="'+(k===isKnight())+'">'+botFace(id)+'<span>'+t+'<small>'+sub+'</small></span></button>').join('')+'</div>'}
 function bindFoeTabs(redraw){document.querySelectorAll('[data-foes]').forEach(x=>x.onclick=()=>{

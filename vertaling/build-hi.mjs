@@ -43,12 +43,15 @@ function recolor(css){return css.replace(/#([0-9a-f]{6}|[0-9a-f]{3})([0-9a-f]{2}
  if(h.length===3)h=[...h].map(x=>x+x).join('');const [r,g,b]=[0,2,4].map(i=>parseInt(h.slice(i,i+2),16)/255),mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn;if(d<.02)return all;
  const sat=d/(1-Math.abs(2*l-1)),hue=60*(mx===r?((g-b)/d+6)%6:mx===g?(b-r)/d+2:(r-g)/d+4);if(hue<150||hue>260||(l>.45&&l<.68&&sat>.45))return all;
  const H=l<.5?318:330,S=Math.min(1,l<.5?sat*1.12:sat*.7),L=l<.5?l*1.02:l,c=(1-Math.abs(2*L-1))*S,x=c*(1-Math.abs(H/60%2-1)),m=L-c/2,v=[c,0,x].map(z=>Math.round((z+m)*255).toString(16).padStart(2,'0')).join('');return '#'+v+al})}
+/* Het nieuws wordt elke dag buiten deze bouw bijgewerkt: een bestaand bestand blijft staan. */
+const nieuws=fs.existsSync(O+'news.json')?fs.readFileSync(O+'news.json','utf8'):null;
 fs.rmSync(O,{recursive:true,force:true});fs.mkdirSync(O+'assets/fonts',{recursive:true});
 const css=s=>recolor(s).replace(/Almendra/g,'Yatra One').replace(/almendra-700\.woff2/g,'yatra-one-latin.woff2');
 for(const f of ['pwa-icon-180.png','pwa-icon-192.png','pwa-icon-512.png','pwa-icon-maskable-512.png','schaakkentekens.webp'])fs.copyFileSync(R+'assets/'+f,O+'assets/'+f);
 fs.cpSync(R+'assets/bots',O+'assets/bots',{recursive:true});fs.cpSync(R+'vertaling/hi-assets',O+'assets',{recursive:true});fs.cpSync(R+'vendor',O+'vendor',{recursive:true});
 fs.copyFileSync(R+'lesspellen.mjs',O+'lesspellen.mjs');fs.writeFileSync(O+'beginner.css',css(fs.readFileSync(R+'beginner.css','utf8')));fs.writeFileSync(O+'site-info.css',css(fs.readFileSync(R+'site-info.css','utf8')));
 for(const f of ['manifest.webmanifest','news.json','about.html','privacy.html'])fs.writeFileSync(O+f,N(fs.readFileSync(R+'vertaling/hi-paginas/'+f,'utf8')));
+if(nieuws)fs.writeFileSync(O+'news.json',nieuws);
 fs.writeFileSync(O+'cloud.mjs','// Chess Mahal werkt zonder accounts: er gaat niets naar een server.\nexport class Cloud{constructor(){this.session=null}store(){}request(){return Promise.reject(Error("geen account"))}}\n');
 const KEYS=[[/marc-schaakacademie-v1/g,'chessmahal-v1']];
 for(const f of ['beginners.mjs','openings.mjs','ridders.mjs','stockfish-client.mjs']){let s=fs.readFileSync(R+f,'utf8');for(const [a,b] of KEYS)s=s.replace(a,b);
@@ -63,7 +66,7 @@ const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64'),T=N(
 let top=h.slice(0,m.index);const st=top.indexOf('<style>'),en=top.lastIndexOf('</style>');
 const head='<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#3a1230"><meta name="referrer" content="no-referrer">'
  +'<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; connect-src \'self\'; worker-src \'self\'; script-src \'self\' \'wasm-unsafe-eval\' \''+hash+'\'; style-src \'self\' \'unsafe-inline\'; img-src \'self\' data:; object-src \'none\'; base-uri \'none\'; form-action \'none\'">'
- +'<title>'+T+'</title><meta name="description" content="'+DS+'"><link rel="canonical" href="'+U+'"><meta property="og:type" content="website"><meta property="og:site_name" content="Chess Mahal"><meta property="og:locale" content="hi_IN"><meta property="og:title" content="'+T+'"><meta property="og:description" content="'+DS+'"><meta property="og:image" content="'+U+'assets/pwa-icon-512.png">'
+ +'<title>'+T+'</title><meta name="description" content="'+DS+'"><link rel="canonical" href="'+U+'"><link rel="alternate" hreflang="nl" href="https://schaakacademie.be/"><link rel="alternate" hreflang="en" href="https://schaakacademie.be/en/"><link rel="alternate" hreflang="es" href="https://schaakacademie.be/es/"><link rel="alternate" hreflang="hi" href="https://schaakacademie.be/hi/"><link rel="alternate" hreflang="x-default" href="https://schaakacademie.be/en/"><meta property="og:type" content="website"><meta property="og:site_name" content="Chess Mahal"><meta property="og:locale" content="hi_IN"><meta property="og:title" content="'+T+'"><meta property="og:description" content="'+DS+'"><meta property="og:image" content="'+U+'assets/pwa-icon-512.png">'
  +'<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Chess Mahal"><link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/fonts/yatra-one-devanagari.woff2"><link rel="icon" type="image/png" sizes="96x96" href="./assets/ridder-icon-blue.png">';
 const style=css(top.slice(st+7,en).replace(/<\/style>[\s\S]*?<style[^>]*>/g,'\n'));
 top=head+'<style>'+style+'</style><link rel="stylesheet" href="./beginner.css"><link rel="stylesheet" href="./site-info.css"><style id="chessmahal">'+N(fs.readFileSync(R+'vertaling/chessmahal.css','utf8'))+'</style></head>'
