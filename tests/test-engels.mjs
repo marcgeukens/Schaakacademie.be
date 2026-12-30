@@ -4,7 +4,7 @@ const R=new URL('../',import.meta.url),rd=f=>readFileSync(new URL(f,R),'utf8'),s
 const nl=rd('index.html'),en=rd('en/index.html'),data=h=>JSON.parse(/const DATA=(.*?);?\n/.exec(scr(h))[1]);
 assert(en.includes("'sha256-"+createHash('sha256').update(scr(en)).digest('base64')+"'"),'CSP klopt niet: bouw opnieuw');
 const a=data(nl).all,b=data(en).all;assert.equal(a.length,b.length);a.forEach((q,i)=>{for(const k of ['id','fen','mod'])assert.equal(q[k],b[i][k]);assert.deepEqual(q.answers,b[i].answers)});
-for(const m of en.matchAll(/(?:src|href)="(\.\.?\/[^"?#]*)/g))assert(existsSync(new URL('en/'+m[1],R)),m[1]);
+for(const m of en.matchAll(/(?:src|href)="(\.\.?\/[^"?#]*)/g))assert(m[1].includes("'+")||existsSync(new URL('en/'+m[1],R)),m[1]);
 const {ridders:x}=await import('../ridders.mjs'),{ridders:y}=await import('../en/ridders.mjs');
 for(const id in x)for(const k in x[id])if(Array.isArray(x[id][k])){assert.equal(x[id][k].length,y[id][k].length);x[id][k].forEach((t,i)=>assert.equal(t.includes('{stuk}'),y[id][k][i].includes('{stuk}'),id+' '+k))}
 console.log('PASS Engelse site: '+b.length+' oefeningen gelijk aan het Nederlands');

@@ -1,0 +1,28 @@
+
+/* Chesselot (Engels): kasteel bij maanlicht achter de grote coach */
+body{background:#142040 radial-gradient(circle at 50% -10%,#2c4478 0,transparent 60%) no-repeat}
+.mahal-hero{background-color:#14264f;background-position:60% 100%}
+.mahal-hero h1{text-shadow:0 3px 0 #0a1433,0 6px 18px #050b1c}.mahal-hero h1 em{color:#ffe09a}
+.nav-symbol{letter-spacing:0}
+#main .mahal-link{color:#b8c4e0}
+@media(max-width:720px){.mahal-hero{background-position:78% 100%}}
+
+/* Rustiger dan het Indiase paleis: zachte kleuren, goud als enige accent */
+.nav-symbol{font-family:inherit!important;color:#e6b557}
+#main .pic-tile{box-shadow:0 4px 0 #0a1433,inset 0 1px 0 #ffffff2e;border-radius:20px}
+#main .pic-tile.k1{background:linear-gradient(#2f7d74,#1f5a58)}#main .pic-tile.k2{background:linear-gradient(#c08a35,#94611f)}#main .pic-tile.k3{background:linear-gradient(#4a68b8,#324a90)}#main .pic-tile.k4{background:linear-gradient(#a34a58,#7a3042)}
+.pic-tile strong{text-shadow:0 1px 0 #0005}
+.sheru-card,#main .find-old{background:linear-gradient(100deg,#2f4a80,#1c2f5a);border:2px solid #e6b557}
+#main .find-fact{background:linear-gradient(120deg,#2f7d74,#1f5a58);border-color:#7fc4b8}
+.mahal-hero,.mahal-hero h1{letter-spacing:0}.mahal-hero{border-width:2px}
+.mahal-hero{min-height:clamp(230px,21vw,320px)}#main .pic-tile .sheru .ridder-sprite{background-color:#1c2f5a!important}
+#main .opponent-grid.big{grid-template-columns:repeat(8,minmax(0,1fr))}#main .opponent-grid.big button strong{overflow-wrap:anywhere}
+@media(min-width:721px){.pic-tile img,#main .pic-tile .sheru .ridder-sprite,.pic-tile .sheru{width:min(100%,112px)!important}}
+@media(min-width:721px) and (max-width:1100px){#main .opponent-grid.big{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:720px){
+ .mahal-hero{height:41vw;min-height:0}.mahal-say{margin-bottom:11vw}
+ .pic-grid{gap:10px;margin:10px 0 16px}#main .pic-tile{padding:8px 6px 9px}.pic-tile img,.pic-tile .sheru{width:min(52%,96px)!important}.pic-tile strong{font-size:23px;margin-top:3px}.pic-tile small{font-size:13.5px}
+ #main .opponent-grid.big{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}#main .opponent-grid.big button{padding:5px 3px 8px}#main .opponent-grid.big button strong{font-size:13px}#main .opponent-grid.big button:last-child{grid-column:auto!important}
+}
+@media(max-width:720px){#main .foe-keuze button{flex-direction:row!important;align-items:center;text-align:left;gap:8px;padding:7px 8px!important;min-height:64px}#main .foe-keuze img{width:44px!important;height:44px!important;flex:none}#main .foe-keuze button>span{min-width:0;font-size:14px;line-height:1.25}}
+@media(max-width:720px){.mahal-hero{height:auto;max-height:none;padding-bottom:0;justify-content:flex-start}.mahal-hero h1{line-height:1.05!important}.mahal-coach{position:relative;margin:2px 0 -4px -12px}.mahal-say{margin-bottom:34px}#main .mahal-coach .ridder-sprite,#main .mahal-coach .mentor-portrait.ridder-sprite{width:31vw!important;height:31vw!important;max-width:150px;max-height:150px}}
