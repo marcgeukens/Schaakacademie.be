@@ -3,6 +3,7 @@ const P=`होम|Home
 सीखो|Learn
 खेलो|Play
 मेला|Mela
+अभ्यास|Train
 खोजो|Discover
 इनाम|Prizes
 आज की पहेली|Puzzle of the day

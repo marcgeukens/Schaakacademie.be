@@ -125,7 +125,7 @@ export const liam={stars:3,level:0,wild:.1,miss:.3,slip:.25,missMate:.1,his:'his
  undo:['Go on, try again. Fair\'s fair.'],ahead:['I\'m ahead! I\'m telling everybody!'],behind:['I\'m a bit behind. But knights like it exciting.'],
  poke:['Haha, that tickles!','Hey, hands off my sword!','Want to know a secret? The queen is the boss.']};
 /* Enkel in het Nederlands en het Engels: de prinses heeft hier een eigen naam. */
-export const prinses={name:'Princess Evangeline',short:'Evangeline',hello:['Evangeline is the name. But I\'m no angel on the chessboard.'],idle:['I won yesterday, I win today, and tomorrow is looking good too.','I\'m smiling nicely. That doesn\'t mean you\'re winning.']};
+export const prinses={name:'Princess Eva',short:'Eva',hello:['Eva is de naam. Blijf van mijn appel, en zeker van mijn dame.'],idle:['I\'m winning. Eva so slightly.','I\'m smiling nicely. That doesn\'t mean you\'re winning.']};
 /*LIAM-EINDE*/
 export const ridderMoods={
  joris:{lose:'blij',lost:'sip',poke:'blij',big:'schrik',youcrown:'schrik'},

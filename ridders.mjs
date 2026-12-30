@@ -124,7 +124,7 @@ export const liam={stars:3,level:0,wild:.1,miss:.3,slip:.25,missMate:.1,his:'zij
  undo:['Doe maar opnieuw. Eerlijk is eerlijk.'],ahead:['Ik sta voor! Dat ga ik aan iedereen vertellen!'],behind:['Ik sta een beetje achter. Maar ridders houden van spannend.'],
  poke:['Haha, dat kietelt!','Hé, afblijven van mijn zwaard!','Wil je een geheim weten? De dame is de baas.']};
 /* Enkel in het Nederlands en het Engels: de prinses heeft hier een eigen naam. */
-export const prinses={name:'Prinses van Ghisteren',short:'Van Ghisteren',hello:['Van Ghisteren is de naam. Maar ik ben niet van gisteren.'],idle:['Van Ghisteren vandaag, en morgen win ik ook.','Ik lach vriendelijk. Dat betekent niet dat u wint.']};
+export const prinses={name:'Prinses Eva',short:'Eva',hello:['Eva is de naam. Blijf van mijn appel, en zeker van mijn dame.'],idle:['Eva geduld, ik denk na.','Ik lach vriendelijk. Dat betekent niet dat u wint.']};
 /*LIAM-EINDE*/
 export const ridderMoods={
  joris:{lose:'blij',lost:'sip',poke:'blij',big:'schrik',youcrown:'schrik'},

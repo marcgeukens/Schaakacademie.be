@@ -6,6 +6,8 @@ import {TALEN} from './talen.mjs';
 
 const BRON = 'https://schaakacademie.be/';
 const CHESSELOT = 'https://chesselot.com/';
+// Pas op true zetten als https://chesselot.com echt opent; anders botst het taalmenu op een foutpagina.
+const MENU_NAAR_CHESSELOT = false;
 const chesselotTalen = new Set(['en', 'es', 'fr', 'de', 'pt', 'tr', 'ar', 'zh', 'yue']);
 const chesselotPaden = [...chesselotTalen].join('|');
 
@@ -64,7 +66,7 @@ export function werkSeoBij(root = fileURLToPath(new URL('../', import.meta.url))
     const module = rest.indexOf('<script type="module">');
     const voorSpel = (module < 0 ? rest : rest.slice(0, module)).replace(
      /<a\b[^>]*\bhreflang="[^"]+"[^>]*>/g,
-     tag => tag.replace(/\bhref="([^"]+)"/, (_, url) => `href="${voorkeursadres(url)}"`));
+     tag => tag.replace(/\bhref="([^"]+)"/, (_, url) => `href="${MENU_NAAR_CHESSELOT ? voorkeursadres(url) : url}"`));
     return kop + voorSpel + (module < 0 ? '' : rest.slice(module));
    });
   }

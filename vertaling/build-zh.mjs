@@ -1,7 +1,7 @@
 /* Bouwt de twee Chinese sites: /zh (vereenvoudigd Chinees, vasteland) en /yue (Kantonees, Hongkong), uit de Nederlandse bronbestanden.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-zh.mjs zh  en  node vertaling/build-zh.mjs yue
    Teksten: nl-zh.json / nl-yue.json, samengestelde zinnen: zh-zinnen.json (nummers = plaats in hi-zinnen.mjs). ω² of §² = tweede stuk of veld. */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
+import fs from 'node:fs';import {startLijst,startWoorden,startStijl,SPELLETJES} from './start.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
 const L=process.argv[2];if(!['zh','yue'].includes(L))throw Error('kies zh of yue');const Z=JSON.parse(fs.readFileSync(new URL('zh-zinnen.json',import.meta.url),'utf8'))[L];
 const T=JSON.parse(fs.readFileSync(new URL('zh-site.json',import.meta.url),'utf8'))[L];
 const rij=(P,n)=>P.map((x,i)=>Z[n+i]===undefined?null:[x[0],Z[n+i]]).filter(Boolean);
@@ -55,6 +55,7 @@ function build(){
  fs.mkdirSync(R+L,{recursive:true});
  for(const f of ['beginners.mjs','openings.mjs','ridders.mjs','cloud.mjs','stockfish-client.mjs']){
   let s=fs.readFileSync(R+f,'utf8');s=s.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');
+  if(f==='beginners.mjs')s=patch(s,SPELLETJES,f);
   if(f==='beginners.mjs')s=patch(s,[["const esc=s=>String(s??'')",FIX+"\nconst esc=s=>esFix(s??'')"],["'assets/bots/","'../assets/bots/"],['"assets/bots/','"../assets/bots/']].filter(([a])=>s.includes(a)),f);
   s=code(s).replace(/(from\s*')\.\/((?:config|engine|lesspellen)\.mjs)/g,'$1../$2').replace("new URL('./vendor/","new URL('../vendor/");
   fs.writeFileSync(R+L+'/'+f,'// Automatisch gebouwd met vertaling/build.mjs. Pas het Nederlandse bestand of nl-'+L+'.json aan.\n'+s);
@@ -62,12 +63,14 @@ function build(){
  let h=fs.readFileSync(R+'index.html','utf8');h=h.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
  const a=s.indexOf('function coachTalk(d,text){'),b=s.indexOf('function coachTalkAll(',a);
  s=patch(s,[
+  ...startLijst(L),
   ...rij(P1,'A'),...rij(P2,'B'),
   [/\/\^nl\[-_\]BE\/i/g,T.stem],[/\/\^nl\/i/g,T.stem],["esc=s=>String(s).replace(","esc=s=>esFix(s).replace("],[/^/,FIX+'\n'],  //["if(piece==='N')text=text.replace(/\\b([Dd])e paard/g,(_,c)=>c==='D'?'Het paard':'het paard').replace(/\\b([Dd])ie paard/g,'$1at paard').replace(/\\b(trouw|klein|onbewaakt|echt)e paard/g,'$1 paard');",""],
   ["'assets/bots/'","'../assets/bots/'"]
  ].filter(([x])=>true),'index.html');
  const a2=s.indexOf('function coachTalk(d,text){'),b2=s.indexOf('function coachTalkAll(',a2);s=s.slice(0,a2)+'/*COACH*/'+s.slice(b2);
  s=code(s).replace('/*COACH*/',()=>coachEN);
+ s=startWoorden(s,L,D);if(true)s=s.replace(/\n  \+newsLink\('https:\/\/blog\.frbe[^\n]*/,'').replace(/https:\/\/schaakbond\.nl\/spelers\/jeugd\/zoek-een-jeugdschaakclub\//,'https://directory.fide.com/list/member_federations/main').replace(/(newsLink\('https:\/\/directory\.fide\.com[^']*',)'[^']*'/,"$1'FIDE'");
  s=s.replace(/(src=\\?"|src="|url\()assets\//g,'$1../assets/').replace(/\.\/vendor\/stockfish\/NOTICE/g,'../vendor/stockfish/NOTICE').replace(/\.\/leren-schaken\.html/g,'./xue/').replace(/\.\/statistieken\.html/g,'../statistieken.html').replace(/\.\/wachtwoord\.html/g,'../wachtwoord.html');
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
  {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · ${T.hindi}</small></a></div>'`)}
@@ -88,7 +91,7 @@ function build(){
   .replace('<a href="./uitleg/">Schaakregels</a>','<a href="./xue/">'+T.regels+'</a>').replace('./privacy.html">Privacy<','./privacy.html">'+T.privacy+'<').replace('info@schaakacademie.be">Contact<','info@schaakacademie.be">'+T.contact+'<');
  top=top.replace('content="Schaakacademie.be"','content="Chesselot"').replace('"name":"Schaakacademie.be"','"name":"Chesselot"').replace('content="Schaakacademie"','content="Chesselot"')
   .replace('src="../assets/schaakacademie-wapen.webp" width="1000" height="131" alt="schaakacademie.be"','src="../assets/chesselot-logo.webp" width="760" height="180" alt="Chesselot"')
-  .replace('</head>','<style id="chesselot-zh">'+fs.readFileSync(R+'vertaling/'+T.css,'utf8')+'</style>\n</head>');
+  .replace('</head>','<style id="chesselot-zh">'+fs.readFileSync(R+'vertaling/'+T.css,'utf8')+startStijl(L,T.H[0],fs.readFileSync(R+'vertaling/'+T.css,'utf8'))+'</style>\n</head>');
  s=s.replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chesselot</p>');
  const h2='sha256-'+crypto.createHash('sha256').update(s).digest('base64');top=top.replace(hash,h2);
  fs.writeFileSync(R+L+'/index.html',top+'<script type="module">'+s+'</script>'+end);

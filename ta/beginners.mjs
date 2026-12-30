@@ -397,11 +397,21 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  el.querySelector('#boverview').onclick=overview;el.querySelector('#btheoryToggle')?.addEventListener('click',()=>{theoryOpen=!theoryOpen;if(theoryOpen&&!solved)assisted=true;const toggle=el.querySelector('#btheoryToggle');toggle.setAttribute('aria-expanded',String(theoryOpen));toggle.textContent=theoryOpen?'விளக்கத்தை மறை':'விளக்கத்தைப் பார்';el.querySelector('#btheoryText').hidden=!theoryOpen;});if(!isGame(q))el.querySelectorAll('[data-bs]').forEach(x=>x.onclick=()=>squareClick(+x.dataset.bs));el.querySelectorAll('[data-bchoice]').forEach(x=>x.onclick=()=>choose(+x.dataset.bchoice));el.querySelector('#bhint')?.addEventListener('click',help);el.querySelector('#bsolution')?.addEventListener('click',solution);el.querySelector('#bnext')?.addEventListener('click',next);el.querySelector('#bretry')?.addEventListener('click',()=>{load();render(false)});if(top)showTop();
  }
  /* De speelhoek onder de weg: elk spelletje met zijn gastheer en je beste kroontjes. */
- function gamesHTML(){
+ function gamePic(id,q){
+ const P=p=>pieceMarkup(p),cells=Array(9).fill(''),E=e=>'<b class="mini-emoji">'+e+'</b>';
+ if(q.kind==='coords'){cells[4]=E('🛸')}
+ else if(q.kind==='hunt'){const [mode,r]=huntLevels[id],list=r[0].split('|')[0].split(' ').map(x=>x[2]),hero=list.find(x=>x===x.toUpperCase()&&x!=='P')||'P';cells[6]=P(hero);
+  if(mode==='eat'){cells[2]=P('p');cells[4]=P('n');cells[0]=E('😋')}else if(mode==='sneak'){cells[2]=E('⭐');cells[1]=P('r')}else{cells[2]=E('⭐');cells[0]=E('⭐')}}
+ else if(id==='mat'){cells[1]=P('k');cells[4]=P('Q');cells[2]=E('💥')}
+ else if(id==='beginstelling'){cells[4]=P('P');cells[6]=P('N');cells[8]=P('B')}
+ else{cells[6]=P('K');cells[8]=P('R');cells[7]=E('↔️')}
+ return '<span class="mini-board" aria-hidden="true">'+cells.map((c,i)=>'<span class="'+(i%2?'d':'l')+'">'+c+'</span>').join('')+'</span>';
+}
+function gamesHTML(){
   const games=lessons.map((x,i)=>({x,i,q:x.items.at(-1)})).filter(g=>!g.x.pro),max=games.reduce((n,g)=>n+(g.q.rounds||0)*3,0),won=games.reduce((n,g)=>n+(progress.crowns?.[g.x.id]||0),0);
   return '<div class="games-head"><h2 id="gamesTitle">விளையாட்டு மூலை</h2><span>♛ '+won+' / '+max+' கிரீடங்கள்</span></div><p class="games-intro">நகர்வும் தவறும் குறைந்தால் கிரீடங்கள் கூடும்.</p><div class="games-grid">'
    +games.map(({x,i,q})=>{const n=progress.crowns?.[x.id]||0,top=(q.rounds||0)*3,done=!!progress.done[x.id+'-'+(x.items.length-1)],full=top?n===top:done;
-    return '<button type="button" class="game-card'+(full?' full':'')+'" data-game="'+i+'"><img src="./assets/bots/'+guests[x.id][0]+(full?'-blij':'')+'.svg" alt="" width="200" height="200" loading="lazy"><span><strong>'+esc(q.title)+'</strong><small>'+(top?'♛ '+n+' / '+top:done?'✓ ஆடியது':'இன்னும் ஆடவில்லை')+'</small></span></button>'}).join('')+'</div>';
+    return '<button type="button" class="game-card'+(full?' full':'')+'" data-game="'+i+'">'+gamePic(x.id,q)+'<span><strong>'+esc(q.title)+'</strong><small>'+(top?'♛ '+n+' / '+top:done?'✓ ஆடியது':'இன்னும் ஆடவில்லை')+'</small></span></button>'}).join('')+'</div>';
  }
  function playGame(i,finish){l=i;j=lessons[l].items.length-1;range={list:[l],at:0,finish};load();go('beginner')}
  /* Een willekeurig spelletje, liefst een dat nog geen kroontjes heeft. */

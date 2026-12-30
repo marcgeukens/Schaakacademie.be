@@ -6,5 +6,5 @@ const a=data(nl).all,b=data(hi).all;assert.equal(a.length,b.length);a.forEach((q
 const codes=s=>[...s.matchAll(/(?:\bid:|lesson\(|game\(|puzzles\(|recap\(|foe:|bot:|theme:|variant:|icon:|als:)'([^']*)'/g)].map(m=>m[1]);for(const f of ['beginners.mjs','ridders.mjs'])assert.deepEqual(codes(rd('es/'+f)),codes(rd(f)),f);
 const {ridders:x}=await import('../ridders.mjs'),{ridders:y}=await import('../es/ridders.mjs');for(const id in x)for(const k in x[id])if(Array.isArray(x[id][k])){assert.equal(x[id][k].length,y[id][k].length);x[id][k].forEach((t,i)=>assert.equal(/{stuk}/i.test(t),/{stuk}/i.test(y[id][k][i]),id+' '+k+i))}
 for(const f of readdirSync(new URL('es/',R)))if(/\.(html|mjs|css)$/.test(f)){const t=rd('es/'+f);assert(!/["'(]\.\.\//.test(t),f+' verwijst buiten de map');}
-for(const m of hi.matchAll(/(?:src|href)="(\.\/[^"?#]*)/g))if(!/statistieken|wachtwoord/.test(m[1]))assert(existsSync(new URL('es/'+m[1],R)),m[1]);
+for(const m of hi.matchAll(/(?:src|href)="(\.\/[^"?#]*)/g))if(!/statistieken|wachtwoord|'\+/.test(m[1]))assert(existsSync(new URL('es/'+m[1],R)),m[1]);
 console.log('PASS Spaans: '+b.length+' oefeningen gelijk aan het Nederlands, map staat los');

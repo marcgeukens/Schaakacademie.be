@@ -151,20 +151,20 @@ function newsPage(){
  $('#main').innerHTML='<h1 class="play-title">खोजो</h1><section class="find-card find-old"><h2>शतरंज भारत से आया!</h2><p>क़रीब 1500 साल पहले इसका नाम था <strong>चतुरंग</strong>।</p><div class="find-army">'+army.map(([k,t])=>'<span>'+pieceMarkup(k)+'<b>'+t+'</b></span>').join('')+'</div></section>'
   +'<button id="factGo" class="find-card find-fact"><span aria-hidden="true">💡</span><span><strong>क्या तुम जानते हो?</strong><span id="factText" aria-live="polite">'+facts[factAt]+'</span></span><b aria-hidden="true">↻</b></button>'
   +'<h2 class="find-title">भारत के सितारे</h2><div class="find-stars">'+stars.map(([e,n,t])=>'<div class="find-card"><span aria-hidden="true">'+e+'</span><strong>'+n+'</strong><small>'+t+'</small></div>').join('')+'</div>'
-  +'<h2 class="find-title">ताज़ा ख़बरें</h2><div class="find-news">'+freshNews(newsData.articles).map(a=>'<article class="find-card"><strong>'+esc(a.title)+'</strong><p>'+esc(a.summary)+'</p>'+newsLink(a.url,a.source)+'</article>').join('')+'</div>';
+  +'<h2 class="find-title">ताज़ा ख़बरें</h2><div class="find-news">'+freshNews(newsData.articles).map(a=>'<article class="find-card"><strong>'+esc(a.title)+'</strong><p>'+esc(a.summary)+'</p>'+newsLink(a.url,a.source)+'</article>').join('')+'</div><section class="find-card find-week">'+weeklyGame()+'</section>';
  bind('factGo',()=>{factAt=(factAt+1)%facts.length;$('#factText').textContent=facts[factAt]});
  if(!newsLoaded&&!newsLoading){newsLoading=true;fetch('./news.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{const v=cleanNews(d);if(v.articles.length)newsData=v}).catch(()=>{}).finally(()=>{newsLoaded=true;newsLoading=false;if(view==='news')newsPage()})}
 }
 function newsPageOld(){`;
 export const HOME=[
-["const links=[['home','Start','♞'],['duel','Spelen','♚'],['beginner','Leren','♟'],['training','Trainen','◎'],['news','Ontdek','✦'],['progress','Mijn voortgang','★']];","const links=[['home','होम','🏠'],['beginner','सीखो','📖'],['duel','खेलो','♞'],['mela','मेला','🎡'],['news','खोजो','🔎'],['progress','इनाम','🏆']];"],
+["const links=[['home','Start','♞'],['duel','Spelen','♚'],['beginner','Leren','♟'],['training','Trainen','◎'],['news','Ontdek','✦'],['progress','Mijn voortgang','★']];","const links=[['home','होम','🏠'],['beginner','सीखो','📖'],['duel','खेलो','♞'],['training','अभ्यास','🎯'],['news','खोजो','🔎'],['progress','इनाम','🏆']];"],
 ["(v==='progress'?'<span class=\"nav-long\">Mijn </span>voortgang':t)","t"],
 ["else if(view==='news')newsPage()","else if(view==='mela')melaPage();else if(view==='news')newsPage()"],
 ["function trackEvent(event,once=true){","function trackEvent(){}\nfunction trackEventOff(event,once=true){"],
 ["function home(){\n knightLook();","COACHHOME"],
-["$('#main').innerHTML='<div class=\"club-home\">'+foeTabsHTML(true)+coachHTML()+","$('#main').innerHTML='<div class=\"club-home\">'+foeTabsHTML(true)+mahalHTML()+'<a class=\"day-strip\" href=\"./uitleg/puzzel-van-de-dag.html\"><b aria-hidden=\"true\">♟</b><span><strong>आज की पहेली</strong><small>तीन कोशिशें। कर पाओगे?</small></span><i aria-hidden=\"true\">›</i></a>'+"],
+["$('#main').innerHTML='<div class=\"club-home\">'+foeTabsHTML(true)+coachHTML()+","$('#main').innerHTML='<div class=\"club-home\">'+foeTabsHTML(true)+mahalHTML()+'<a class=\"day-strip\" href=\"./uitleg/puzzel-van-de-dag.html\"><b aria-hidden=\"true\">♟</b><span><strong>आज की पहेली</strong><small>तीन कोशिशें। कर पाओगे?</small></span><i aria-hidden=\"true\">›</i></a>'+helpHTML()+"],
 ["bindCoach();bind('ridderPlay',()=>go('duel'));bind('gameGo',()=>beginner.openGame(()=>go('home')));","bindMahal();"],
-["duel=null;duelOpponent=x.dataset.homeBot;go('duel');","duel=null;duelOpponent=x.dataset.homeBot;duelStart(0,'w','auto','',duelOpponent);nav();"],
+["duel=null;duelOpponent=x.dataset.homeBot;go('duel');","duel=null;duelOpponent=x.dataset.homeBot;duelStart(0,'w',playPace,'',duelOpponent);nav();"],
 ["$('#main').innerHTML='<h1 class=\"duel-a11y-title\">Speel en leer met je coach</h1><div class=\"gamegrid duel-setup-grid\">'+opponentPickerHTML()+","if(playPage())return;$('#main').innerHTML='<h1 class=\"duel-a11y-title\">Speel en leer met je coach</h1><div class=\"gamegrid duel-setup-grid\">'+opponentPickerHTML()+"],
 ["()=>beginner.playGame(+x.dataset.game,()=>go('journey'))","()=>beginner.playGame(+x.dataset.game,()=>go('mela'))"],
 ["(book.knight&&st.track==='beter'?'':'<section class=\"panel games-corner\"","(true?'':'<section class=\"panel games-corner\""],
@@ -174,30 +174,41 @@ export const HOME=[
 ];
 const own=`
 /* ---- Chess Mahal ---- */
-let playColor='w';
+let playColor='w',playPace='auto';try{const v=localStorage.getItem('schaak-uitleg');if(['manual','off'].includes(v))playPace=v}catch{}
+/* Hoeveel uitleg: dezelfde drie keuzes als elders, kort opgeschreven en onthouden. */
+function paceHTML(){
+ const h=duelSetupChoices(),t=/aria-label="([^"]*)"/.exec(h)[1];
+ return '<div class="color-pick pace-pick" role="group" aria-label="'+t+'"><span>'+t+'</span>'+[...h.matchAll(/value="(\\w+)"[^>]*>([^<(]+)/g)].map(m=>'<button data-pace="'+m[1]+'" aria-pressed="'+(playPace===m[1])+'" title="'+esc(duelSetupExplanation(m[1]))+'">'+m[2].trim()+'</button>').join('')+'</div>';
+}
+/* Rij onder de grote knoppen: eigen partijen en een vraag aan de coach. */
+function helpHTML(){
+ const cards=readyPartyReviewCards().length;
+ return '<div class="mentor-dock home-extra"><button id="ownGo" class="mentor-tile"><span class="mentor-icon" aria-hidden="true">♟</span><span><strong>'+(cards?'Leer uit je eigen partijen':'Mijn partijen')+'</strong>'+(cards?'<small>'+(cards===1?'1 stelling staat klaar':cards+' stellingen staan klaar')+'</small>':'')+'</span><span aria-hidden="true">›</span></button>'+'<button id="mentorAsk" class="mentor-tile" aria-expanded="false" aria-controls="mentorTalk"><span class="mentor-icon" aria-hidden="true">?</span><span><strong>Vraag het De Ridder</strong></span><span aria-hidden="true">›</span></button></div><div id="mentorTalk" hidden class="mentor-talk"><div id="mentorAnswer" aria-live="polite"></div><div class="mentor-questions">'+btn('askPlan','Wat oefen ik best?','secondary')+btn('askMistakes','Hoe leer ik uit fouten?','secondary')+btn('askOpening','Welke opening kies ik?','secondary')+btn('askPlay','Hoe speel ik rustiger?','secondary')+'</div><p class="mentor-note">Mijn tips gebruiken je oefenresultaten en lokale schaaklogica. Geen externe chatdienst.</p>'+soundButton('soundHome')+'</div>';
+}
 function mahalHTML(){
- const st=journeyState(),hello=['आओ, खेलते हैं!','आज क्या सीखें?','तैयार हो?','शाबाश, तुम आ गए!'][Math.floor(Math.random()*4)];
+ const st=journeyState(),dubbed=!!journeyBook().knight&&justDubbed,hello=dubbed?'Het hele hof daagt je uit. Wie neem jij eerst?':['आओ, खेलते हैं!','आज क्या सीखें?','तैयार हो?','शाबाश, तुम आ गए!'][Math.floor(Math.random()*4)];justDubbed=false;
  const p=(id,img,t,s,k)=>'<button id="'+id+'" class="pic-tile '+k+'"><span class="pic-art">'+img+'</span><strong>'+t+'</strong><small>'+s+'</small></button>',b=x=>'<img src="assets/bots/'+x+'-blij.svg" alt="" width="200" height="200">';
  return '<section class="mahal-hero"><h1>शतरंज महल</h1><div class="mahal-coach">'+ridderPortrait('pleased','mentor-portrait')+'<p class="mahal-say">'+hello+'</p></div></section>'
   +'<div class="pic-grid">'+p('mLearn',b('oehoe'),'सीखो',st.started?'आगे बढ़ो':'पहली चाल से','k1')+p('mPlay','<span class="sheru">'+ridderPortrait('pleased','begin-ridder')+'</span>','खेलो',duel&&!duel.over?'बाज़ी जारी है':'विक्रम और दोस्त','k2')+p('mPuzzle',b('bliep'),'पहेली','रोज़ की पाँच','k3')+p('mMela',b('kwak'),'मेला','छोटे खेल','k4')+'</div>';
 }
-function bindMahal(){bind('mLearn',()=>{beginner.reset();go('journey')});bind('mPlay',()=>go('duel'));bind('mPuzzle',()=>continuation()?resume():startDaily());bind('mMela',()=>go('mela'))}
+function bindMahal(){bindCoach();bind('mLearn',()=>{beginner.reset();go('journey')});bind('mPlay',()=>go('duel'));bind('mPuzzle',()=>continuation()?resume():startDaily());bind('mMela',()=>go('mela'))}
 function melaPage(){
  $('#main').innerHTML='<section class="panel games-corner mela">'+beginner.gamesHTML()+'</section>';
  document.querySelectorAll('[data-game]').forEach(x=>x.onclick=()=>beginner.playGame(+x.dataset.game,()=>go('mela')));
 }
 function playPage(){
- const stars=['आसान','ठीक-ठाक','कठिन','बहुत कठिन'],lv=[0,1,2,4].filter(i=>duelLevels[i]);
+ const stars=['आसान','ठीक-ठाक','कठिन','बहुत कठिन'],lv=duelOrder,rec=recommendedDuelLevel();
  $('#main').innerHTML='<h1 class="play-title">किससे खेलोगे?</h1>'
-  +'<div class="color-pick" role="group" aria-label="मेरा रंग"><span>मेरा रंग</span>'+[['w','सफ़ेद','K'],['b','काला','k']].map(([c,t,k])=>'<button data-color="'+c+'" aria-pressed="'+(playColor===c)+'" aria-label="'+t+'">'+pieceMarkup(k)+'<b>'+t+'</b></button>').join('')+'<button id="setPick" class="set-pick" aria-label="मोहरे बदलो">'+pieceMarkup('R')+pieceMarkup('B')+'<b>↻</b></button></div>'
-  +'<section class="sheru-card">'+ridderPortrait('pleased','mentor-portrait')+'<div><h2>विक्रम उस्ताद</h2><div class="level-pick">'+lv.map((i,n)=>'<button data-level="'+i+'"><span aria-hidden="true">'+'⭐'.repeat(n+1)+'</span>'+stars[n]+'</button>').join('')+'</div></div></section>'
-  +foeTabsHTML()+'<div class="opponent-grid big">'+foes().map(id=>'<button data-opponent="'+id+'">'+botFace(id)+(botBeaten(id)?'<span class="bot-won" role="img" aria-label="हरा दिया">♛</span>':'')+'<strong>'+esc(bots[id].short||bots[id].name)+'</strong>'+botStars(bots[id].stars)+'</button>').join('')+'</div>'
-  +(isKnight()?'<div class="pic-grid two"><button id="joustStart" class="pic-tile k3"><span class="pic-emoji">🪁</span><strong>पतंग का पेंच</strong><small>तीन पतंगें</small></button><button id="finalStart" class="pic-tile k2"><span class="pic-emoji">👑</span><strong>महामुक़ाबला</strong><small>विक्रम, पूरी ताक़त</small></button></div>':'')
-  +(gameArchive().length?'<details class="my-games"><summary>मेरी बाज़ियाँ</summary>'+duelHistoryHTML()+'</details>':'');
+  +'<div class="color-pick" role="group" aria-label="मेरा रंग"><span>मेरा रंग</span>'+[['w','सफ़ेद','K'],['b','काला','k']].map(([c,t,k])=>'<button data-color="'+c+'" aria-pressed="'+(playColor===c)+'" aria-label="'+t+'">'+pieceMarkup(k)+'<b>'+t+'</b></button>').join('')+'<button id="setPick" class="set-pick" aria-label="मोहरे बदलो">'+pieceMarkup('R')+pieceMarkup('B')+'<b>↻</b></button></div>'+paceHTML()
+  +'<section class="sheru-card">'+ridderPortrait('pleased','mentor-portrait')+'<div><h2>विक्रम उस्ताद</h2><div class="level-pick">'+lv.map((i,n)=>'<button data-level="'+i+'"'+(i===rec?' class="rec"':'')+' title="'+esc(duelLevels[i].desc)+'"><span aria-hidden="true">'+'⭐'.repeat(n+1)+'</span>'+(stars[n]||esc(duelLevels[i].name))+'</button>').join('')+'</div></div></section>'
+  +foeTabsHTML()+'<div class="opponent-grid big">'+foes().map(id=>'<button data-opponent="'+id+'" title="'+esc(bots[id].about)+'">'+botFace(id)+(botBeaten(id)?'<span class="bot-won" role="img" aria-label="हरा दिया">♛</span>':'')+'<strong>'+esc(bots[id].short||bots[id].name)+'</strong>'+botStars(bots[id].stars)+'</button>').join('')+'</div>'
+  +(isKnight()?'<div class="pic-grid two"><button id="joustStart" class="pic-tile k3"><span class="pic-emoji">🪁</span><strong>पतंग का पेंच</strong><small>तीन पतंगें</small></button><button id="finalStart" class="pic-tile k2"><span class="pic-emoji strijd"></span><strong>महामुक़ाबला</strong><small>विक्रम, पूरी ताक़त</small></button></div>':'')
+  +(gameArchive().length?'<details class="my-games"><summary>मेरी बाज़ियाँ</summary>'+duelHistoryHTML()+'</details>':'')+'<p class="play-foot">'+soundButton('soundSetup')+'<span>Je tegenstander speelt automatisch. De analyse volgt na de partij. De schaakengine is gebaseerd op Stockfish. <a href="./vendor/stockfish/NOTICE.txt" target="_blank" rel="noopener noreferrer">Technische credits en licentie</a>. Speelsterktes zijn indicatief.</span></p>';
  document.querySelectorAll('[data-color]').forEach(x=>x.onclick=()=>{playColor=x.dataset.color;document.querySelectorAll('[data-color]').forEach(y=>y.setAttribute('aria-pressed',String(y===x)))});
- document.querySelectorAll('[data-level]').forEach(x=>x.onclick=()=>{duelOpponent='ridder';duelStart(+x.dataset.level,playColor,'auto');nav()});
- document.querySelectorAll('[data-opponent]').forEach(x=>x.onclick=()=>{duelOpponent=x.dataset.opponent;duelStart(0,playColor,'auto','',duelOpponent);nav()});
- bind('setPick',()=>{setPieces(!indianSet);duelPage()});bind('joustStart',startJoust);bind('finalStart',startFinal);bindFoeTabs(duelPage);bindDuelHistory();stockfish.warmup().catch(()=>{});return true;
+ document.querySelectorAll('[data-pace]').forEach(x=>x.onclick=()=>{playPace=x.dataset.pace;try{localStorage.setItem('schaak-uitleg',playPace)}catch{}document.querySelectorAll('[data-pace]').forEach(y=>y.setAttribute('aria-pressed',String(y===x)))});
+ document.querySelectorAll('[data-level]').forEach(x=>x.onclick=()=>{duelOpponent='ridder';duelStart(+x.dataset.level,playColor,playPace);nav()});
+ document.querySelectorAll('[data-opponent]').forEach(x=>x.onclick=()=>{duelOpponent=x.dataset.opponent;duelStart(0,playColor,playPace,'',duelOpponent);nav()});
+ bind('setPick',()=>{setPieces(!indianSet);duelPage()});bind('joustStart',startJoust);bind('finalStart',startFinal);bindFoeTabs(duelPage);bindSoundToggles();bindDuelHistory();stockfish.warmup().catch(()=>{});return true;
 }
 function home(){
  knightLook();`;

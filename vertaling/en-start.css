@@ -16,13 +16,16 @@ body{background:#142040 radial-gradient(circle at 50% -10%,#2c4478 0,transparent
 #main .find-fact{background:linear-gradient(120deg,#2f7d74,#1f5a58);border-color:#7fc4b8}
 .mahal-hero,.mahal-hero h1{letter-spacing:0}.mahal-hero{border-width:2px}
 .mahal-hero{min-height:clamp(230px,21vw,320px)}#main .pic-tile .sheru .ridder-sprite{background-color:#1c2f5a!important}
-#main .opponent-grid.big{grid-template-columns:repeat(8,minmax(0,1fr))}#main .opponent-grid.big button strong{overflow-wrap:anywhere}
+@media(min-width:1101px){#main .opponent-grid.big:has(button:nth-child(8)){grid-template-columns:repeat(8,minmax(0,1fr))}}#main .opponent-grid.big button strong{overflow-wrap:anywhere}
 @media(min-width:721px){.pic-tile img,#main .pic-tile .sheru .ridder-sprite,.pic-tile .sheru{width:min(100%,112px)!important}}
-@media(min-width:721px) and (max-width:1100px){#main .opponent-grid.big{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:721px) and (max-width:1100px){#main .opponent-grid.big:has(button){grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:720px){
  .mahal-hero{height:41vw;min-height:0}.mahal-say{margin-bottom:11vw}
  .pic-grid{gap:10px;margin:10px 0 16px}#main .pic-tile{padding:8px 6px 9px}.pic-tile img,.pic-tile .sheru{width:min(52%,96px)!important}.pic-tile strong{font-size:23px;margin-top:3px}.pic-tile small{font-size:13.5px}
- #main .opponent-grid.big{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}#main .opponent-grid.big button{padding:5px 3px 8px}#main .opponent-grid.big button strong{font-size:13px}#main .opponent-grid.big button:last-child{grid-column:auto!important}
+ #main .opponent-grid.big:has(button){grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}#main .opponent-grid.big button{padding:5px 3px 8px}#main .opponent-grid.big button strong{font-size:13px}#main .opponent-grid.big button:last-child{grid-column:auto!important}
 }
 @media(max-width:720px){#main .foe-keuze button{flex-direction:row!important;align-items:center;text-align:left;gap:8px;padding:7px 8px!important;min-height:64px}#main .foe-keuze img{width:44px!important;height:44px!important;flex:none}#main .foe-keuze button>span{min-width:0;font-size:14px;line-height:1.25}}
 @media(max-width:720px){.mahal-hero{height:auto;max-height:none;padding-bottom:0;justify-content:flex-start}.mahal-hero h1{line-height:1.05!important}.mahal-coach{position:relative;margin:2px 0 -4px -12px}.mahal-say{margin-bottom:34px}#main .mahal-coach .ridder-sprite,#main .mahal-coach .mentor-portrait.ridder-sprite{width:31vw!important;height:31vw!important;max-width:150px;max-height:150px}}
+/* ENGELS */
+#main .mahal-coach .ridder-sprite,#main .mahal-coach .mentor-portrait.ridder-sprite{width:clamp(150px,24vw,280px)!important;height:clamp(150px,24vw,280px)!important}
+@media(max-width:720px){#main .mahal-coach .ridder-sprite,#main .mahal-coach .mentor-portrait.ridder-sprite{width:36vw!important;height:36vw!important;max-width:170px;max-height:170px}}

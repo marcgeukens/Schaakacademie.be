@@ -1,7 +1,7 @@
 /* Bouwt de Spaanse site in /es (straks chesselot.com/es/) uit de Nederlandse bronbestanden.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-es.mjs
    Nieuwe Nederlandse zinnen zonder vertaling worden op het einde gemeld: zet ze in nl-es.json en bouw opnieuw. */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';
+import fs from 'node:fs';import {startLijst,startWoorden,startStijl,SPELLETJES} from './start.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';
 const R=new URL('../',import.meta.url).pathname,D=JSON.parse(fs.readFileSync(R+'vertaling/nl-es.json','utf8')),missing=new Map();
 const EN={pion:'peón',paard:'caballo',loper:'alfil',toren:'torre',dame:'dama',koning:'rey'};
 /* el torre -> la torre, dama negro -> dama negra. Zelfde regel tijdens het bouwen en op de pagina zelf. */
@@ -65,6 +65,7 @@ function build(){
  fs.mkdirSync(R+'es',{recursive:true});
  for(const f of ['beginners.mjs','openings.mjs','ridders.mjs','cloud.mjs','stockfish-client.mjs']){
   let s=fs.readFileSync(R+f,'utf8');s=s.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');
+  if(f==='beginners.mjs')s=patch(s,SPELLETJES,f);
   if(f==='beginners.mjs')s=patch(s,[["const esc=s=>String(s??'')",FIX+"\nconst esc=s=>esFix(s??'')"],["'assets/bots/","'../assets/bots/"],['"assets/bots/','"../assets/bots/']].filter(([a])=>s.includes(a)),f);
   s=code(s).replace(/(from\s*')\.\/((?:config|engine|lesspellen)\.mjs)/g,'$1../$2').replace("new URL('./vendor/","new URL('../vendor/");
   fs.writeFileSync(R+'es/'+f,'// Automatisch gebouwd met vertaling/build.mjs. Pas het Nederlandse bestand of nl-es.json aan.\n'+s);
@@ -72,6 +73,7 @@ function build(){
  let h=fs.readFileSync(R+'index.html','utf8');h=h.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
  const a=s.indexOf('function coachTalk(d,text){'),b=s.indexOf('function coachTalkAll(',a);
  s=patch(s,[
+  ...startLijst('es'),
   ["(names[captured]==='paard'?'het':'de')+' '+names[captured]","names[captured]"],
   ["(names[captured]==='paard'?'Dat ':'Die ')","'That '"],
   ["(good.text[2]?'is '+good.text[2]","(good.text[2]?good.text[2]"],
@@ -82,6 +84,7 @@ function build(){
  ].filter(([x])=>x!=="'nl-BE'"||s.includes(x)),'index.html');
  const a2=s.indexOf('function coachTalk(d,text){'),b2=s.indexOf('function coachTalkAll(',a2);s=s.slice(0,a2)+'/*COACH*/'+s.slice(b2);
  s=code(s).replace('/*COACH*/',()=>coachEN);
+ s=startWoorden(s,'es',D);
  s=s.replace(/(src=\\?"|src="|url\()assets\//g,'$1../assets/').replace(/\.\/vendor\/stockfish\/NOTICE/g,'../vendor/stockfish/NOTICE').replace(/\.\/leren-schaken\.html/g,'./aprende/').replace(/\.\/statistieken\.html/g,'../statistieken.html').replace(/\.\/wachtwoord\.html/g,'../wachtwoord.html');
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
  {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · Ajedrez en hindi</small></a></div>'`)}
@@ -102,7 +105,7 @@ function build(){
   .replace('<a href="./uitleg/">Schaakregels</a>','<a href="./aprende/">Reglas del ajedrez</a>').replace('./privacy.html">Privacy<','./privacy.html">Privacidad<').replace('info@schaakacademie.be">Contact<','info@schaakacademie.be">Contacto<');
  top=top.replace('content="Schaakacademie.be"','content="Chesselot"').replace('"name":"Schaakacademie.be"','"name":"Chesselot"').replace('content="Schaakacademie"','content="Chesselot"')
   .replace('src="../assets/schaakacademie-wapen.webp" width="1000" height="131" alt="schaakacademie.be"','src="../assets/chesselot-logo.webp" width="760" height="180" alt="Chesselot"')
-  .replace('</head>','<style id="chesselot-es">'+fs.readFileSync(R+'vertaling/chesselot-es.css','utf8')+'</style>\n</head>');
+  .replace('</head>','<style id="chesselot-es">'+fs.readFileSync(R+'vertaling/chesselot-es.css','utf8')+startStijl('es',9,fs.readFileSync(R+'vertaling/chesselot-es.css','utf8'))+'</style>\n</head>');
  s=s.replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chesselot</p>');
  const h2='sha256-'+crypto.createHash('sha256').update(s).digest('base64');top=top.replace(hash,h2);
  fs.writeFileSync(R+'es/index.html',top+'<script type="module">'+s+'</script>'+end);
