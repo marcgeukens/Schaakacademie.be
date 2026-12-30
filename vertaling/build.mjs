@@ -70,6 +70,7 @@ function build(){
   let s=fs.readFileSync(R+f,'utf8');
   if(f==='beginners.mjs')s=patch(s,SPELLETJES,f);
   if(f==='beginners.mjs')s=patch(s,[["'assets/bots/","'../assets/bots/"],['"assets/bots/','"../assets/bots/']].filter(([a])=>s.includes(a)),f);
+  if(f==='ridders.mjs')s=patch(s,[['Eva is de naam. Blijf van mijn appel, en zeker van mijn dame.','Eva is the name. Hands off my apple, and definitely off my queen.']],f);
   s=code(s).replace(/(from\s*')\.\/((?:config|engine|lesspellen)\.mjs)/g,'$1../$2').replace("new URL('./vendor/","new URL('../vendor/");
   fs.writeFileSync(R+'en/'+f,'// Automatisch gebouwd met vertaling/build.mjs. Pas het Nederlandse bestand of nl-en.json aan.\n'+s);
  }
@@ -92,7 +93,7 @@ function build(){
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
  {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · Chess in Hindi</small></a></div>'`)}
  s=dagLinks(s,'en');
- s=clubs(s,'en');if(!s.includes("short:'Eva'"))throw Error('Eva');s=s.replace("short:'Eva'","short:'Princess Eva'");const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
+ s=clubs(s,'en');const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
  h=zetTaal(h,'en');{const m2=/<script type="module">([\s\S]*?)<\/script>/.exec(h);m.index=m2.index}
  let top=h.slice(0,m.index),end=h.slice(m.index+m[0].length);top=dagLinks(top,'en');end=dagLinks(end,'en');
  top=top.replace(/'sha256-[^']+'/,"'"+hash+"'").replace('<html lang="nl">','<html lang="en">')

@@ -1,6 +1,6 @@
 // Automatisch gebouwd met vertaling/build.mjs. Pas het Nederlandse bestand of nl-en.json aan.
-import {SUPABASE_URL, SUPABASE_KEY} from '../config.mjs?v=c6f192fc';
-import {mergeRun} from '../engine.mjs?v=824d47ce';
+import {SUPABASE_URL, SUPABASE_KEY} from './config.mjs?v=c6f192fc';
+const mergeRun=a=>a;
 const SESSION_KEY='liam-dagmissie-session-v2';
 export class Cloud {
   constructor(sessionKey=SESSION_KEY){this.sessionKey=sessionKey;try{this.session=JSON.parse(localStorage.getItem(this.sessionKey));}catch{this.session=null;}this.refreshing=null;}
