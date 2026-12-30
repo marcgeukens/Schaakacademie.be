@@ -61,14 +61,15 @@ const itemVraag=x=>({k:'vraag',fen:x.f||BEGIN,prompt:x.p,goed:x.a||null,keuze:x.
 const kanaal=c=>'klas-'+c,b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))),ub64=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0)),ALG={name:'ECDSA',namedCurve:'P-256'},HA={name:'ECDSA',hash:'SHA-256'};
 const vinger=async pub=>b64(await crypto.subtle.digest('SHA-256',ub64(pub))).replace(/[^A-Za-z0-9]/g,'').slice(0,8);
 /* Alle verbindingen van het platform bezet? Dan zeggen we dat ook zo, en proberen we het rustig opnieuw. */
-let DRUK=false;const TEVEEL=/too_many|RateLimit/i,druk=a=>{if(DRUK!==a){DRUK=a;K?leraar():leerling()}};
+/* DRUK 1 = de server zegt zelf dat het vol is. 2 = de verbinding wordt twee keer na elkaar al aan de deur geweigerd (zo gaat het meestal als alles bezet is, de browser krijgt dan geen reden te zien) terwijl internet wel werkt. */
+let DRUK=0;const TEVEEL=/too_many|RateLimit/i,drukTekst=()=>DRUK===1?T.druk:T.geenlijn,druk=a=>{if(DRUK!==a){DRUK=a;K?leraar():leerling()}};
 /* Eén levende verbinding die luistert op één kanaal. */
 function luister(topic,krijg,klaar){
- let w=null,hart=0,klok=0,ref=0,wacht=1000,dicht=false;const R='realtime:'+topic,stuur=(t,event,payload)=>{if(w?.readyState===1)w.send(JSON.stringify({topic:t,event,payload,ref:String(++ref)}))};
- const open=()=>{ref=0;try{w=new WebSocket(D.ws)}catch{return}const ik=w;
-  w.onopen=()=>{wacht=1000;stuur(R,'phx_join',{config:{broadcast:{ack:false,self:false},presence:{key:''},postgres_changes:[],private:false}});hart=setInterval(()=>stuur('phoenix','heartbeat',{}),25000)};
-  w.onmessage=e=>{let b;try{b=JSON.parse(e.data)}catch{return}if(b.event!=='broadcast'&&b.payload?.status==='error'&&TEVEEL.test(e.data)){druk(true);wacht=10000;return ik.close()}if(b.topic!==R)return;if(b.event==='phx_reply'&&b.ref==='1'&&b.payload?.status==='ok'){druk(false);return klaar?.()}if(b.event==='broadcast'&&b.payload?.payload)krijg(b.payload.payload)};
-  w.onclose=()=>{clearInterval(hart);if(!dicht&&ik===w){klok=setTimeout(open,wacht+Math.random()*600);wacht=Math.min(wacht*2,20000)}}};open();
+ let w=null,hart=0,klok=0,ref=0,wacht=1000,mis=0,dicht=false;const R='realtime:'+topic,stuur=(t,event,payload)=>{if(w?.readyState===1)w.send(JSON.stringify({topic:t,event,payload,ref:String(++ref)}))};
+ const open=()=>{ref=0;let was=false;try{w=new WebSocket(D.ws)}catch{return}const ik=w;
+  w.onopen=()=>{was=true;mis=0;wacht=1000;stuur(R,'phx_join',{config:{broadcast:{ack:false,self:false},presence:{key:''},postgres_changes:[],private:false}});hart=setInterval(()=>stuur('phoenix','heartbeat',{}),25000)};
+  w.onmessage=e=>{let b;try{b=JSON.parse(e.data)}catch{return}if(b.event!=='broadcast'&&b.payload?.status==='error'&&TEVEEL.test(e.data)){druk(1);wacht=10000;return ik.close()}if(b.topic!==R)return;if(b.event==='phx_reply'&&b.ref==='1'&&b.payload?.status==='ok'){druk(0);return klaar?.()}if(b.event==='broadcast'&&b.payload?.payload)krijg(b.payload.payload)};
+  w.onclose=()=>{clearInterval(hart);if(!dicht&&ik===w){if(!was&&++mis>1&&!DRUK&&navigator.onLine)fetch(D.app+'klas.json',{method:'HEAD',cache:'no-store'}).then(r=>{if(r.ok&&mis>1&&!dicht&&!DRUK)druk(2)}).catch(()=>{});klok=setTimeout(open,wacht+Math.random()*600);wacht=Math.min(wacht*2,20000)}}};open();
  return {stuur:p=>stuur(R,'broadcast',{type:'broadcast',event:'k',payload:p}),aan:()=>w?.readyState===1,sluit(){dicht=true;clearTimeout(klok);clearInterval(hart);w?.close()},wek(){if(w?.readyState>1){clearTimeout(klok);open()}}};
 }
 const naarLeraar=(c,p)=>fetch(D.post,{method:'POST',headers:{apikey:D.sleutel,Authorization:'Bearer '+D.sleutel,'Content-Type':'application/json'},body:JSON.stringify({messages:[{topic:kanaal(c)+'-in',event:'k',payload:p,private:false}]})}).then(r=>r.ok).catch(()=>false);
@@ -139,7 +140,7 @@ function leraar(){
  else if(s.k==='duoklaar')paneel='<h2>'+(s.pion?'♟ '+esc(D.pion.t):T.duo)+'</h2><p>'+(s.pion?esc(D.pion.d):T.duo2)+'</p>'+knop('kDuo',T.duo,'hoofd');
  else if(s.k==='zelf')paneel='<h2>'+T.zelf+'</h2><p>'+T.zelf2+'</p>';
  const les=K.les?'<nav class="kl-stappen"><strong>'+esc(lesTitel(K.les))+'</strong><div>'+K.stappen.map((x,i)=>'<button type="button" data-stap="'+i+'" class="'+(i===K.i?'aan':i<K.i?'af':'')+'" title="'+esc(x.op?T.opfris:{uitleg:T.uitleg,vraag:T.vraag,race:T.race,zelf:T.zelf,duo:T.duo,slot:T.slot}[x.k])+'">'+(x.op?'↺':{uitleg:'i',vraag:'?',race:'🐎',zelf:'✎',duo:'⚔',slot:'★'}[x.k])+'</button>').join('')+'</div><div class="kl-rij">'+knop('kVorige','‹ '+T.vorige)+(K.i<K.stappen.length-1?knop('kVolgende',T.volgende+' ›',s.k==='vraag'&&!s.toon?'':'hoofd'):knop('kKlaar',T.klaar,'hoofd'))+'</div></nav>':'';
- el.innerHTML='<div class="kl-leraar'+(K.teken==='zetop'&&s.k==='bord'?' opzet':'')+'"><div class="kl-links">'+bord+'</div><div class="kl-rechts">'+(DRUK?'<p class="kl-vak kl-staat fout">'+T.druk+'</p>':'')+qrKlein+les+(paneel?'<section class="kl-vak">'+paneel+'</section>':'')
+ el.innerHTML='<div class="kl-leraar'+(K.teken==='zetop'&&s.k==='bord'?' opzet':'')+'"><div class="kl-links">'+bord+'</div><div class="kl-rechts">'+(DRUK?'<p class="kl-vak kl-staat fout">'+drukTekst()+'</p>':'')+qrKlein+les+(paneel?'<section class="kl-vak">'+paneel+'</section>':'')
   +'<details id="kdLes" class="kl-vak"'+(open==='kdLes'||!K.les&&!s.vrij&&!open&&s.k==='wacht'?' open':'')+'><summary>'+T.kies+'</summary><div class="kl-niveaus">'+T.niveaus.map((n,i)=>'<button type="button" data-niv="'+i+'" class="'+(i===K.niveau?'aan':'')+'" title="'+n+'" aria-label="'+(i+1)+'. '+n+'">'+(i+1)+'</button>').join('')+'</div><p class="kl-niv">'+(K.niveau+1)+' · '+T.niveaus[K.niveau]+'</p><ol class="kl-lessen">'+PLAN[K.niveau].map((c,i)=>'<li><button type="button" data-les="'+c+'" data-vorige="'+(PLAN[K.niveau][i-1]||(K.niveau?PLAN[K.niveau-1].at(-1):''))+'" class="'+(K.les===c?'aan':'')+'">'+esc(lesTitel(c))+'</button></li>').join('')+'</ol></details>'
   +(D.openingen?'<details id="kdOp" class="kl-vak"'+(open==='kdOp'?' open':'')+'><summary>'+D.openingen+'</summary>'+[...new Set(Object.keys(BOEK.opening).map(k=>k.split('-')[0]))].map(f=>{const l=Object.keys(BOEK.opening).filter(k=>k.split('-')[0]===f);return '<p class="kl-opening">'+(BOEK.opening[l[0]].w==='w'?'♙':'♟')+' '+esc(BOEK.opening[l[0]].g||'')+'</p><ol class="kl-lessen">'+l.map(k=>'<li><button type="button" data-les="op:'+k+'" data-vorige="" class="'+(K.les==='op:'+k?'aan':'')+'">'+esc(BOEK.opening[k].t)+'</button></li>').join('')+'</ol>'}).join('')+'</details>':'')
   +'<details id="kdMeer" class="kl-vak"'+(open==='kdMeer'?' open':'')+'><summary>'+T.samen+'</summary><div class="kl-rij">'+knop('kVrij','♟ '+T.vrij)+knop('kDuo2','⚔ '+T.duo)+knop('kPion','♟ '+esc(D.pion.t))+'</div><p>🐎 '+T.race+'</p><div class="kl-rij">'+Object.keys(BOEK.thema).map(k=>'<button type="button" class="kl-knop" data-racethema="'+k+'">'+esc(BOEK.thema[k].t)+'</button>').join('')+'</div></details>'
@@ -201,7 +202,7 @@ const goedOp=s=>s.keuze?L.ant!==''&&+L.ant===s.juist:(s.goed||[]).includes(L.ant
 function nieuweRace(){const R=L.race,o=BOEK.thema[L.s.th].l[L.s.l[R.i%L.s.l.length]];R.o=o;R.pos=parse(o.f);L.kies=null;R.fout=0;slaOp('schaakklas-race',{x:R.x,i:R.i,p:R.p,eind:R.eind})}
 function leerling(){
  if(!L)return;bezig(true);const s=L.s,ik='<div class="kl-ik"><img src="'+prent(mij.f)+'" alt=""><strong>'+esc(heet(mij))+'</strong></div>';let h='';
- if(!s)h='<div class="kl-vak midden"><p class="kl-groot">'+(DRUK?T.druk:Date.now()-L.sinds>6500?T.nietgevonden:T.zoek)+'</p>'+(Date.now()-L.sinds>6500?knop('lOpnieuw',T.andere,'hoofd'):'')+'</div>';
+ if(!s)h='<div class="kl-vak midden"><p class="kl-groot">'+(DRUK?drukTekst():Date.now()-L.sinds>6500?T.nietgevonden:T.zoek)+'</p>'+(Date.now()-L.sinds>6500?knop('lOpnieuw',T.andere,'hoofd'):'')+'</div>';
  else if(s.k==='bord'){h='<div class="kl-links">'+bordHTML(veilig(s.fen),{laatst:(s.laatst||[]).filter(nr),kleur:(s.kleur||[]).filter(nr),pijl:(s.pijl||[]).filter(p=>nr(p[0])&&nr(p[1]))})+'</div><div class="kl-rechts"><section class="kl-vak">'+(s.titel?'<h2>'+esc(s.titel)+'</h2>':'')+'<p class="kl-groot">'+esc(s.tekst||T.kijk)+'</p></section>'+ik+'</div>'}
  else if(s.k==='vraag'){
   const p0=veilig(s.fen),z=L.ant,af=s.toon,mz=!af&&z.length>2?legal(p0).find(m=>code(m)===z):null,p=mz?{...play(p0,mz),c:p0.c}:p0,doel=!af&&!mz&&L.kies!==null&&!s.tik?legal(p).filter(m=>m.f===L.kies).map(m=>m.t):[],goed=af?(s.goed||[]).flatMap(g=>[idx(g),...(g.length>2?[idx(g.slice(2))]:[])]):[];
@@ -216,7 +217,7 @@ function leerling(){
  else if(s.k==='vol')h='<div class="kl-vak midden"><p class="kl-groot">'+T.vol+'</p>'+knop('lOpnieuw',T.andere)+'</div>';
  else if(s.k==='dicht')h='<div class="kl-vak midden"><p class="kl-groot">'+T.gesloten+'</p><a class="kl-knop hoofd" href="'+D.app+'">'+D.speel+'</a></div>';
  else h='<div class="kl-vak midden"><img class="kl-groteprent" src="'+prent(mij.f,'blij')+'" alt=""><p class="kl-groot">'+(s.k==='klaar'?'🐎 '+T.race+'!':T.wacht)+'</p></div>';
- el.innerHTML='<div class="kl-leerling'+(/kl-links/.test(h)?' twee':'')+'">'+h+'</div>'+(s&&s.k!=='dicht'&&(DRUK||L.t&&Date.now()-L.t>70000)?'<p class="kl-stil">'+(DRUK?T.druk:T.weg)+'</p>':'');klokje();
+ el.innerHTML='<div class="kl-leerling'+(/kl-links/.test(h)?' twee':'')+'">'+h+'</div>'+(s&&s.k!=='dicht'&&(DRUK||L.t&&Date.now()-L.t>70000)?'<p class="kl-stil">'+(DRUK?drukTekst():T.weg)+'</p>':'');klokje();
  const o=$('#lOpnieuw');if(o)o.onclick=()=>{L.lijn.sluit();clearInterval(L.puls);L=null;history.replaceState(null,'',location.pathname);start()};
  const lt=$('#lTerug');if(lt)lt.onclick=()=>{L.ant='';L.kies=null;leerling()};
  if(s?.k==='vraag'&&!s.toon){

@@ -755,7 +755,8 @@
      "Meester"
     ],
     "vol": "Deze klas zit vol (35 leerlingen). Vraag het even aan je leraar.",
-    "druk": "Het is nu heel druk: alle plaatsen op de site zijn bezet. We proberen het vanzelf opnieuw."
+    "druk": "Het is nu heel druk: alle plaatsen op de site zijn bezet. We proberen het vanzelf opnieuw.",
+    "geenlijn": "Er komt geen live verbinding tot stand. Waarschijnlijk zijn alle plaatsen op de site bezet. We proberen het vanzelf opnieuw. Blijft dit duren? Dan blokkeert het netwerk van de school misschien de verbinding."
    },
    "q": [
     [
@@ -1529,7 +1530,8 @@
      "Master"
     ],
     "vol": "This class is full (35 students). Please ask your teacher.",
-    "druk": "It’s very busy right now: every place on the site is taken. We’ll keep trying for you."
+    "druk": "It’s very busy right now: every place on the site is taken. We’ll keep trying for you.",
+    "geenlijn": "We can’t get a live connection. Most likely every place on the site is taken. We’ll keep trying for you. If this goes on, the school network may be blocking the connection."
    },
    "q": [
     [
@@ -2303,7 +2305,8 @@
      "Maestría"
     ],
     "vol": "Esta clase está llena (35 alumnos). Pregunta a tu profe.",
-    "druk": "Ahora hay muchísima gente: todas las plazas del sitio están ocupadas. Seguimos intentándolo automáticamente."
+    "druk": "Ahora hay muchísima gente: todas las plazas del sitio están ocupadas. Seguimos intentándolo automáticamente.",
+    "geenlijn": "No conseguimos una conexión en directo. Lo más probable es que todas las plazas del sitio estén ocupadas. Seguimos intentándolo automáticamente. Si continúa así, quizá la red de la escuela bloquee la conexión."
    },
    "q": [
     [
@@ -3077,7 +3080,8 @@
      "महारत"
     ],
     "vol": "यह कक्षा भर गई है (35 छात्र)। अपने शिक्षक से पूछो।",
-    "druk": "अभी बहुत भीड़ है: साइट पर सारी जगहें भर गई हैं। हम अपने-आप फिर कोशिश कर रहे हैं।"
+    "druk": "अभी बहुत भीड़ है: साइट पर सारी जगहें भर गई हैं। हम अपने-आप फिर कोशिश कर रहे हैं।",
+    "geenlijn": "लाइव कनेक्शन नहीं बन रहा। शायद साइट पर सारी जगहें भर गई हैं। हम अपने-आप फिर कोशिश कर रहे हैं। ऐसा ही रहे, तो हो सकता है स्कूल का नेटवर्क कनेक्शन रोक रहा हो।"
    },
    "q": [
     [
@@ -3849,7 +3853,8 @@
      "大师"
     ],
     "vol": "这个班已经满了（35名学生）。问问你的老师吧。",
-    "druk": "现在人太多了：网站的位置已满。我们会自动重试。"
+    "druk": "现在人太多了：网站的位置已满。我们会自动重试。",
+    "geenlijn": "无法建立实时连接，很可能是网站的位置已满。我们会自动重试。如果一直这样，可能是学校的网络拦截了连接。"
    },
    "q": [
     [
@@ -4623,7 +4628,8 @@
      "大師"
     ],
     "vol": "呢班已經滿咗（35個學生）。問下你老師啦。",
-    "druk": "而家好多人：網站啲位已經滿咗。我哋會自動再試。"
+    "druk": "而家好多人：網站啲位已經滿咗。我哋會自動再試。",
+    "geenlijn": "建立唔到即時連線，好可能係網站啲位已經滿咗。我哋會自動再試。如果一直都係咁，可能係學校嘅網絡擋住咗連線。"
    },
    "q": [
     [
@@ -5397,7 +5403,8 @@
      "Maîtriser"
     ],
     "vol": "Cette classe est complète (35 élèves). Demande à ton professeur.",
-    "druk": "Il y a beaucoup de monde : toutes les places du site sont prises. On réessaie automatiquement."
+    "druk": "Il y a beaucoup de monde : toutes les places du site sont prises. On réessaie automatiquement.",
+    "geenlijn": "Impossible d’établir la connexion en direct. Toutes les places du site sont sans doute prises. On réessaie automatiquement. Si cela dure, le réseau de l’école bloque peut-être la connexion."
    },
    "q": [
     [
@@ -6171,7 +6178,8 @@
      "தேர்ச்சி"
     ],
     "vol": "இந்த வகுப்பு நிரம்பிவிட்டது (35 மாணவர்கள்). உன் ஆசிரியரிடம் கேள்.",
-    "druk": "இப்போது கூட்டம் அதிகம்: தளத்தில் எல்லா இடங்களும் நிரம்பிவிட்டன. தானாகவே மீண்டும் முயல்கிறோம்."
+    "druk": "இப்போது கூட்டம் அதிகம்: தளத்தில் எல்லா இடங்களும் நிரம்பிவிட்டன. தானாகவே மீண்டும் முயல்கிறோம்.",
+    "geenlijn": "நேரடி இணைப்பு கிடைக்கவில்லை. தளத்தில் எல்லா இடங்களும் நிரம்பியிருக்கலாம். தானாகவே மீண்டும் முயல்கிறோம். இது தொடர்ந்தால், பள்ளியின் நெட்வொர்க் இணைப்பைத் தடுக்கக்கூடும்."
    },
    "q": [
     [
@@ -6945,7 +6953,8 @@
      "দক্ষতা"
     ],
     "vol": "এই ক্লাসে আর জায়গা নেই (৩৫ জন শিক্ষার্থী)। তোমার শিক্ষককে জিজ্ঞাসা করো।",
-    "druk": "এখন খুব ভিড়: সাইটের সব জায়গা ভরে গেছে। আমরা নিজে থেকেই আবার চেষ্টা করছি।"
+    "druk": "এখন খুব ভিড়: সাইটের সব জায়গা ভরে গেছে। আমরা নিজে থেকেই আবার চেষ্টা করছি।",
+    "geenlijn": "সরাসরি সংযোগ হচ্ছে না। সম্ভবত সাইটের সব জায়গা ভরে গেছে। আমরা নিজে থেকেই আবার চেষ্টা করছি। এমন চলতে থাকলে হয়তো স্কুলের নেটওয়ার্ক সংযোগ আটকাচ্ছে।"
    },
    "q": [
     [
@@ -7719,7 +7728,8 @@
      "प्रावीण्य"
     ],
     "vol": "हा वर्ग भरला आहे (35 विद्यार्थी). तुझ्या शिक्षकांना विचार.",
-    "druk": "आत्ता खूप गर्दी आहे: साइटवरच्या सगळ्या जागा भरल्या आहेत. आम्ही आपोआप पुन्हा प्रयत्न करतोय."
+    "druk": "आत्ता खूप गर्दी आहे: साइटवरच्या सगळ्या जागा भरल्या आहेत. आम्ही आपोआप पुन्हा प्रयत्न करतोय.",
+    "geenlijn": "थेट जोडणी होत नाहीये. बहुधा साइटवरच्या सगळ्या जागा भरल्या आहेत. आम्ही आपोआप पुन्हा प्रयत्न करतोय. असंच चालू राहिलं, तर शाळेचं नेटवर्क जोडणी अडवत असेल."
    },
    "q": [
     [
@@ -8493,7 +8503,8 @@
      "నైపుణ్యం"
     ],
     "vol": "ఈ తరగతి నిండిపోయింది (35 మంది విద్యార్థులు). మీ టీచర్‌ను అడుగు.",
-    "druk": "ఇప్పుడు చాలా రద్దీగా ఉంది: సైట్‌లో అన్ని చోట్లూ నిండిపోయాయి. మేము మళ్ళీ మళ్ళీ ప్రయత్నిస్తున్నాం."
+    "druk": "ఇప్పుడు చాలా రద్దీగా ఉంది: సైట్‌లో అన్ని చోట్లూ నిండిపోయాయి. మేము మళ్ళీ మళ్ళీ ప్రయత్నిస్తున్నాం.",
+    "geenlijn": "లైవ్ కనెక్షన్ కుదరడం లేదు. బహుశా సైట్‌లో అన్ని చోట్లూ నిండిపోయి ఉంటాయి. మేము మళ్ళీ మళ్ళీ ప్రయత్నిస్తున్నాం. ఇలాగే కొనసాగితే, స్కూల్ నెట్‌వర్క్ కనెక్షన్‌ను అడ్డుకుంటూ ఉండవచ్చు."
    },
    "q": [
     [
@@ -9267,7 +9278,8 @@
      "Meisterklasse"
     ],
     "vol": "Diese Klasse ist voll (35 Kinder). Frag kurz deine Lehrkraft.",
-    "druk": "Gerade ist sehr viel los: Alle Plätze auf der Website sind belegt. Wir versuchen es automatisch weiter."
+    "druk": "Gerade ist sehr viel los: Alle Plätze auf der Website sind belegt. Wir versuchen es automatisch weiter.",
+    "geenlijn": "Es kommt keine Live-Verbindung zustande. Wahrscheinlich sind alle Plätze auf der Website belegt. Wir versuchen es automatisch weiter. Wenn das so bleibt, blockiert vielleicht das Schulnetz die Verbindung."
    },
    "q": [
     [
@@ -10041,7 +10053,8 @@
      "Maestria"
     ],
     "vol": "Esta turma está cheia (35 alunos). Fale com o seu professor.",
-    "druk": "Há muita gente neste momento: todos os lugares do site estão ocupados. Continuamos a tentar automaticamente."
+    "druk": "Há muita gente neste momento: todos os lugares do site estão ocupados. Continuamos a tentar automaticamente.",
+    "geenlijn": "Não conseguimos uma ligação ao vivo. O mais provável é que todos os lugares do site estejam ocupados. Continuamos a tentar automaticamente. Se isto continuar, talvez a rede da escola esteja a bloquear a ligação."
    },
    "q": [
     [
@@ -10815,7 +10828,8 @@
      "Ustalık"
     ],
     "vol": "Bu sınıf dolu (35 öğrenci). Öğretmenine sor.",
-    "druk": "Şu anda çok yoğunuz: sitedeki tüm yerler dolu. Otomatik olarak yeniden deniyoruz."
+    "druk": "Şu anda çok yoğunuz: sitedeki tüm yerler dolu. Otomatik olarak yeniden deniyoruz.",
+    "geenlijn": "Canlı bağlantı kurulamıyor. Büyük olasılıkla sitedeki tüm yerler dolu. Otomatik olarak yeniden deniyoruz. Bu devam ederse okulun ağı bağlantıyı engelliyor olabilir."
    },
    "q": [
     [
@@ -11590,7 +11604,8 @@
      "إتقان"
     ],
     "vol": "هذا الصف ممتلئ (35 تلميذًا). اسأل معلّمك.",
-    "druk": "الموقع مزدحم جدًا الآن: كل الأماكن مشغولة. سنعيد المحاولة تلقائيًا."
+    "druk": "الموقع مزدحم جدًا الآن: كل الأماكن مشغولة. سنعيد المحاولة تلقائيًا.",
+    "geenlijn": "تعذّر إنشاء اتصال مباشر. على الأرجح كل الأماكن في الموقع مشغولة. سنعيد المحاولة تلقائيًا. إذا استمر ذلك، فربما تحجب شبكة المدرسة الاتصال."
    },
    "q": [
     [
@@ -12364,7 +12379,8 @@
      "Master"
     ],
     "vol": "This class is full (35 students). Please ask your teacher.",
-    "druk": "It’s very busy right now: every place on the site is taken. We’ll keep trying for you."
+    "druk": "It’s very busy right now: every place on the site is taken. We’ll keep trying for you.",
+    "geenlijn": "We can’t get a live connection. Most likely every place on the site is taken. We’ll keep trying for you. If this goes on, the school network may be blocking the connection."
    },
    "q": [
     [
@@ -13138,7 +13154,8 @@
      "Ustadi"
     ],
     "vol": "Darasa hili limejaa (wanafunzi 35). Muulize mwalimu wako.",
-    "druk": "Kuna watu wengi sana sasa: nafasi zote kwenye tovuti zimejaa. Tunaendelea kujaribu tena."
+    "druk": "Kuna watu wengi sana sasa: nafasi zote kwenye tovuti zimejaa. Tunaendelea kujaribu tena.",
+    "geenlijn": "Muunganisho wa moja kwa moja haupatikani. Huenda nafasi zote kwenye tovuti zimejaa. Tunaendelea kujaribu tena. Hali hii ikiendelea, labda mtandao wa shule unazuia muunganisho."
    },
    "q": [
     [
@@ -13912,7 +13929,8 @@
      "Maestría"
     ],
     "vol": "Esta clase está llena (35 alumnos). Pregúntale a tu profe.",
-    "druk": "Ahora hay muchísima gente: todas las plazas del sitio están ocupadas. Seguimos intentándolo automáticamente."
+    "druk": "Ahora hay muchísima gente: todas las plazas del sitio están ocupadas. Seguimos intentándolo automáticamente.",
+    "geenlijn": "No conseguimos una conexión en directo. Lo más probable es que todas las plazas del sitio estén ocupadas. Seguimos intentándolo automáticamente. Si continúa así, quizá la red de la escuela bloquee la conexión."
    },
    "q": [
     [
