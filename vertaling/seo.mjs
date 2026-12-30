@@ -6,7 +6,7 @@ import {TALEN} from './talen.mjs';
 
 const BRON = 'https://schaakacademie.be/';
 // Pas op true zetten als chesselot.com en chessmahal.com echt openen met https (nagekeken op een gewone gsm); anders botst het taalmenu op een foutpagina.
-const MENU_NAAR_EIGEN_DOMEIN = false;
+const MENU_NAAR_EIGEN_DOMEIN = true;
 const UITGAVEN = new Map([
  ['en', 'https://chesselot.com/'],
  ...['es', 'fr', 'de', 'pt', 'tr', 'ar', 'zh', 'yue'].map(taal => [taal, `https://chesselot.com/${taal}/`]),

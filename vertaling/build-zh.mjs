@@ -73,7 +73,7 @@ function build(){
  s=hofWoorden(startWoorden(s,L,D),L);
  s=s.replace(/(src=\\?"|src="|url\()assets\//g,'$1../assets/').replace(/\.\/vendor\/stockfish\/NOTICE/g,'../vendor/stockfish/NOTICE').replace(/\.\/leren-schaken\.html/g,'./xue/').replace(/\.\/statistieken\.html/g,'../statistieken.html').replace(/\.\/wachtwoord\.html/g,'../wachtwoord.html');
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
- {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · ${T.hindi}</small></a></div>'`)}
+ {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://chessmahal.com/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · ${T.hindi}</small></a></div>'`)}
  s=s.replace("esc(bot.title)+'.</strong> ","esc(bot.title)+'。</strong>").replace("turn+'. '+","turn+'。'+").replace("esc(progress)+'.</p>","esc(progress)+'。</p>");s=dagLinks(s,L);
  const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
  h=zetTaal(h,L);{const m2=/<script type="module">([\s\S]*?)<\/script>/.exec(h);m.index=m2.index}
