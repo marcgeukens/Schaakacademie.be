@@ -49,7 +49,9 @@ const genummerd=()=>{let n=0;const w=()=>'\uE102'+n+++'\uE103';return {kop:w(),t
 const AICF=['https://aicf.in/','All India Chess Federation'],BOND={en:[['https://new.uschess.org/club-search-and-affiliate-directory','Clubs in the USA'],['https://www.englishchess.org.uk/','English Chess Federation']],es:[['https://feda.org/','Federación Española de Ajedrez']],fr:[['http://www.echecs.asso.fr/','Fédération Française des Échecs']],de:[['https://www.schachbund.de/','Deutscher Schachbund']],in:[AICF],hi:[AICF],ta:[AICF],bn:[AICF],mr:[AICF],te:[AICF]};
 export function clubs(s,L){const v=/\+newsLink\('https:\/\/blog\.frbe[^\n]*\n\s*\+newsLink\('https:\/\/schaakbond\.nl[^\n]*?'\)\+/;if(!v.test(s))throw Error('clubs '+L);
  return s.replace(v,()=>[...(BOND[L]||[]),['https://directory.fide.com/list/member_federations/main',L==='en'||L==='in'?'Every country (FIDE)':'FIDE']].map(([u,t])=>"+newsLink('"+u+"','"+t+"')").join('\n  ')+'+')}
-export function hofWoorden(s,L){const p=plat(HOFTEKST[L]);return clubs(s,L).replace(/\uE102(\d+)\uE103/g,(_,i)=>p[i].replace(/'/g,'’'))}
+export function hofWoorden(s,L){const p=plat(HOFTEKST[L]);/* icoon: elke taal haar eigen coach */
+ s=s.replace('<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-ridder.png">','<link rel="icon" type="image/png" sizes="96x96" href="./assets/ridder-icon-blue.png">');
+ return clubs(s,L).replace(/\uE102(\d+)\uE103/g,(_,i)=>p[i].replace(/'/g,'’'))}
 export function hofLijst(L,puzzelpad='./uitleg/puzzel-van-de-dag.html',nummers=false){const t=nummers?genummerd():HOFTEKST[L],q=x=>"'"+x.replace(/'/g,'’')+"'";
  return [
  ["function knightLook(){","function knightLook(){document.documentElement?.classList?.toggle('hof',isKnight());"],
@@ -65,6 +67,9 @@ function dubbedNow(){const d=justDubbed;justDubbed=false;return d}
 function mahalHTML(){
  if(isKnight())return hofHTML();`],
  ["<p class=\"mahal-say\">'+hello+'</p>",`<p class="mahal-say"><b>'+hello+'</b><small>${q(t.kind).slice(1,-1)}</small></p>`],
+ ["(theme?roleFace('adventure '+theme)","(theme&&!isKnight()?roleFace('adventure '+theme)"],
+ [":roleFace(view==='progress'?'sports':view==='module'?",":roleFace(isKnight()?(view==='progress'?'sports':'teacher'):view==='progress'?'sports':view==='module'?"],
+ ["data-open=\"'+m.id+'\">'+roleFace('adventure '+m.id)","data-open=\"'+m.id+'\">'+(isKnight()?'<span class=\"hof-stuk\" aria-hidden=\"true\">'+pieceMarkup({mate:'Q',mate2:'Q',fork:'N',tactic:'N',pin:'B',defense:'R',vision:'K'}[m.id]||'P')+'</span>':roleFace('adventure '+m.id))"],
  ["function bindMahal(){bindCoach();","function bindMahal(){bindCoach();bind('hofGo',()=>go('duel'));"]
  ];}
 const GEZ=['impressed','approve','alert','skeptic','win','gracious','relief','concern','draw'].map(m=>'[data-mood='+m+']');
