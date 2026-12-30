@@ -5,16 +5,18 @@ import {fileURLToPath, pathToFileURL} from 'node:url';
 import {TALEN} from './talen.mjs';
 
 const BRON = 'https://schaakacademie.be/';
-const CHESSELOT = 'https://chesselot.com/';
-// Pas op true zetten als https://chesselot.com echt opent; anders botst het taalmenu op een foutpagina.
-const MENU_NAAR_CHESSELOT = false;
-const chesselotTalen = new Set(['en', 'es', 'fr', 'de', 'pt', 'tr', 'ar', 'zh', 'yue']);
-const chesselotPaden = [...chesselotTalen].join('|');
+const UITGAVEN = new Map([
+ ['en', 'https://chesselot.com/'],
+ ...['es', 'fr', 'de', 'pt', 'tr', 'ar', 'zh', 'yue'].map(taal => [taal, `https://chesselot.com/${taal}/`]),
+ ['in', 'https://chessmahal.com/'],
+ ...['hi', 'ta', 'bn', 'mr', 'te'].map(taal => [taal, `https://chessmahal.com/${taal}/`]),
+]);
+const uitgavePaden = [...UITGAVEN.keys()].join('|');
 
 function voorkeursadres(url) {
  const match = /^(?:https:\/\/schaakacademie\.be\/|\.\/)([^/]+)\/(.*)$/.exec(url);
- if (!match || !chesselotTalen.has(match[1])) return url;
- return CHESSELOT + (match[1] === 'en' ? '' : match[1] + '/') + match[2];
+ const basis = match && UITGAVEN.get(match[1]);
+ return basis ? basis + match[2] : url;
 }
 
 const loc = /<loc>([^<]+)<\/loc>/g;
@@ -37,7 +39,7 @@ function herschrijfKop(kop, canonical) {
   return tag.replace(/\b(href|content)="([^"]+)"/g, (_, attr, url) => `${attr}="${voorkeursadres(url)}"`);
  });
  // JSON-LD URLs follow the same destination as the canonical tag.
- const bronUrl = new RegExp(`"${BRON.replaceAll('.', '\\.')}(${chesselotPaden})/[^"]*"`, 'g');
+ const bronUrl = new RegExp(`"${BRON.replaceAll('.', '\\.')}(${uitgavePaden})/[^"]*"`, 'g');
  kop = kop.replace(/<script\b[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g,
   schema => schema.replace(bronUrl, jsonUrl => JSON.stringify(voorkeursadres(JSON.parse(jsonUrl)))));
  if (canonical && !heeftCanonical) kop += `\n<link rel="canonical" href="${canonical}">\n`;
@@ -45,6 +47,10 @@ function herschrijfKop(kop, canonical) {
 }
 
 export function werkSeoBij(root = fileURLToPath(new URL('../', import.meta.url))) {
+ const hoofdsitemap = path.join(root, 'sitemap.xml');
+ const opgenomen = new Set(fs.existsSync(hoofdsitemap)
+  ? [...fs.readFileSync(hoofdsitemap, 'utf8').matchAll(loc)].map(([, url]) => url)
+  : []);
  for (const [taal, , , map] of TALEN) {
   const basis = path.join(root, map);
   if (!fs.existsSync(basis)) continue;
@@ -55,8 +61,9 @@ export function werkSeoBij(root = fileURLToPath(new URL('../', import.meta.url))
   }
   for (const rel of bestanden) {
    if (!rel.endsWith('.html')) continue;
-   const canonical = chesselotTalen.has(taal)
-    ? voorkeursadres(BRON + map + rel.split(path.sep).join('/').replace(/(^|\/)index\.html$/, '$1'))
+   const bronAdres = BRON + map + rel.split(path.sep).join('/').replace(/(^|\/)index\.html$/, '$1');
+   const canonical = UITGAVEN.has(taal) || opgenomen.has(bronAdres)
+    ? voorkeursadres(bronAdres)
     : null;
    schrijf(path.join(basis, rel), html => {
     const einde = html.indexOf('</head>');
@@ -66,7 +73,7 @@ export function werkSeoBij(root = fileURLToPath(new URL('../', import.meta.url))
     const module = rest.indexOf('<script type="module">');
     const voorSpel = (module < 0 ? rest : rest.slice(0, module)).replace(
      /<a\b[^>]*\bhreflang="[^"]+"[^>]*>/g,
-     tag => tag.replace(/\bhref="([^"]+)"/, (_, url) => `href="${MENU_NAAR_CHESSELOT ? voorkeursadres(url) : url}"`));
+     tag => tag.replace(/\bhref="([^"]+)"/, (_, url) => `href="${voorkeursadres(url)}"`));
     return kop + voorSpel + (module < 0 ? '' : rest.slice(module));
    });
   }
