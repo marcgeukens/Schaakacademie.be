@@ -7,7 +7,7 @@ for(const [a,b] of [...startLijst('nl'),...hofLijst('nl','./uitleg/puzzel-van-de
  if(typeof a==='string'?!s.includes(a):!a.test(s))throw Error('Niet gevonden in bron.html: '+String(a).slice(0,90));
  s=typeof a==='string'?s.split(a).join(b):s.replace(a,()=>b);
 }
-s=s.split('Vraag het De Ridder').join('Vraag het aan de Ridder');s=startWoorden(s,'nl',new Proxy({},{get:(_,k)=>k}));
+if(!s.includes("short:'Eva'"))throw Error('Eva');s=s.replace("short:'Eva'","short:'Prinses Eva'");s=s.split('Vraag het De Ridder').join('Vraag het aan de Ridder');s=startWoorden(s,'nl',new Proxy({},{get:(_,k)=>k}));
 h=h.slice(0,m.index)+'<script type="module">'+s+'</script>'+h.slice(m.index+m[0].length);
 const breed=fs.readFileSync(V+'en-start.css','utf8').split('/* ENGELS */')[1],stijl=startStijl('nl',222,"h1,h2{font-family:'Almendra',Georgia,serif}").replace(/760\/180/g,'1000/131').replace(/assets\/ridder-strijd/g,'assets/cartoon/ridder-strijd');
 h=h.replace(/'sha256-[^']+'/,()=>"'sha256-"+crypto.createHash('sha256').update(s).digest('base64')+"'").replace('</head>',()=>'<style id="indeling">'+stijl+breed+hofStijl({kasteel:'chesselot-kasteel',kinder:'assets/cartoon/',hof:'assets/'})+'</style></head>')

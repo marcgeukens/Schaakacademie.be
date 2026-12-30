@@ -10,7 +10,7 @@ function readSearchInfo(line){
 }
 
 export class StockfishClient {
-  constructor({workerFactory=()=>new Worker(new URL('./vendor/stockfish/stockfish-19-lite-single.js',import.meta.url)),initTimeout=12000,searchTimeout=3500}={}){
+  constructor({workerFactory=()=>new Worker(new URL('../vendor/stockfish/stockfish-19-lite-single.js',import.meta.url)),initTimeout=12000,searchTimeout=3500}={}){
     this.workerFactory=workerFactory;this.initTimeout=initTimeout;this.searchTimeout=searchTimeout;this.worker=null;this.ready=null;this.waiter=null;this.tail=Promise.resolve();this.failed=false;this.disposed=false;
   }
   _fail(err){
