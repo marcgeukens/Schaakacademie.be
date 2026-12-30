@@ -3,12 +3,17 @@
 import fs from 'node:fs';import {createHash} from 'node:crypto';import {TALEN} from './talen.mjs';
 import {werkSeoBij} from './seo.mjs';
 const R=new URL('../',import.meta.url).pathname,rd=f=>fs.readFileSync(f,'utf8'),h=t=>createHash('sha256').update(t).digest('hex').slice(0,8),sha=t=>'sha256-'+createHash('sha256').update(t).digest('base64');
-for(const [,,,map] of TALEN){const D=R+map;if(!fs.existsSync(D+'index.html'))continue;
+/* Balk naar de schaakklas op de startpagina, onder de puzzel van de dag. */
+const X=JSON.parse(rd(R+'vertaling/uitleg.json')),balk=(s,taal)=>{const L=X[taal],pad='./'+(taal==='nl'?L.dir:L.dir.split('/').slice(1).join('/'))+L.klas.s+'.html',[a,b]=L.klas.balk;
+ s=s.replace(/<a class="klas-strip"[\s\S]*?<\/a>/g,'');let n=0;s=s.replace(/<a class="day-strip"[\s\S]*?<\/a>/g,m=>{n++;return m+'<a class="klas-strip" href="'+pad+'"><b aria-hidden="true">✎</b><span><strong>'+a+'</strong><small>'+b+'</small></span><i aria-hidden="true">›</i></a>'});if(n!==2)throw Error('balk '+taal+' '+n);return s};
+const BALKSTIJL='<style id="klas-balk">.klas-strip{display:flex;align-items:center;gap:14px;margin:10px 0 0;padding:9px 18px;border:1px solid #c8973f88;border-radius:14px;background:#0b152499;color:#fff!important;text-decoration:none!important}.klas-strip:hover{border-color:#efbd59}.klas-strip b{width:30px;text-align:center;font-size:22px;line-height:1;color:#efbd59}.klas-strip strong{display:block;font-size:16px;color:#ffd98d}.klas-strip small{font-size:14px;color:#e8e4da}.klas-strip i{margin-inline-start:auto;font-size:24px;font-style:normal;color:#efbd59}[dir=rtl] .klas-strip i{transform:scaleX(-1)}</style>';
+for(const [taal,,,map] of TALEN){const D=R+map;if(!fs.existsSync(D+'index.html'))continue;
  const v=(m,q,n)=>fs.existsSync(D+n)?q+'./'+n+'?v='+h(rd(D+n))+q:m,imp=t=>t.replace(/(from\s*)(['"])\.\/([\w-]+\.mjs)(?:\?v=[^'"]*)?['"]/g,(m,f,q,n)=>f+v(q+'./'+n+q,q,n));
  for(let i=0;i<3;i++)for(const f of fs.readdirSync(D).filter(f=>/^(beginners|cloud|openings|ridders|stockfish-client|lesspellen|config|engine)\.mjs$/.test(f))){const a=rd(D+f),b=imp(a);if(a!==b)fs.writeFileSync(D+f,b)}
- let p=rd(D+'index.html');const oud=/<script type="module">([\s\S]*?)<\/script>/.exec(p)[1],nieuw=imp(oud);
+ let p=rd(D+'index.html');const oud=/<script type="module">([\s\S]*?)<\/script>/.exec(p)[1],nieuw=balk(imp(oud),taal);
  if(!p.includes(sha(oud)))throw Error(map+'index.html: CSP klopt niet vóór versie');
  p=p.split(sha(oud)).join(sha(nieuw)).replace('<script type="module">'+oud,()=>'<script type="module">'+nieuw).replace(/href="(\.\/)?([\w-]+\.css)(\?v=[^"]*)?"/g,(m,d='',n)=>fs.existsSync(D+n)?'href="'+d+n+'?v='+h(rd(D+n))+'"':m);
+ p=p.replace(/<style id="klas-balk">[\s\S]*?<\/style>/,'').replace('</head>',()=>BALKSTIJL+'</head>');
  fs.writeFileSync(D+'index.html',p)}
 /* Elke site heeft haar eigen contactadres; de Nederlandse site houdt info@schaakacademie.be. Alle drie komen bij Marc aan. */
 const CHESSELOT_MAIL='info@chesselot.com',ADRES=/info@(?:schaakacademie\.be|chesselot\.com|chessmahal\.com)/g;
