@@ -10,5 +10,10 @@ for(const [,,,map] of TALEN){const D=R+map;if(!fs.existsSync(D+'index.html'))con
  if(!p.includes(sha(oud)))throw Error(map+'index.html: CSP klopt niet vóór versie');
  p=p.split(sha(oud)).join(sha(nieuw)).replace('<script type="module">'+oud,()=>'<script type="module">'+nieuw).replace(/href="(\.\/)?([\w-]+\.css)(\?v=[^"]*)?"/g,(m,d='',n)=>fs.existsSync(D+n)?'href="'+d+n+'?v='+h(rd(D+n))+'"':m);
  fs.writeFileSync(D+'index.html',p)}
+/* Elke site heeft haar eigen contactadres; de Nederlandse site houdt info@schaakacademie.be. Alle drie komen bij Marc aan. */
+const MAHAL=['in','hi','ta','bn','mr','te'],paginas=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?(/^(assets|vendor)$/.test(e.name)?[]:paginas(d+e.name+'/')):e.name.endsWith('.html')?[d+e.name]:[]);
+for(const [taal,,,map] of TALEN){if(!map||!fs.existsSync(R+map))continue;const adres=MAHAL.includes(taal)?'info@chessmahal.com':'info@chesselot.com';
+ for(const f of paginas(R+map)){const a=rd(f);if(!a.includes('info@schaakacademie.be'))continue;
+  let b=a.replaceAll('info@schaakacademie.be',adres);const s=t=>/<script type="module">([\s\S]+?)<\/script>/.exec(t)?.[1];if(s(a))b=b.split(sha(s(a))).join(sha(s(b)));fs.writeFileSync(f,b)}}
 werkSeoBij();
 console.log('versies en voorkeursadressen bijgewerkt');

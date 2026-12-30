@@ -52,7 +52,8 @@ fs.cpSync(R+'assets/bots',O+'assets/bots',{recursive:true});fs.cpSync(R+'vertali
 fs.copyFileSync(R+'lesspellen.mjs',O+'lesspellen.mjs');fs.writeFileSync(O+'beginner.css',css(fs.readFileSync(R+'beginner.css','utf8')));fs.writeFileSync(O+'site-info.css',css(fs.readFileSync(R+'site-info.css','utf8')));
 for(const f of ['manifest.webmanifest','news.json','about.html','privacy.html'])fs.writeFileSync(O+f,N(fs.readFileSync(R+'vertaling/hi-paginas/'+f,'utf8')));
 if(nieuws)fs.writeFileSync(O+'news.json',nieuws);
-fs.writeFileSync(O+'cloud.mjs','// Chess Mahal werkt zonder accounts: er gaat niets naar een server.\nexport class Cloud{constructor(){this.session=null}store(){}request(){return Promise.reject(Error("geen account"))}}\n');
+/* Zelfde account als op de andere sites: de aanmeldcode komt uit de Engelse editie (bouw die dus eerst). */
+for(const f of ['cloud.mjs','config.mjs'])fs.copyFileSync(R+'en/'+f,O+f);
 const KEYS=[[/marc-schaakacademie-v1/g,'chessmahal-v1']];
 for(const f of ['beginners.mjs','openings.mjs','ridders.mjs','stockfish-client.mjs']){let s=fs.readFileSync(R+f,'utf8');s=s.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');for(const [a,b] of KEYS)s=s.replace(a,b);
  if(f==='beginners.mjs')s=patch(s,[["const esc=s=>String(s??'')",FIX+"\nconst esc=s=>hiFix(s??'')"],...KERMIS],f);
@@ -67,7 +68,7 @@ s=s.replace(/\.\/(statistieken|wachtwoord)\.html/g,'https://schaakacademie.be/$1
 s=s.replace("esc(bot.title)+'.</strong> ","esc(bot.title)+'।</strong> ").replace("turn+'. '+","turn+'। '+").replace("esc(progress)+'.</p>","esc(progress)+'।</p>");s=dagLinks(s,'hi');const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64'),T=N('Chess Mahal · शतरंज महल | बच्चों के लिए मुफ़्त शतरंज'),DS=N('विक्रम उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।'),U=BASE;
 let top=h.slice(0,m.index);const st=top.indexOf('<style>'),en=top.lastIndexOf('</style>');
 const head='<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#3a1230"><meta name="referrer" content="no-referrer">'
- +'<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; connect-src \'self\'; worker-src \'self\'; script-src \'self\' \'wasm-unsafe-eval\' \''+hash+'\'; style-src \'self\' \'unsafe-inline\'; img-src \'self\' data:; object-src \'none\'; base-uri \'none\'; form-action \'none\'">'
+ +'<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; connect-src \'self\' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src \'self\'; script-src \'self\' \'wasm-unsafe-eval\' \''+hash+'\'; style-src \'self\' \'unsafe-inline\'; img-src \'self\' data:; object-src \'none\'; base-uri \'none\'; form-action \'none\'">'
  +'<title>'+T+'</title><meta name="description" content="'+DS+'"><link rel="canonical" href="'+U+'">'+koppen()+'<meta property="og:type" content="website"><meta property="og:site_name" content="Chess Mahal"><meta property="og:locale" content="hi_IN"><meta property="og:title" content="'+T+'"><meta property="og:description" content="'+DS+'"><meta property="og:image" content="'+U+'assets/pwa-icon-512.png">'
  +'<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="./assets/pwa-icon-180.png"><meta name="apple-mobile-web-app-title" content="Chess Mahal"><link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/fonts/yatra-one-devanagari.woff2"><link rel="icon" type="image/png" sizes="96x96" href="./assets/ridder-icon-blue.png">';
 const style=css(top.slice(st+7,en).replace(/<\/style>[\s\S]*?<style[^>]*>/g,'\n'));
