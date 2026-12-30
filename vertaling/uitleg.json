@@ -6056,5 +6056,471 @@
    "Algo errado?",
    "O que aconteceu?"
   ]
+ },
+ "tr": {
+  "dir": "tr/ogren/",
+  "base": "https://schaakacademie.be/tr/ogren/",
+  "rel": "../",
+  "theme": "#07424a",
+  "site": "Chesselot Türkçe",
+  "logo": [
+   "assets/chesselot-logo.webp",
+   760,
+   180
+  ],
+  "home": "Ana sayfa",
+  "index": [
+   "Satranç kuralları",
+   "Satranç kuralları: her taş nasıl gider",
+   "Bütün satranç kuralları kısaca, her biri anlaşılır bir tahtayla. Çocuklar ve yeni başlayanlar için."
+  ],
+  "about": [
+   "about.html",
+   "Hakkımızda"
+  ],
+  "cta": "Hoca’yla ücretsiz çalış",
+  "more": "Bunları da oku",
+  "p": {
+   "paard": {
+    "s": "at",
+    "n": "At",
+    "t": "Satrançta at nasıl gider?",
+    "d": "At L biçiminde atlar: iki kare düz, bir kare yana. Tahtada gör ve ücretsiz çalış.",
+    "x": [
+     "At <strong>L</strong> biçiminde atlar: iki kare düz, sonra bir kare yana. Bu tahtada yeşil noktaların hepsine gidebilir.",
+     "<strong>Başka taşların üzerinden atlayabilen</strong> tek taştır ve hep öteki renge iner."
+    ],
+    "q": [
+     [
+      "Bir at kaç puan eder?",
+      "Yaklaşık 3 puan, bir fil kadar."
+     ],
+     [
+      "At çatalı nedir?",
+      "Aynı anda iki taşa saldıran bir atlayış. Rakibin çoğu zaman yalnızca birini kurtarabilir."
+     ]
+    ]
+   },
+   "toren": {
+    "s": "kale",
+    "n": "Kale",
+    "t": "Satrançta kale nasıl gider?",
+    "d": "Kale düz gider, istediği kadar. Tahtada gör ve ücretsiz çalış.",
+    "x": [
+     "Kale <strong>düz</strong> gider: ileri, geri, sola ve sağa. Yol boş oldukça istediği kadar gidebilir.",
+     "Çapraz gitmez ve taşların üzerinden atlamaz."
+    ],
+    "q": [
+     [
+      "Bir kale kaç puan eder?",
+      "Yaklaşık 5 puan; attan ve filden değerlidir."
+     ],
+     [
+      "Kaleler nerede başlar?",
+      "Köşelerde: Beyaz için a1 ve h1, Siyah için a8 ve h8."
+     ]
+    ]
+   },
+   "loper": {
+    "s": "fil",
+    "n": "Fil",
+    "t": "Satrançta fil nasıl gider?",
+    "d": "Fil çapraz gider ve hep aynı renkte kalır. Tahtada gör ve ücretsiz çalış.",
+    "x": [
+     "Fil <strong>çapraz</strong> gider, istediği kadar.",
+     "Bir fil bütün oyunu <strong>tek bir renkte</strong> geçirir. Bu yüzden iki tane vardır: biri açık, biri koyu kareler için."
+    ],
+    "q": [
+     [
+      "Bir fil kaç puan eder?",
+      "Yaklaşık 3 puan, bir at kadar."
+     ],
+     [
+      "Fil atlayabilir mi?",
+      "Hayır. Yolunda bir taş varsa durur ya da o taş rakibinse onu alır."
+     ]
+    ]
+   },
+   "dame": {
+    "s": "vezir",
+    "n": "Vezir",
+    "t": "Satrançta vezir nasıl gider?",
+    "d": "Vezir en güçlü taştır: düz ve çapraz, istediği kadar gider. Tahtada gör.",
+    "x": [
+     "Vezir <strong>en güçlü taştır</strong>. Kale gibi düz, fil gibi çapraz gider, istediği kadar.",
+     "Atlayamaz. Onu çok erken çıkarma: Bütün tahtada kovalanıp durur."
+    ],
+    "q": [
+     [
+      "Vezir mi, kraliçe mi?",
+      "Türkçede vezir deriz. İngilizcede aynı taşın adı “queen”, yani kraliçedir."
+     ],
+     [
+      "Vezir kaç puan eder ve nerede başlar?",
+      "Yaklaşık 9 puan. Kendi renginde başlar: beyaz vezir d1’de, siyah vezir d8’de."
+     ]
+    ]
+   },
+   "koning": {
+    "s": "sah",
+    "n": "Şah",
+    "t": "Satrançta şah nasıl gider?",
+    "d": "Şah her yöne bir kare gider ama saldırı altındaki bir kareye asla gitmez. Tahtada gör.",
+    "x": [
+     "Şah her yöne <strong>yalnızca bir kare</strong> gider.",
+     "Alınabileceği bir kareye asla gidemez. Bu yüzden iki şah yan yana duramaz."
+    ],
+    "q": [
+     [
+      "Şaha saldırılırsa ne yaparsın?",
+      "O zaman şah altındadır. Hemen cevap vermelisin: kaç, saldıranı al ya da araya bir taş koy."
+     ],
+     [
+      "Şah bazen iki kare gidebilir mi?",
+      "Evet, yalnızca bir kez: <a href=\"./rok.html\">rok</a> yaparken."
+     ]
+    ]
+   },
+   "pion": {
+    "s": "piyon",
+    "n": "Piyon",
+    "t": "Satrançta piyon nasıl gider?",
+    "d": "Piyon bir kare, ilk hamlesinde bazen iki kare ilerler ve çapraz alır. Tahtada gör.",
+    "x": [
+     "Piyon <strong>bir kare ileri</strong> gider. Başlangıç karesinden iki kare de gidebilir. Asla geri dönmez.",
+     "Alması farklıdır: <strong>ileriye doğru çapraz bir kare</strong>. Buradaki d4 piyonu d5’e gidebilir ya da c5’te veya e5’te taş alabilir."
+    ],
+    "q": [
+     [
+      "Piyon karşıya varınca ne olur?",
+      "Terfi eder: vezir, kale, fil ya da at olur. Neredeyse hep vezir seçilir."
+     ],
+     [
+      "Bir piyon kaç puan eder?",
+      "1 puan."
+     ]
+    ]
+   },
+   "rokade": {
+    "s": "rok",
+    "n": "Rok",
+    "t": "Satrançta rok nedir?",
+    "d": "Rokta şah ve kale tek hamlede birlikte oynar. Ne zaman yapılabildiğini anlaşılır bir tahtayla öğren.",
+    "x": [
+     "Rok, <strong>tek hamlede iki taş</strong> oynatır. Şah bir kaleye doğru iki kare gider, o kale de öbür yanına geçer.",
+     "Şahın güvene girer, kalen de uyanır. Kısa rokta şah g1’e, uzun rokta c1’e gider."
+    ],
+    "q": [
+     [
+      "Ne zaman rok yapabilirsin?",
+      "Şah ve o kale henüz oynamamışsa ve aralarında taş yoksa. Şah o anda şah altında olamaz, saldırı altındaki bir kareden geçemez ve öyle bir karede duramaz."
+     ],
+     [
+      "Kaleye saldırılıyorsa rok yapılır mı?",
+      "Evet. Bu kurallar yalnızca şah için geçerlidir."
+     ]
+    ]
+   },
+   "enpassant": {
+    "s": "gecerken-alma",
+    "n": "Geçerken alma",
+    "t": "Satrançta geçerken alma nedir?",
+    "d": "Geçerken alma, iki karelik bir ilerleyişten hemen sonra yapılan özel bir piyon hamlesidir. Nasıl olduğunu gör.",
+    "x": [
+     "Rakip bir piyon iki kare ilerleyip seninkinin yanında durursa, onu <strong>sanki bir kare ilerlemiş gibi</strong> alabilirsin.",
+     "Burada Siyah az önce d7-d5 oynadı. e5’teki beyaz piyon çapraz olarak d6’ya geçerek alır, d5’teki siyah piyon da tahtadan kalkar."
+    ],
+    "q": [
+     [
+      "Ne zaman yapılabilir?",
+      "Yalnızca hemen sonraki hamlede. Bir hamle sonra çok geçtir."
+     ],
+     [
+      "Geçerken almak zorunlu mu?",
+      "Hayır, tek geçerli hamlen o değilse."
+     ]
+    ]
+   },
+   "schaakmat": {
+    "s": "sah-mat",
+    "n": "Şah mat",
+    "t": "Şah mat nedir?",
+    "d": "Şaha saldırılıyor ve artık kaçamıyorsa bu şah mattır. Bir örnek gör ve çalış.",
+    "x": [
+     "Şaha <strong>saldırılıyor ve artık kaçamıyorsa</strong> bu şah mattır. Oyun o anda biter.",
+     "Burada beyaz kale son sırada şah çekiyor. Siyah şah kaçamıyor, çünkü kendi piyonları yolunu kapatıyor."
+    ],
+    "q": [
+     [
+      "Şah ile şah mat arasındaki fark nedir?",
+      "Şahta şah hâlâ kurtulabilir. Şah matta kurtulamaz."
+     ],
+     [
+      "Şah gerçekten alınır mı?",
+      "Hayır. Mat olunca oyun hemen biter."
+     ]
+    ]
+   },
+   "pat": {
+    "s": "pat",
+    "n": "Pat",
+    "t": "Satrançta pat nedir?",
+    "d": "Şah, şah altında değildir ama geçerli hamle de yoktur: Bu pattır ve oyun berabere biter.",
+    "x": [
+     "Şah <strong>şah altında değilse</strong> ama oyuncunun <strong>hiç geçerli hamlesi yoksa</strong> bu pattır. Oyun berabere biter.",
+     "Burada sıra Siyah’ta. h8’deki şaha saldırılmıyor ama çevresindeki bütün karelere saldırılıyor."
+    ],
+    "q": [
+     [
+      "Patta kim kazanır?",
+      "Kimse. Oyun berabere biter, iki taraf da yarım puan alır."
+     ],
+     [
+      "Kazanırken pattan nasıl kaçınırım?",
+      "Her hamleden önce bak: Rakibinin oynayacak bir hamlesi kalıyor mu?"
+     ]
+    ]
+   },
+   "opstelling": {
+    "s": "taslarin-dizilisi",
+    "n": "Taşların dizilişi",
+    "t": "Satranç taşları nasıl dizilir?",
+    "d": "Sağda açık kare, vezir kendi renginde. Oyunun başında tahtayı nasıl kuracağını gör.",
+    "x": [
+     "Tahtayı, her oyuncunun <strong>sağ alt karesi açık renkli</strong> olacak biçimde koy. Son sıraya dıştan içe: kale, at, fil. Ortaya vezir ve şah gelir.",
+     "<strong>Vezir kendi renginde durur</strong>: beyaz vezir açık renkli karede, siyah vezir koyu karede. Önlerine sekiz piyon dizilir."
+    ],
+    "q": [
+     [
+      "Kim başlar?",
+      "İlk hamleyi hep Beyaz yapar."
+     ],
+     [
+      "Her oyuncunun kaç taşı vardır?",
+      "On altı: sekiz piyon, iki kale, iki at, iki fil, bir vezir ve bir şah."
+     ]
+    ]
+   },
+   "waarde": {
+    "s": "taslarin-degeri",
+    "n": "Taşların değeri",
+    "t": "Satranç taşları kaç puan eder?",
+    "d": "Piyon 1, at 3, fil 3, kale 5, vezir 9. Bir değişimin ne zaman işine geldiğini öğren.",
+    "x": [
+     "Bir değişimin iyi olup olmadığını puanla ölçeriz: <strong>piyon 1, at 3, fil 3, kale 5 ve vezir 9</strong>. Şahın puanı yoktur, çünkü onsuz oyun olmaz.",
+     "Kimin kazandığını puanlar belirlemez ama seçim yapmana yardım eder. Bir at için kale vermek çoğunlukla kötü bir alışveriştir."
+    ],
+    "q": [
+     [
+      "Fil attan iyi midir?",
+      "Değerleri aşağı yukarı aynıdır. Fil açık konumları, at kalabalık konumları sever."
+     ],
+     [
+      "Oyun sırasında puanları görebilir miyim?",
+      "Evet. Tahtamızın yanında kimin önde olduğunu görürsün, örneğin +3."
+     ]
+    ]
+   },
+   "herdersmat": {
+    "s": "coban-mati",
+    "n": "Çoban matı",
+    "t": "Çoban matı nedir?",
+    "d": "Çoban matı, f7’de dört hamlede gelen mattır. Nasıl olduğunu ve en önemlisi nasıl önleneceğini gör.",
+    "x": [
+     "Çoban matında vezir ve fil birlikte Siyah’ın en zayıf noktası olan <strong>f7</strong>’ye saldırır. Hamleler: 1.e4 e5 2.Fc4 Ac6 3.Vh5 Af6? 4.Vxf7 mat.",
+     "c4’teki fil veziri korur. Bu yüzden şah onu alamaz."
+    ],
+    "q": [
+     [
+      "Çoban matını nasıl önlerim?",
+      "3.Vh5’ten sonra önce 3...g6 oyna. Vezire saldırırsın ve f7 güvende olur. Ardından Af6 iyi bir hamledir."
+     ],
+     [
+      "İyi bir plan mı?",
+      "Yeni başlayanlara karşı bazen tutar. Rakibin numarayı biliyorsa vezirin çok erken çıkmış olur ve zaman kaybedersin."
+     ]
+    ]
+   },
+   "vork": {
+    "s": "catal",
+    "n": "Çatal",
+    "t": "Satrançta çatal nedir?",
+    "d": "Çatalda tek bir taş aynı anda iki taşa saldırır. Tahtada bir at çatalı gör.",
+    "x": [
+     "Çatalda <strong>tek bir taş aynı anda iki taşa saldırır</strong>. Rakibin çoğu zaman yalnızca birini kurtarabilir.",
+     "Burada c7’deki at şah çekiyor ve a8’deki kaleye de saldırıyor. Şah kaçmak zorunda, kale de senin."
+    ],
+    "q": [
+     [
+      "En iyi çatalı hangi taş atar?",
+      "Attan korkulur, çünkü atlar ve kurbanları onu çoğunlukla alamaz. Ama her taş yapabilir, piyon bile."
+     ],
+     [
+      "Çatalı nasıl bulurum?",
+      "Korumasız taşları ara, sonra ikisine birden saldırabileceğin bir kare bul."
+     ]
+    ]
+   },
+   "penning": {
+    "s": "acmaz",
+    "n": "Açmaz",
+    "t": "Satrançta açmaz nedir?",
+    "d": "Açmazdaki taş yerinden kıpırdayamaz, çünkü arkasında daha önemli bir taş vardır. Tahtada gör.",
+    "x": [
+     "Açmazdaki taş <strong>sıkışmıştır</strong>, çünkü arkasında daha önemli bir taş durur.",
+     "Burada siyah at, senin kalenle siyah şahın arasında. Oynayamaz, yoksa şah, şah altında kalır."
+    ],
+    "q": [
+     [
+      "Hangi taşlar açmaza alabilir?",
+      "Fil, kale ve vezir, çünkü uzun hatlar boyunca saldırırlar."
+     ],
+     [
+      "Açmazdaki bir taşa ne yaparsın?",
+      "Ona bir kez daha saldır, en iyisi bir piyonla. Kaçamaz."
+     ]
+    ]
+   },
+   "openingsregels": {
+    "s": "iyi-baslamak",
+    "n": "İyi başlamak",
+    "t": "Satranç oyununa nasıl iyi başlanır?",
+    "d": "İyi bir açılış için üç basit kural: merkez, taşlar, rok. Anlaşılır bir tahtayla.",
+    "x": [
+     "Ezberlemene gerek yok. Üç kural yeter: <strong>Merkeze bir piyon koy, atlarını ve fillerini çıkar, rok yap</strong>.",
+     "Bu tahtada Beyaz tam da bunu yaptı: e4’te bir piyon, f3’te bir at, c4’te bir fil ve güvende bir şah."
+    ],
+    "q": [
+     [
+      "En iyi ilk hamle hangisi?",
+      "En sevilenler 1.e4 ve 1.d4. İkisi de merkezde alan kazanır."
+     ],
+     [
+      "Nelerden kaçınmalıyım?",
+      "Veziri çok erken çıkarmaktan, aynı taşı iki kez oynamaktan ve şahı ortada bırakmaktan."
+     ]
+    ]
+   },
+   "italiaans": {
+    "s": "italyan-acilisi",
+    "n": "İtalyan Açılışı",
+    "t": "İtalyan Açılışı nedir?",
+    "d": "1.e4 e5 2.Af3 Ac6 3.Fc4: İtalyan, ilk açılış olarak birebirdir. Hamleleri tahtada gör.",
+    "x": [
+     "İtalyan Açılışı <strong>1.e4 e5 2.Af3 Ac6 3.Fc4</strong> ile başlar. Fil dosdoğru f7’ye bakar.",
+     "Siyah çoğunlukla Fc5 ile cevap verir. İki taraf da taşlarını çabuk çıkarır ve kısa sürede rok yapabilir."
+    ],
+    "q": [
+     [
+      "Yeni başlayanlara uygun mu?",
+      "Evet. Her hamlenin açık bir amacı vardır ve taşlarını iyi geliştirmeyi hemen öğrenirsin."
+     ],
+     [
+      "Beyaz sonra ne oynar?",
+      "Çoğunlukla c3 ve d3, ya da doğrudan rok."
+     ]
+    ]
+   },
+   "spaans": {
+    "s": "ispanyol-acilisi",
+    "n": "İspanyol Açılışı",
+    "t": "İspanyol Açılışı nedir?",
+    "d": "1.e4 e5 2.Af3 Ac6 3.Fb5: Ruy Lopez de denen İspanyol. Hamleleri tahtada gör.",
+    "x": [
+     "İspanyol Açılışı <strong>1.e4 e5 2.Af3 Ac6 3.Fb5</strong> ile başlar. Fil, e5’teki piyonu koruyan ata saldırır.",
+     "Ona <strong>Ruy Lopez</strong> de denir. Bu, 1561 tarihli kitabında ondan söz eden bir İspanyol papazın adıdır."
+    ],
+    "q": [
+     [
+      "Beyaz e5 piyonunu hemen kazanır mı?",
+      "Hayır. 3...a6 4.Fxc6 dxc6 5.Axe5’ten sonra Siyah onu Vd4 ile geri alır."
+     ],
+     [
+      "İtalyan’dan farkı ne?",
+      "Fil c4 yerine b5’e gider."
+     ]
+    ]
+   },
+   "siciliaans": {
+    "s": "sicilya-savunmasi",
+    "n": "Sicilya Savunması",
+    "t": "Sicilya Savunması nedir?",
+    "d": "1.e4 c5: Siyah hemen mücadele arar. Neden bu kadar çok oyuncu Sicilya seçiyor, gör.",
+    "x": [
+     "Sicilya, 1.e4’e verilen <strong>1...c5</strong> cevabıdır. Siyah, Beyaz’ı taklit etmeden d4’ü gözetir.",
+     "2.Af3 ve 3.d4’ten sonra Siyah c piyonunu Beyaz’ın d piyonuyla değiştirir. Heyecanlı oyunlar çıkar."
+    ],
+    "q": [
+     [
+      "Yeni başlayanlara uygun mu?",
+      "Oynayabilirsin ama çok fazla devam yolu vardır. Başlangıçta 1...e5 daha kolaydır."
+     ],
+     [
+      "Najdorf nedir?",
+      "Siyah’ın b5’i kontrol etmek için erkenden a6 oynadığı ünlü bir devam yolu."
+     ]
+    ]
+   }
+  },
+  "puzzel": {
+   "s": "gunun-bulmacasi",
+   "n": "Günün bulmacası",
+   "t": "Günün satranç bulmacası",
+   "d": "Her gün yeni bir satranç bulmacası: Matı üç denemede bul ve arkadaşlarına meydan oku. Ücretsiz ve hesapsız.",
+   "i": "Üç deneme. Bugün herkesin bulmacası aynı.",
+   "m": "Yarın yenisi seni bekliyor.",
+   "k": "Daha fazla satranç",
+   "T": {
+    "naam": "Günün satranç bulmacası",
+    "wit": "Sıra Beyaz’da:",
+    "zwart": "Sıra Siyah’ta:",
+    "mat1": "tek hamlede mat.",
+    "mat2": "iki hamlede mat.",
+    "goed": [
+     "Harika, ilk denemede!",
+     "Buldun!",
+     "Oh, son anda!"
+    ],
+    "mis": "Bugün olmadı. Yarın yeni bulmaca, yeni şans!",
+    "oplossing": "Çözüm:",
+    "fout": "Tam değil. Bir daha bak.",
+    "nog": "Güzel! Şimdi işi bitir.",
+    "gekopieerd": "Kopyalandı. Bir mesaja yapıştır!",
+    "deel": "Sonucunu paylaş",
+    "stuk": {
+     "P": "piyon",
+     "N": "at",
+     "B": "fil",
+     "R": "kale",
+     "Q": "vezir",
+     "K": "şah"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "calisma-kagitlari",
+   "n": "Çalışma kâğıtları",
+   "t": "Çocuklar için ücretsiz satranç çalışma kâğıtları",
+   "d": "Cevaplarıyla dört ücretsiz satranç çalışma kâğıdı. Okul, kulüp ve mutfak masası için.",
+   "i": "Dört sayfa ve bir cevap sayfası. Okulda, kulüpte ve evde serbestçe kullan.",
+   "p": "Kâğıtları yazdır",
+   "b": [
+    "Tek hamlede mat",
+    "Bu taş nereye gidebilir?"
+   ],
+   "o": [
+    "Şah mat eden hamle için bir ok çiz.",
+    "Taşın gidebileceği her kareye çarpı koy."
+   ],
+   "w": "Sıra Beyaz’da",
+   "z": "Sıra Siyah’ta",
+   "naam": "Ad",
+   "a": "Cevaplar",
+   "blad": "Sayfa"
+  },
+  "meld": [
+   "Bir sorun mu var?",
+   "Ne oldu?"
+  ]
  }
 }
