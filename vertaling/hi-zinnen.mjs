@@ -89,6 +89,7 @@ export const P1=[
 ["'Kijk eens naar je '+name","'अपने '+name+' को देखो'"],
 ];
 export const P2=[
+["hour:'2-digit',minute","hourCycle:'h23',hour:'2-digit',minute"],
 ["names[type(b[t])]+' '+sq(t)+' valt '+names[type(b[i])]+' '+sq(i)+' aan.'","sq(t)+' वाला '+names[type(b[t])]+' '+sq(i)+' वाले '+names[type(b[i])]+' पर हमला कर रहा है।'"],
 ["sq(f)+' naar '+sq(t)","sq(f)+' → '+sq(t)"],
 ["'Schaakmat: geen legale verdediging.'","'शह और मात: बचने का कोई रास्ता नहीं।'"],
@@ -164,8 +165,8 @@ let playColor='w';
 function mahalHTML(){
  const st=journeyState(),hello=['आओ, खेलते हैं!','आज क्या सीखें?','तैयार हो?','शाबाश, तुम आ गए!'][Math.floor(Math.random()*4)];
  const p=(id,img,t,s,k)=>'<button id="'+id+'" class="pic-tile '+k+'"><span class="pic-art">'+img+'</span><strong>'+t+'</strong><small>'+s+'</small></button>',b=x=>'<img src="assets/bots/'+x+'-blij.svg" alt="" width="200" height="200">';
- return '<section class="mahal-hero"><h1>शतरंज महल</h1><div class="mahal-coach">'+ridderPortrait('pleased','mentor-portrait')+'<p class="mahal-say">'+hello+'</p></div></section>'
-  +'<div class="pic-grid">'+p('mLearn',b('oehoe'),'सीखो',st.started&&st.next?'क़दम '+(st.next.i+1)+' / '+st.steps.length:'पहली चाल से','k1')+p('mPlay','<span class="sheru">'+ridderPortrait('pleased','begin-ridder')+'</span>','खेलो',duel&&!duel.over?'बाज़ी जारी है':'शेरू और दोस्त','k2')+p('mPuzzle',b('bliep'),'पहेली','रोज़ की पाँच','k3')+p('mMela',b('kwak'),'मेला','छोटे खेल','k4')+'</div>';
+ return '<section class="mahal-hero"><h1>शतरंज महल</h1><div class="mahal-coach">'+ridderPortrait('pleased','mentor-portrait')+'<img class="mahal-tiger" src="assets/sheru.svg" alt=""><p class="mahal-say">'+hello+'</p></div></section>'
+  +'<div class="pic-grid">'+p('mLearn',b('oehoe'),'सीखो',st.started&&st.next?'क़दम '+(st.next.i+1)+' / '+st.steps.length:'पहली चाल से','k1')+p('mPlay','<span class="sheru">'+ridderPortrait('pleased','begin-ridder')+'</span>','खेलो',duel&&!duel.over?'बाज़ी जारी है':'विक्रम और दोस्त','k2')+p('mPuzzle',b('bliep'),'पहेली','रोज़ की पाँच','k3')+p('mMela',b('kwak'),'मेला','छोटे खेल','k4')+'</div>';
 }
 function bindMahal(){bind('mLearn',()=>{beginner.reset();go('journey')});bind('mPlay',()=>go('duel'));bind('mPuzzle',()=>continuation()?resume():startDaily());bind('mMela',()=>go('mela'))}
 function melaPage(){
@@ -175,16 +176,36 @@ function melaPage(){
 function playPage(){
  const stars=['आसान','ठीक-ठाक','कठिन','बहुत कठिन'],lv=[0,1,2,4].filter(i=>duelLevels[i]);
  $('#main').innerHTML='<h1 class="play-title">किससे खेलोगे?</h1>'
-  +'<div class="color-pick" role="group" aria-label="मेरा रंग"><span>मेरा रंग</span>'+[['w','सफ़ेद','K'],['b','काला','k']].map(([c,t,k])=>'<button data-color="'+c+'" aria-pressed="'+(playColor===c)+'" aria-label="'+t+'">'+pieceMarkup(k)+'<b>'+t+'</b></button>').join('')+'</div>'
-  +'<section class="sheru-card">'+ridderPortrait('pleased','mentor-portrait')+'<div><h2>शेरू उस्ताद</h2><div class="level-pick">'+lv.map((i,n)=>'<button data-level="'+i+'"><span aria-hidden="true">'+'⭐'.repeat(n+1)+'</span>'+stars[n]+'</button>').join('')+'</div></div></section>'
+  +'<div class="color-pick" role="group" aria-label="मेरा रंग"><span>मेरा रंग</span>'+[['w','सफ़ेद','K'],['b','काला','k']].map(([c,t,k])=>'<button data-color="'+c+'" aria-pressed="'+(playColor===c)+'" aria-label="'+t+'">'+pieceMarkup(k)+'<b>'+t+'</b></button>').join('')+'<button id="setPick" class="set-pick" aria-label="मोहरे बदलो">'+pieceMarkup('R')+pieceMarkup('B')+'<b>↻</b></button></div>'
+  +'<section class="sheru-card">'+ridderPortrait('pleased','mentor-portrait')+'<div><h2>विक्रम उस्ताद</h2><div class="level-pick">'+lv.map((i,n)=>'<button data-level="'+i+'"><span aria-hidden="true">'+'⭐'.repeat(n+1)+'</span>'+stars[n]+'</button>').join('')+'</div></div></section>'
   +foeTabsHTML()+'<div class="opponent-grid big">'+foes().map(id=>'<button data-opponent="'+id+'">'+botFace(id)+(botBeaten(id)?'<span class="bot-won" role="img" aria-label="हरा दिया">♛</span>':'')+'<strong>'+esc(bots[id].short||bots[id].name)+'</strong>'+botStars(bots[id].stars)+'</button>').join('')+'</div>'
-  +(isKnight()?'<div class="pic-grid two"><button id="joustStart" class="pic-tile k3"><span class="pic-emoji">🪁</span><strong>पतंग का पेंच</strong><small>तीन पतंगें</small></button><button id="finalStart" class="pic-tile k2"><span class="pic-emoji">👑</span><strong>महामुक़ाबला</strong><small>शेरू, पूरी ताक़त</small></button></div>':'')
+  +(isKnight()?'<div class="pic-grid two"><button id="joustStart" class="pic-tile k3"><span class="pic-emoji">🪁</span><strong>पतंग का पेंच</strong><small>तीन पतंगें</small></button><button id="finalStart" class="pic-tile k2"><span class="pic-emoji">👑</span><strong>महामुक़ाबला</strong><small>विक्रम, पूरी ताक़त</small></button></div>':'')
   +(gameArchive().length?'<details class="my-games"><summary>मेरी बाज़ियाँ</summary>'+duelHistoryHTML()+'</details>':'');
  document.querySelectorAll('[data-color]').forEach(x=>x.onclick=()=>{playColor=x.dataset.color;document.querySelectorAll('[data-color]').forEach(y=>y.setAttribute('aria-pressed',String(y===x)))});
  document.querySelectorAll('[data-level]').forEach(x=>x.onclick=()=>{duelOpponent='ridder';duelStart(+x.dataset.level,playColor,'auto');nav()});
  document.querySelectorAll('[data-opponent]').forEach(x=>x.onclick=()=>{duelOpponent=x.dataset.opponent;duelStart(0,playColor,'auto','',duelOpponent);nav()});
- bind('joustStart',startJoust);bind('finalStart',startFinal);bindFoeTabs(duelPage);bindDuelHistory();stockfish.warmup().catch(()=>{});return true;
+ bind('setPick',()=>{setPieces(!indianSet);duelPage()});bind('joustStart',startJoust);bind('finalStart',startFinal);bindFoeTabs(duelPage);bindDuelHistory();stockfish.warmup().catch(()=>{});return true;
 }
 function home(){
  knightLook();`;
 HOME.find(x=>x[1]==='COACHHOME')[1]=own;
+/* De weg: elk soort stap krijgt een echt plaatje. */
+HOME.push(["if(modules.some(m=>m.id===s.theme))return roleFace('adventure '+s.theme);","if(s.theme)return pathPic(s,'♟');"],[/return '<span class="path-glyph" aria-hidden="true">'\+glyph\+'<\/span>';/,"return pathPic(s,glyph);"],["function journeyPathHTML(own,next){",`
+function pathPic(s,glyph){
+ const P=p=>'<span class="path-piece">'+pieceMarkup(p)+'</span>',E=e=>'<span class="path-emoji" aria-hidden="true">'+e+'</span>';
+ const by={bord:P('K'),stukken:P('R'),slaan:P('B'),schaak:E('🛡️'),mat:P('k'),start:P('N'),speuren:E('🔍'),redden:E('🛟'),matin1:P('q'),vork:P('n'),penning:E('📌'),eindspel:P('P'),toets:E('🏛️'),eigen:E('🩹'),mat2a:P('k'),combia:E('🧠'),mat2b:P('K'),combib:E('🚀'),opening:E('🚪'),repertoire:E('🗝️'),kentekens:E('🏅')};
+ return by[s.id]||(s.review?E('🔁'):'<span class="path-glyph" aria-hidden="true">'+glyph+'</span>');
+}
+function journeyPathHTML(own,next){`]);
+/* Kermis: een klein bordje toont meteen wat je moet doen. */
+export const KERMIS=[["function gamesHTML(){",`function gamePic(id,q){
+ const P=p=>pieceMarkup(p),cells=Array(9).fill(''),E=e=>'<b class="mini-emoji">'+e+'</b>';
+ if(q.kind==='coords'){cells[4]=E('🛸')}
+ else if(q.kind==='hunt'){const [mode,r]=huntLevels[id],list=r[0].split('|')[0].split(' ').map(x=>x[2]),hero=list.find(x=>x===x.toUpperCase()&&x!=='P')||'P';cells[6]=P(hero);
+  if(mode==='eat'){cells[2]=P('p');cells[4]=P('n');cells[0]=E('😋')}else if(mode==='sneak'){cells[2]=E('⭐');cells[1]=P('r')}else{cells[2]=E('⭐');cells[0]=E('⭐')}}
+ else if(id==='mat'){cells[1]=P('k');cells[4]=P('Q');cells[2]=E('💥')}
+ else if(id==='beginstelling'){cells[4]=P('P');cells[6]=P('N');cells[8]=P('B')}
+ else{cells[6]=P('K');cells[8]=P('R');cells[7]=E('↔️')}
+ return '<span class="mini-board" aria-hidden="true">'+cells.map((c,i)=>'<span class="'+(i%2?'d':'l')+'">'+c+'</span>').join('')+'</span>';
+}
+function gamesHTML(){`],["<img src=\"assets/bots/'+guests[x.id][0]+(full?'-blij':'')+'.svg\" alt=\"\" width=\"200\" height=\"200\" loading=\"lazy\">","'+gamePic(x.id,q)+'"]];

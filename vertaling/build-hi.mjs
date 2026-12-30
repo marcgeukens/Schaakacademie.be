@@ -1,6 +1,6 @@
 /* Bouwt Chess Mahal (Hindi) in /hi. De map is volledig zelfstandig: kopieer ze naar een eigen repository om ze op chessmahal.com te zetten.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-hi.mjs   (teksten: nl-hi.json, regels: hi-zinnen.mjs, stijl: chessmahal.css, tekeningen: hi-assets/) */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {P1,P2,HOME} from './hi-zinnen.mjs';
+import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {P1,P2,HOME,KERMIS} from './hi-zinnen.mjs';
 /* Zet dit op https://chessmahal.com/ zodra het domein naar de site wijst. */
 const BASE='https://schaakacademie.be/hi/';
 const R=new URL('../',import.meta.url).pathname,O=R+'hi/',N=t=>t.normalize('NFC'),missing=new Map(),glue=new Map();
@@ -25,7 +25,7 @@ function tr(l,s,data){
    if(u in WORD&&!(KEY.test(before)&&l.v===u))r=around(t,()=>N(WORD[u]));
    else if(GL.has(u)&&!KEY.test(before))glue.set(u+' @ '+s.slice(Math.max(0,l.a-60),l.b+40).replace(/\n/g,' '),1)}
   if(r===null&&u){r=data?sent(t).map(x=>around(x,sentence)??x).join(''):around(t,sentence);
-   if(r===null){if(/[a-zà-ÿ]{2,} [a-zà-ÿ]+/i.test(u)&&!/[{}=;]|^\W|px|^(setoption|position|go) |^M |^\w+-/.test(u)||/^[A-Z][a-zà-ÿ]{3,}[.!?]?$/.test(u))missing.set(u,l.a)}}
+   if(r===null){if(/\{[Ss]tuk\}/.test(u)&&u.length>6||/[a-zà-ÿ]{2,} [a-zà-ÿ]+/i.test(u)&&!/[{}=;]|^\W|px|^(setoption|position|go) |^M |^\w+-/.test(u)||/^[A-Z][a-zà-ÿ]{3,}[.!?]?$/.test(u))missing.set(u,l.a)}}
   if(r!==null&&r!==t){ch=true;out+=r}else out+=t}
  out+=l.v.slice(i);return ch?out:null;
 }
@@ -52,14 +52,14 @@ for(const f of ['manifest.webmanifest','news.json','about.html','privacy.html'])
 fs.writeFileSync(O+'cloud.mjs','// Chess Mahal werkt zonder accounts: er gaat niets naar een server.\nexport class Cloud{constructor(){this.session=null}store(){}request(){return Promise.reject(Error("geen account"))}}\n');
 const KEYS=[[/marc-schaakacademie-v1/g,'chessmahal-v1']];
 for(const f of ['beginners.mjs','openings.mjs','ridders.mjs','stockfish-client.mjs']){let s=fs.readFileSync(R+f,'utf8');for(const [a,b] of KEYS)s=s.replace(a,b);
- if(f==='beginners.mjs')s=patch(s,[["const esc=s=>String(s??'')",FIX+"\nconst esc=s=>hiFix(s??'')"]],f);
+ if(f==='beginners.mjs')s=patch(s,[["const esc=s=>String(s??'')",FIX+"\nconst esc=s=>hiFix(s??'')"],...KERMIS],f);
  fs.writeFileSync(O+f,code(s))}
 let h=fs.readFileSync(R+'index.html','utf8');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];for(const [a,b] of KEYS)s=s.replace(a,b);
 const a=s.indexOf('function coachTalk(d,text){'),b=s.indexOf('function coachTalkAll(',a);s=s.slice(0,a)+'function coachTalk(d,text){return text}\n'+s.slice(b);
-s=patch(s,[["esc=s=>String(s).replace(",'esc=s=>hiFix(s).replace('],[/^/,FIX+'\n'],...P1,...P2,...HOME],'index.html');
+s=patch(s,[["esc=s=>String(s).replace(",'esc=s=>hiFix(s).replace('],[/^/,FIX+'\n'],...P1,...P2,...HOME,[/(const pieceShapes=\{[\s\S]*?\n\};)/,'$1\n/* Indische stukken: de toren heet er olifant en de loper kameel. */\nconst classicShapes={...pieceShapes},indianShapes='+fs.readFileSync(R+'vertaling/hi-stukken.json','utf8').replace(/\$/g,'$$$$')+';let indianSet=true;try{indianSet=localStorage.getItem("chessmahal-mohre")!=="0"}catch{}\nfunction setPieces(on){indianSet=on;Object.assign(pieceShapes,on?indianShapes:classicShapes);try{localStorage.setItem("chessmahal-mohre",on?"1":"0")}catch{}}\nObject.assign(pieceShapes,indianSet?indianShapes:classicShapes);']],'index.html');
 s=code(s).replace(/\.\/leren-schaken\.html/g,'./seekho/');
 s=s.replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chess Mahal</p>');
-const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64'),T=N('Chess Mahal · शतरंज महल | बच्चों के लिए मुफ़्त शतरंज'),DS=N('शेरू उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।'),U=BASE;
+const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64'),T=N('Chess Mahal · शतरंज महल | बच्चों के लिए मुफ़्त शतरंज'),DS=N('विक्रम उस्ताद के साथ मुफ़्त में शतरंज सीखो और खेलो। बच्चों के लिए, हिंदी में, बिना खाते के।'),U=BASE;
 let top=h.slice(0,m.index);const st=top.indexOf('<style>'),en=top.lastIndexOf('</style>');
 const head='<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#3a1230"><meta name="referrer" content="no-referrer">'
  +'<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; connect-src \'self\'; worker-src \'self\'; script-src \'self\' \'wasm-unsafe-eval\' \''+hash+'\'; style-src \'self\' \'unsafe-inline\'; img-src \'self\' data:; object-src \'none\'; base-uri \'none\'; form-action \'none\'">'

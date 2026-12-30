@@ -64,3 +64,15 @@ h1,h2,#main .journey-rank h2,.pic-tile strong{font-family:'Yatra One',"Noto Sans
  .level-pick{grid-template-columns:1fr 1fr}#main .sheru-card .ridder-sprite{width:104px!important;height:104px!important}.sheru-card{padding:10px 12px;gap:8px}
 }
 @media(prefers-reduced-motion:reduce){#main .pic-tile{transition:none}}
+
+/* Indische stukken en plaatjes */
+.piece.w{--piece-eye:#554738}.piece.b{--piece-fill:#37251f;--piece-edge:#170d0a;--piece-detail:#e3a94a;--piece-eye:#f0cf9a}.piece.w{--piece-detail:#d98a2b}
+.set-pick{padding:4px 12px 4px 8px!important}.set-pick b{font-size:22px}
+.mahal-tiger{width:clamp(84px,13vw,140px);height:auto;margin:0 0 0 -34px;align-self:flex-end;flex:none}
+.path-node{overflow:hidden}.path-piece{display:grid;place-items:center;width:100%;height:100%;background:#c99b6d}.path-piece .piece{position:static!important;display:block;width:82%;height:82%}.path-piece svg{width:100%;height:100%}
+.path-emoji{display:grid;place-items:center;width:100%;height:100%;font-size:38px;line-height:1;background:linear-gradient(#7a2a60,#4a1238)}
+.path-step.done .path-node,.path-step.now .path-node{border-color:#ffd467!important}
+#main .path-step:not(.done,.now) .path-node>*{opacity:1!important;filter:none!important}
+#main .path-node{border-color:#e07a2a;border-width:4px;border-style:solid}.path-line path{stroke:#ff9d2e!important;opacity:.9}.path-line .walked{stroke:#ffd467!important}
+.mini-board{gap:0!important;padding:0!important;display:grid!important;grid-template-columns:repeat(3,1fr);width:min(86%,150px);aspect-ratio:1;border:4px solid #e9b44c;border-radius:12px;overflow:hidden}.mini-board>span{margin:0!important;padding:0!important;gap:0!important;display:grid;place-items:center;min-width:0;aspect-ratio:1}.mini-board .l{background:#f1dfbd}.mini-board .d{background:#b1794e}.mini-board .piece{position:static!important;display:block;width:92%;height:92%}.mini-board svg{width:100%;height:100%}.mini-emoji{font-size:clamp(20px,2.4vw,28px);line-height:1}
+@media(max-width:720px){.mini-emoji{font-size:clamp(20px,7vw,30px)}.path-emoji{font-size:30px}.mahal-tiger{width:21vw;margin-left:-7vw}.color-pick{flex-wrap:wrap;gap:8px}.color-pick>span{display:none}.color-pick button{padding:4px 10px 4px 6px;font-size:16px}}
