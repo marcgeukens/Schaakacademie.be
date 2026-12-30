@@ -41,7 +41,7 @@ try{
  assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,19);
  assert(node('#main').innerHTML.includes('0 van 19 stappen gezet'));
  assert(node('#main').innerHTML.includes('ook zonder account'));
- app.journeyChoose('beter');assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,13);app.journeyChoose('basis');
+ app.journeyChoose('beter');assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,18);app.journeyChoose('basis');
  app.go('news');
  assert(node('#main').innerHTML.includes('Partij van de week'));
  assert(node('#main').innerHTML.includes('Clubs in België'));

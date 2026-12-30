@@ -76,6 +76,42 @@ export const lessons=[
  quiz('Why is a double attack so useful?',['Your opponent can often save only one target','You may capture two pieces at once','You may capture the king'],0,'Each player may make only one move.','Your opponent can often save only one piece. So you can sometimes capture the other one.'),
  move(P({b1:'K',b5:'N',e8:'k',a8:'r'}),'Place your knight so that it attacks the black king and rook at the same time.','b5c7','From c7 the knight can reach both a8 and e8.','Your knight on c7 gives check to the black king and attacks the rook as well. A double attack like that is called a knight fork.') ]}
 ];
+/* Lessen voor het hof: echte wapens voor wie al kan schaken. Alle stellingen zijn met Stockfish nagekeken. */
+export const proLessons=[
+ {id:'aftrek',pro:true,title:'Discovered attack',icon:'♝',intro:'Sometimes the real threat comes from the piece behind the one you move. You open a line and attack two things at once. If the front piece also gives check, your opponent has no time to save the queen.',rule:'Look for a piece standing in front of your own rook, bishop or queen. Can it leave with check?',items:[
+ move('6k1/5ppp/3q4/8/8/3B4/5PPP/3R2K1 w - - 0 1','Win the queen with a discovered attack.',['d3h7'],'Your bishop stands in front of your rook. Which bishop move gives check?','The bishop sacrifices itself with check on h7. The king has to react, and meanwhile your rook takes the queen on d6.'),
+ move('rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR w kq - 0 9','Sacrifice your queen! This position was really played: Réti against Tartakower, Vienna 1910.',['d3d8'],'Lure the king to d8. Then see what your bishop and rook can do together.','The king has to capture. Then the bishop leaves with double check, and it\'s mate in two more moves.'),
+ quiz('Why is double check so strong?',['You get to make two moves','Only a king move can help','You always win the queen'],1,'Can you capture or block two attackers at once?','Capturing or blocking works against only one attacker. With two at once, the king himself has to move.')]},
+ {id:'spies',pro:true,title:'The skewer',icon:'♜',intro:'In a skewer you attack an important piece with another one behind it on the same line. The front piece has to move, and then you take the one behind. It\'s a pin the other way round.',rule:'Is the king lined up with another piece? Then give check along that line.',items:[
+ move('4q3/8/8/4k3/8/8/6K1/R7 w - - 0 1','Give check and win the queen.',['a1e1'],'The king and the queen are both on the e-file.','The king has to leave the file, and your rook takes the queen on e8.'),
+ move('6r1/8/8/3k4/8/8/5PPK/1B6 w - - 0 1','Win the rook with your bishop.',['b1a2'],'Draw a diagonal through the king to the rook. Where does it start?','From a2 your bishop gives check. When the king moves, the rook on g8 is yours.'),
+ quiz('What\'s the difference between a pin and a skewer?',['In a skewer the more important piece is in front','Only a knight can skewer','There is no difference'],0,'See which piece is in front.','In a pin the lesser piece is in front and can\'t leave. In a skewer the bigger piece is in front and has to leave.')]},
+ {id:'lokken',pro:true,title:'Decoy and deflection',icon:'♛',intro:'Sometimes you sacrifice a piece to lure an enemy piece to a bad square, or away from an important job. The sacrifice costs points, but what follows is worth far more.',rule:'Ask yourself: on which square do I want the king or queen?',items:[
+ move('5r1k/6pp/7N/8/2Q5/8/5PPP/6K1 w - - 0 1','Mate in two. Do you dare?',['c4g8'],'The king is stuck in the corner. Only g8 is free. Fill that square!','The rook has to take the queen on g8. Now the king is boxed in and your knight mates on f7. This is called smothered mate.'),
+ move('5qk1/5pp1/8/8/8/Q7/5PP1/6KR w - - 0 1','Win the queen with a rook sacrifice.',['h1h8'],'The king is protecting his queen. Lure him away.','The king has to capture on h8 and leaves his queen alone. You take her on f8, with check.'),
+ quiz('You offer a piece. When is it a good sacrifice?',['When it looks pretty','When your opponent isn\'t paying attention','When you\'ve already seen what comes next'],2,'A sacrifice isn\'t a gamble.','First work out what happens if the sacrifice is accepted, and also if it\'s refused.')]},
+ {id:'bewaker',pro:true,title:'Removing the defender',icon:'♞',intro:'A well-protected piece looks safe. But who is protecting it? Capture that defender or chase it away, and suddenly the piece is on its own.',rule:'For every protected piece, ask: who is the guard, and can I capture it?',items:[
+ move('r4rk1/ppp2ppp/2n5/1B6/3b4/5N2/PP3PPP/1R3RK1 w - - 0 1','Win a piece by capturing the guard first.',['b5c6'],'Your knight wants to capture on d4. Who protects that square?','The knight on c6 was the only guard. Black can\'t both recapture and save the bishop.'),
+ move('r2q1rk1/ppp2ppp/5n2/3N4/7Q/3B4/PPP2PPP/6K1 w - - 0 1','Mate in two: who guards h7?',['d5f6'],'Your queen and bishop both look at h7. One knight is holding them off.','You capture the guard on f6. Whatever Black recaptures with, your queen mates on h7.'),
+ quiz('A piece is attacked once and protected once. How do you win it?',['Capture right away','Add an attacker, or remove the guard','Wait until it leaves'],1,'Count the attackers and the guards.','You only win the piece when there are more attackers than guards.')]},
+ {id:'tussen',pro:true,title:'The in-between move',icon:'♞',intro:'Your opponent captures something and expects you to recapture at once. But do you have to? Sometimes there\'s a stronger move first: check, mate or an even bigger threat. Then you still recapture.',rule:'Before you recapture: is there a check first?',items:[
+ move('rn1qkbnr/ppp2p1p/3p2p1/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R w KQkq - 0 1','Black has just taken your queen. Don\'t recapture: mate in two!',['c4f7'],'Three minor pieces are ready around the king. Start with a check on f7.','The king can only go to e7, and then the knight mates on d5. This is the famous Légal\'s mate.'),
+ move('r4rk1/pp2bppp/8/3N4/8/8/PPP2PPP/R2qR1K1 w - - 0 1','The queens have just been traded and you may recapture. But there\'s something better first.',['d5e7'],'Which piece can capture and give check?','Your knight first takes the bishop on e7 with check. Then you calmly take the queen on d1. A whole piece up!'),
+ quiz('Why does an in-between move usually come with check?',['Your opponent has to answer a check','A check is worth extra points','Otherwise the move is illegal'],0,'What must your opponent do when in check?','In check, your opponent has no time to carry out a threat of their own. So you lose nothing.')]},
+ {id:'rij',pro:true,title:'The weak back rank',icon:'♜',intro:'After castling the king often sits behind three pawns. Safe, but also locked in! If a rook or queen lands on the back rank, it\'s mate. So everything depends on who guards that rank.',rule:'Make a little escape hole for your king in time, for example with the h-pawn.',items:[
+ move('r5k1/5ppp/8/8/8/8/1Q3PPP/1R4K1 w - - 0 1','Mate in two, with a queen sacrifice.',['b2b8'],'Who guards b8? And who is backing you up from b1?','The rook has to take on b8, and your rook recaptures with mate.'),
+ move('3q2k1/5ppp/8/8/8/8/4QPPP/4R1K1 w - - 0 1','Mate in two again. Dare to do it once more?',['e2e8'],'The black queen has to guard the back rank all by herself.','Your queen sacrifices herself on e8. After the capture comes your rook, and the king has no escape hole.'),
+ quiz('How do you prevent back-rank mate?',['Bring your king to the centre','Trade all rooks, whatever the cost','Move a pawn in front of the king one square'],2,'The king needs a way out.','Such an escape hole costs one move and can save the whole game later. Do it when nothing is urgent.')]},
+ {id:'aanval',pro:true,title:'Attacking the king',icon:'♝',intro:'The best attack isn\'t made with one piece but with three or four. First bring them close to the king. Only then smash the wall of pawns, sometimes with a sacrifice.',rule:'Count the attackers and defenders around the king. Do you have more? Then be bold.',items:[
+ move('rnbq1rk1/pp1n1ppp/4p3/2ppP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 1','The Greek gift: sacrifice your bishop.',['d3h7'],'Your knight can go to g5 next and your queen to h5. How do you lure the king out?','After the capture on h7 comes a knight check on g5. Then your queen joins in and the king has no wall left.'),
+ move('rnbq1rk1/pp1n1pp1/4p3/2ppP1N1/1b1P4/2N5/PPP2PPP/R1BQK2R w KQ - 0 1','The king went back to g8. Bring in your queen!',['d1h5','d1d3'],'From which square does your queen threaten mate on h7?','Now mate on h7 is threatened, and Black has to give up a lot of material to stop it.'),
+ quiz('When is the Greek gift usually strong?',['Always, once the king has castled','When my knight and queen can both join in fast','When I\'m behind'],1,'A bishop alone won\'t give mate.','Without help you\'ve simply given away a bishop. So calculate first: knight to g5, queen to h5, and then what?')]},
+ {id:'eind',pro:true,title:'Endgame: king and pawn',icon:'♚',intro:'When almost everything is off the board, the king becomes a fighter. Put him in front of your pawn, directly facing the other king with one square in between. If it\'s your opponent\'s move, he has to give way. That\'s called the opposition.',rule:'King first, pawn behind.',items:[
+ move('8/8/8/4k3/8/8/3KP3/8 w - - 0 1','Only one move wins. Which one?',['d2e3'],'Put your king directly opposite the black king.','On e3 you have the opposition. Black has to step aside, and your king walks forward.'),
+ move('6k1/ppp5/8/PPP5/8/8/8/6K1 w - - 0 1','Three against three, and no king can help any more. Break through!',['b5b6'],'Sacrifice the middle pawn first.','Whichever pawn Black captures with, a road opens up. One of your pawns will queen.'),
+ quiz('Where does your rook belong in an endgame with a passed pawn?',['Behind the passed pawn','In front of the passed pawn','Next to the king'],0,'The further the pawn runs, the more room the rook gets. From which side?','From behind, your rook pushes the pawn and gains room with every step. In front, it\'s just in the way.')]}
+];
+lessons.push(...proLessons);
 /* Elke les heeft een gast die de vraag stelt die veel beginners hebben. */
 export const guests={
  bord:['blub','Blub! What a lovely tiled floor. Where can my UFO land?','Every little box has a name, Blub: a letter and a number. If you know it, you always find your landing spot.'],
@@ -93,7 +129,15 @@ export const guests={
  mat:['kosma','We want the other king. May we capture him?','No need, Your Majesty. If he has nowhere left to go, you\'ve already won. That\'s called checkmate.'],
  beginstelling:['oehoe','My pupils like to start with the edge pawn. What do you advise?','The middle, professor. And then the knights and bishops. A sleeping army doesn\'t win.'],
  bijzonder:['blub','Blub?! The king and the rook moving at the same time? Isn\'t that cheating?','It really is allowed, Blub. Once per game, and only if the way is clear and safe. That\'s castling.'],
- vork:['kwak','Croak! Can my knight go after two snacks at once?','It can, Croak. And the other side can only save one. That\'s why we call it a fork!']
+ vork:['kwak','Croak! Can my knight go after two snacks at once?','It can, Croak. And the other side can only save one. That\'s why we call it a fork!'],
+ aftrek:['fabiaan','First you watch my left hand… and then your queen is gone! What\'s that trick called in chess?','A discovered attack, Fabian. Everyone watches the piece that moves, and the one behind it strikes.'],
+ spies:['joris','In our kitchen they put everything on a skewer. Can you do that with chess pieces too?','Certainly. Two pieces on one line, and your rook is the skewer. The front one runs, the back one is yours.'],
+ lokken:['isabeau','Three princes came to my tower. I left a cake on the stairs. Guess where they ended up?','Exactly where you wanted them. That\'s a decoy, Princess. On the board, the cake is called a sacrifice.'],
+ bewaker:['machteld','They whisper that the bishop is only safe because the knight watches over him. Is that true?','Quite true, Mathilda. So send the knight away, and the bishop has nobody left.'],
+ tussen:['zwart','I am struck. I do not strike back. Not yet.','Very wise, dark colleague. First the move nobody expects, then the bill.'],
+ rij:['roderik','My gate has three men at the front! What could possibly go wrong?','The back door, Roderick. If nobody stands there, the enemy walks right in.'],
+ aanval:['kosma','We wish to storm a palace. How many starships shall we send?','One is too few, Majesty. Three makes an attack. Gather first, then go through the wall.'],
+ eind:['anselmus','There\'s hardly anything left on the board. Shall we pray, or have some cheese?','It\'s only just beginning, Brother. The king pulls on his boots and marches forward himself.']
 };
 const huntTexts={
  toren:['Star hunt with the rook','Grab all the stars. Can you do it in as few moves as possible?'],loper:['Diagonal star hunt','Grab all the stars with your bishop. Sometimes a detour is the shortest way.'],
@@ -121,7 +165,36 @@ const series={
   ['4k3/8/8/8/8/8/8/R3K3 w Q - 0 1',['e1c1'],'Castle the other way: the king moves two squares to the left.','This is castling long: the rook lands on d1, next to the king.'],
   ['1n5k/P7/8/8/8/8/8/K7 w - - 0 1',['a7b8q'],'A pawn may also reach the other side by capturing.','You capture the knight and get a new queen.'],
   ['7k/8/8/6Pp/8/8/8/K7 w - h6 0 1',['g5h6'],'Black just played h7 to h5. Capture that pawn as if it were on h6.','En passant: only allowed right after the two-square jump.'],
-  ['4k2r/8/8/8/8/8/8/4K3 b k - 0 1',['e8g8'],'Now you are Black. The black king can castle too.','Castling short for Black: king to g8, rook to f8.']]]
+  ['4k2r/8/8/8/8/8/8/4K3 b k - 0 1',['e8g8'],'Now you are Black. The black king can castle too.','Castling short for Black: king to g8, rook to f8.']]],
+ aftrek:['Open the curtain','Win three times with a discovered attack.',[
+  ['7k/4q1pp/8/4N3/8/8/5PPP/4R1K1 w - - 0 1',['e5g6'],'Which knight move gives check and opens your rook\'s line?','The knight gives check on g6. If Black takes it, your rook takes the queen on e7.'],
+  ['8/3q1ppk/7p/3N4/8/8/5PPP/3R2K1 w - - 0 1',['d5f6'],'Find the square from which your knight attacks the king on h7.','Check on f6, and your rook looks straight at the queen on d7.'],
+  ['rnbk1b1r/pp3ppp/2p5/4q3/4n3/8/PPPB1PPP/2KR1BNR w - - 0 10',['d2g5'],'This is Réti\'s game, one move later. Which bishop move gives double check and leaves no way out?','Double check! If the king goes to c7, your bishop mates on d8. If he goes to e8, your rook does it.']]],
+ spies:['On the skewer','Three positions. Look straight along the line.',[
+  ['R7/P4k2/8/8/8/6K1/r7/8 w - - 0 1',['a8h8'],'Your pawn is ready to queen, but your rook is in the way. Let Black take the pawn!','If Black takes the pawn on a7, you check on h7 and win the rook. If not, you get a queen.'],
+  ['3k3r/8/8/8/8/8/5K2/1R6 w - - 0 1',['b1b8'],'The king and the rook share the top rank.','Check on b8. The king steps aside and you take the rook on h8.'],
+  ['8/6q1/8/8/3k4/8/5PPK/2B5 w - - 0 1',['c1b2'],'Your bishop is looking for the long diagonal.','Check on b2. The queen on g7 is right behind the king, and she\'s yours.']]],
+ lokken:['Come over here','Two lures. Once you play Black.',[
+  ['3q2k1/p4ppp/8/3N4/8/8/5PPP/2R3K1 w - - 0 1',['c1c8'],'Offer your rook on the top rank. Where does the queen end up, and what can your knight do then?','The queen captures on c8, and your knight on e7 forks king and queen.'],
+  ['6k1/5ppp/8/2q5/8/7n/6PP/5R1K b - - 0 1',['c5g1'],'Remember the smothered mate? Now with Black.','The rook has to capture on g1, and your knight mates on f2.']]],
+ bewaker:['No bodyguard','Remove the guard twice. You play Black.',[
+  ['1r3rk1/pp3ppp/5n2/3B4/1b6/2N5/PPP2PPP/R4RK1 b - - 0 1',['b4c3'],'The bishop on d5 is protected by only one piece.','Without the knight on c3 the bishop on d5 is unprotected. White can do only one thing at a time.'],
+  ['6k1/ppp2ppp/3b4/7q/3n4/5N2/PPP2PPP/R2Q1RK1 b - - 0 1',['d4f3'],'Your queen on h5 and your bishop on d6 want to get to h2.','The guard on f3 is gone. Your queen mates on h2.']]],
+ tussen:['Just one thing first','Two in-between moves. Once you play Black.',[
+  ['rn1q1bnr/ppp1kB1p/3p2p1/4N3/4P3/2N5/PPPP1PPP/R1BbK2R w KQ - 0 1',['c3d5'],'Légal\'s mate, the last move. Your knight on c3 gets to finish it.','Mate on d5, while the black bishop still stands proudly on d1, on your queen\'s square.'],
+  ['r2Qr1k1/ppp2ppp/8/8/3n4/8/PP2BPPP/R4RK1 b - - 0 1',['d4e2'],'White has just taken your queen on d8. Can your knight do something else first?','Your knight takes the bishop on e2 with check. The queen on d8 isn\'t going anywhere.']]],
+ rij:['Knock, knock!','Win twice thanks to the back rank.',[
+  ['2r3k1/p4ppp/8/8/2q5/8/1Q3PPP/2R3K1 w - - 0 1',['c1c4'],'The queen on c4 seems protected by the rook on c8. But can that rook really leave?','If the rook recaptures on c4, your queen mates on b8.'],
+  ['2r3k1/2r2ppp/8/8/8/8/2Q2PPP/2R3K1 w - - 0 1',['c2c7'],'The queens and rooks face each other on the c-file. Work out the whole exchange!','You give your queen for two rooks, and then you threaten mate on c8 as well. Black falls short.']]],
+ aanval:['The finishing blow','Three famous mates. Sacrifice away.',[
+  ['5r1k/4Nppp/8/7Q/4R3/8/5PPP/6K1 w - - 0 1',['h5h7'],'Your knight covers g8 and g6. How do you open the h-file for your rook?','The king takes on h7, your rook swings to h4: mate. This is called Anastasia\'s mate.'],
+  ['4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 1',['b3b8'],'Paul Morphy, Paris 1858, played in a box at the opera. Sacrifice your queen!','The knight has to take on b8, and your rook mates on d8. Perhaps the most famous game ever.'],
+  ['5rk1/5ppp/8/6NQ/8/8/5PPP/6K1 w - - 0 1',['h5h7'],'Your queen and knight aim at the same square.','Mate on h7. The knight protects your queen, so the king can do nothing.']]],
+ eind:['Every step counts','Four endgames, each with only one good move.',[
+  ['8/8/4k3/8/3K4/8/4P3/8 w - - 0 1',['d4e4'],'Look for the opposition.','On e4 you directly face the black king on e6. He has to give way.'],
+  ['8/8/8/8/5k2/8/3KP3/8 w - - 0 1',['d2d3'],'Forget your pawn for a moment. Which king move holds back the black king?','Your king is in front of the pawn and the black king can\'t get through.'],
+  ['8/8/8/3k4/8/2K5/3P4/8 w - - 0 1',['c3d3'],'Again only one good move. The pawn mustn\'t run yet.','On d3 you take the opposition against the king on d5.'],
+  ['7K/8/k1P5/7p/8/8/8/8 w - - 0 1',['h8g7'],'A miracle by Réti from 1921. Your pawn seems lost and theirs unstoppable. Yet it\'s a draw!','Your king walks diagonally and approaches both pawns at once. He always reaches one of the two goals.']]]
 };
 for(const x of lessons)if(series[x.id])x.items.push({kind:'series',rounds:series[x.id][2].length,title:series[x.id][0],prompt:series[x.id][1],list:series[x.id][2]});
 export const isGame=q=>['hunt','coords','series'].includes(q.kind);
@@ -211,11 +284,11 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  }
  function seriesShow(){const [,answers,,why]=lessons[l].items[j].list[game.round],m=legal(position).find(m=>answers.includes(code(m)));if(m){game.helped=true;seriesDone(m,why,true)}}
  const cheers={
-  oops:{blub:'Blub? Not quite.',piep:'Ooh… almost.',kwak:'Quack, missed the jump!',bliep:'Bleep. Different move required.',vonk:'Grr! Again!',oehoe:'Almost, dear pupil.',kosma:'No. Try it more royally.'},
-  start:{blub:'Blub, zoom away!',piep:'Gently now, all right?',kwak:'Hop hop, ready to go!',bliep:'Bleep. Game loaded.',vonk:'ATTACK!',oehoe:'Look first, dear pupil.',kosma:'Surprise us, earthling.'},
-  good:{blub:'Blub, gotcha!',piep:'Squeak, clever!',kwak:'Croaak! Yummy!',bliep:'Bleep. Target reached.',vonk:'HA! Another one!',oehoe:'Very good.',kosma:'Not bad at all.'},
+  oops:{joris:'Uh-oh. That doesn\'t smell right.',anselmus:'You are forgiven.',fabiaan:'Missed! Funny, though.',machteld:'I saw nothing.',roderik:'Bah! Again!',isabeau:'Close. Prince number two did that as well.',zwart:'No.',blub:'Blub? Not quite.',piep:'Ooh… almost.',kwak:'Quack, missed the jump!',bliep:'Bleep. Different move required.',vonk:'Grr! Again!',oehoe:'Almost, dear pupil.',kosma:'No. Try it more royally.'},
+  start:{joris:'Off we trot!',anselmus:'Gently now, my child.',fabiaan:'Ladies and gentlemen, watch closely!',machteld:'I\'m watching. Everyone is watching.',roderik:'CHARGE!',isabeau:'Think first. It helps.',zwart:'Begin. The ravens are watching.',blub:'Blub, zoom away!',piep:'Gently now, all right?',kwak:'Hop hop, ready to go!',bliep:'Bleep. Game loaded.',vonk:'ATTACK!',oehoe:'Look first, dear pupil.',kosma:'Surprise us, earthling.'},
+  good:{joris:'Got it! That earns an apple.',anselmus:'Hallelujah. Softly.',fabiaan:'Ta-da!',machteld:'I\'ll be telling people.',roderik:'THAT\'S HOW IT\'S DONE!',isabeau:'Sensible.',zwart:'Good.',blub:'Blub, gotcha!',piep:'Squeak, clever!',kwak:'Croaak! Yummy!',bliep:'Bleep. Target reached.',vonk:'HA! Another one!',oehoe:'Very good.',kosma:'Not bad at all.'},
   caught:{blub:'Oops blub, caught!',piep:'Eeek! He saw you!',kwak:'Quack! Quick, go back!',bliep:'Alarm. Square guarded.',vonk:'OW! That burns!',oehoe:'Ah, a guard.',kosma:'Tut tut. Guarded territory.'},
-  win:{blub:'Blub blub hooray!',piep:'Squeak squeak, yippee!',kwak:'Crooaak! Somersault!',bliep:'Bleep! Confetti!',vonk:'ROAAAR! YEEES!',oehoe:'Excellent work!',kosma:'We applaud. Softly.'}};
+  win:{joris:'I\'m off to the stable to tell everyone!',anselmus:'A small miracle. And you did it.',fabiaan:'Standing ovation!',machteld:'By supper everyone will know.',roderik:'VICTORY!',isabeau:'Finally, someone who thinks.',zwart:'You have my respect. And a rose.',blub:'Blub blub hooray!',piep:'Squeak squeak, yippee!',kwak:'Crooaak! Somersault!',bliep:'Bleep! Confetti!',vonk:'ROAAAR! YEEES!',oehoe:'Excellent work!',kosma:'We applaud. Softly.'}};
  function guestLine(k){return cheers[k][guests[lessons[l].id][0]]}
  function coordsTap(i){
   if(solved)return;const q=lessons[l].items[j];game.ufo=i;
@@ -311,7 +384,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  function choose(i){if(solved)return;const q=lessons[l].items[j];chosen=i;if(i===q.correct){solvedNow(q);render(false)}else{assisted=true;showFeedback('warning','Try once more',q.hint)}}
  function help(){if(solved)return;assisted=true;hint=Math.min(2,hint+1);const q=lessons[l].items[j];showFeedback('','Tip',q.hint+(q.kind==='move'&&hint===2?' The target square is now marked.':''))}
  function solution(){if(solved)return;const q=lessons[l].items[j];if(q.kind==='move'){const m=legal(position).find(m=>q.answer.includes(code(m)));if(m){lastMove=[m.f,m.t];position=play(position,m)}}else if(q.kind==='quiz')chosen=q.correct;selected=-1;solvedNow(q,true);render(false);if(lastMove)slide(...lastMove)}
- function next(){if(!solved)return;if(rangeEnd()){overview();return}if(range&&j+1===lessons[l].items.length){range.at++;l=range.list[range.at];j=0;load();render();showTop();return}if(j+1<lessons[l].items.length){j++;load();render();showTop()}else if(l+1<lessons.length){l++;j=0;load();render();showTop()}else{overview()}}
+ function next(){if(!solved)return;if(rangeEnd()){overview();return}if(range&&j+1===lessons[l].items.length){range.at++;l=range.list[range.at];j=0;load();render();showTop();return}if(j+1<lessons[l].items.length){j++;load();render();showTop()}else if(l+1<lessons.length&&!lessons[l+1].pro===!lessons[l].pro){l++;j=0;load();render();showTop()}else{overview()}}
  function render(top=false){
  const el=document.getElementById('main');if(!el)return;
  if(l===null){
@@ -324,13 +397,13 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  }
  /* De speelhoek onder de weg: elk spelletje met zijn gastheer en je beste kroontjes. */
  function gamesHTML(){
-  const games=lessons.map((x,i)=>({x,i,q:x.items.at(-1)})),max=games.reduce((n,g)=>n+(g.q.rounds||0)*3,0),won=games.reduce((n,g)=>n+(progress.crowns?.[g.x.id]||0),0);
+  const games=lessons.map((x,i)=>({x,i,q:x.items.at(-1)})).filter(g=>!g.x.pro),max=games.reduce((n,g)=>n+(g.q.rounds||0)*3,0),won=games.reduce((n,g)=>n+(progress.crowns?.[g.x.id]||0),0);
   return '<div class="games-head"><h2 id="gamesTitle">The Village Fair</h2><span>♛ '+won+' of '+max+' crowns</span></div><p class="games-intro">The fewer moves or mistakes, the more crowns.</p><div class="games-grid">'
    +games.map(({x,i,q})=>{const n=progress.crowns?.[x.id]||0,top=(q.rounds||0)*3,done=!!progress.done[x.id+'-'+(x.items.length-1)],full=top?n===top:done;
     return '<button type="button" class="game-card'+(full?' full':'')+'" data-game="'+i+'"><img src="./assets/bots/'+guests[x.id][0]+(full?'-blij':'')+'.svg" alt="" width="200" height="200" loading="lazy"><span><strong>'+esc(q.title)+'</strong><small>'+(top?'♛ '+n+' / '+top:done?'✓ played':'not played yet')+'</small></span></button>'}).join('')+'</div>';
  }
  function playGame(i,finish){l=i;j=lessons[l].items.length-1;range={list:[l],at:0,finish};load();go('beginner')}
  /* Een willekeurig spelletje, liefst een dat nog geen kroontjes heeft. */
- function openGame(finish){const list=lessons.map((x,i)=>i).filter(i=>['hunt','series'].includes(lessons[i].items.at(-1).kind)),fresh=list.filter(i=>!progress.crowns?.[lessons[i].id]),pool=fresh.length?fresh.slice(0,4):list;playGame(pool[Math.floor(Math.random()*pool.length)],finish)}
+ function openGame(finish){const list=lessons.map((x,i)=>i).filter(i=>!lessons[i].pro&&['hunt','series'].includes(lessons[i].items.at(-1).kind)),fresh=list.filter(i=>!progress.crowns?.[lessons[i].id]),pool=fresh.length?fresh.slice(0,4):list;playGame(pool[Math.floor(Math.random()*pool.length)],finish)}
  return {openGame,playGame,gamesHTML,render,startOrResume,reset:()=>{l=null;range=null},erase(){progress={done:{},last:null};l=null;range=null;save()},rangeProgress,openRange,pathButtons,openPath};
 }

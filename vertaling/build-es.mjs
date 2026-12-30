@@ -83,6 +83,8 @@ function build(){
  const a2=s.indexOf('function coachTalk(d,text){'),b2=s.indexOf('function coachTalkAll(',a2);s=s.slice(0,a2)+'/*COACH*/'+s.slice(b2);
  s=code(s).replace('/*COACH*/',()=>coachEN);
  s=s.replace(/(src=\\?"|src="|url\()assets\//g,'$1../assets/').replace(/\.\/vendor\/stockfish\/NOTICE/g,'../vendor/stockfish/NOTICE').replace(/\.\/leren-schaken\.html/g,'./aprende/').replace(/\.\/statistieken\.html/g,'../statistieken.html').replace(/\.\/wachtwoord\.html/g,'../wachtwoord.html');
+ /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
+ {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · Ajedrez en hindi</small></a></div>'`)}
  const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
  let top=h.slice(0,m.index),end=h.slice(m.index+m[0].length);
  top=top.replace(/'sha256-[^']+'/,"'"+hash+"'").replace('<html lang="nl">','<html lang="es">')
@@ -112,7 +114,7 @@ function recolor(css){return css.replace(/#([0-9a-f]{6}|[0-9a-f]{3})([0-9a-f]{2}
 build();
 /* ZELFSTANDIG: /en gebruikt niets buiten zijn eigen map, zodat ze zo in een eigen repository (chesselot.com) past. */
 {const E=R+'es/',NLS='https://schaakacademie.be/';fs.rmSync(E+'assets',{recursive:true,force:true});fs.rmSync(E+'vendor',{recursive:true,force:true});
- fs.cpSync(R+'assets',E+'assets',{recursive:true,filter:f=>!/schaakacademie-(?!schild)|burcht|ridder-logo|ridder-icon\.png/.test(f)});fs.cpSync(R+'vendor',E+'vendor',{recursive:true});
+ fs.cpSync(R+'assets',E+'assets',{recursive:true,filter:f=>!/schaakacademie-(?!schild)|burcht|ridder-logo|ridder-icon\.png/.test(f)});fs.cpSync(R+'vendor',E+'vendor',{recursive:true});fs.copyFileSync(R+'vertaling/hi-assets/paleis.svg',E+'assets/mahal.svg');
  fs.rmSync(E+'assets/chesselot-kasteel.svg',{force:true});fs.cpSync(R+'vertaling/es-assets',E+'assets',{recursive:true});
  for(const f of ['about.html','privacy.html'])fs.copyFileSync(R+'vertaling/es-paginas/'+f,E+f);
  /* Het nieuws wordt elke dag buiten deze bouw bijgewerkt: een bestaand bestand blijft staan. */

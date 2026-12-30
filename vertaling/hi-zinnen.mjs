@@ -206,7 +206,7 @@ HOME.find(x=>x[1]==='COACHHOME')[1]=own;
 HOME.push(["if(modules.some(m=>m.id===s.theme))return roleFace('adventure '+s.theme);","if(s.theme)return pathPic(s,'♟');"],[/return '<span class="path-glyph" aria-hidden="true">'\+glyph\+'<\/span>';/,"return pathPic(s,glyph);"],["function journeyPathHTML(own,next){",`
 function pathPic(s,glyph){
  const P=p=>'<span class="path-piece">'+pieceMarkup(p)+'</span>',E=e=>'<span class="path-emoji" aria-hidden="true">'+e+'</span>';
- const by={bord:P('K'),stukken:P('R'),slaan:P('B'),schaak:E('🛡️'),mat:P('k'),start:P('N'),speuren:E('🔍'),redden:E('🛟'),matin1:P('q'),vork:P('n'),penning:E('📌'),eindspel:P('P'),toets:E('🏛️'),eigen:E('🩹'),mat2a:P('k'),combia:E('🧠'),mat2b:P('K'),combib:E('🚀'),opening:E('🚪'),repertoire:E('🗝️'),kentekens:E('🏅')};
+ const by={bord:P('K'),stukken:P('R'),slaan:P('B'),schaak:E('🛡️'),mat:P('k'),start:P('N'),speuren:E('🔍'),redden:E('🛟'),matin1:P('q'),vork:P('n'),penning:E('📌'),eindspel:P('P'),toets:E('🏛️'),eigen:E('🩹'),mat2a:P('k'),combia:E('🧠'),mat2b:P('K'),combib:E('🚀'),verborgen:P("b"),lokwegneem:P("q"),tussenrij:P("r"),koningsaanval:E("🔥"),koningpion:P("K"),opening:E('🚪'),repertoire:E('🗝️'),kentekens:E('🏅')};
  return by[s.id]||(s.review?E('🔁'):'<span class="path-glyph" aria-hidden="true">'+glyph+'</span>');
 }
 function journeyPathHTML(own,next){`]);

@@ -76,6 +76,42 @@ export const lessons=[
  quiz('¿Por qué es útil un ataque doble?',['Tu rival muchas veces solo puede salvar una pieza','Puedes capturar dos piezas a la vez','Puedes capturar al rey'],0,'Cada jugador solo puede hacer una jugada.','Tu rival muchas veces solo puede salvar una pieza. Así a veces tú puedes capturar la otra.'),
  move(P({b1:'K',b5:'N',e8:'k',a8:'r'}),'Coloca tu caballo para atacar a la vez al rey y a la torre de las negras.','b5c7','Desde c7, el caballo puede llegar tanto a a8 como a e8.','Tu caballo en c7 da jaque al rey negro y ataca también la torre. Ese ataque doble con un caballo se llama horquilla de caballo.') ]}
 ];
+/* Lessen voor het hof: echte wapens voor wie al kan schaken. Alle stellingen zijn met Stockfish nagekeken. */
+export const proLessons=[
+ {id:'aftrek',pro:true,title:'Ataque a la descubierta',icon:'♝',intro:'A veces la amenaza de verdad viene de la pieza que está detrás de la que mueves. Abres una línea y atacas dos cosas a la vez. Si además la pieza de delante da jaque, tu rival no tiene tiempo de salvar la dama.',rule:'Busca una pieza que esté delante de tu propia torre, alfil o dama. ¿Puede irse dando jaque?',items:[
+ move('6k1/5ppp/3q4/8/8/3B4/5PPP/3R2K1 w - - 0 1','Gana la dama con un ataque a la descubierta.',['d3h7'],'Tu alfil está delante de tu torre. ¿Qué jugada del alfil da jaque?','El alfil se sacrifica con jaque en h7. El rey tiene que reaccionar y, mientras, tu torre captura la dama en d6.'),
+ move('rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR w kq - 0 9','¡Sacrifica tu dama! Esta posición se jugó de verdad: Réti contra Tartakower, Viena 1910.',['d3d8'],'Atrae al rey a d8. Después mira qué pueden hacer juntos tu alfil y tu torre.','El rey tiene que capturar. Después el alfil se va con jaque doble, y es mate en dos jugadas más.'),
+ quiz('¿Por qué es tan fuerte el jaque doble?',['Puedes hacer dos jugadas','Solo sirve mover el rey','Siempre ganas la dama'],1,'¿Se puede capturar o bloquear a dos atacantes a la vez?','Capturar o ponerse en medio solo sirve contra un atacante. Con dos a la vez, el rey tiene que moverse.')]},
+ {id:'spies',pro:true,title:'El pincho',icon:'♜',intro:'En un pincho atacas una pieza importante que tiene otra detrás en la misma línea. La de delante tiene que irse, y entonces capturas la de detrás. Es una clavada al revés.',rule:'¿Está el rey en línea con otra pieza? Da jaque por esa línea.',items:[
+ move('4q3/8/8/4k3/8/8/6K1/R7 w - - 0 1','Da jaque y gana la dama.',['a1e1'],'El rey y la dama están los dos en la columna e.','El rey tiene que salir de la columna, y tu torre captura la dama en e8.'),
+ move('6r1/8/8/3k4/8/8/5PPK/1B6 w - - 0 1','Gana la torre con tu alfil.',['b1a2'],'Traza una diagonal que pase por el rey hasta la torre. ¿Dónde empieza?','Desde a2 tu alfil da jaque. Cuando el rey se vaya, la torre de g8 es tuya.'),
+ quiz('¿Qué diferencia hay entre una clavada y un pincho?',['En el pincho la pieza más importante está delante','El pincho solo lo hace un caballo','No hay diferencia'],0,'Mira qué pieza está delante.','En la clavada, la pieza menor está delante y no puede irse. En el pincho, la mayor está delante y tiene que irse.')]},
+ {id:'lokken',pro:true,title:'Atraer y desviar',icon:'♛',intro:'A veces sacrificas una pieza para atraer a otra rival a una mala casilla, o para alejarla de una tarea importante. Cuesta puntos, pero lo que viene después vale mucho más.',rule:'Pregúntate: ¿en qué casilla quiero tener a su rey o a su dama?',items:[
+ move('5r1k/6pp/7N/8/2Q5/8/5PPP/6K1 w - - 0 1','Mate en dos. ¿Te atreves?',['c4g8'],'El rey está en la esquina. Solo le queda g8. ¡Tápale esa casilla!','La torre tiene que capturar la dama en g8. El rey queda encerrado y tu caballo da mate en f7. Se llama mate de la coz.'),
+ move('5qk1/5pp1/8/8/8/Q7/5PP1/6KR w - - 0 1','Gana la dama sacrificando una torre.',['h1h8'],'El rey protege a su dama. Aléjalo.','El rey tiene que capturar en h8 y deja sola a su dama. La capturas en f8, con jaque.'),
+ quiz('Ofreces una pieza. ¿Cuándo es un buen sacrificio?',['Cuando queda bonito','Cuando tu rival no presta atención','Cuando ya has visto lo que viene después'],2,'Un sacrificio no es una apuesta.','Calcula primero qué pasa si aceptan el sacrificio, y también si lo rechazan.')]},
+ {id:'bewaker',pro:true,title:'Eliminar al defensor',icon:'♞',intro:'Una pieza bien protegida parece segura. Pero ¿quién la protege? Captura a ese defensor o échalo, y de repente la pieza se queda sola.',rule:'Ante cada pieza protegida, pregunta: ¿quién la vigila, y puedo capturarlo?',items:[
+ move('r4rk1/ppp2ppp/2n5/1B6/3b4/5N2/PP3PPP/1R3RK1 w - - 0 1','Gana una pieza capturando primero al defensor.',['b5c6'],'Tu caballo quiere capturar en d4. ¿Quién protege esa casilla?','El caballo de c6 era el único defensor. Las negras no pueden recapturar y salvar el alfil a la vez.'),
+ move('r2q1rk1/ppp2ppp/5n2/3N4/7Q/3B4/PPP2PPP/6K1 w - - 0 1','Mate en dos: ¿quién vigila h7?',['d5f6'],'Tu dama y tu alfil miran los dos a h7. Un caballo los frena.','Capturas al defensor en f6. Recapturen con lo que recapturen, tu dama da mate en h7.'),
+ quiz('Una pieza está atacada una vez y protegida una vez. ¿Cómo la ganas?',['Capturando enseguida','Con otro atacante, o quitando al defensor','Esperando a que se vaya'],1,'Cuenta los atacantes y los defensores.','Solo ganas la pieza si hay más atacantes que defensores.')]},
+ {id:'tussen',pro:true,title:'La jugada intermedia',icon:'♞',intro:'Tu rival captura algo y espera que recaptures enseguida. Pero ¿es obligatorio? A veces hay antes una jugada más fuerte: un jaque, un mate o una amenaza mayor. Después recapturas igual.',rule:'Antes de recapturar: ¿hay primero un jaque?',items:[
+ move('rn1qkbnr/ppp2p1p/3p2p1/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R w KQkq - 0 1','Las negras acaban de capturar tu dama. No recaptures: ¡mate en dos!',['c4f7'],'Tres piezas menores están listas alrededor del rey. Empieza con un jaque en f7.','El rey solo puede ir a e7, y entonces el caballo da mate en d5. Es el famoso mate de Légal.'),
+ move('r4rk1/pp2bppp/8/3N4/8/8/PPP2PPP/R2qR1K1 w - - 0 1','Se acaban de cambiar las damas y puedes recapturar. Pero antes hay algo mejor.',['d5e7'],'¿Qué pieza puede capturar y dar jaque?','Tu caballo captura primero el alfil de e7 con jaque. Después capturas tranquilamente la dama en d1. ¡Una pieza de más!'),
+ quiz('¿Por qué la jugada intermedia suele ser un jaque?',['Tu rival está obligado a responder al jaque','El jaque da puntos extra','Si no, la jugada es ilegal'],0,'¿Qué tiene que hacer tu rival si está en jaque?','En jaque, tu rival no tiene tiempo para su propia amenaza. Así tú no pierdes nada.')]},
+ {id:'rij',pro:true,title:'El pasillo débil',icon:'♜',intro:'Tras el enroque, el rey suele quedar detrás de tres peones. A salvo, ¡pero también encerrado! Si una torre o una dama llega a la última fila, es mate. Todo depende de quién vigila esa fila.',rule:'Abre a tiempo una ventanita para tu rey, por ejemplo con el peón de h.',items:[
+ move('r5k1/5ppp/8/8/8/8/1Q3PPP/1R4K1 w - - 0 1','Mate en dos, sacrificando la dama.',['b2b8'],'¿Quién vigila b8? ¿Y quién te apoya desde b1?','La torre tiene que capturar en b8, y la tuya recaptura dando mate.'),
+ move('3q2k1/5ppp/8/8/8/8/4QPPP/4R1K1 w - - 0 1','Otra vez mate en dos. ¿Te atreves de nuevo?',['e2e8'],'La dama negra tiene que vigilar sola la última fila.','Tu dama se sacrifica en e8. Tras la captura llega tu torre, y el rey no tiene ventana.'),
+ quiz('¿Cómo se evita el mate del pasillo?',['Llevando el rey al centro','Cambiando todas las torres, cueste lo que cueste','Avanzando una casilla un peón delante del rey'],2,'El rey necesita una salida.','Esa ventanita cuesta una jugada y puede salvar la partida. Hazlo cuando no haya nada urgente.')]},
+ {id:'aanval',pro:true,title:'El ataque al rey',icon:'♝',intro:'El mejor ataque no se hace con una pieza, sino con tres o cuatro. Primero acércalas al rey. Solo entonces rompe el muro de peones, a veces con un sacrificio.',rule:'Cuenta los atacantes y los defensores alrededor del rey. ¿Tienes más? Entonces atrévete.',items:[
+ move('rnbq1rk1/pp1n1ppp/4p3/2ppP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 1','El regalo griego: sacrifica tu alfil.',['d3h7'],'Tu caballo puede ir luego a g5 y tu dama a h5. ¿Cómo haces salir al rey?','Tras la captura en h7 viene un jaque de caballo en g5. Después se une tu dama, y el rey ya no tiene muro.'),
+ move('rnbq1rk1/pp1n1pp1/4p3/2ppP1N1/1b1P4/2N5/PPP2PPP/R1BQK2R w KQ - 0 1','El rey ha vuelto a g8. ¡Trae tu dama!',['d1h5','d1d3'],'¿Desde qué casilla amenaza tu dama mate en h7?','Ahora hay amenaza de mate en h7, y las negras tienen que dar mucho material para evitarlo.'),
+ quiz('¿Cuándo suele ser fuerte el regalo griego?',['Siempre que el rey haya enrocado','Cuando mi caballo y mi dama pueden sumarse rápido','Cuando voy perdiendo'],1,'Un alfil solo no da mate.','Sin ayuda solo has regalado un alfil. Calcula primero: caballo a g5, dama a h5, ¿y después?')]},
+ {id:'eind',pro:true,title:'Final de rey y peón',icon:'♚',intro:'Cuando casi todo ha salido del tablero, el rey se vuelve un luchador. Ponlo delante de tu peón, frente al otro rey y con una casilla en medio. Si le toca a tu rival, tiene que ceder. Eso se llama oposición.',rule:'Primero el rey, detrás el peón.',items:[
+ move('8/8/8/4k3/8/8/3KP3/8 w - - 0 1','Solo una jugada gana. ¿Cuál?',['d2e3'],'Pon tu rey justo enfrente del rey negro.','En e3 tienes la oposición. Las negras se apartan, y tu rey avanza.'),
+ move('6k1/ppp5/8/PPP5/8/8/8/6K1 w - - 0 1','Tres contra tres, y ningún rey llega a ayudar. ¡Rompe!',['b5b6'],'Sacrifica primero el peón del centro.','Capturen con el peón que capturen, se abre un camino. Uno de tus peones coronará.'),
+ quiz('¿Dónde va la torre en un final con un peón pasado?',['Detrás del peón pasado','Delante del peón pasado','Al lado del rey'],0,'Cuanto más avanza el peón, más espacio gana la torre. ¿Desde qué lado?','Desde atrás, la torre empuja al peón y gana espacio a cada paso. Delante, solo estorba.')]}
+];
+lessons.push(...proLessons);
 /* Elke les heeft een gast die de vraag stelt die veel beginners hebben. */
 export const guests={
  bord:['blub','¡Blub! ¡Qué suelo de baldosas tan bonito! ¿Dónde puede aterrizar mi ovni?','Cada casilla tiene un nombre, Blub: una letra y un número. Quien los conoce, siempre sabe dónde aterrizar.'],
@@ -93,7 +129,15 @@ export const guests={
  mat:['kosma','Queremos el rey del otro. ¿Podemos capturarlo?','No hace falta, Majestad. Si no tiene adonde ir, ya ha ganado usted. Eso es jaque mate.'],
  beginstelling:['oehoe','Mis alumnos suelen empezar con el peón del borde. ¿Qué les recomienda?','El centro, profesor. Y después, caballos y alfiles. Un ejército dormido no gana.'],
  bijzonder:['blub','¡¿Blub?! ¿El rey y la torre mueven a la vez? ¿Eso no es trampa?','Se puede, Blub. Una vez por partida, y solo si el camino está libre y es seguro. Es el enroque.'],
- vork:['kwak','¡Croac! ¿Mi caballo puede atacar dos bocados a la vez?','Puede, Croac. Y el otro solo puede salvar uno. ¡Por eso lo llamamos horquilla!']
+ vork:['kwak','¡Croac! ¿Mi caballo puede atacar dos bocados a la vez?','Puede, Croac. Y el otro solo puede salvar uno. ¡Por eso lo llamamos horquilla!'],
+ aftrek:['fabiaan','Primero mira mi mano izquierda… ¡y se queda sin dama! ¿Cómo se llama ese truco en ajedrez?','Ataque a la descubierta, Lazarillo. Todos miran la pieza que se mueve, y la de detrás golpea.'],
+ spies:['joris','En la venta lo ponen todo en pinchos. ¿Se puede hacer con las piezas de ajedrez?','Claro que sí. Dos piezas en una línea, y tu torre es el pincho. La de delante huye y la de detrás es tuya.'],
+ lokken:['isabeau','Tres príncipes vinieron a mi castillo. Dejé una tarta en la escalera. ¿Adivina dónde acabaron?','Justo donde usted quería. Eso es atraer, infanta. En el tablero, la tarta se llama sacrificio.'],
+ bewaker:['machteld','Se rumorea que ese alfil solo está a salvo porque lo vigila el caballo. ¿Es verdad?','Totalmente cierto, Dulcinea. Así que echa al caballo, y el alfil se queda sin nadie.'],
+ tussen:['zwart','Me golpean. No devuelvo el golpe. Todavía no.','Muy sabio, colega. Primero la jugada que nadie espera, después la cuenta.'],
+ rij:['roderik','¡Mi puerta tiene tres hombres delante! ¿Qué puede salir mal?','La puerta de atrás, Cid. Si no hay nadie, el enemigo entra andando.'],
+ aanval:['kosma','Deseamos asaltar un palacio. ¿Cuántas naves enviamos?','Una es poco, Majestad. Con tres ya es un ataque. Primero reunir, después romper el muro.'],
+ eind:['anselmus','Ya casi no queda nada en el tablero. ¿Rezamos, o tomamos un poco de queso?','Ahora es cuando empieza, fraile. El rey se pone las botas y avanza él mismo.']
 };
 const huntTexts={
  toren:['Caza de estrellas con la torre','Atrapa todas las estrellas. ¿Lo consigues en las menos jugadas posibles?'],loper:['Caza en diagonal','Atrapa todas las estrellas con tu alfil. A veces un rodeo es el camino más corto.'],
@@ -121,7 +165,36 @@ const series={
   ['4k3/8/8/8/8/8/8/R3K3 w Q - 0 1',['e1c1'],'Enroca hacia el otro lado: el rey se mueve dos casillas a la izquierda.','Este es el enroque largo: la torre llega a d1, junto al rey.'],
   ['1n5k/P7/8/8/8/8/8/K7 w - - 0 1',['a7b8q'],'Un peón también puede llegar al otro lado capturando.','Capturas el caballo y además consigues una nueva dama.'],
   ['7k/8/8/6Pp/8/8/8/K7 w - h6 0 1',['g5h6'],'Las negras acaban de jugar de h7 a h5. Captura ese peón como si estuviera en h6.','Al paso: solo se puede justo después del salto de dos casillas.'],
-  ['4k2r/8/8/8/8/8/8/4K3 b k - 0 1',['e8g8'],'Ahora llevas las negras. El rey negro también puede enrocar.','Enroque corto de las negras: el rey a g8, la torre a f8.']]]
+  ['4k2r/8/8/8/8/8/8/4K3 b k - 0 1',['e8g8'],'Ahora llevas las negras. El rey negro también puede enrocar.','Enroque corto de las negras: el rey a g8, la torre a f8.']]],
+ aftrek:['Abre el telón','Gana tres veces con un ataque a la descubierta.',[
+  ['7k/4q1pp/8/4N3/8/8/5PPP/4R1K1 w - - 0 1',['e5g6'],'¿Qué jugada de caballo da jaque y abre la línea de tu torre?','El caballo da jaque en g6. Si las negras lo capturan, tu torre captura la dama en e7.'],
+  ['8/3q1ppk/7p/3N4/8/8/5PPP/3R2K1 w - - 0 1',['d5f6'],'Busca la casilla desde la que tu caballo ataca al rey de h7.','Jaque en f6, y tu torre mira directamente a la dama de d7.'],
+  ['rnbk1b1r/pp3ppp/2p5/4q3/4n3/8/PPPB1PPP/2KR1BNR w - - 0 10',['d2g5'],'Es la partida de Réti, una jugada después. ¿Qué jugada de alfil da jaque doble y no deja salida?','¡Jaque doble! Si el rey va a c7, tu alfil da mate en d8. Si va a e8, lo da tu torre.']]],
+ spies:['Todo al pincho','Tres posiciones. Mira a lo largo de la línea.',[
+  ['R7/P4k2/8/8/8/6K1/r7/8 w - - 0 1',['a8h8'],'Tu peón está listo para coronar, pero tu torre estorba. ¡Deja que las negras capturen el peón!','Si las negras capturan el peón de a7, das jaque en h7 y ganas la torre. Si no, coronas una dama.'],
+  ['3k3r/8/8/8/8/8/5K2/1R6 w - - 0 1',['b1b8'],'El rey y la torre comparten la fila de arriba.','Jaque en b8. El rey se aparta y capturas la torre de h8.'],
+  ['8/6q1/8/8/3k4/8/5PPK/2B5 w - - 0 1',['c1b2'],'Tu alfil busca la gran diagonal.','Jaque en b2. Detrás del rey está la dama de g7, y ya es tuya.']]],
+ lokken:['Ven para acá','Dos trampas. En una juegas con negras.',[
+  ['3q2k1/p4ppp/8/3N4/8/8/5PPP/2R3K1 w - - 0 1',['c1c8'],'Ofrece tu torre en la última fila. ¿Adónde va la dama, y qué puede hacer después tu caballo?','La dama captura en c8, y tu caballo en e7 da jaque y ataca también la dama.'],
+  ['6k1/5ppp/8/2q5/8/7n/6PP/5R1K b - - 0 1',['c5g1'],'¿Recuerdas el mate de la coz? Ahora con negras.','La torre tiene que capturar en g1, y tu caballo da mate en f2.']]],
+ bewaker:['Sin guardaespaldas','Elimina al defensor dos veces. Juegas con negras.',[
+  ['1r3rk1/pp3ppp/5n2/3B4/1b6/2N5/PPP2PPP/R4RK1 b - - 0 1',['b4c3'],'Al alfil de d5 solo lo protege una pieza.','Sin el caballo de c3, el alfil de d5 queda sin protección. Las blancas solo pueden hacer una cosa.'],
+  ['6k1/ppp2ppp/3b4/7q/3n4/5N2/PPP2PPP/R2Q1RK1 b - - 0 1',['d4f3'],'Tu dama de h5 y tu alfil de d6 quieren llegar a h2.','El defensor de f3 ya no está. Tu dama da mate en h2.']]],
+ tussen:['Un momentito','Dos jugadas intermedias. En una juegas con negras.',[
+  ['rn1q1bnr/ppp1kB1p/3p2p1/4N3/4P3/2N5/PPPP1PPP/R1BbK2R w KQ - 0 1',['c3d5'],'El mate de Légal, última jugada. Le toca rematar a tu caballo de c3.','Mate en d5, mientras el alfil negro sigue tan orgulloso en d1, la casilla de tu dama.'],
+  ['r2Qr1k1/ppp2ppp/8/8/3n4/8/PP2BPPP/R4RK1 b - - 0 1',['d4e2'],'Las blancas acaban de capturar tu dama en d8. ¿Puede tu caballo hacer antes otra cosa?','Tu caballo captura el alfil de e2 con jaque. La dama de d8 no se va a escapar.']]],
+ rij:['¡Toc, toc!','Gana dos veces gracias a la última fila.',[
+  ['2r3k1/p4ppp/8/8/2q5/8/1Q3PPP/2R3K1 w - - 0 1',['c1c4'],'La dama de c4 parece protegida por la torre de c8. Pero ¿puede irse esa torre?','Si la torre recaptura en c4, tu dama da mate en b8.'],
+  ['2r3k1/2r2ppp/8/8/8/8/2Q2PPP/2R3K1 w - - 0 1',['c2c7'],'Damas y torres se enfrentan en la columna c. ¡Calcula todo el cambio!','Das tu dama por dos torres, y además amenazas mate en c8. A las negras les falta una defensa.']]],
+ aanval:['El golpe de gracia','Tres mates famosos. Sacrifica sin miedo.',[
+  ['5r1k/4Nppp/8/7Q/4R3/8/5PPP/6K1 w - - 0 1',['h5h7'],'Tu caballo controla g8 y g6. ¿Cómo abres la columna h para tu torre?','El rey captura en h7, tu torre va a h4: mate. Se llama mate de Anastasia.'],
+  ['4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 1',['b3b8'],'Paul Morphy, París 1858, jugada en un palco de la ópera. ¡Sacrifica tu dama!','El caballo tiene que capturar en b8, y tu torre da mate en d8. Quizá la partida más famosa de la historia.'],
+  ['5rk1/5ppp/8/6NQ/8/8/5PPP/6K1 w - - 0 1',['h5h7'],'Tu dama y tu caballo apuntan a la misma casilla.','Mate en h7. El caballo protege a tu dama, así que el rey no puede hacer nada.']]],
+ eind:['Cada paso cuenta','Cuatro finales, cada uno con una sola jugada buena.',[
+  ['8/8/4k3/8/3K4/8/4P3/8 w - - 0 1',['d4e4'],'Busca la oposición.','En e4 estás justo enfrente del rey negro de e6. Tiene que ceder.'],
+  ['8/8/8/8/5k2/8/3KP3/8 w - - 0 1',['d2d3'],'Olvida un momento tu peón. ¿Qué jugada de rey frena al rey negro?','Tu rey está delante del peón, y el rey negro no pasa.'],
+  ['8/8/8/3k4/8/2K5/3P4/8 w - - 0 1',['c3d3'],'Otra vez una sola jugada buena. El peón todavía no debe avanzar.','En d3 tomas la oposición frente al rey de d5.'],
+  ['7K/8/k1P5/7p/8/8/8/8 w - - 0 1',['h8g7'],'Un milagro de Réti de 1921. Tu peón parece perdido y el suyo, imparable. ¡Y aun así son tablas!','Tu rey avanza en diagonal y se acerca a los dos peones a la vez. Siempre llega a uno de los dos objetivos.']]]
 };
 for(const x of lessons)if(series[x.id])x.items.push({kind:'series',rounds:series[x.id][2].length,title:series[x.id][0],prompt:series[x.id][1],list:series[x.id][2]});
 export const isGame=q=>['hunt','coords','series'].includes(q.kind);
@@ -212,11 +285,11 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  }
  function seriesShow(){const [,answers,,why]=lessons[l].items[j].list[game.round],m=legal(position).find(m=>answers.includes(code(m)));if(m){game.helped=true;seriesDone(m,why,true)}}
  const cheers={
-  oops:{blub:'¿Blub? Casi.',piep:'Uy… por poco.',kwak:'¡Cuac, salto fallido!',bliep:'Bip. Se necesita otra jugada.',vonk:'¡Grr! ¡Otra vez!',oehoe:'Casi, casi.',kosma:'No. Inténtelo con más realeza.'},
-  start:{blub:'¡Blub, a volar!',piep:'Con cuidadito, ¿eh?',kwak:'¡Hop, hop, preparados, listos!',bliep:'Bip. Juego cargado.',vonk:'¡AL ATAQUE!',oehoe:'Primero mire, por favor.',kosma:'Sorpréndanos, terrícola.'},
-  good:{blub:'¡Blub, la tengo!',piep:'¡Iiic, genial!',kwak:'¡Croaac! ¡Qué rico!',bliep:'Bip. Objetivo alcanzado.',vonk:'¡JA! ¡Otra!',oehoe:'Muy bien.',kosma:'No está nada mal.'},
+  oops:{joris:'Uy. Eso no huele bien.',anselmus:'Queda perdonado.',fabiaan:'¡Falló! Pero ha tenido gracia.',machteld:'Yo no he visto nada.',roderik:'¡Bah! ¡Otra vez!',isabeau:'Casi. El segundo príncipe hizo lo mismo.',zwart:'No.',blub:'¿Blub? Casi.',piep:'Uy… por poco.',kwak:'¡Cuac, salto fallido!',bliep:'Bip. Se necesita otra jugada.',vonk:'¡Grr! ¡Otra vez!',oehoe:'Casi, casi.',kosma:'No. Inténtelo con más realeza.'},
+  start:{joris:'¡Arre, burro!',anselmus:'Con calma, sin prisas.',fabiaan:'¡Damas y caballeros, atención!',machteld:'Yo miro. Todo el mundo mira.',roderik:'¡A LA CARGA!',isabeau:'Piense primero. Ayuda.',zwart:'Empiece. Los cuervos miran.',blub:'¡Blub, a volar!',piep:'Con cuidadito, ¿eh?',kwak:'¡Hop, hop, preparados, listos!',bliep:'Bip. Juego cargado.',vonk:'¡AL ATAQUE!',oehoe:'Primero mire, por favor.',kosma:'Sorpréndanos, terrícola.'},
+  good:{joris:'¡Bien! Eso merece un trozo de queso.',anselmus:'Aleluya. Bajito.',fabiaan:'¡Tachán!',machteld:'Esto lo cuento yo.',roderik:'¡ASÍ SE HACE!',isabeau:'Muy sensato.',zwart:'Bien.',blub:'¡Blub, la tengo!',piep:'¡Iiic, genial!',kwak:'¡Croaac! ¡Qué rico!',bliep:'Bip. Objetivo alcanzado.',vonk:'¡JA! ¡Otra!',oehoe:'Muy bien.',kosma:'No está nada mal.'},
   caught:{blub:'¡Uy, blub, te han pillado!',piep:'¡Iiic! ¡Te ha visto!',kwak:'¡Cuac! ¡Vuelve, rápido!',bliep:'Alarma. Casilla vigilada.',vonk:'¡AY! ¡Eso quema!',oehoe:'Ah, un guardia.',kosma:'Ejem. Zona vigilada.'},
-  win:{blub:'¡Blub blub, hurra!',piep:'¡Iiic iiic, yupi!',kwak:'¡Croaaac! ¡Voltereta!',bliep:'¡Bip! ¡Confeti!',vonk:'¡ROAAAR! ¡SÍÍÍ!',oehoe:'¡Excelente trabajo!',kosma:'Aplaudimos. Bajito.'}};
+  win:{joris:'¡Voy corriendo a contárselo a Teresa!',anselmus:'Un pequeño milagro. Y es suyo.',fabiaan:'¡Ovación en pie!',machteld:'A la hora de cenar lo sabrá todo el mundo.',roderik:'¡VICTORIA!',isabeau:'Por fin alguien que piensa.',zwart:'Tiene mi respeto. Y una rosa.',blub:'¡Blub blub, hurra!',piep:'¡Iiic iiic, yupi!',kwak:'¡Croaaac! ¡Voltereta!',bliep:'¡Bip! ¡Confeti!',vonk:'¡ROAAAR! ¡SÍÍÍ!',oehoe:'¡Excelente trabajo!',kosma:'Aplaudimos. Bajito.'}};
  function guestLine(k){return cheers[k][guests[lessons[l].id][0]]}
  function coordsTap(i){
   if(solved)return;const q=lessons[l].items[j];game.ufo=i;
@@ -312,7 +385,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  function choose(i){if(solved)return;const q=lessons[l].items[j];chosen=i;if(i===q.correct){solvedNow(q);render(false)}else{assisted=true;showFeedback('warning','Prueba otra vez',q.hint)}}
  function help(){if(solved)return;assisted=true;hint=Math.min(2,hint+1);const q=lessons[l].items[j];showFeedback('','Pista',q.hint+(q.kind==='move'&&hint===2?' La casilla de destino ya está marcada.':''))}
  function solution(){if(solved)return;const q=lessons[l].items[j];if(q.kind==='move'){const m=legal(position).find(m=>q.answer.includes(code(m)));if(m){lastMove=[m.f,m.t];position=play(position,m)}}else if(q.kind==='quiz')chosen=q.correct;selected=-1;solvedNow(q,true);render(false);if(lastMove)slide(...lastMove)}
- function next(){if(!solved)return;if(rangeEnd()){overview();return}if(range&&j+1===lessons[l].items.length){range.at++;l=range.list[range.at];j=0;load();render();showTop();return}if(j+1<lessons[l].items.length){j++;load();render();showTop()}else if(l+1<lessons.length){l++;j=0;load();render();showTop()}else{overview()}}
+ function next(){if(!solved)return;if(rangeEnd()){overview();return}if(range&&j+1===lessons[l].items.length){range.at++;l=range.list[range.at];j=0;load();render();showTop();return}if(j+1<lessons[l].items.length){j++;load();render();showTop()}else if(l+1<lessons.length&&!lessons[l+1].pro===!lessons[l].pro){l++;j=0;load();render();showTop()}else{overview()}}
  function render(top=false){
  const el=document.getElementById('main');if(!el)return;
  if(l===null){
@@ -325,13 +398,13 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  }
  /* De speelhoek onder de weg: elk spelletje met zijn gastheer en je beste kroontjes. */
  function gamesHTML(){
-  const games=lessons.map((x,i)=>({x,i,q:x.items.at(-1)})),max=games.reduce((n,g)=>n+(g.q.rounds||0)*3,0),won=games.reduce((n,g)=>n+(progress.crowns?.[g.x.id]||0),0);
+  const games=lessons.map((x,i)=>({x,i,q:x.items.at(-1)})).filter(g=>!g.x.pro),max=games.reduce((n,g)=>n+(g.q.rounds||0)*3,0),won=games.reduce((n,g)=>n+(progress.crowns?.[g.x.id]||0),0);
   return '<div class="games-head"><h2 id="gamesTitle">La feria</h2><span>♛ '+won+' de '+max+' coronas</span></div><p class="games-intro">Cuantas menos jugadas o errores, más coronas.</p><div class="games-grid">'
    +games.map(({x,i,q})=>{const n=progress.crowns?.[x.id]||0,top=(q.rounds||0)*3,done=!!progress.done[x.id+'-'+(x.items.length-1)],full=top?n===top:done;
     return '<button type="button" class="game-card'+(full?' full':'')+'" data-game="'+i+'"><img src="./assets/bots/'+guests[x.id][0]+(full?'-blij':'')+'.svg" alt="" width="200" height="200" loading="lazy"><span><strong>'+esc(q.title)+'</strong><small>'+(top?'♛ '+n+' / '+top:done?'✓ jugado':'sin jugar')+'</small></span></button>'}).join('')+'</div>';
  }
  function playGame(i,finish){l=i;j=lessons[l].items.length-1;range={list:[l],at:0,finish};load();go('beginner')}
  /* Een willekeurig spelletje, liefst een dat nog geen kroontjes heeft. */
- function openGame(finish){const list=lessons.map((x,i)=>i).filter(i=>['hunt','series'].includes(lessons[i].items.at(-1).kind)),fresh=list.filter(i=>!progress.crowns?.[lessons[i].id]),pool=fresh.length?fresh.slice(0,4):list;playGame(pool[Math.floor(Math.random()*pool.length)],finish)}
+ function openGame(finish){const list=lessons.map((x,i)=>i).filter(i=>!lessons[i].pro&&['hunt','series'].includes(lessons[i].items.at(-1).kind)),fresh=list.filter(i=>!progress.crowns?.[lessons[i].id]),pool=fresh.length?fresh.slice(0,4):list;playGame(pool[Math.floor(Math.random()*pool.length)],finish)}
  return {openGame,playGame,gamesHTML,render,startOrResume,reset:()=>{l=null;range=null},erase(){progress={done:{},last:null};l=null;range=null;save()},rangeProgress,openRange,pathButtons,openPath};
 }

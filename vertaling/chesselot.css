@@ -15,3 +15,8 @@
  #main .welcome{min-height:0;padding-top:62cqw;background:linear-gradient(180deg,transparent 0,transparent 42cqw,#0b1631 66cqw),url(../assets/chesselot-kasteel.svg) 78% 0/auto 68cqw no-repeat,#0b1631}
  #main .welcome-art{width:23%;top:52cqw;right:5%;margin:0}
 }
+
+/* Kaartje naar Chess Mahal */
+#main .mahal-link{display:grid;align-content:end;gap:2px;min-height:150px;margin:26px 0 0;padding:14px 18px;border:2px solid #e9b44c;border-radius:16px;color:#fff6e4;text-decoration:none;background:linear-gradient(90deg,#2a0d24f2 0,#2a0d24b8 42%,transparent 72%),url(../assets/mahal.svg) 78% 70%/cover no-repeat;transition:transform .2s,box-shadow .2s}
+#main .mahal-link:hover{transform:translateY(-3px);box-shadow:0 12px 30px #0006}.mahal-link strong,.mahal-link span span{display:block}.mahal-link strong{font-size:25px;color:#ffd467;line-height:1.3}.mahal-link span span{font-size:17px;font-weight:600}.mahal-link small{font-size:13px;color:#ffe2a6}
+@media(prefers-reduced-motion:reduce){#main .mahal-link{transition:none}}

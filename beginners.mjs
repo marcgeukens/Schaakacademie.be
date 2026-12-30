@@ -75,6 +75,42 @@ export const lessons=[
  quiz('Waarom is een dubbele aanval handig?',['De tegenstander kan vaak maar één doel redden','Je mag twee stukken tegelijk slaan','Je mag de koning slaan'],0,'Elke speler mag maar één zet doen.','De tegenstander kan vaak maar één stuk redden. Daardoor kun jij soms het andere stuk slaan.'),
  move(P({b1:'K',b5:'N',e8:'k',a8:'r'}),'Zet je paard zo dat het tegelijk de zwarte koning en toren aanvalt.','b5c7','Vanaf c7 kan het paard zowel a8 als e8 bereiken.','Je paard op c7 geeft schaak aan de zwarte koning en valt ook de toren aan. Zo’n dubbele aanval met een paard noemen we een paardenvork.') ]}
 ];
+/* Lessen voor het hof: echte wapens voor wie al kan schaken. Alle stellingen zijn met Stockfish nagekeken. */
+export const proLessons=[
+ {id:'aftrek',pro:true,title:'De aftrekaanval',icon:'♝',intro:'Soms doet het stuk dat je verzet niet het echte werk, maar het stuk erachter. Je opent een lijn en valt zo twee dingen tegelijk aan. Geeft het voorste stuk ook nog schaak, dan heeft je tegenstander geen tijd om zijn dame te redden.',rule:'Zoek een stuk dat voor je eigen toren, loper of dame staat. Kan het met schaak weg?',items:[
+ move('6k1/5ppp/3q4/8/8/3B4/5PPP/3R2K1 w - - 0 1','Win de dame met een aftrekaanval.',['d3h7'],'Je loper staat voor je toren. Welke zet met de loper geeft schaak?','De loper offert zich met schaak op h7. De koning moet iets doen, en intussen slaat je toren de dame op d6.'),
+ move('rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR w kq - 0 9','Offer je dame! Deze stelling is echt gespeeld: Réti tegen Tartakower, Wenen 1910.',['d3d8'],'Lok de koning naar d8. Kijk dan wat je loper en je toren samen kunnen.','De koning moet slaan. Daarna gaat de loper met dubbelschaak weg, en volgt schaakmat in twee zetten.'),
+ quiz('Waarom is dubbelschaak zo sterk?',['Je mag twee zetten doen','Alleen een koningszet helpt nog','Je wint altijd de dame'],1,'Kun je twee aanvallers tegelijk slaan of tegenhouden?','Slaan of ertussen zetten werkt maar tegen één aanvaller. Bij twee tegelijk moet de koning zelf weg.')]},
+ {id:'spies',pro:true,title:'De spies',icon:'♜',intro:'Bij een spies val je een belangrijk stuk aan, en staat er een ander stuk achter op dezelfde lijn. Het voorste stuk moet weg, en dan sla je het achterste. Het is dus een omgekeerde penning.',rule:'Staat de koning op één lijn met een ander stuk? Geef dan schaak langs die lijn.',items:[
+ move('4q3/8/8/4k3/8/8/6K1/R7 w - - 0 1','Geef schaak en win zo de dame.',['a1e1'],'De koning en de dame staan allebei op de e-lijn.','De koning moet van de lijn weg, en je toren slaat de dame op e8.'),
+ move('6r1/8/8/3k4/8/8/5PPK/1B6 w - - 0 1','Win de toren met je loper.',['b1a2'],'Trek een schuine lijn door de koning naar de toren. Waar begint ze?','Vanaf a2 geeft je loper schaak. Gaat de koning weg, dan is de toren op g8 van jou.'),
+ quiz('Wat is het verschil tussen een penning en een spies?',['Bij een spies staat het belangrijkste stuk vooraan','Een spies kan alleen met een paard','Er is geen verschil'],0,'Kijk wie er vooraan staat.','Bij een penning staat het minst belangrijke stuk vooraan en mag het niet weg. Bij een spies staat het belangrijkste vooraan en moet het weg.')]},
+ {id:'lokken',pro:true,title:'Lokken en weglokken',icon:'♛',intro:'Soms offer je een stuk om een vijandelijk stuk naar een slecht veld te lokken, of juist weg van een belangrijke taak. Het offer kost punten, maar wat daarna komt is veel meer waard.',rule:'Vraag je af: op welk veld wil ik zijn koning of dame hebben?',items:[
+ move('5r1k/6pp/7N/8/2Q5/8/5PPP/6K1 w - - 0 1','Zet mat in twee. Durf je?',['c4g8'],'De koning zit in de hoek. Alleen g8 is nog vrij. Maak dat veld dicht!','De toren moet de dame op g8 slaan. Dan zit de koning klem en geeft je paard mat op f7. Dit heet stikmat.'),
+ move('5qk1/5pp1/8/8/8/Q7/5PP1/6KR w - - 0 1','Win de dame met een torenoffer.',['h1h8'],'De koning beschermt zijn dame. Lok hem weg.','De koning moet slaan op h8 en laat zijn dame alleen. Je slaat ze op f8, met schaak.'),
+ quiz('Je biedt een stuk aan. Wanneer is dat een goed offer?',['Als het er mooi uitziet','Als je tegenstander niet oplet','Als je al hebt gezien wat er daarna komt'],2,'Een offer is geen gok.','Reken eerst uit wat er gebeurt als het offer wordt aangenomen, en ook als het wordt geweigerd.')]},
+ {id:'bewaker',pro:true,title:'De bewaker weghalen',icon:'♞',intro:'Een stuk dat goed beschermd staat, lijkt veilig. Maar wie beschermt het? Sla die bewaker of jaag hem weg, en het stuk erachter staat er opeens alleen voor.',rule:'Vraag bij elk beschermd stuk: wie is de bewaker, en kan ik hem slaan?',items:[
+ move('r4rk1/ppp2ppp/2n5/1B6/3b4/5N2/PP3PPP/1R3RK1 w - - 0 1','Win een stuk door eerst de bewaker te slaan.',['b5c6'],'Je paard wil slaan op d4. Wie beschermt dat veld?','Het paard op c6 was de enige bewaker. Zwart kan niet én terugslaan én zijn loper redden.'),
+ move('r2q1rk1/ppp2ppp/5n2/3N4/7Q/3B4/PPP2PPP/6K1 w - - 0 1','Zet mat in twee: wie bewaakt h7?',['d5f6'],'Je dame en je loper kijken allebei naar h7. Eén paard houdt ze tegen.','Je slaat de bewaker op f6. Wat zwart ook terugslaat, je dame geeft mat op h7.'),
+ quiz('Een stuk wordt één keer aangevallen en één keer beschermd. Hoe win je het?',['Meteen slaan','Nog een aanvaller erbij, of de bewaker weg','Wachten tot het weggaat'],1,'Tel de aanvallers en de bewakers.','Je wint het stuk pas als er meer aanvallers zijn dan bewakers.')]},
+ {id:'tussen',pro:true,title:'De tussenzet',icon:'♞',intro:'Je tegenstander slaat iets en verwacht dat je meteen terugslaat. Maar moet dat wel? Soms heb je eerst een sterkere zet: schaak, mat of een nog grotere dreiging. Daarna sla je alsnog terug.',rule:'Vóór je terugslaat: is er eerst een schaakzet?',items:[
+ move('rn1qkbnr/ppp2p1p/3p2p1/4N3/2B1P3/2N5/PPPP1PPP/R1BbK2R w KQkq - 0 1','Zwart sloeg net je dame. Sla niet terug, maar zet mat in twee!',['c4f7'],'Drie lichte stukken staan klaar rond de koning. Begin met een schaak op f7.','De koning kan alleen naar e7, en dan geeft het paard mat op d5. Dit is het beroemde mat van Légal.'),
+ move('r4rk1/pp2bppp/8/3N4/8/8/PPP2PPP/R2qR1K1 w - - 0 1','De dames zijn net geruild en jij mag terugslaan. Maar er kan eerst iets beters.',['d5e7'],'Welk stuk kan slaan én schaak geven?','Je paard slaat eerst de loper op e7 met schaak. Daarna sla je rustig de dame op d1. Eén stuk winst!'),
+ quiz('Waarom werkt een tussenzet meestal met schaak?',['Op schaak moet je tegenstander reageren','Schaak is extra punten waard','Anders is de zet verboden'],0,'Wat moet je tegenstander doen als hij schaak staat?','Bij schaak heeft je tegenstander geen tijd om zijn eigen dreiging uit te voeren. Zo verlies jij niets.')]},
+ {id:'rij',pro:true,title:'De zwakke achterste rij',icon:'♜',intro:'Na de rokade staat de koning vaak achter drie pionnen. Veilig, maar ook opgesloten! Komt er een toren of dame op de achterste rij, dan is het mat. Alles draait dus om de vraag: wie bewaakt die rij?',rule:'Maak op tijd een luchtgaatje voor je koning, bijvoorbeeld met de h-pion.',items:[
+ move('r5k1/5ppp/8/8/8/8/1Q3PPP/1R4K1 w - - 0 1','Zet mat in twee, met een dame-offer.',['b2b8'],'Wie bewaakt b8? En wie kijkt er mee vanaf b1?','De toren moet slaan op b8, en jouw toren slaat terug met mat.'),
+ move('3q2k1/5ppp/8/8/8/8/4QPPP/4R1K1 w - - 0 1','Opnieuw mat in twee. Durf je het weer?',['e2e8'],'De zwarte dame moet in haar eentje de achterste rij bewaken.','Je dame offert zich op e8. Na het slaan komt je toren, en de koning heeft geen luchtgaatje.'),
+ quiz('Hoe voorkom je mat op de achterste rij?',['Je koning naar het midden brengen','Alle torens ruilen, wat het ook kost','Een pion voor de koning één veld vooruit'],2,'De koning heeft een uitweg nodig.','Zo’n luchtgaatje kost één zet en redt later de hele partij. Doe het als je even niets dringends hebt.')]},
+ {id:'aanval',pro:true,title:'De koningsaanval',icon:'♝',intro:'De beste aanval gebeurt niet met één stuk, maar met drie of vier. Breng ze eerst in de buurt van de koning. Pas dan sla je de muur van pionnen kapot, soms met een offer.',rule:'Tel de aanvallers en de verdedigers rond de koning. Heb jij er meer? Dan mag je durven.',items:[
+ move('rnbq1rk1/pp1n1ppp/4p3/2ppP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 1','Het Griekse geschenk: offer je loper.',['d3h7'],'Je paard kan straks naar g5 en je dame naar h5. Hoe lok je de koning naar buiten?','Na het slaan op h7 volgt een paardschaak op g5. Daarna komt je dame erbij en heeft de koning geen muur meer.'),
+ move('rnbq1rk1/pp1n1pp1/4p3/2ppP1N1/1b1P4/2N5/PPP2PPP/R1BQK2R w KQ - 0 1','De koning ging terug naar g8. Breng je dame erbij!',['d1h5','d1d3'],'Vanaf welk veld dreigt je dame mat op h7?','Nu dreigt mat op h7, en zwart moet veel materiaal geven om dat tegen te houden.'),
+ quiz('Wanneer is het Griekse geschenk meestal sterk?',['Altijd als de koning gerokeerd heeft','Als mijn paard én mijn dame snel mee kunnen doen','Als ik achtersta'],1,'Een loper alleen geeft geen mat.','Zonder hulp heb je gewoon een loper weggegeven. Reken dus eerst: paard naar g5, dame naar h5, en wat dan?')]},
+ {id:'eind',pro:true,title:'Eindspel: koning en pion',icon:'♚',intro:'Als bijna alles van het bord is, wordt de koning een vechter. Zet hem vóór je pion en zorg dat hij recht tegenover de andere koning staat, met één veld ertussen. Is je tegenstander dan aan zet, dan moet hij wijken. Dat heet oppositie.',rule:'Koning eerst, pion erachteraan.',items:[
+ move('8/8/8/4k3/8/8/3KP3/8 w - - 0 1','Slechts één zet wint. Welke?',['d2e3'],'Ga met je koning recht tegenover de zwarte koning staan.','Op e3 heb je de oppositie. Zwart moet opzij, en jouw koning wandelt vooruit.'),
+ move('6k1/ppp5/8/PPP5/8/8/8/6K1 w - - 0 1','Drie tegen drie, en geen koning kan nog helpen. Breek door!',['b5b6'],'Offer eerst de middelste pion.','Welke pion zwart ook gebruikt om te slaan, er komt een weg vrij. Eén van jouw pionnen wordt dame.'),
+ quiz('Waar hoort je toren in een eindspel met een vrijpion?',['Achter de vrijpion','Vóór de vrijpion','Naast de koning'],0,'Hoe verder de pion loopt, hoe meer ruimte de toren krijgt. Van welke kant?','Achter de pion duwt je toren hem vooruit en krijgt hij steeds meer ruimte. Ervoor staat hij in de weg.')]}
+];
+lessons.push(...proLessons);
 /* Elke les heeft een gast die de vraag stelt die veel beginners hebben. */
 export const guests={
  bord:['blub','Blub! Wat een mooi tegelvloertje. Waar mag mijn ufo landen?','Elk vakje heeft een naam, Blub: een letter en een cijfer. Wie die kent, vindt altijd zijn landingsplaats.'],
@@ -92,7 +128,15 @@ export const guests={
  mat:['kosma','Wij willen de koning van de ander. Mogen wij hem slaan?','Dat hoeft niet, Majesteit. Kan hij nergens meer heen, dan heeft u al gewonnen. Dat heet schaakmat.'],
  beginstelling:['oehoe','Mijn leerlingen beginnen graag met de randpion. Wat raadt u aan?','Het midden, professor. En dan de paarden en lopers erbij. Een leger dat slaapt, wint niet.'],
  bijzonder:['blub','Blub?! De koning en de toren zetten tegelijk? Is dat geen valsspelen?','Het mag echt, Blub. Eén keer per partij, en alleen als de weg vrij en veilig is. Dat is de rokade.'],
- vork:['kwak','Kwak! Kan mijn paard twee hapjes tegelijk aanvallen?','Dat kan, Kwak. En de ander mag er maar één redden. Daarom noemen we het een vork!']
+ vork:['kwak','Kwak! Kan mijn paard twee hapjes tegelijk aanvallen?','Dat kan, Kwak. En de ander mag er maar één redden. Daarom noemen we het een vork!'],
+ aftrek:['fabiaan','Eerst kijkt u naar mijn linkerhand… en dan mist u uw dame! Hoe heet die truc in het schaken?','Een aftrekaanval, Fabiaan. Iedereen kijkt naar het stuk dat beweegt, en het stuk erachter slaat toe.'],
+ spies:['joris','Bij ons in de keuken rijgen ze alles aan een spit. Kan dat met schaakstukken ook?','Jazeker. Twee stukken op één lijn, en jouw toren is het spit. Het voorste loopt weg, het achterste is voor jou.'],
+ lokken:['isabeau','Drie prinsen kwamen naar mijn toren. Ik zette een taart op de trap. Raad eens waar ze stonden?','Precies waar u ze wilde hebben. Dat is lokken, prinses. Op het bord heet de taart een offer.'],
+ bewaker:['machteld','Men fluistert dat die loper alleen veilig is omdat het paard op hem let. Is dat waar?','Helemaal waar, Machteld. Stuur dat paard dus weg, en de loper heeft niemand meer.'],
+ tussen:['zwart','Men slaat mij. Ik sla niet terug. Nog niet.','Heel wijs, zwarte collega. Eerst de zet waar niemand op rekent, dan pas de rekening.'],
+ rij:['roderik','Mijn poort heeft drie mannen aan de voorkant! Wat kan er nu misgaan?','De achterdeur, Roderik. Als niemand daar staat, loopt de vijand zo naar binnen.'],
+ aanval:['kosma','Wij wensen een paleis te bestormen. Hoeveel sterrenschepen sturen wij?','Eén is te weinig, Majesteit. Drie is een aanval. Eerst verzamelen, dan pas door de muur.'],
+ eind:['anselmus','Er staat bijna niets meer op het bord. Zullen we bidden, of een stukje kaas eten?','Nu begint het pas, broeder. De koning trekt zijn laarzen aan en loopt zelf naar voren.']
 };
 const huntTexts={
  toren:['Sterrenjacht met de toren','Pak alle sterren. Lukt het in zo weinig mogelijk zetten?'],loper:['Schuine sterrenjacht','Pak alle sterren met je loper. Soms is een omweg de kortste weg.'],
@@ -120,7 +164,36 @@ const series={
   ['4k3/8/8/8/8/8/8/R3K3 w Q - 0 1',['e1c1'],'Rokeer naar de andere kant: de koning gaat twee velden naar links.','Dit is de lange rokade: de toren komt op d1, naast de koning.'],
   ['1n5k/P7/8/8/8/8/8/K7 w - - 0 1',['a7b8q'],'Een pion mag ook al slaand de overkant bereiken.','Je slaat het paard én krijgt een nieuwe dame.'],
   ['7k/8/8/6Pp/8/8/8/K7 w - h6 0 1',['g5h6'],'Zwart speelde net h7 naar h5. Sla die pion alsof hij op h6 staat.','En passant: dat mag alleen meteen na de sprong van twee velden.'],
-  ['4k2r/8/8/8/8/8/8/4K3 b k - 0 1',['e8g8'],'Nu ben jij zwart. Ook de zwarte koning mag rokeren.','Korte rokade voor zwart: de koning naar g8, de toren naar f8.']]]
+  ['4k2r/8/8/8/8/8/8/4K3 b k - 0 1',['e8g8'],'Nu ben jij zwart. Ook de zwarte koning mag rokeren.','Korte rokade voor zwart: de koning naar g8, de toren naar f8.']]],
+ aftrek:['Trek het gordijn open','Win drie keer met een aftrekaanval.',[
+  ['7k/4q1pp/8/4N3/8/8/5PPP/4R1K1 w - - 0 1',['e5g6'],'Welke paardzet geeft schaak en opent de lijn van je toren?','Het paard geeft schaak op g6. Slaat zwart het, dan slaat je toren de dame op e7.'],
+  ['8/3q1ppk/7p/3N4/8/8/5PPP/3R2K1 w - - 0 1',['d5f6'],'Zoek het veld waar je paard de koning op h7 aanvalt.','Schaak op f6, en je toren kijkt recht naar de dame op d7.'],
+  ['rnbk1b1r/pp3ppp/2p5/4q3/4n3/8/PPPB1PPP/2KR1BNR w - - 0 10',['d2g5'],'Dit is de partij van Réti, één zet later. Welke loperzet geeft dubbelschaak én laat geen uitweg?','Dubbelschaak! Gaat de koning naar c7, dan geeft je loper mat op d8. Gaat hij naar e8, dan doet je toren het.']]],
+ spies:['Aan het spit','Drie stellingen, drie keer rechtdoor kijken.',[
+  ['R7/P4k2/8/8/8/6K1/r7/8 w - - 0 1',['a8h8'],'Je pion staat klaar om dame te worden, maar je toren staat in de weg. Laat zwart je pion maar slaan!','Slaat zwart de pion op a7, dan geef je schaak op h7 en win je de toren. Slaat hij niet, dan haal je een dame.'],
+  ['3k3r/8/8/8/8/8/5K2/1R6 w - - 0 1',['b1b8'],'De koning en de toren staan naast elkaar op de bovenste rij.','Schaak op b8. De koning stapt opzij en je slaat de toren op h8.'],
+  ['8/6q1/8/8/3k4/8/5PPK/2B5 w - - 0 1',['c1b2'],'Je loper zoekt de lange schuine lijn.','Schaak op b2. Achter de koning staat de dame op g7, en die ben je haar zo de baas.']]],
+ lokken:['Kom maar hierheen','Twee keer lokken. Eén keer speel jij met zwart.',[
+  ['3q2k1/p4ppp/8/3N4/8/8/5PPP/2R3K1 w - - 0 1',['c1c8'],'Biedt je toren aan op de bovenste rij. Waar moet de dame dan heen, en wat kan je paard daarna?','De dame slaat op c8, en je paard geeft op e7 schaak aan koning én dame.'],
+  ['6k1/5ppp/8/2q5/8/7n/6PP/5R1K b - - 0 1',['c5g1'],'Ken je de stikmat nog? Nu met zwart.','De toren moet slaan op g1, en je paard geeft mat op f2.']]],
+ bewaker:['Zonder lijfwacht','Haal twee keer de bewaker weg. Jij speelt met zwart.',[
+  ['1r3rk1/pp3ppp/5n2/3B4/1b6/2N5/PPP2PPP/R4RK1 b - - 0 1',['b4c3'],'De loper op d5 wordt maar door één stuk beschermd.','Zonder het paard op c3 is de loper op d5 onbeschermd. Wit kan maar één ding tegelijk.'],
+  ['6k1/ppp2ppp/3b4/7q/3n4/5N2/PPP2PPP/R2Q1RK1 b - - 0 1',['d4f3'],'Je dame op h5 en je loper op d6 willen naar h2.','De bewaker op f3 is weg. Je dame geeft mat op h2.']]],
+ tussen:['Eerst nog even dit','Twee tussenzetten. Eén keer speel jij met zwart.',[
+  ['rn1q1bnr/ppp1kB1p/3p2p1/4N3/4P3/2N5/PPPP1PPP/R1BbK2R w KQ - 0 1',['c3d5'],'Het mat van Légal, laatste zet. Je paard op c3 mag het afmaken.','Mat op d5, terwijl de zwarte loper nog trots op d1 staat, op het veld van je dame.'],
+  ['r2Qr1k1/ppp2ppp/8/8/3n4/8/PP2BPPP/R4RK1 b - - 0 1',['d4e2'],'Wit sloeg net je dame op d8. Kan je paard eerst iets anders?','Je paard slaat de loper op e2 met schaak. De dame op d8 loopt niet weg.']]],
+ rij:['Klop, klop!','Twee keer winnen dankzij de achterste rij.',[
+  ['2r3k1/p4ppp/8/8/2q5/8/1Q3PPP/2R3K1 w - - 0 1',['c1c4'],'Zijn dame op c4 lijkt beschermd door de toren op c8. Maar kan die toren wel weg?','Slaat de toren terug op c4, dan geeft je dame mat op b8.'],
+  ['2r3k1/2r2ppp/8/8/8/8/2Q2PPP/2R3K1 w - - 0 1',['c2c7'],'Je dame wordt aangevallen op de c-lijn. Reken de hele ruil uit!','Je geeft je dame voor twee torens, en daarna dreigt ook nog mat op c8. Zwart komt te kort.']]],
+ aanval:['De genadeslag','Drie beroemde matten. Offer gerust.',[
+  ['5r1k/4Nppp/8/7Q/4R3/8/5PPP/6K1 w - - 0 1',['h5h7'],'Je paard sluit g8 en g6 af. Hoe open je de h-lijn voor je toren?','De koning slaat op h7, je toren komt naar h4: mat. Dit heet het mat van Anastasia.'],
+  ['4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 1',['b3b8'],'Paul Morphy, Parijs 1858, gespeeld in een loge van de opera. Offer je dame!','Het paard moet slaan op b8, en je toren geeft mat op d8. Misschien wel de bekendste partij ooit.'],
+  ['5rk1/5ppp/8/6NQ/8/8/5PPP/6K1 w - - 0 1',['h5h7'],'Je dame en je paard mikken op hetzelfde veld.','Mat op h7. Het paard beschermt je dame, dus de koning kan niets doen.']]],
+ eind:['Elke stap telt','Vier eindspelen met telkens maar één goede zet.',[
+  ['8/8/4k3/8/3K4/8/4P3/8 w - - 0 1',['d4e4'],'Zoek de oppositie.','Op e4 sta je recht tegenover de zwarte koning op e6. Hij moet wijken.'],
+  ['8/8/8/8/5k2/8/3KP3/8 w - - 0 1',['d2d3'],'Vergeet je pion even. Welke koningszet houdt de zwarte koning tegen?','Je koning staat voor de pion en de zwarte koning komt er niet door.'],
+  ['8/8/8/3k4/8/2K5/3P4/8 w - - 0 1',['c3d3'],'Weer één goede zet. De pion mag nog niet lopen.','Op d3 neem je de oppositie tegenover de koning op d5.'],
+  ['7K/8/k1P5/7p/8/8/8/8 w - - 0 1',['h8g7'],'Een wonder van Réti uit 1921. Je pion lijkt verloren en hun pion onhoudbaar. Toch is het remise!','Je koning loopt schuin en nadert zo beide pionnen tegelijk. Eén van de twee doelen haalt hij altijd.']]]
 };
 for(const x of lessons)if(series[x.id])x.items.push({kind:'series',rounds:series[x.id][2].length,title:series[x.id][0],prompt:series[x.id][1],list:series[x.id][2]});
 export const isGame=q=>['hunt','coords','series'].includes(q.kind);
@@ -210,11 +283,11 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  }
  function seriesShow(){const [,answers,,why]=lessons[l].items[j].list[game.round],m=legal(position).find(m=>answers.includes(code(m)));if(m){game.helped=true;seriesDone(m,why,true)}}
  const cheers={
-  oops:{blub:'Blub? Net niet.',piep:'Oei… bijna.',kwak:'Kwek, misgesprongen!',bliep:'Bliep. Andere zet nodig.',vonk:'Grr! Nog eens!',oehoe:'Bijna, waarde leerling.',kosma:'Nee. Probeer het koninklijker.'},
-  start:{blub:'Blub, zoef er maar op los!',piep:'Zachtjes doen, hè?',kwak:'Hop hop, klaar voor de start!',bliep:'Bliep. Spel geladen.',vonk:'AANVALLEN!',oehoe:'Eerst kijken, waarde leerling.',kosma:'Verras ons, aardling.'},
-  good:{blub:'Blub, hebbes!',piep:'Piep, knap!',kwak:'Kwaak! Lekker!',bliep:'Bliep. Doel bereikt.',vonk:'HA! Nog een!',oehoe:'Zeer goed.',kosma:'Niet onaardig.'},
+  oops:{joris:'Oei. Dat ruikt niet goed.',anselmus:'Het is je vergeven.',fabiaan:'Mis! Maar wel grappig.',machteld:'Ik heb niets gezien.',roderik:'Bah! Nog eens!',isabeau:'Bijna. Prins nummer twee deed dat ook.',zwart:'Nee.',blub:'Blub? Net niet.',piep:'Oei… bijna.',kwak:'Kwek, misgesprongen!',bliep:'Bliep. Andere zet nodig.',vonk:'Grr! Nog eens!',oehoe:'Bijna, waarde leerling.',kosma:'Nee. Probeer het koninklijker.'},
+  start:{joris:'Vooruit, met de geit!',anselmus:'Rustig aan, mijn kind.',fabiaan:'Dames en heren, let op!',machteld:'Ik kijk mee. Iedereen kijkt mee.',roderik:'TEN AANVAL!',isabeau:'Denk eerst. Dat scheelt.',zwart:'Begin. De raven kijken.',blub:'Blub, zoef er maar op los!',piep:'Zachtjes doen, hè?',kwak:'Hop hop, klaar voor de start!',bliep:'Bliep. Spel geladen.',vonk:'AANVALLEN!',oehoe:'Eerst kijken, waarde leerling.',kosma:'Verras ons, aardling.'},
+  good:{joris:'Raak! Daar hoort een appel bij.',anselmus:'Halleluja. Zachtjes.',fabiaan:'Tadaa!',machteld:'Dat vertel ik door.',roderik:'ZO DOE JE DAT!',isabeau:'Verstandig.',zwart:'Goed.',blub:'Blub, hebbes!',piep:'Piep, knap!',kwak:'Kwaak! Lekker!',bliep:'Bliep. Doel bereikt.',vonk:'HA! Nog een!',oehoe:'Zeer goed.',kosma:'Niet onaardig.'},
   caught:{blub:'Oei blub, betrapt!',piep:'Iiiep! Hij zag je!',kwak:'Kwek! Snel terug!',bliep:'Alarm. Veld bewaakt.',vonk:'AU! Dat brandt!',oehoe:'Ach, een wachter.',kosma:'Tut tut. Bewaakt gebied.'},
-  win:{blub:'Blub blub hoera!',piep:'Piep piep, joepie!',kwak:'Kwaaak! Salto!',bliep:'Bliep! Confetti!',vonk:'ROAAAR! JAAA!',oehoe:'Uitstekend werk!',kosma:'Wij applaudisseren. Zachtjes.'}};
+  win:{joris:'Ik ren naar de stal om het te vertellen!',anselmus:'Een klein wonder. En jij deed het.',fabiaan:'Staande ovatie!',machteld:'Tegen het avondmaal weet iedereen het.',roderik:'OVERWINNING!',isabeau:'Eindelijk iemand die nadenkt.',zwart:'Je hebt mijn respect. En een roos.',blub:'Blub blub hoera!',piep:'Piep piep, joepie!',kwak:'Kwaaak! Salto!',bliep:'Bliep! Confetti!',vonk:'ROAAAR! JAAA!',oehoe:'Uitstekend werk!',kosma:'Wij applaudisseren. Zachtjes.'}};
  function guestLine(k){return cheers[k][guests[lessons[l].id][0]]}
  function coordsTap(i){
   if(solved)return;const q=lessons[l].items[j];game.ufo=i;
@@ -310,7 +383,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  function choose(i){if(solved)return;const q=lessons[l].items[j];chosen=i;if(i===q.correct){solvedNow(q);render(false)}else{assisted=true;showFeedback('warning','Probeer het nog eens',q.hint)}}
  function help(){if(solved)return;assisted=true;hint=Math.min(2,hint+1);const q=lessons[l].items[j];showFeedback('','Tip',q.hint+(q.kind==='move'&&hint===2?' Het doelveld is nu gemarkeerd.':''))}
  function solution(){if(solved)return;const q=lessons[l].items[j];if(q.kind==='move'){const m=legal(position).find(m=>q.answer.includes(code(m)));if(m){lastMove=[m.f,m.t];position=play(position,m)}}else if(q.kind==='quiz')chosen=q.correct;selected=-1;solvedNow(q,true);render(false);if(lastMove)slide(...lastMove)}
- function next(){if(!solved)return;if(rangeEnd()){overview();return}if(range&&j+1===lessons[l].items.length){range.at++;l=range.list[range.at];j=0;load();render();showTop();return}if(j+1<lessons[l].items.length){j++;load();render();showTop()}else if(l+1<lessons.length){l++;j=0;load();render();showTop()}else{overview()}}
+ function next(){if(!solved)return;if(rangeEnd()){overview();return}if(range&&j+1===lessons[l].items.length){range.at++;l=range.list[range.at];j=0;load();render();showTop();return}if(j+1<lessons[l].items.length){j++;load();render();showTop()}else if(l+1<lessons.length&&!lessons[l+1].pro===!lessons[l].pro){l++;j=0;load();render();showTop()}else{overview()}}
  function render(top=false){
  const el=document.getElementById('main');if(!el)return;
  if(l===null){
@@ -323,13 +396,13 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  }
  /* De speelhoek onder de weg: elk spelletje met zijn gastheer en je beste kroontjes. */
  function gamesHTML(){
-  const games=lessons.map((x,i)=>({x,i,q:x.items.at(-1)})),max=games.reduce((n,g)=>n+(g.q.rounds||0)*3,0),won=games.reduce((n,g)=>n+(progress.crowns?.[g.x.id]||0),0);
+  const games=lessons.map((x,i)=>({x,i,q:x.items.at(-1)})).filter(g=>!g.x.pro),max=games.reduce((n,g)=>n+(g.q.rounds||0)*3,0),won=games.reduce((n,g)=>n+(progress.crowns?.[g.x.id]||0),0);
   return '<div class="games-head"><h2 id="gamesTitle">Speelhoek</h2><span>♛ '+won+' van '+max+' kroontjes</span></div><p class="games-intro">Hoe minder zetten of fouten, hoe meer kroontjes.</p><div class="games-grid">'
    +games.map(({x,i,q})=>{const n=progress.crowns?.[x.id]||0,top=(q.rounds||0)*3,done=!!progress.done[x.id+'-'+(x.items.length-1)],full=top?n===top:done;
     return '<button type="button" class="game-card'+(full?' full':'')+'" data-game="'+i+'"><img src="assets/bots/'+guests[x.id][0]+(full?'-blij':'')+'.svg" alt="" width="200" height="200" loading="lazy"><span><strong>'+esc(q.title)+'</strong><small>'+(top?'♛ '+n+' / '+top:done?'✓ gespeeld':'nog niet gespeeld')+'</small></span></button>'}).join('')+'</div>';
  }
  function playGame(i,finish){l=i;j=lessons[l].items.length-1;range={list:[l],at:0,finish};load();go('beginner')}
  /* Een willekeurig spelletje, liefst een dat nog geen kroontjes heeft. */
- function openGame(finish){const list=lessons.map((x,i)=>i).filter(i=>['hunt','series'].includes(lessons[i].items.at(-1).kind)),fresh=list.filter(i=>!progress.crowns?.[lessons[i].id]),pool=fresh.length?fresh.slice(0,4):list;playGame(pool[Math.floor(Math.random()*pool.length)],finish)}
+ function openGame(finish){const list=lessons.map((x,i)=>i).filter(i=>!lessons[i].pro&&['hunt','series'].includes(lessons[i].items.at(-1).kind)),fresh=list.filter(i=>!progress.crowns?.[lessons[i].id]),pool=fresh.length?fresh.slice(0,4):list;playGame(pool[Math.floor(Math.random()*pool.length)],finish)}
  return {openGame,playGame,gamesHTML,render,startOrResume,reset:()=>{l=null;range=null},erase(){progress={done:{},last:null};l=null;range=null;save()},rangeProgress,openRange,pathButtons,openPath};
 }
