@@ -1,6 +1,7 @@
 /* Geeft elk script en stijlblad een versienummer op basis van de inhoud (…?v=1a2b3c4d). Zo gebruikt een browser na een update
    nooit een oud bestand bij een nieuwe pagina. Draait als laatste stap, na alle bouwscripts, en past ook de CSP-code aan. */
 import fs from 'node:fs';import {createHash} from 'node:crypto';import {TALEN} from './talen.mjs';
+import {werkSeoBij} from './seo.mjs';
 const R=new URL('../',import.meta.url).pathname,rd=f=>fs.readFileSync(f,'utf8'),h=t=>createHash('sha256').update(t).digest('hex').slice(0,8),sha=t=>'sha256-'+createHash('sha256').update(t).digest('base64');
 for(const [,,,map] of TALEN){const D=R+map;if(!fs.existsSync(D+'index.html'))continue;
  const v=(m,q,n)=>fs.existsSync(D+n)?q+'./'+n+'?v='+h(rd(D+n))+q:m,imp=t=>t.replace(/(from\s*)(['"])\.\/([\w-]+\.mjs)(?:\?v=[^'"]*)?['"]/g,(m,f,q,n)=>f+v(q+'./'+n+q,q,n));
@@ -9,4 +10,5 @@ for(const [,,,map] of TALEN){const D=R+map;if(!fs.existsSync(D+'index.html'))con
  if(!p.includes(sha(oud)))throw Error(map+'index.html: CSP klopt niet vóór versie');
  p=p.split(sha(oud)).join(sha(nieuw)).replace('<script type="module">'+oud,()=>'<script type="module">'+nieuw).replace(/href="(\.\/)?([\w-]+\.css)(\?v=[^"]*)?"/g,(m,d='',n)=>fs.existsSync(D+n)?'href="'+d+n+'?v='+h(rd(D+n))+'"':m);
  fs.writeFileSync(D+'index.html',p)}
-console.log('versies bijgewerkt');
+werkSeoBij();
+console.log('versies en voorkeursadressen bijgewerkt');

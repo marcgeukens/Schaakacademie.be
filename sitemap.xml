@@ -3,21 +3,10 @@
   <url><loc>https://schaakacademie.be/</loc></url>
   <url><loc>https://schaakacademie.be/leren-schaken.html</loc></url>
   <url><loc>https://schaakacademie.be/over.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn-chess.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/about.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/</loc></url>
-  <url><loc>https://schaakacademie.be/es/about.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/</loc></url>
-  <url><loc>https://schaakacademie.be/zh/about.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/</loc></url>
-  <url><loc>https://schaakacademie.be/yue/about.html</loc></url>
   <url><loc>https://schaakacademie.be/hi/</loc></url>
   <url><loc>https://schaakacademie.be/hi/about.html</loc></url>
   <url><loc>https://schaakacademie.be/in/</loc></url>
   <url><loc>https://schaakacademie.be/in/about.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/</loc></url>
-  <url><loc>https://schaakacademie.be/fr/about.html</loc></url>
   <url><loc>https://schaakacademie.be/ta/</loc></url>
   <url><loc>https://schaakacademie.be/ta/about.html</loc></url>
   <url><loc>https://schaakacademie.be/bn/</loc></url>
@@ -26,14 +15,6 @@
   <url><loc>https://schaakacademie.be/mr/about.html</loc></url>
   <url><loc>https://schaakacademie.be/te/</loc></url>
   <url><loc>https://schaakacademie.be/te/about.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/</loc></url>
-  <url><loc>https://schaakacademie.be/de/about.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/</loc></url>
-  <url><loc>https://schaakacademie.be/pt/about.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/</loc></url>
-  <url><loc>https://schaakacademie.be/tr/about.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/</loc></url>
-  <url><loc>https://schaakacademie.be/ar/about.html</loc></url>
   <url><loc>https://schaakacademie.be/uitleg/paard.html</loc></url>
   <url><loc>https://schaakacademie.be/uitleg/toren.html</loc></url>
   <url><loc>https://schaakacademie.be/uitleg/loper.html</loc></url>
@@ -56,50 +37,6 @@
   <url><loc>https://schaakacademie.be/uitleg/puzzel-van-de-dag.html</loc></url>
   <url><loc>https://schaakacademie.be/uitleg/werkbladen.html</loc></url>
   <url><loc>https://schaakacademie.be/uitleg/</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/knight.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/rook.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/bishop.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/queen.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/king.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/pawn.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/castling.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/en-passant.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/checkmate.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/stalemate.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/set-up-chessboard.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/piece-values.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/scholars-mate.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/fork.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/pin.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/how-to-start.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/italian-game.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/ruy-lopez.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/sicilian-defence.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/daily-puzzle.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/worksheets.html</loc></url>
-  <url><loc>https://schaakacademie.be/en/learn/</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/caballo.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/torre.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/alfil.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/dama.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/rey.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/peon.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/enroque.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/captura-al-paso.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/jaque-mate.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/ahogado.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/colocar-tablero.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/valor-piezas.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/mate-pastor.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/horquilla.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/clavada.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/como-empezar.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/apertura-italiana.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/apertura-espanola.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/defensa-siciliana.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/problema-del-dia.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/fichas.html</loc></url>
-  <url><loc>https://schaakacademie.be/es/aprende/</loc></url>
   <url><loc>https://schaakacademie.be/hi/seekho/ghoda.html</loc></url>
   <url><loc>https://schaakacademie.be/hi/seekho/hathi.html</loc></url>
   <url><loc>https://schaakacademie.be/hi/seekho/oont.html</loc></url>
@@ -122,72 +59,6 @@
   <url><loc>https://schaakacademie.be/hi/seekho/aaj-ki-paheli.html</loc></url>
   <url><loc>https://schaakacademie.be/hi/seekho/worksheets.html</loc></url>
   <url><loc>https://schaakacademie.be/hi/seekho/</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/knight.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/rook.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/bishop.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/queen.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/king.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/pawn.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/castling.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/en-passant.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/checkmate.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/stalemate.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/set-up-chessboard.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/piece-values.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/scholars-mate.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/fork.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/pin.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/how-to-start.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/italian-game.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/ruy-lopez.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/sicilian-defence.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/daily-puzzle.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/worksheets.html</loc></url>
-  <url><loc>https://schaakacademie.be/zh/xue/</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/knight.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/rook.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/bishop.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/queen.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/king.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/pawn.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/castling.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/en-passant.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/checkmate.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/stalemate.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/set-up-chessboard.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/piece-values.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/scholars-mate.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/fork.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/pin.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/how-to-start.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/italian-game.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/ruy-lopez.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/sicilian-defence.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/daily-puzzle.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/worksheets.html</loc></url>
-  <url><loc>https://schaakacademie.be/yue/xue/</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/cavalier.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/tour.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/fou.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/dame.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/roi.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/pion.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/roque.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/prise-en-passant.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/echec-et-mat.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/pat.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/placer-les-pieces.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/valeur-des-pieces.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/mat-du-berger.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/fourchette.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/clouage.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/bien-commencer.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/partie-italienne.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/partie-espagnole.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/defense-sicilienne.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/probleme-du-jour.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/fiches-a-imprimer.html</loc></url>
-  <url><loc>https://schaakacademie.be/fr/apprendre/</loc></url>
   <url><loc>https://schaakacademie.be/ta/karpom/kuthirai.html</loc></url>
   <url><loc>https://schaakacademie.be/ta/karpom/yaanai.html</loc></url>
   <url><loc>https://schaakacademie.be/ta/karpom/manthiri.html</loc></url>
@@ -276,94 +147,6 @@
   <url><loc>https://schaakacademie.be/te/nerchuko/nedu-puzzle.html</loc></url>
   <url><loc>https://schaakacademie.be/te/nerchuko/worksheet.html</loc></url>
   <url><loc>https://schaakacademie.be/te/nerchuko/</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/springer.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/turm.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/laeufer.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/dame.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/koenig.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/bauer.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/rochade.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/en-passant.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/schachmatt.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/patt.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/aufstellung.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/figurenwert.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/schaefermatt.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/gabel.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/fesselung.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/gut-eroeffnen.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/italienische-partie.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/spanische-partie.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/sizilianische-verteidigung.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/raetsel-des-tages.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/arbeitsblaetter.html</loc></url>
-  <url><loc>https://schaakacademie.be/de/lernen/</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/cavalo.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/torre.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/bispo.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/dama.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/rei.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/peao.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/roque.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/en-passant.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/xeque-mate.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/afogamento.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/arrumar-o-tabuleiro.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/valor-das-pecas.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/mate-pastor.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/garfo.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/cravada.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/comecar-bem.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/abertura-italiana.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/abertura-espanhola.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/defesa-siciliana.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/desafio-do-dia.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/folhas-para-imprimir.html</loc></url>
-  <url><loc>https://schaakacademie.be/pt/aprender/</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/at.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/kale.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/fil.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/vezir.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/sah.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/piyon.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/rok.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/gecerken-alma.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/sah-mat.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/pat.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/taslarin-dizilisi.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/taslarin-degeri.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/coban-mati.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/catal.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/acmaz.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/iyi-baslamak.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/italyan-acilisi.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/ispanyol-acilisi.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/sicilya-savunmasi.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/gunun-bulmacasi.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/calisma-kagitlari.html</loc></url>
-  <url><loc>https://schaakacademie.be/tr/ogren/</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/al-hisan.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/al-qalaa.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/al-fil.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/al-wazir.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/al-malik.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/al-baydaq.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/at-tabyit.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/al-akhdh-bil-murur.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/kish-mat.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/al-jumud.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/tartib-al-qita.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/qimat-al-qita.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/mat-ar-rai.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/ash-shawka.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/at-tasmir.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/bidaya-jayyida.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/al-iftitah-al-itali.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/al-iftitah-al-isbani.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/ad-difa-as-siqilli.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/lughz-al-yawm.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/awraq-amal.html</loc></url>
-  <url><loc>https://schaakacademie.be/ar/taallam/</loc></url>
   <url><loc>https://schaakacademie.be/in/learn/knight.html</loc></url>
   <url><loc>https://schaakacademie.be/in/learn/rook.html</loc></url>
   <url><loc>https://schaakacademie.be/in/learn/bishop.html</loc></url>

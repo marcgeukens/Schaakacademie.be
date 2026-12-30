@@ -1,6 +1,7 @@
 /* Maakt voor elk schaakbegrip een eigen pagina met een eigen adres, zodat zoekmachines ze kunnen vinden.
    node vertaling/build-uitleg.mjs (na build.mjs en build-hi.mjs). */
 import fs from 'node:fs';import {hrefl,TALEN} from './talen.mjs';
+import {werkSeoBij} from './seo.mjs';
 const R=new URL('../',import.meta.url).pathname,src=fs.readFileSync(R+'index.html','utf8'),shapes=new Function('return '+/const pieceShapes=(\{[\s\S]*?\});/.exec(src)[1])();
 const X=JSON.parse(fs.readFileSync(R+'vertaling/uitleg.json','utf8'));
 /* bord per onderwerp: stelling, bereikbare velden, gemarkeerde velden */
@@ -43,4 +44,5 @@ const vast=[['https://schaakacademie.be/'],['https://schaakacademie.be/leren-sch
 const map=l=>'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+l.map(u=>'  <url><loc>'+u+'</loc></url>').join('\n')+'\n</urlset>\n';
 fs.writeFileSync(R+'sitemap.xml',map([...vast.flat(),...en,...es,...zh,...yue,...hi,...nieuw.flatMap(n=>n[1]),...urls]));
 for(const [d,l] of [['en/',en],['es/',es],['zh/',zh],['yue/',yue],['hi/',hi],...nieuw])fs.writeFileSync(R+d+'sitemap.xml',map([...l,...urls.filter(u=>u.startsWith('https://schaakacademie.be/'+d))]));
+werkSeoBij();
 console.log(urls.length,'uitlegpagina’s');
