@@ -3,16 +3,18 @@
 const $=s=>document.querySelector(s),D=JSON.parse($('#sp-data').textContent),T=D.t,el=$('#sp');
 const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const RK='schaakspel-records';let rec={};try{rec=JSON.parse(localStorage.getItem(RK))||{}}catch{}
-const LAAG=new Set(['kluis','memo']),WIE={kluis:'zwart',fabel:'fabiaan',weeg:'machteld',memo:D.hof.some(x=>x.i==='liam')?'liam':'joris',storm:'roderik',tocht:'joris',dames:'isabeau',geheugen:'anselmus'},VOLG=Object.keys(WIE);
+const LAAG=new Set(['kluis','memo']),WIE={kluis:'zwart',fabel:'fabiaan',weeg:'machteld',memo:D.hof.some(x=>x.i==='liam')?'liam':'joris',storm:'roderik',tocht:'joris',dames:'isabeau',geheugen:'anselmus',vlieg:'roderik',invasie:'zwart'},VOLG=['vlieg','invasie',...Object.keys(WIE).slice(0,8)];
+/* Kinderen komen binnen op #kind, #vlieg-k of #invasie-k en krijgen de vrolijke bende. */
+let kind=false,spel_=null;const gast=()=>kind?D.bende:D.hof,kop=(x,m='')=>kind?D.app+'assets/bots/'+x.i+(m?'-'+m:'')+'.svg':prent(x.i,m);
 const naam=i=>D.hof.find(x=>x.i===i)?.n||'',prent=(i,m='')=>D.app+'assets/bots/hof/'+i+(m?'-'+m:'')+'.webp';
 const stuk=c=>'<svg viewBox="0 0 64 64" class="'+(c<'a'?'w':'b')+'" aria-hidden="true"><use href="#pz-'+c.toUpperCase()+'"/></svg>';
 const schud=l=>{const k=[...l];for(let i=k.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[k[i],k[j]]=[k[j],k[i]]}return k},een=l=>l[Math.floor(Math.random()*l.length)];
 const KN=(id,t,k='')=>'<button type="button" id="'+id+'" class="sp-knop '+k+'">'+t+'</button>';
 const nog=n=>T.nog.replace(/(?<![A-Za-z])N(?![A-Za-z])/,n);
-let nu='',klokken=[],ronde=0;const na=(f,ms)=>{const r=ronde,t=setTimeout(()=>{if(r===ronde)f()},ms);klokken.push(t);return t},stop=()=>{ronde++;klokken.forEach(clearTimeout);klokken=[]};
+let nu='',klokken=[],ronde=0;const na=(f,ms)=>{const r=ronde,t=setTimeout(()=>{if(r===ronde)f()},ms);klokken.push(t);return t},stop=()=>{spel_?.stop();spel_=null;ronde++;klokken.forEach(clearTimeout);klokken=[]};
 const toonRec=k=>rec[k]===undefined?'':T.record+': '+rec[k];
 function overzicht(){
- stop();nu='';document.title=D.titel;
+ stop();nu='';document.title=D.titel;if(kind){el.innerHTML='<h1>'+T.n+'</h1><div class="sp-kaarten sp-groot2">'+['vlieg','invasie'].map((k,i)=>'<a href="#'+k+'-k"><img src="'+kop(D.bende[i?4:2],'blij')+'" alt="" width="200" height="200"><span><strong>'+T[k]+'</strong><small>'+T[k+'_d']+'</small>'+(rec[k+'-k']!==undefined?'<em>'+toonRec(k+'-k')+'</em>':'')+'</span></a>').join('')+'</div>';return}
  el.innerHTML='<h1>'+D.kop+'</h1><p class="sp-lood">'+T.d+'</p><div class="sp-kaarten">'+VOLG.map(k=>'<a href="#'+k+'"><img src="'+prent(WIE[k])+'" alt="" width="200" height="200" loading="lazy"><span><strong>'+T[k]+'</strong><small>'+T[k+'_d']+'</small><em>'+esc(naam(WIE[k]))+(rec[k]!==undefined?' · '+toonRec(k):'')+'</em></span></a>').join('')+'</div>';
 }
 /* Het podium van een spel: gastheer, titel, teller en speelveld. */
@@ -26,7 +28,18 @@ function einde(goed,score,extra=''){
  const d=document.createElement('div');d.className='sp-eind';d.innerHTML=extra+'<div class="sp-rij">'+KN('spWeer',T.opnieuw,'hoofd')+'</div>';$('#spVeld').append(d);$('#spWeer').onclick=()=>SPELEN[nu]();$('#spWeer').focus({preventScroll:true});d.scrollIntoView({block:'nearest',behavior:'smooth'});
 }
 const veld=(n,inh,kl=()=>'',f=null)=>'<div class="pz-bord sp-bord" style="--n:'+n+'">'+[...Array(n*n).keys()].map(i=>'<button type="button" data-i="'+i+'" class="'+((i%n+Math.floor(i/n))%2?'d':'l')+' '+kl(i)+'" aria-label="'+'abcdefgh'[i%n]+(n-Math.floor(i/n))+(f?.(i)||'')+'">'+inh(i)+'</button>').join('')+'</div>';
+/* Behendigheidsspel: eerst je ruiter kiezen, dan spelen op een groot doek. */
+function arcade(k){
+ stop();const rk=k+(kind?'-k':''),l=gast();let wie=0;try{wie=Math.max(0,l.findIndex(x=>x.i===localStorage.getItem('schaakspel-ruiter'+(kind?'-k':''))))}catch{}
+ el.innerHTML='<div class="sp-spel sp-arc"><header class="sp-top"><img id="spHost" src="'+kop(l[wie])+'" alt="" width="84" height="84"><div><h1>'+T[k]+'</h1><p id="spZeg" role="status">'+T[k+'_d']+'</p></div><div class="sp-tel"><b id="spTel">0</b><small id="spRec">'+toonRec(rk)+'</small></div></header><div id="spDoek"></div><div class="sp-onder"><div class="sp-ruiters" role="group" aria-label="'+T.ruiter+'">'+l.map((x,i)=>'<button type="button" data-r="'+i+'" aria-pressed="'+(i===wie)+'" aria-label="'+esc(x.n)+'"><img src="'+kop(x)+'" alt="" width="48" height="48"></button>').join('')+'</div>'+KN('spGeluid','')+'</div><p class="sp-voet"><a href="'+(kind?D.app+'#mela':'#')+'">‹ '+T.alle+'</a></p></div>';
+ const g=$('#spGeluid'),gt=()=>{g.innerHTML=(ARC.geluidAan()?'🔊':'🔇');g.setAttribute('aria-label',T.geluid);g.setAttribute('aria-pressed',String(ARC.geluidAan()))};gt();g.onclick=()=>{ARC.zetGeluid(!ARC.geluidAan());gt();$('.arc-doek')?.focus({preventScroll:true})};
+ const begin=()=>{spel_?.stop();const h=$('#spDoek');h.innerHTML='';zeg_(T[k+'_d'],'');spel_=ARC[k]({houder:h,kind,T,ruiter:kop(l[wie]),score:n=>tel(n),klaar:n=>{const oud=rec[rk]??0,nieuw=n>oud;if(nieuw){rec[rk]=n;try{localStorage.setItem(RK,JSON.stringify(rec))}catch{}}zeg_(nieuw?T.nieuwrecord:n>=oud*.7&&n>4?T.win:T.verlies,nieuw?'blij':'sip');$('#spRec').textContent=toonRec(rk);const d=document.createElement('div');d.className='arc-eind';d.innerHTML='<p>'+(nieuw?T.nieuwrecord:T.verlies)+'</p><b>'+n+'</b>'+KN('spWeer',T.opnieuw,'hoofd');h.append(d);const r=ronde;setTimeout(()=>{if(r!==ronde||!d.isConnected)return;$('#spWeer').onclick=begin;$('#spWeer').focus({preventScroll:true})},450)}});el.dataset.t='1';el.arcTest=spel_._};
+ const zeg_=(t,m)=>{$('#spZeg').textContent=t;$('#spHost').src=kop(l[wie],m)};
+ el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{wie=+b.dataset.r;try{localStorage.setItem('schaakspel-ruiter'+(kind?'-k':''),l[wie].i)}catch{}el.querySelectorAll('[data-r]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));begin()});begin();
+}
+/*ARCADE*/
 const SPELEN={
+ vlieg:()=>arcade('vlieg'),invasie:()=>arcade('invasie'),
  /* De kluis: vier stukken, acht beurten. */
  kluis(){
   stop();const S='KQRBNP',geheim=[...Array(4)].map(()=>een([...S])),rijen=[];let nuR=['','','',''];
@@ -109,5 +122,5 @@ const SPELEN={
  }
 };
 let BOEK=null;
-function route(){const k=location.hash.slice(1);if(SPELEN[k]){nu=k;document.title=T[k]+' | '+D.site;SPELEN[k]();scrollTo(0,0)}else overzicht()}
+function route(){const [k,kk]=location.hash.slice(1).split('-');kind=k==='kind'||kk==='k'&&/^(vlieg|invasie)$/.test(k);document.body.classList.toggle('kind',kind);if(SPELEN[k]){nu=k;document.title=T[k]+' | '+D.site;SPELEN[k]();scrollTo(0,0)}else overzicht()}
 addEventListener('hashchange',route);route();

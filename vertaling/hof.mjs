@@ -118,6 +118,7 @@ function hofSpelen(){
 }
 function melaPage(){
  if(isKnight())return hofSpelen();`],
+ ["'<section class=\"panel games-corner mela\">'+beginner",`'<div class="arc-tegels">'+HOFSPEL.a.map(([k,t,d,w])=>'<a href="'+HOFSPEL.u+'#'+k+'">'+botFace(w,'','happy')+'<span><strong>'+esc(t)+'</strong><small>'+esc(d)+'</small></span></a>').join('')+'</div><section class="panel games-corner mela">'+beginner`],
  ...terugLijst(t.terug,q),
  ["'Speel een rustige partij. Winnen hoeft niet, ik help je onderweg.'",q(t.eerste)],
  ["Dan kun je je hier aanmelden.'","Dan kun je je hier aanmelden.'+' '+"+q(t.overal)],
