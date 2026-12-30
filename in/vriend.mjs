@@ -23,7 +23,7 @@ function duelDead(s){
 const $=s=>document.querySelector(s),D=JSON.parse($('#pz-data').textContent),T=D.t,A64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
 const BEGIN='rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -',KEY='schaakvriend-v1',ik=Math.random().toString(36).slice(2,10);
 let boek={};try{boek=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
-const bewaar=()=>{if(!P)return;boek[P.kamer]={c:P.c,z:P.z,o:P.o,v:P.v,t:Date.now()};const oud=Object.keys(boek).sort((a,b)=>boek[b].t-boek[a].t);for(const k of oud.slice(12))delete boek[k];try{localStorage.setItem(KEY,JSON.stringify(boek))}catch{}};
+const bewaar=()=>{if(!P)return;boek[P.kamer]={c:P.c,z:P.z,o:P.o,v:P.v,...(P.telt?{telt:1}:{}),t:Date.now()};const oud=Object.keys(boek).sort((a,b)=>boek[b].t-boek[a].t);for(const k of oud.slice(12))delete boek[k];try{localStorage.setItem(KEY,JSON.stringify(boek))}catch{}};
 /* Eén zet is twee tekens; een promotie krijgt er ~ en het stuk bij. */
 const pak=m=>A64[m.f]+A64[m.t]+(m.p?'~'+m.p.toLowerCase():'');
 function speelNa(z){
@@ -52,6 +52,12 @@ let mij={};try{mij=JSON.parse(localStorage.getItem(IKKEY))||{}}catch{}
 const look=(()=>{try{return localStorage.getItem('schaak-look')}catch{}})();if(look==='hof')document.documentElement.classList.add('hof');
 const eerste=!figuur(mij.f);if(eerste){const l=D.figuren.filter(x=>!!x.h===(look==='hof'));mij={f:l[Math.floor(Math.random()*l.length)].i,a:''}}mij.a=naam(mij.a);
 const prent=(f,m='')=>{const x=figuur(f);return D.app+'assets/bots/'+(x.h?'hof/':'')+f+(m?'-'+m:'')+(x.h?'.webp':'.svg')};
+/* Speelsterkte: uit de app gelezen; na een partij via een link gaat de uitslag terug naar de app. */
+const sterk=()=>{try{return Math.round(Number(localStorage.getItem('schaak-sterkte')))||0}catch{return 0}};
+function telMee(e){
+ if(!P||P.hier||!e||!P.v?.r||P.telt||S.codes.length<4)return;P.telt=1;bewaar();
+ try{const l=JSON.parse(localStorage.getItem('schaak-vriend-uitslag')||'[]');l.push({t:Date.now(),u:e.w?(e.w===P.c?1:0):.5,o:P.v.r});localStorage.setItem('schaak-vriend-uitslag',JSON.stringify(l.slice(-50)))}catch{}
+}
 const heet=v=>v?.a||figuur(v?.f)?.n||'';
 function ikBewaar(){try{localStorage.setItem(IKKEY,JSON.stringify(mij))}catch{}teken();roep()}
 $('#vr-figuren').innerHTML=D.figuren.map(x=>'<button type="button" data-f="'+x.i+'" aria-label="'+x.n.replace(/"/g,'')+'"><img src="'+prent(x.i)+'" alt="" width="56" height="56" loading="lazy"></button>').join('');
@@ -70,8 +76,8 @@ function spelers(e,schaak){
  const s=S?S.s:parse(BEGIN),m=c=>e?(e.w?(e.w===c?'blij':'sip'):''):schaak===c?'schrik':P&&s.c===c?'denk':'',ik=P?P.c:'w',v=P?.v,samen=!!P&&!P.hier&&erbij();
  const h=JSON.stringify([mij,v,m(ik),m(opp(ik)),samen,!!P?.hier,P?.z]);if(h===prentjes)return;prentjes=h;
  $('#vr-mijbuit').innerHTML=P?buit(s,ik):'';$('#vr-hijbuit').innerHTML=P?buit(s,opp(ik)):'';
- $('#vr-mij img').src=prent(mij.f,m(ik));$('#vr-mij strong').textContent=heet(mij);$('#vr-alias').placeholder=figuur(mij.f).n;
- $('#vr-hij').classList.toggle('aan',samen);$('#vr-hij').classList.toggle('hier',!!P?.hier);$('#vr-hij strong').textContent=heet(v)||'?';const i=$('#vr-hij img');if(v){i.src=prent(v.f,m(opp(ik)));i.hidden=false}else i.hidden=true;
+ $('#vr-mij img').src=prent(mij.f,m(ik));$('#vr-mij strong').textContent=heet(mij)+(sterk()&&!P?.hier?' · '+sterk():'');$('#vr-alias').placeholder=figuur(mij.f).n;
+ $('#vr-hij').classList.toggle('aan',samen);$('#vr-hij').classList.toggle('hier',!!P?.hier);$('#vr-hij strong').textContent=(heet(v)||'?')+(v?.r?' · '+v.r:'');const i=$('#vr-hij img');if(v){i.src=prent(v.f,m(opp(ik)));i.hidden=false}else i.hidden=true;
  document.querySelectorAll('#vr-figuren button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===mij.f)));
 }
 const over=()=>P?.o?{w:opp(P.o),r:5}:S?.over||null,erbij=()=>Date.now()-gezien<36000;
@@ -79,7 +85,7 @@ const zeg=t=>{$('#pz-zeg').textContent=t||''};
 const link=()=>location.origin+location.pathname+'#'+[P.kamer,P.z,opp(P.c),P.o].filter(Boolean).join('.');
 const tab=document.title;
 function opent(kamer,c,z='',o='',zelf=false){
- const oud=boek[kamer];P={kamer,c:oud?.c||c,z:'',o:'',v:oud?.v||null};
+ const oud=boek[kamer];P={kamer,c:oud?.c||c,z:'',o:'',v:oud?.v||null,telt:oud?.telt||0};
  if(oud)neem(oud.z,oud.o,true);neem(z,o);
  S=speelNa(P.z);gezien=0;kies=promo=null;vraag=false;verstuurd='';$('#vr-ik').open=eerste&&!oud&&!zelf;bewaar();adres();teken();verbind();
 }
@@ -95,7 +101,7 @@ function teken(){
  /* Enkel hertekenen als er iets veranderd is, anders gaat een klik soms verloren. */
  if(bord!==getoond){getoond=bord;$('#pz-bord').innerHTML=bord}
  $('#vr-start').hidden=!!P;spelers(e,schaak>=0?s.c:'');$('#vr-spel').hidden=!P;$('#vr-promo').hidden=promo===null;
- if(!P)return;
+ if(!P)return;telMee(e);
  const samen=!hier&&erbij(),begonnen=!!P.z||samen;
  $('#pz-bord').classList.toggle('tegenover',hier&&draai==='stukken');$('#vr-draai').hidden=!hier;document.querySelectorAll('[data-draai]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.draai===draai)));
  $('#pz-opdracht').textContent=hier?(e?(e.w?(e.w==='w'?DD.ww:DD.zw):T.remise)+' '+T.reden[e.r]:(schaak>=0?T.schaak+' ':'')+(s.c==='w'?D.wit:D.zwart)):e?(e.w?(e.w===P.c?T.win:T.verlies):T.remise)+' '+T.reden[e.r]:(schaak>=0&&beurt?T.schaak+' ':'')+(beurt?T.jij:T.zij);
@@ -145,7 +151,7 @@ const EMO=['👏','😄','😮','🤔'];
 function toon(x){const b=$('#vr-toon');b.textContent=x;b.animate?.([{opacity:0,transform:'translate(-50%,-30%) scale(.4)'},{opacity:1,transform:'translate(-50%,-50%) scale(1)',offset:.25},{opacity:1,transform:'translate(-50%,-50%) scale(1)',offset:.7},{opacity:0,transform:'translate(-50%,-90%) scale(1)'}],{duration:1700})}
 /* Doorgeefluik: berichten gaan rechtstreeks naar de andere speler en worden nergens bewaard. */
 const stuur=(topic,event,payload)=>{if(ws?.readyState===1)ws.send(JSON.stringify({topic,event,payload,ref:String(++ref)}))};
-const roep=(extra={})=>P&&!P.hier&&stuur('realtime:schaak-'+P.kamer,'broadcast',{type:'broadcast',event:'stand',payload:{ik,z:P.z,o:P.o,f:mij.f,a:mij.a,...extra}});
+const roep=(extra={})=>P&&!P.hier&&stuur('realtime:schaak-'+P.kamer,'broadcast',{type:'broadcast',event:'stand',payload:{ik,z:P.z,o:P.o,f:mij.f,a:mij.a,...(sterk()?{r:sterk()}:{}),...extra}});
 function verbind(){
  if(ws){ws.onclose=null;ws.close();ws=null}clearInterval(hart);clearTimeout(klok);if(!P||P.hier)return;
  let w;try{w=ws=new WebSocket(D.ws)}catch{return}
@@ -155,7 +161,7 @@ function verbind(){
   if(b.event==='phx_reply'&&b.payload?.status==='ok'&&b.ref==='1'){roep({h:1});return}
   if(b.event!=='broadcast'||b.payload?.event!=='stand')return;const x=b.payload.payload;if(!x||x.ik===ik)return;
   const nieuwkomer=!erbij();gezien=Date.now();
-  if(figuur(x.f)){const v={f:x.f,a:naam(x.a)};if(v.f!==P.v?.f||v.a!==P.v?.a){P.v=v;bewaar()}}
+  if(figuur(x.f)){const v={f:x.f,a:naam(x.a),r:over()?P.v?.r||0:Math.max(0,Math.min(3000,Math.round(Number(x.r))||0))};if(v.f!==P.v?.f||v.a!==P.v?.a||v.r!==(P.v?.r||0)){P.v=v;bewaar()}}
   if(x.z!==P.z||(x.o||'')!==P.o){if(neem(x.z,x.o)){S=speelNa(P.z);kies=promo=null;zeg('');bewaar();adres();navigator.vibrate?.(30)}}
   if(x.h||nieuwkomer||(typeof x.z==='string'&&x.z.length<P.z.length))roep();
   if(x.n)vraag=true;if(EMO.includes(x.e))toon(x.e);teken()};

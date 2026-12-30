@@ -217,7 +217,7 @@ function playPage(){
   document.querySelectorAll('[data-opponent]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.opponent===keuze.id)));gezichten(saidBy);
   const bot=keuze.id!=='ridder',niveau=document.querySelector('[data-level][aria-pressed=true]'),kleur=document.querySelector('[data-color][aria-pressed=true]').textContent.trim();
   $('#keuzeBeeld').innerHTML=bot?botFace(keuze.id):'';$('#keuzeNaam').textContent=bot?(bots[keuze.id].short||bots[keuze.id].name):document.querySelector('.sheru-card h2').textContent;
-  $('#keuzeUitleg').textContent=(niveau?niveau.lastChild.textContent+' · ':'')+kleur+' · '+document.querySelector('[data-pace][aria-pressed=true] strong').textContent;
+  $('#keuzeUitleg').textContent=(niveau?niveau.lastChild.textContent+' · ':'')+(sterkteVan(bot?keuze.id:'r'+keuze.level)||'')+' · '+kleur+' · '+document.querySelector('[data-pace][aria-pressed=true] strong').textContent;
  };
  document.querySelectorAll('[data-level]').forEach(x=>x.onclick=()=>{keuze={id:'ridder',level:+x.dataset.level};toonKeuze()});
  document.querySelectorAll('[data-opponent]').forEach(x=>x.onclick=()=>{keuze={id:x.dataset.opponent,level:0};toonKeuze()});
