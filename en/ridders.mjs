@@ -102,10 +102,10 @@ export const ridders={
   poke:['That leaves a dent.','Nobody pokes the Black Knight. Except you, apparently.','You wanted to see if there was anyone in here. Yes.']}
 };
 /*LIAM*/
-/* Schildknaap Liam vervangt Joris in het Nederlands en het Engels; de andere talen hebben hun eigen figuur. */
-Object.assign(ridders.joris,{name:'Liam the Squire',short:'Liam',title:'Knight in training',
- about:'Liam is the youngest at court and has the biggest grin. His sword is made of wood, but his plans are pure gold.',
- tip:'Liam plays fast and sometimes forgets to look. On every move, check whether you can capture something for free. But careful: he learns something new every day!',
+/* Schildknaap Liam speelt mee in het Nederlands en het Engels, in beide groepen. */
+export const liam={stars:5,level:1,wild:0,miss:0,slip:0,missMate:0,style:'fire',his:'his',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Squire',
+ about:'Liam is Sir Chesselot\'s squire and has the biggest grin in the whole castle. His sword is made of wood, but his plans are pure gold.',
+ tip:'Liam loves to attack, and he\'s smarter than his jokes suggest. Keep your king safe and don\'t get distracted.',
  hello:['Hi! I\'m Liam. I\'m going to be a knight. You too?','Can I be White? Oh, never mind. I\'ll win anyway. Maybe.','My sword is made of wood, but my chess moves are real!'],
  take:['Gotcha! Your {stuk} goes in my pocket!','Yes! A {stuk}! Did you see that?','One {stuk} for Team Liam!','Boom! Bye-bye, {stuk}!'],
  lost:['Hey! My {stuk}! I was busy laughing!','OK, you can borrow that {stuk}.','That didn\'t count. Or did it? OK, it counted.','My {stuk}! Just you wait, I\'ve got a secret plan.'],
@@ -116,7 +116,7 @@ Object.assign(ridders.joris,{name:'Liam the Squire',short:'Liam',title:'Knight i
  big:['WHAT?! Your QUEEN?! This is the best day of my life!'],ouch:['My queen! Nooo! OK… plan B!'],
  castle:['My king is in his fort. Just like my pillow fort!'],crown:['My pawn became a queen! And soon I\'ll be a knight!'],youcrown:['Your pawn can do magic! Can I try?'],
  undo:['Go on, try again. Fair\'s fair.'],ahead:['I\'m ahead! I\'m telling everybody!'],behind:['I\'m a bit behind. But knights like it exciting.'],
- poke:['Haha, that tickles!','Hey, hands off my sword!','Want to know a secret? The queen is the boss.']});
+ poke:['Haha, that tickles!','Hey, hands off my sword!','Want to know a secret? The queen is the boss.']};
 /*LIAM-EINDE*/
 export const ridderMoods={
  joris:{lose:'blij',lost:'sip',poke:'blij',big:'schrik',youcrown:'schrik'},

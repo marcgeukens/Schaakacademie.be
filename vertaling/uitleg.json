@@ -459,7 +459,11 @@
    "naam": "Naam",
    "a": "Oplossingen",
    "blad": "Blad"
-  }
+  },
+  "meld": [
+   "Iets klopt niet?",
+   "Wat klopt er niet?"
+  ]
  },
  "en": {
   "dir": "en/learn/",
@@ -921,7 +925,11 @@
    "naam": "Name",
    "a": "Answers",
    "blad": "Sheet"
-  }
+  },
+  "meld": [
+   "Something wrong?",
+   "What went wrong?"
+  ]
  },
  "es": {
   "dir": "es/aprende/",
@@ -1383,7 +1391,11 @@
    "naam": "Nombre",
    "a": "Soluciones",
    "blad": "Ficha"
-  }
+  },
+  "meld": [
+   "¿Algo no funciona?",
+   "¿Qué ha pasado?"
+  ]
  },
  "hi": {
   "dir": "hi/seekho/",
@@ -1845,7 +1857,11 @@
    "naam": "नाम",
    "a": "हल",
    "blad": "पन्ना"
-  }
+  },
+  "meld": [
+   "कुछ गड़बड़ है?",
+   "क्या गड़बड़ हुई?"
+  ]
  },
  "zh": {
   "dir": "zh/xue/",
@@ -2307,7 +2323,11 @@
    "naam": "姓名",
    "a": "答案",
    "blad": "第N张"
-  }
+  },
+  "meld": [
+   "发现问题？",
+   "哪里不对？"
+  ]
  },
  "yue": {
   "dir": "yue/xue/",
@@ -2769,6 +2789,10 @@
    "naam": "姓名",
    "a": "答案",
    "blad": "第N張"
-  }
+  },
+  "meld": [
+   "有嘢唔妥？",
+   "邊度唔妥？"
+  ]
  }
 }

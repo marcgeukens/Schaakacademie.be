@@ -101,10 +101,10 @@ export const ridders={
   poke:['Dat deukt.','Niemand tikt de Zwarte Ridder aan. Behalve u, blijkbaar.','U wou zien of er iemand in zat. Ja.']}
 };
 /*LIAM*/
-/* Schildknaap Liam vervangt Joris in het Nederlands en het Engels; de andere talen hebben hun eigen figuur. */
-Object.assign(ridders.joris,{name:'Schildknaap Liam',short:'Liam',title:'Ridder in de maak',
- about:'Liam is de jongste van het hof en heeft de grootste grijns. Zijn zwaard is van hout, zijn plannen zijn van goud.',
- tip:'Liam speelt snel en vergeet soms om te kijken. Kijk bij elke zet of je iets gratis kunt slaan. Maar pas op: hij leert elke dag bij!',
+/* Schildknaap Liam speelt mee in het Nederlands en het Engels, in beide groepen. */
+export const liam={stars:5,level:1,wild:0,miss:0,slip:0,missMate:0,style:'fire',his:'zijn',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Schildknaap',
+ about:'Liam is de schildknaap van De Ridder en heeft de grootste grijns van de hele burcht. Zijn zwaard is van hout, zijn plannen zijn van goud.',
+ tip:'Liam valt graag aan en is slimmer dan zijn grapjes doen vermoeden. Hou je koning veilig en laat je niet afleiden.',
  hello:['Hoi! Ik ben Liam. Ik word ridder, jij ook?','Mag ik wit? Ach, het maakt niet uit. Ik win toch. Misschien.','Mijn zwaard is van hout, maar mijn schaakzetten zijn echt!'],
  take:['Hebbes! Jouw {stuk} gaat in mijn broekzak!','Yes! Een {stuk}! Heb je dat gezien?','Eén {stuk} voor het team van Liam!','Boem! Dag {stuk}!'],
  lost:['Hé! Mijn {stuk}! Ik was net even aan het lachen!','Oké, die {stuk} mag je lenen.','Dat telde niet. Of wel? Oké, het telde.','Mijn {stuk}! Wacht maar, ik heb nog een geheim plan.'],
@@ -115,7 +115,7 @@ Object.assign(ridders.joris,{name:'Schildknaap Liam',short:'Liam',title:'Ridder 
  big:['WAT?! Je DAME?! Dit is de mooiste dag van mijn leven!'],ouch:['Mijn dame! Neeee! Oké… plan B!'],
  castle:['Mijn koning zit in zijn fort. Net als mijn kamp van kussens!'],crown:['Mijn pion is een dame geworden! En ik word straks ridder!'],youcrown:['Jouw pion kan toveren! Mag ik dat ook?'],
  undo:['Doe maar opnieuw. Eerlijk is eerlijk.'],ahead:['Ik sta voor! Dat ga ik aan iedereen vertellen!'],behind:['Ik sta een beetje achter. Maar ridders houden van spannend.'],
- poke:['Haha, dat kietelt!','Hé, afblijven van mijn zwaard!','Wil je een geheim weten? De dame is de baas.']});
+ poke:['Haha, dat kietelt!','Hé, afblijven van mijn zwaard!','Wil je een geheim weten? De dame is de baas.']};
 /*LIAM-EINDE*/
 export const ridderMoods={
  joris:{lose:'blij',lost:'sip',poke:'blij',big:'schrik',youcrown:'schrik'},
