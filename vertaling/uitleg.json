@@ -530,6 +530,24 @@
     "ww": "Wit wint!",
     "zw": "Zwart wint!",
     "ver": "Tegen een vriend met een link"
+   },
+   "spel": {
+    "kop": "Samen-spelletjes",
+    "race": "Puzzelrace",
+    "race_d": "Wie lost in twee minuten de meeste puzzels op?",
+    "coop": "Samen tegen de computer",
+    "coop_d": "Jullie spelen om de beurt een zet voor wit. Kies een tegenstander.",
+    "pion": "Pionnenoorlog",
+    "pion_d": "Alleen pionnen en koningen. Wie als eerste een pion naar de overkant brengt, wint.",
+    "start": "Start de race",
+    "klaar": "Allebei klaar? Druk op Start.",
+    "denkt": "N denkt na…",
+    "swin": "Jullie winnen!",
+    "sverlies": "N wint.",
+    "r6": "Een pion haalt de overkant.",
+    "rwin": "Jij wint de race!",
+    "rverlies": "Je vriend wint de race.",
+    "gelijk": "Gelijkspel!"
    }
   },
   "land": {
@@ -1283,6 +1301,24 @@
     "ww": "White wins!",
     "zw": "Black wins!",
     "ver": "Against a friend with a link"
+   },
+   "spel": {
+    "kop": "Games for two",
+    "race": "Puzzle race",
+    "race_d": "Who solves the most puzzles in two minutes?",
+    "coop": "Together against the computer",
+    "coop_d": "You take turns moving for White. Choose an opponent.",
+    "pion": "Pawn war",
+    "pion_d": "Only pawns and kings. The first to bring a pawn across the board wins.",
+    "start": "Start the race",
+    "klaar": "Both ready? Press Start.",
+    "denkt": "N is thinking…",
+    "swin": "You both win!",
+    "sverlies": "N wins.",
+    "r6": "A pawn made it across.",
+    "rwin": "You win the race!",
+    "rverlies": "Your friend wins the race.",
+    "gelijk": "It’s a tie!"
    }
   },
   "land": {
@@ -2036,6 +2072,24 @@
     "ww": "¡Ganan las blancas!",
     "zw": "¡Ganan las negras!",
     "ver": "Contra un amigo con un enlace"
+   },
+   "spel": {
+    "kop": "Juegos para dos",
+    "race": "Carrera de problemas",
+    "race_d": "¿Quién resuelve más problemas en dos minutos?",
+    "coop": "Juntos contra el ordenador",
+    "coop_d": "Movéis las blancas por turnos. Elige un rival.",
+    "pion": "Guerra de peones",
+    "pion_d": "Solo peones y reyes. Gana quien lleve primero un peón al otro lado.",
+    "start": "Empezar la carrera",
+    "klaar": "¿Todo listo? Pulsa Empezar.",
+    "denkt": "N está pensando…",
+    "swin": "¡Habéis ganado!",
+    "sverlies": "Gana N.",
+    "r6": "Un peón ha llegado al otro lado.",
+    "rwin": "¡Ganas la carrera!",
+    "rverlies": "Tu amigo gana la carrera.",
+    "gelijk": "¡Empate!"
    }
   },
   "land": {
@@ -2789,6 +2843,24 @@
     "ww": "सफ़ेद जीत गया!",
     "zw": "काला जीत गया!",
     "ver": "लिंक से दोस्त के साथ"
+   },
+   "spel": {
+    "kop": "दो लोगों के खेल",
+    "race": "पहेली दौड़",
+    "race_d": "दो मिनट में सबसे ज़्यादा पहेलियाँ कौन हल करेगा?",
+    "coop": "साथ मिलकर कंप्यूटर से",
+    "coop_d": "तुम दोनों बारी-बारी से सफ़ेद की चाल चलते हो। एक विरोधी चुनो।",
+    "pion": "प्यादों की लड़ाई",
+    "pion_d": "सिर्फ़ प्यादे और राजा। जो पहले एक प्यादा उस पार पहुँचाए, वही जीते।",
+    "start": "दौड़ शुरू करो",
+    "klaar": "दोनों तैयार? दौड़ शुरू करो।",
+    "denkt": "N सोच रहे हैं…",
+    "swin": "तुम दोनों जीत गए!",
+    "sverlies": "N की जीत।",
+    "r6": "एक प्यादा उस पार पहुँच गया।",
+    "rwin": "दौड़ तुमने जीती!",
+    "rverlies": "दौड़ तुम्हारे दोस्त ने जीती।",
+    "gelijk": "बराबरी!"
    }
   },
   "land": {
@@ -3540,6 +3612,24 @@
     "ww": "白方获胜！",
     "zw": "黑方获胜！",
     "ver": "用链接和朋友对战"
+   },
+   "spel": {
+    "kop": "双人游戏",
+    "race": "解题竞赛",
+    "race_d": "两分钟内谁解的题更多？",
+    "coop": "一起对战电脑",
+    "coop_d": "你们轮流为白方走子。选一个对手。",
+    "pion": "兵之战",
+    "pion_d": "只有兵和王。谁先把一个兵带到对岸，谁就赢。",
+    "start": "开始竞赛",
+    "klaar": "都准备好了吗？点“开始”。",
+    "denkt": "N正在思考…",
+    "swin": "你们赢了！",
+    "sverlies": "N赢了。",
+    "r6": "有一个兵到达了对岸。",
+    "rwin": "你赢得了竞赛！",
+    "rverlies": "你的朋友赢得了竞赛。",
+    "gelijk": "平局！"
    }
   },
   "land": {
@@ -4293,6 +4383,24 @@
     "ww": "白方贏咗！",
     "zw": "黑方贏咗！",
     "ver": "用連結同朋友對戰"
+   },
+   "spel": {
+    "kop": "雙人遊戲",
+    "race": "解題比賽",
+    "race_d": "兩分鐘內邊個解得最多題？",
+    "coop": "一齊對電腦",
+    "coop_d": "你哋輪流行白棋。揀個對手。",
+    "pion": "兵卒大戰",
+    "pion_d": "得兵同王。邊個最先將一隻兵帶到對面，就贏。",
+    "start": "開始比賽",
+    "klaar": "兩個都準備好未？撳「開始」。",
+    "denkt": "N諗緊…",
+    "swin": "你哋贏咗！",
+    "sverlies": "N贏咗。",
+    "r6": "有隻兵去到對面喇。",
+    "rwin": "你贏咗比賽！",
+    "rverlies": "你朋友贏咗比賽。",
+    "gelijk": "打和！"
    }
   },
   "land": {
@@ -5046,6 +5154,24 @@
     "ww": "Les Blancs gagnent !",
     "zw": "Les Noirs gagnent !",
     "ver": "Contre un ami avec un lien"
+   },
+   "spel": {
+    "kop": "Jeux à deux",
+    "race": "Course aux problèmes",
+    "race_d": "Qui résout le plus de problèmes en deux minutes ?",
+    "coop": "Ensemble contre l’ordinateur",
+    "coop_d": "Vous jouez les blancs, un coup chacun à tour de rôle. Choisis un adversaire.",
+    "pion": "Guerre des pions",
+    "pion_d": "Seulement des pions et des rois. Le premier qui amène un pion de l’autre côté gagne.",
+    "start": "Lancer la course",
+    "klaar": "Prêts tous les deux ? Lancez la course.",
+    "denkt": "N réfléchit…",
+    "swin": "Vous avez gagné !",
+    "sverlies": "N gagne.",
+    "r6": "Un pion a atteint l’autre côté.",
+    "rwin": "Tu gagnes la course !",
+    "rverlies": "Ton ami gagne la course.",
+    "gelijk": "Égalité !"
    }
   },
   "land": {
@@ -5799,6 +5925,24 @@
     "ww": "வெள்ளை வென்றது!",
     "zw": "கருப்பு வென்றது!",
     "ver": "இணைப்பு மூலம் நண்பருடன்"
+   },
+   "spel": {
+    "kop": "இருவர் விளையாட்டுகள்",
+    "race": "புதிர் பந்தயம்",
+    "race_d": "இரண்டு நிமிடத்தில் அதிகப் புதிர்களைத் தீர்ப்பது யார்?",
+    "coop": "சேர்ந்து கணினிக்கு எதிராக",
+    "coop_d": "வெள்ளைக்காக மாறி மாறி நகர்த்துங்கள். ஒரு எதிராளியைத் தேர்ந்தெடு.",
+    "pion": "சிப்பாய்ப் போர்",
+    "pion_d": "சிப்பாய்களும் ராஜாக்களும் மட்டும். முதலில் ஒரு சிப்பாயை மறுபக்கம் சேர்ப்பவர் வெல்வார்.",
+    "start": "பந்தயத்தைத் தொடங்கு",
+    "klaar": "இருவரும் தயாரா? தொடங்கு என்பதை அழுத்து.",
+    "denkt": "N யோசிக்கிறார்…",
+    "swin": "நீங்கள் இருவரும் வென்றீர்கள்!",
+    "sverlies": "N வென்றார்.",
+    "r6": "ஒரு சிப்பாய் மறுபக்கம் சேர்ந்தது.",
+    "rwin": "பந்தயத்தில் நீ வென்றாய்!",
+    "rverlies": "உன் நண்பர் பந்தயத்தில் வென்றார்.",
+    "gelijk": "சமநிலை!"
    }
   },
   "land": {
@@ -6552,6 +6696,24 @@
     "ww": "সাদা জিতেছে!",
     "zw": "কালো জিতেছে!",
     "ver": "লিঙ্ক দিয়ে বন্ধুর সঙ্গে"
+   },
+   "spel": {
+    "kop": "দুজনের খেলা",
+    "race": "ধাঁধার দৌড়",
+    "race_d": "দুই মিনিটে কে বেশি ধাঁধার সমাধান করবে?",
+    "coop": "একসঙ্গে কম্পিউটারের বিরুদ্ধে",
+    "coop_d": "তোমরা পালা করে সাদার চাল দেবে। একজন প্রতিপক্ষ বেছে নাও।",
+    "pion": "বোড়ের লড়াই",
+    "pion_d": "শুধু বোড়ে আর রাজা। যে আগে একটি বোড়ে ওপারে নিয়ে যাবে, সে জিতবে।",
+    "start": "দৌড় শুরু করো",
+    "klaar": "দুজনেই তৈরি? দৌড় শুরু করো।",
+    "denkt": "N ভাবছে…",
+    "swin": "তোমরা জিতেছ!",
+    "sverlies": "N জিতেছে।",
+    "r6": "একটি বোড়ে ওপারে পৌঁছেছে।",
+    "rwin": "দৌড়ে তুমি জিতেছ!",
+    "rverlies": "দৌড়ে তোমার বন্ধু জিতেছে।",
+    "gelijk": "সমান সমান!"
    }
   },
   "land": {
@@ -7305,6 +7467,24 @@
     "ww": "पांढरा जिंकला!",
     "zw": "काळा जिंकला!",
     "ver": "लिंकने मित्रासोबत"
+   },
+   "spel": {
+    "kop": "दोघांचे खेळ",
+    "race": "कोड्यांची शर्यत",
+    "race_d": "दोन मिनिटांत सर्वाधिक कोडी कोण सोडवेल?",
+    "coop": "एकत्र संगणकाविरुद्ध",
+    "coop_d": "तुम्ही आळीपाळीने पांढऱ्याची चाल खेळता. एक प्रतिस्पर्धी निवडा.",
+    "pion": "प्याद्यांची लढाई",
+    "pion_d": "फक्त प्यादी आणि राजे. जो आधी एक प्यादे पलीकडे नेईल तो जिंकतो.",
+    "start": "शर्यत सुरू करा",
+    "klaar": "दोघे तयार? शर्यत सुरू करा.",
+    "denkt": "N विचार करत आहे…",
+    "swin": "तुम्ही दोघे जिंकलात!",
+    "sverlies": "N जिंकला.",
+    "r6": "एक प्यादे पलीकडे पोहोचले.",
+    "rwin": "शर्यत तू जिंकलीस!",
+    "rverlies": "शर्यत तुझ्या मित्राने जिंकली.",
+    "gelijk": "बरोबरी!"
    }
   },
   "land": {
@@ -8058,6 +8238,24 @@
     "ww": "తెలుపు గెలిచింది!",
     "zw": "నలుపు గెలిచింది!",
     "ver": "లింక్‌తో స్నేహితుడితో"
+   },
+   "spel": {
+    "kop": "ఇద్దరి ఆటలు",
+    "race": "పజిల్ పరుగు",
+    "race_d": "రెండు నిమిషాల్లో ఎక్కువ పజిల్స్ ఎవరు పరిష్కరిస్తారు?",
+    "coop": "కలిసి కంప్యూటర్‌పై",
+    "coop_d": "మీరిద్దరూ వంతులవారీగా తెల్ల పావులు కదుపుతారు. ప్రత్యర్థిని ఎంచుకో.",
+    "pion": "బంట్ల యుద్ధం",
+    "pion_d": "బంట్లు, రాజులు మాత్రమే. ముందుగా ఒక బంటును అవతలికి చేర్చిన వారే విజేత.",
+    "start": "పరుగు మొదలుపెట్టు",
+    "klaar": "ఇద్దరూ సిద్ధమా? పరుగు మొదలుపెట్టండి.",
+    "denkt": "N ఆలోచిస్తున్నారు…",
+    "swin": "మీరిద్దరూ గెలిచారు!",
+    "sverlies": "N గెలిచారు.",
+    "r6": "ఒక బంటు అవతలికి చేరింది.",
+    "rwin": "పరుగులో నువ్వు గెలిచావు!",
+    "rverlies": "పరుగులో నీ స్నేహితుడు గెలిచాడు.",
+    "gelijk": "సమం!"
    }
   },
   "land": {
@@ -8811,6 +9009,24 @@
     "ww": "Weiß gewinnt!",
     "zw": "Schwarz gewinnt!",
     "ver": "Aus der Ferne mit einem Link"
+   },
+   "spel": {
+    "kop": "Spiele zu zweit",
+    "race": "Rätselrennen",
+    "race_d": "Wer löst in zwei Minuten die meisten Aufgaben?",
+    "coop": "Gemeinsam gegen den Computer",
+    "coop_d": "Ihr zieht abwechselnd für Weiß. Wähl einen Gegner.",
+    "pion": "Bauernkrieg",
+    "pion_d": "Nur Bauern und Könige. Wer zuerst einen Bauern auf die andere Seite bringt, gewinnt.",
+    "start": "Rennen starten",
+    "klaar": "Beide bereit? Dann los.",
+    "denkt": "N denkt nach …",
+    "swin": "Ihr gewinnt!",
+    "sverlies": "N gewinnt.",
+    "r6": "Ein Bauer hat die andere Seite erreicht.",
+    "rwin": "Du gewinnst das Rennen!",
+    "rverlies": "Dein Freund gewinnt das Rennen.",
+    "gelijk": "Unentschieden!"
    }
   },
   "land": {
@@ -9564,6 +9780,24 @@
     "ww": "As brancas vencem!",
     "zw": "As pretas vencem!",
     "ver": "Contra um amigo com um link"
+   },
+   "spel": {
+    "kop": "Jogos para dois",
+    "race": "Corrida de problemas",
+    "race_d": "Quem resolve mais problemas em dois minutos?",
+    "coop": "Juntos contra o computador",
+    "coop_d": "Vocês se revezam jogando de brancas. Escolha um adversário.",
+    "pion": "Guerra dos peões",
+    "pion_d": "Só peões e reis. Vence quem levar primeiro um peão ao outro lado.",
+    "start": "Começar a corrida",
+    "klaar": "Tudo pronto? Toque em Começar.",
+    "denkt": "N está pensando…",
+    "swin": "Vocês venceram!",
+    "sverlies": "N venceu.",
+    "r6": "Um peão chegou ao outro lado.",
+    "rwin": "Você venceu a corrida!",
+    "rverlies": "Seu amigo venceu a corrida.",
+    "gelijk": "Empate!"
    }
   },
   "land": {
@@ -10317,6 +10551,24 @@
     "ww": "Beyaz kazandı!",
     "zw": "Siyah kazandı!",
     "ver": "Bağlantıyla arkadaşına karşı"
+   },
+   "spel": {
+    "kop": "İki kişilik oyunlar",
+    "race": "Bulmaca yarışı",
+    "race_d": "İki dakikada en çok bulmacayı kim çözer?",
+    "coop": "Bilgisayara karşı birlikte",
+    "coop_d": "Beyaz için sırayla hamle yaparsınız. Bir rakip seç.",
+    "pion": "Piyon savaşı",
+    "pion_d": "Yalnızca piyonlar ve şahlar. Bir piyonu karşıya ilk ulaştıran kazanır.",
+    "start": "Yarışı başlat",
+    "klaar": "İkiniz de hazır mısınız? Yarışı başlatın.",
+    "denkt": "N düşünüyor…",
+    "swin": "Kazandınız!",
+    "sverlies": "N kazandı.",
+    "r6": "Bir piyon karşıya ulaştı.",
+    "rwin": "Yarışı kazandın!",
+    "rverlies": "Yarışı arkadaşın kazandı.",
+    "gelijk": "Berabere!"
    }
   },
   "land": {
@@ -11071,6 +11323,24 @@
     "ww": "فاز الأبيض!",
     "zw": "فاز الأسود!",
     "ver": "ضد صديق عبر رابط"
+   },
+   "spel": {
+    "kop": "ألعاب لشخصين",
+    "race": "سباق الألغاز",
+    "race_d": "من يحلّ ألغازًا أكثر في دقيقتين؟",
+    "coop": "معًا ضد الحاسوب",
+    "coop_d": "تلعبان بالأبيض بالتناوب. اختر خصمًا.",
+    "pion": "حرب البيادق",
+    "pion_d": "بيادق وملكان فقط. يفوز من يوصل بيدقًا إلى الجهة الأخرى أولًا.",
+    "start": "ابدأ السباق",
+    "klaar": "هل أنتما جاهزان؟ اضغط ابدأ.",
+    "denkt": "N يفكّر…",
+    "swin": "لقد فزتما!",
+    "sverlies": "الفائز: N.",
+    "r6": "وصل بيدق إلى الجهة الأخرى.",
+    "rwin": "فزت بالسباق!",
+    "rverlies": "فاز صديقك بالسباق.",
+    "gelijk": "تعادل!"
    }
   },
   "land": {
@@ -11824,6 +12094,24 @@
     "ww": "White wins!",
     "zw": "Black wins!",
     "ver": "Against a friend with a link"
+   },
+   "spel": {
+    "kop": "Games for two",
+    "race": "Puzzle race",
+    "race_d": "Who solves the most puzzles in two minutes?",
+    "coop": "Together against the computer",
+    "coop_d": "You take turns moving for White. Choose an opponent.",
+    "pion": "Pawn war",
+    "pion_d": "Only pawns and kings. The first to bring a pawn across the board wins.",
+    "start": "Start the race",
+    "klaar": "Both ready? Press Start.",
+    "denkt": "N is thinking…",
+    "swin": "You both win!",
+    "sverlies": "N wins.",
+    "r6": "A pawn made it across.",
+    "rwin": "You win the race!",
+    "rverlies": "Your friend wins the race.",
+    "gelijk": "It’s a tie!"
    }
   },
   "land": {
@@ -12577,6 +12865,24 @@
     "ww": "Nyeupe ameshinda!",
     "zw": "Nyeusi ameshinda!",
     "ver": "Dhidi ya rafiki kwa kiungo"
+   },
+   "spel": {
+    "kop": "Michezo ya wawili",
+    "race": "Mbio za mafumbo",
+    "race_d": "Nani atatatua mafumbo mengi zaidi kwa dakika mbili?",
+    "coop": "Pamoja dhidi ya kompyuta",
+    "coop_d": "Mnacheza weupe kwa zamu. Chagua mpinzani.",
+    "pion": "Vita vya vitunda",
+    "pion_d": "Vitunda na wafalme tu. Wa kwanza kufikisha kitunda upande wa pili anashinda.",
+    "start": "Anza mbio",
+    "klaar": "Mko tayari? Bonyeza Anza.",
+    "denkt": "N anafikiri…",
+    "swin": "Mmeshinda!",
+    "sverlies": "N ameshinda.",
+    "r6": "Kitunda kimefika upande wa pili.",
+    "rwin": "Umeshinda mbio!",
+    "rverlies": "Rafiki yako ameshinda mbio.",
+    "gelijk": "Sare!"
    }
   },
   "land": {
@@ -13330,6 +13636,24 @@
     "ww": "¡Ganan las blancas!",
     "zw": "¡Ganan las negras!",
     "ver": "Contra un amigo con un enlace"
+   },
+   "spel": {
+    "kop": "Juegos para dos",
+    "race": "Carrera de problemas",
+    "race_d": "¿Quién resuelve más problemas en dos minutos?",
+    "coop": "Juntos contra el ordenador",
+    "coop_d": "Movéis las blancas por turnos. Elige un rival.",
+    "pion": "Guerra de peones",
+    "pion_d": "Solo peones y reyes. Gana quien lleve primero un peón al otro lado.",
+    "start": "Empezar la carrera",
+    "klaar": "¿Todo listo? Pulsa Empezar.",
+    "denkt": "N está pensando…",
+    "swin": "¡Habéis ganado!",
+    "sverlies": "Gana N.",
+    "r6": "Un peón ha llegado al otro lado.",
+    "rwin": "¡Ganas la carrera!",
+    "rverlies": "Tu amigo gana la carrera.",
+    "gelijk": "¡Empate!"
    }
   },
   "land": {
