@@ -531,6 +531,128 @@
     "zw": "Zwart wint!",
     "ver": "Tegen een vriend met een link"
    }
+  },
+  "land": {
+   "computer": {
+    "s": "schaken-tegen-de-computer",
+    "n": "Tegen de computer",
+    "t": "Schaken tegen de computer",
+    "d": "Speel gratis schaak tegen de computer, van heel makkelijk tot heel sterk. Zonder account, met een coach die uitlegt.",
+    "x": [
+     "Kies een tegenstander, kies je kleur en begin. De makkelijkste laat vaak stukken staan, de sterkste straft bijna elke fout af. Zo vind je altijd iemand van <strong>jouw niveau</strong>.",
+     "Je coach kijkt mee. Hij waarschuwt bij een grote fout en legt na de partij uit wat beter kon. Liever stilte? Dan zet je hem gewoon uit."
+    ],
+    "q": [
+     [
+      "Welk niveau kies ik best?",
+      "Begin bij een figuur met weinig bolletjes. Win je twee keer na elkaar? Dan schuif je er één op."
+     ],
+     [
+      "Kan ik een zet terugnemen?",
+      "Ja. Zeker als je nog leert, is terugnemen en opnieuw nadenken een goede oefening."
+     ],
+     [
+      "Moet ik iets installeren?",
+      "Nee. Je speelt gewoon in je browser, op gsm, tablet of computer."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "mat-in-1",
+    "n": "Mat in 1",
+    "t": "Mat in 1: gratis schaakpuzzels",
+    "d": "Oefen schaakmat in één zet. Vijftig gratis puzzels voor beginners en kinderen, meteen te spelen op het bord.",
+    "x": [
+     "Eén zet en het is schaakmat. Vind jij hem? Zoek eerst <strong>elke zet die schaak geeft</strong> en kijk dan of de koning nog weg kan.",
+     "Mat in één is de beste eerste oefening voor wie de stukken kent. Je leert er patronen mee die in bijna elke partij terugkomen."
+    ],
+    "q": [
+     [
+      "Hoe weet ik zeker dat het mat is?",
+      "Kijk drie dingen na: kan de koning weg, kan iemand het schaakgevende stuk slaan, en kan er iets tussen? Drie keer nee is mat."
+     ],
+     [
+      "Hoeveel puzzels doe ik per dag?",
+      "Vijf tot tien is genoeg. Elke dag een beetje werkt beter dan één keer per week een uur."
+     ],
+     [
+      "En als het te makkelijk wordt?",
+      "Probeer dan <a href=\"./mat-in-2.html\">mat in 2</a>."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "mat-in-2",
+    "n": "Mat in 2",
+    "t": "Mat in 2: gratis schaakpuzzels",
+    "d": "Oefen schaakmat in twee zetten. Zestig gratis puzzels, stap voor stap op het bord.",
+    "x": [
+     "Nu moet je vooruitdenken: jouw zet, het antwoord van je tegenstander, en dan mat. Begin met <strong>zetten die hem weinig keuze laten</strong>, zoals schaak of een offer.",
+     "Zie je het niet meteen? Bedenk eerst hoe het matbeeld eruit zou zien en zoek dan de zet die je daar brengt."
+    ],
+    "q": [
+     [
+      "Is de eerste zet altijd schaak?",
+      "Nee. Soms is een stille zet sterker, omdat hij de laatste vluchtweg afsluit."
+     ],
+     [
+      "Waarom offert men vaak een stuk?",
+      "Om de koning naar een slecht veld te lokken of een verdediger weg te halen. Bij mat tellen de punten niet meer."
+     ],
+     [
+      "Voor wie is dit?",
+      "Voor wie <a href=\"./mat-in-1.html\">mat in 1</a> vlot ziet."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "schaakopeningen",
+    "n": "Openingen",
+    "t": "Schaakopeningen voor beginners",
+    "d": "Drie goede schaakopeningen voor beginners, met bord en uitleg. Leer waarom de zetten werken in plaats van ze te blokken.",
+    "x": [
+     "Je hebt er niet tien nodig. Met <strong>één opening voor wit en één antwoord voor zwart</strong> kom je al heel ver.",
+     "Kijk bij elke zet wat hij doet: het midden pakken, een stuk in het spel brengen of je koning in veiligheid zetten. Wie dat begrijpt, vindt ook goede zetten als de ander iets geks doet."
+    ],
+    "q": [
+     [
+      "Welke opening is het best voor beginners?",
+      "De Italiaanse opening. Elke zet heeft een duidelijk doel en je kunt snel rokeren."
+     ],
+     [
+      "Moet ik openingen vanbuiten leren?",
+      "Nee. De eerste vijf zetten begrijpen is meer waard dan er vijftien opzeggen."
+     ],
+     [
+      "Wat is het belangrijkste in de opening?",
+      "Een pion in het midden, paarden en lopers eruit, en rokeren."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "schaken-voor-kinderen",
+    "n": "Schaken voor kinderen",
+    "t": "Schaken leren voor kinderen",
+    "d": "Laat je kind gratis leren schaken met spelletjes, een coach en vrolijke tegenstanders. Zonder account en zonder reclame.",
+    "x": [
+     "Kinderen leren schaken het best <strong>stuk per stuk</strong>. Eerst sterren jagen met de toren, dan springen met het paard, en pas later een hele partij.",
+     "Alles staat klaar: korte lessen, spelletjes, puzzels en tegenstanders die ook eens een foutje maken. Er is geen reclame en geen chat, en een account hoeft niet."
+    ],
+    "q": [
+     [
+      "Vanaf welke leeftijd kan een kind leren schaken?",
+      "Veel kinderen kunnen rond 5 of 6 jaar beginnen. Hou het kort: een kwartiertje is prima."
+     ],
+     [
+      "Ik kan zelf niet schaken. Kan ik toch helpen?",
+      "Zeker. Doe de lessen samen, dan leer je het tegelijk."
+     ],
+     [
+      "Wat als mijn kind niet tegen verliezen kan?",
+      "Speel eerst het pionnenspel of kies de makkelijkste tegenstander, en praat over één mooie zet in plaats van over de uitslag."
+     ]
+    ]
+   }
   }
  },
  "en": {
@@ -1064,6 +1186,128 @@
     "ww": "White wins!",
     "zw": "Black wins!",
     "ver": "Against a friend with a link"
+   }
+  },
+  "land": {
+   "computer": {
+    "s": "play-chess-against-computer",
+    "n": "Play the computer",
+    "t": "Play chess against the computer",
+    "d": "Play chess against the computer for free, from very easy to very strong. No account needed, and a coach explains your moves.",
+    "x": [
+     "Pick an opponent, pick your colour and go. The easiest one often leaves pieces hanging, the strongest punishes almost every mistake. So there’s always someone at <strong>your level</strong>.",
+     "Your coach watches along. He warns you before a big mistake and shows you afterwards what was better. Prefer silence? Just switch him off."
+    ],
+    "q": [
+     [
+      "Which level should I pick?",
+      "Start with a character that has only a few dots. Win twice in a row? Move up one."
+     ],
+     [
+      "Can I take back a move?",
+      "Yes. While you’re learning, taking a move back and thinking again is good practice."
+     ],
+     [
+      "Do I need to install anything?",
+      "No. You play right in your browser, on a phone, tablet or computer."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "mate-in-1",
+    "n": "Mate in 1",
+    "t": "Mate in 1: free chess puzzles",
+    "d": "Practise checkmate in one move. Fifty free puzzles for beginners and kids, playable right on the board.",
+    "x": [
+     "One move and it’s checkmate. Can you find it? First look at <strong>every move that gives check</strong>, then see whether the king can still get away.",
+     "Mate in one is the best first exercise once you know the pieces. It teaches patterns that turn up in almost every game."
+    ],
+    "q": [
+     [
+      "How can I be sure it’s checkmate?",
+      "Check three things: can the king move away, can anyone capture the checking piece, can something go in between? Three times no means mate."
+     ],
+     [
+      "How many puzzles a day?",
+      "Five to ten is plenty. A little every day beats an hour once a week."
+     ],
+     [
+      "What if it gets too easy?",
+      "Then try <a href=\"./mate-in-2.html\">mate in 2</a>."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "mate-in-2",
+    "n": "Mate in 2",
+    "t": "Mate in 2: free chess puzzles",
+    "d": "Practise checkmate in two moves. Sixty free puzzles, step by step on the board.",
+    "x": [
+     "Now you have to think ahead: your move, the reply, and then mate. Start with <strong>moves that leave few choices</strong>, such as a check or a sacrifice.",
+     "Don’t see it? Picture the final mating position first, then look for the move that gets you there."
+    ],
+    "q": [
+     [
+      "Is the first move always a check?",
+      "No. Sometimes a quiet move is stronger, because it shuts the last escape route."
+     ],
+     [
+      "Why sacrifice a piece?",
+      "To pull the king to a bad square or to remove a defender. Once it’s mate, points no longer count."
+     ],
+     [
+      "Who is this for?",
+      "For anyone who spots <a href=\"./mate-in-1.html\">mate in 1</a> easily."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "chess-openings",
+    "n": "Chess openings",
+    "t": "Chess openings for beginners",
+    "d": "Three good chess openings for beginners, with boards and clear explanations. Learn why the moves work instead of memorising them.",
+    "x": [
+     "You don’t need ten of them. <strong>One opening as White and one reply as Black</strong> will take you a long way.",
+     "Ask what each move does: grab the centre, bring out a piece or get the king safe. Once you understand that, you’ll find good moves even when your opponent plays something odd."
+    ],
+    "q": [
+     [
+      "What is the best opening for beginners?",
+      "The Italian Game. Every move has a clear purpose and you can castle quickly."
+     ],
+     [
+      "Do I have to memorise openings?",
+      "No. Understanding the first five moves is worth more than reciting fifteen."
+     ],
+     [
+      "What matters most in the opening?",
+      "A pawn in the centre, knights and bishops out, and castling."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "chess-for-kids",
+    "n": "Chess for kids",
+    "t": "Chess for kids: learn for free",
+    "d": "Let your child learn chess for free with mini-games, a coach and funny opponents. No account and no ads.",
+    "x": [
+     "Children learn chess best <strong>one piece at a time</strong>. First hunt stars with the rook, then jump with the knight, and only later play a full game.",
+     "It’s all here: short lessons, games, puzzles and opponents who make mistakes too. There are no ads and no chat, and you don’t need an account."
+    ],
+    "q": [
+     [
+      "At what age can a child start?",
+      "Many children can begin around 5 or 6. Keep it short: fifteen minutes is fine."
+     ],
+     [
+      "I can’t play chess myself. Can I still help?",
+      "Of course. Do the lessons together and you’ll learn at the same time."
+     ],
+     [
+      "What if my child hates losing?",
+      "Start with the pawn game or the easiest opponent, and talk about one good move rather than the result."
+     ]
+    ]
    }
   }
  },
@@ -1599,6 +1843,128 @@
     "zw": "¡Ganan las negras!",
     "ver": "Contra un amigo con un enlace"
    }
+  },
+  "land": {
+   "computer": {
+    "s": "ajedrez-contra-el-ordenador",
+    "n": "Contra el ordenador",
+    "t": "Jugar al ajedrez contra el ordenador",
+    "d": "Juega gratis al ajedrez contra el ordenador, desde muy fácil hasta muy fuerte. Sin cuenta y con un entrenador que te lo explica.",
+    "x": [
+     "Elige rival, elige color y empieza. El más fácil se deja piezas a menudo; el más fuerte castiga casi cualquier error. Siempre hay alguien de <strong>tu nivel</strong>.",
+     "Tu entrenador mira contigo. Te avisa si vas a cometer un error grave y después te enseña qué era mejor. ¿Prefieres silencio? Lo desactivas y listo."
+    ],
+    "q": [
+     [
+      "¿Qué nivel elijo?",
+      "Empieza con un personaje de pocos puntos. ¿Ganas dos veces seguidas? Sube uno."
+     ],
+     [
+      "¿Puedo deshacer una jugada?",
+      "Sí. Mientras aprendes, volver atrás y pensar otra vez es un buen ejercicio."
+     ],
+     [
+      "¿Hay que instalar algo?",
+      "No. Juegas en el navegador, desde el móvil, la tableta o el ordenador."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "mate-en-1",
+    "n": "Mate en 1",
+    "t": "Mate en 1: problemas de ajedrez gratis",
+    "d": "Practica el jaque mate en una jugada. Cincuenta problemas gratis para principiantes y niños, directamente en el tablero.",
+    "x": [
+     "Una jugada y es mate. ¿La encuentras? Mira primero <strong>todas las jugadas que dan jaque</strong> y luego comprueba si el rey puede escapar.",
+     "El mate en uno es el mejor primer ejercicio cuando ya conoces las piezas. Aprendes ideas que aparecen en casi todas las partidas."
+    ],
+    "q": [
+     [
+      "¿Cómo sé seguro que es mate?",
+      "Comprueba tres cosas: ¿puede irse el rey?, ¿puede alguien capturar la pieza que da jaque?, ¿se puede poner algo en medio? Tres veces no es mate."
+     ],
+     [
+      "¿Cuántos problemas al día?",
+      "Con cinco o diez basta. Un poco cada día funciona mejor que una hora a la semana."
+     ],
+     [
+      "¿Y si me resulta demasiado fácil?",
+      "Prueba el <a href=\"./mate-en-2.html\">mate en 2</a>."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "mate-en-2",
+    "n": "Mate en 2",
+    "t": "Mate en 2: problemas de ajedrez gratis",
+    "d": "Practica el jaque mate en dos jugadas. Sesenta problemas gratis, paso a paso en el tablero.",
+    "x": [
+     "Ahora toca pensar por adelantado: tu jugada, la respuesta y después mate. Empieza por <strong>jugadas que dejen pocas opciones</strong>, como un jaque o un sacrificio.",
+     "¿No lo ves? Imagina primero la posición final de mate y busca la jugada que te lleva hasta allí."
+    ],
+    "q": [
+     [
+      "¿La primera jugada siempre es jaque?",
+      "No. A veces una jugada tranquila es más fuerte, porque cierra la última salida."
+     ],
+     [
+      "¿Por qué se sacrifica una pieza?",
+      "Para atraer al rey a una mala casilla o quitar a un defensor. Si es mate, los puntos ya no cuentan."
+     ],
+     [
+      "¿Para quién es?",
+      "Para quien ve con facilidad el <a href=\"./mate-en-1.html\">mate en 1</a>."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "aperturas-de-ajedrez",
+    "n": "Aperturas de ajedrez",
+    "t": "Aperturas de ajedrez para principiantes",
+    "d": "Tres buenas aperturas para principiantes, con tablero y explicación. Entiende las jugadas en vez de memorizarlas.",
+    "x": [
+     "No necesitas diez. Con <strong>una apertura con blancas y una respuesta con negras</strong> ya llegas muy lejos.",
+     "Pregúntate qué hace cada jugada: ocupar el centro, sacar una pieza o proteger al rey. Si lo entiendes, encontrarás buenas jugadas aunque el rival haga algo raro."
+    ],
+    "q": [
+     [
+      "¿Cuál es la mejor apertura para empezar?",
+      "La apertura italiana. Cada jugada tiene un objetivo claro y puedes enrocar pronto."
+     ],
+     [
+      "¿Tengo que memorizar aperturas?",
+      "No. Entender las cinco primeras jugadas vale más que recitar quince."
+     ],
+     [
+      "¿Qué es lo más importante en la apertura?",
+      "Un peón en el centro, caballos y alfiles fuera, y enrocar."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "ajedrez-para-ninos",
+    "n": "Ajedrez para niños",
+    "t": "Ajedrez para niños: aprender gratis",
+    "d": "Tu hijo aprende ajedrez gratis con juegos, un entrenador y rivales divertidos. Sin cuenta y sin publicidad.",
+    "x": [
+     "Los niños aprenden mejor <strong>pieza a pieza</strong>. Primero cazan estrellas con la torre, luego saltan con el caballo y solo después juegan una partida entera.",
+     "Está todo listo: lecciones cortas, juegos, problemas y rivales que también se equivocan. Sin publicidad, sin chat y sin necesidad de cuenta."
+    ],
+    "q": [
+     [
+      "¿A qué edad se puede empezar?",
+      "Muchos niños pueden empezar hacia los 5 o 6 años. Que sea corto: un cuarto de hora está bien."
+     ],
+     [
+      "No sé jugar. ¿Puedo ayudar igualmente?",
+      "Claro. Haced las lecciones juntos y aprenderéis a la vez."
+     ],
+     [
+      "¿Y si no le gusta perder?",
+      "Empezad con el juego de peones o con el rival más fácil, y hablad de una buena jugada en vez del resultado."
+     ]
+    ]
+   }
   }
  },
  "hi": {
@@ -2133,6 +2499,128 @@
     "zw": "काला जीत गया!",
     "ver": "लिंक से दोस्त के साथ"
    }
+  },
+  "land": {
+   "computer": {
+    "s": "computer-ke-saath-shatranj",
+    "n": "कंप्यूटर के साथ",
+    "t": "कंप्यूटर के साथ शतरंज खेलो",
+    "d": "कंप्यूटर के साथ मुफ़्त शतरंज खेलो, बहुत आसान से बहुत मज़बूत तक। अकाउंट नहीं चाहिए, और कोच हर चाल समझाता है।",
+    "x": [
+     "मुक़ाबले वाला चुनो, रंग चुनो और शुरू हो जाओ। सबसे आसान वाला अक्सर मोहरे छोड़ देता है, सबसे तगड़ा लगभग हर ग़लती पकड़ लेता है। <strong>तुम्हारे स्तर</strong> का कोई न कोई हमेशा मिलेगा।",
+     "कोच साथ में देखता है। बड़ी ग़लती से पहले रोकता है और बाद में बताता है कि बेहतर क्या था। शांति चाहिए? उसे बंद कर दो।"
+    ],
+    "q": [
+     [
+      "कौन-सा स्तर चुनूँ?",
+      "कम बिंदुओं वाले से शुरू करो। लगातार दो बार जीते? एक ऊपर जाओ।"
+     ],
+     [
+      "क्या चाल वापस ले सकते हैं?",
+      "हाँ। सीखते समय वापस लेकर दोबारा सोचना अच्छा अभ्यास है।"
+     ],
+     [
+      "कुछ इंस्टॉल करना पड़ेगा?",
+      "नहीं। फ़ोन, टैबलेट या कंप्यूटर पर सीधे ब्राउज़र में खेलो।"
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "ek-chaal-mein-maat",
+    "n": "एक चाल में मात",
+    "t": "एक चाल में मात: मुफ़्त शतरंज पहेलियाँ",
+    "d": "एक चाल में शह और मात का अभ्यास करो। नए खिलाड़ियों और बच्चों के लिए पचास मुफ़्त पहेलियाँ, सीधे बिसात पर।",
+    "x": [
+     "एक चाल और मात। ढूँढ पाओगे? पहले <strong>हर वह चाल देखो जो शह देती है</strong>, फिर देखो कि राजा भाग सकता है या नहीं।",
+     "मोहरे पहचानने के बाद यह सबसे अच्छा पहला अभ्यास है। ऐसे नमूने लगभग हर बाज़ी में आते हैं।"
+    ],
+    "q": [
+     [
+      "कैसे पक्का करूँ कि मात है?",
+      "तीन बातें देखो: क्या राजा हट सकता है, क्या शह देने वाला मोहरा मारा जा सकता है, क्या बीच में कुछ आ सकता है? तीनों का जवाब नहीं, तो मात।"
+     ],
+     [
+      "रोज़ कितनी पहेलियाँ?",
+      "पाँच से दस काफ़ी हैं। रोज़ थोड़ा करना हफ़्ते में एक घंटे से बेहतर है।"
+     ],
+     [
+      "बहुत आसान लगे तो?",
+      "<a href=\"./do-chaal-mein-maat.html\">दो चाल में मात</a> आज़माओ।"
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "do-chaal-mein-maat",
+    "n": "दो चाल में मात",
+    "t": "दो चाल में मात: मुफ़्त शतरंज पहेलियाँ",
+    "d": "दो चाल में शह और मात का अभ्यास करो। साठ मुफ़्त पहेलियाँ, बिसात पर एक-एक क़दम।",
+    "x": [
+     "अब आगे सोचना होगा: तुम्हारी चाल, सामने वाले का जवाब, फिर मात। <strong>ऐसी चालों से शुरू करो जो उसे कम विकल्प दें</strong>, जैसे शह या क़ुर्बानी।",
+     "नहीं दिख रहा? पहले मात की तस्वीर सोचो, फिर वहाँ पहुँचाने वाली चाल ढूँढो।"
+    ],
+    "q": [
+     [
+      "क्या पहली चाल हमेशा शह होती है?",
+      "नहीं। कभी-कभी शांत चाल ज़्यादा दमदार होती है, क्योंकि वह आख़िरी रास्ता बंद कर देती है।"
+     ],
+     [
+      "मोहरा क़ुर्बान क्यों करते हैं?",
+      "राजा को बुरे खाने पर खींचने या पहरेदार को हटाने के लिए। मात हो जाए तो अंक मायने नहीं रखते।"
+     ],
+     [
+      "यह किसके लिए है?",
+      "उनके लिए जो <a href=\"./ek-chaal-mein-maat.html\">एक चाल में मात</a> आसानी से देख लेते हैं।"
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "shatranj-opening",
+    "n": "शतरंज की ओपनिंग",
+    "t": "नए खिलाड़ियों के लिए शतरंज ओपनिंग",
+    "d": "नए खिलाड़ियों के लिए तीन अच्छी ओपनिंग, बिसात और समझ के साथ। रटने के बजाय चालों की वजह जानो।",
+    "x": [
+     "दस ओपनिंग की ज़रूरत नहीं। <strong>सफ़ेद से एक ओपनिंग और काले से एक जवाब</strong>, इतने से बहुत दूर जा सकते हो।",
+     "हर चाल पर पूछो कि वह क्या करती है: बीच पर क़ब्ज़ा, मोहरा बाहर लाना या राजा को सुरक्षित करना। यह समझ आ जाए तो अजीब चालों पर भी अच्छा जवाब मिल जाता है।"
+    ],
+    "q": [
+     [
+      "शुरुआत के लिए सबसे अच्छी ओपनिंग?",
+      "इटैलियन ओपनिंग। हर चाल का मक़सद साफ़ है और कैसलिंग जल्दी हो जाती है।"
+     ],
+     [
+      "क्या ओपनिंग रटनी चाहिए?",
+      "नहीं। पहली पाँच चालें समझना पंद्रह रटने से बेहतर है।"
+     ],
+     [
+      "ओपनिंग में सबसे ज़रूरी क्या है?",
+      "बीच में प्यादा, घोड़े और ऊँट बाहर, और कैसलिंग।"
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "bachchon-ke-liye-shatranj",
+    "n": "बच्चों के लिए शतरंज",
+    "t": "बच्चों के लिए शतरंज: मुफ़्त सीखो",
+    "d": "बच्चा छोटे खेलों, कोच और मज़ेदार विरोधियों के साथ मुफ़्त शतरंज सीखे। न अकाउंट, न विज्ञापन।",
+    "x": [
+     "बच्चे <strong>एक-एक मोहरा</strong> करके सबसे अच्छा सीखते हैं। पहले हाथी से तारे पकड़ो, फिर घोड़े से कूदो, और पूरी बाज़ी बाद में।",
+     "सब तैयार है: छोटे पाठ, खेल, पहेलियाँ और ऐसे विरोधी जो ख़ुद भी ग़लती करते हैं। न विज्ञापन, न चैट, और अकाउंट भी ज़रूरी नहीं।"
+    ],
+    "q": [
+     [
+      "किस उम्र से शुरू कर सकते हैं?",
+      "कई बच्चे 5-6 साल के आसपास शुरू कर सकते हैं। समय कम रखो: पंद्रह मिनट ठीक हैं।"
+     ],
+     [
+      "मुझे शतरंज नहीं आता। क्या मैं मदद कर सकता हूँ?",
+      "बिलकुल। पाठ साथ में करो, आप भी सीख जाओगे।"
+     ],
+     [
+      "बच्चा हारने पर नाराज़ हो तो?",
+      "प्यादों वाले खेल या सबसे आसान विरोधी से शुरू करो, और नतीजे के बजाय एक अच्छी चाल की बात करो।"
+     ]
+    ]
+   }
   }
  },
  "zh": {
@@ -2664,6 +3152,128 @@
     "ww": "白方获胜！",
     "zw": "黑方获胜！",
     "ver": "用链接和朋友对战"
+   }
+  },
+  "land": {
+   "computer": {
+    "s": "he-diannao-xiaqi",
+    "n": "和电脑下棋",
+    "t": "和电脑下国际象棋",
+    "d": "免费和电脑下国际象棋，从很简单到很强。不用注册，还有教练讲解。",
+    "x": [
+     "选对手，选颜色，马上开始。最弱的常常白送棋子，最强的几乎不放过任何失误，总有一个适合<strong>你的水平</strong>。",
+     "教练会陪你看棋。大失误之前他会提醒你，下完再告诉你怎样更好。想安静一点？关掉他就行。"
+    ],
+    "q": [
+     [
+      "该选哪个难度？",
+      "先选圆点少的角色。连赢两盘，就往上升一个。"
+     ],
+     [
+      "可以悔棋吗？",
+      "可以。学棋的时候，退回来再想一想是很好的练习。"
+     ],
+     [
+      "需要安装什么吗？",
+      "不用。手机、平板、电脑都可以直接在浏览器里下。"
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "yibu-sha",
+    "n": "一步杀",
+    "t": "一步杀：免费国际象棋习题",
+    "d": "练习一步将死。五十道免费习题，适合初学者和孩子，直接在棋盘上做。",
+    "x": [
+     "只走一步就将死，你找得到吗？先看<strong>所有能将军的走法</strong>，再看王还能不能逃。",
+     "认识棋子之后，一步杀是最好的第一种练习。这些杀法几乎每盘棋都会遇到。"
+    ],
+    "q": [
+     [
+      "怎么确定真的将死了？",
+      "看三件事：王能不能走开？将军的子能不能被吃？中间能不能挡？三个都不能，就是将死。"
+     ],
+     [
+      "每天做几道？",
+      "五到十道就够了。每天做一点，比一周做一小时更有用。"
+     ],
+     [
+      "太简单了怎么办？",
+      "试试<a href=\"./liangbu-sha.html\">两步杀</a>。"
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "liangbu-sha",
+    "n": "两步杀",
+    "t": "两步杀：免费国际象棋习题",
+    "d": "练习两步将死。六十道免费习题，在棋盘上一步一步来。",
+    "x": [
+     "现在要往前想：你走一步，对手应一步，然后将死。先看<strong>让对手选择很少的走法</strong>，比如将军或弃子。",
+     "看不出来？先想象最后将死的样子，再找能走到那里的第一步。"
+    ],
+    "q": [
+     [
+      "第一步一定是将军吗？",
+      "不一定。有时一步安静的棋更厉害，因为它堵住了最后的退路。"
+     ],
+     [
+      "为什么要弃子？",
+      "为了把王引到坏位置，或者引开防守的子。既然能将死，丢几分就不重要了。"
+     ],
+     [
+      "适合谁？",
+      "适合已经能轻松做<a href=\"./yibu-sha.html\">一步杀</a>的人。"
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "kaiju",
+    "n": "国际象棋开局",
+    "t": "适合初学者的国际象棋开局",
+    "d": "三种适合初学者的好开局，有棋盘有讲解。弄懂为什么这样走，不用死记。",
+    "x": [
+     "不需要学十种。<strong>执白会一种，执黑会一种应法</strong>，就已经够用很久了。",
+     "每一步都问问它有什么用：占中心、出子，还是保护王？懂了这些，对手乱走你也能找到好棋。"
+    ],
+    "q": [
+     [
+      "初学者学哪种开局最好？",
+      "意大利开局。每一步目的都很清楚，而且能很快易位。"
+     ],
+     [
+      "要背开局吗？",
+      "不用。弄懂前五步，比背出十五步更有价值。"
+     ],
+     [
+      "开局最重要的是什么？",
+      "中心放一个兵，马和象出来，然后易位。"
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "ertong-guoji-xiangqi",
+    "n": "儿童国际象棋",
+    "t": "儿童国际象棋：免费学",
+    "d": "孩子可以通过小游戏、教练和有趣的对手免费学国际象棋。不用注册，没有广告。",
+    "x": [
+     "孩子最适合<strong>一个棋子一个棋子</strong>地学。先用车抓星星，再用马跳一跳，以后才下完整的一盘。",
+     "都准备好了：短课、小游戏、习题，还有也会犯错的对手。没有广告，没有聊天，也不需要账号。"
+    ],
+    "q": [
+     [
+      "几岁可以开始？",
+      "很多孩子五六岁左右就能开始。时间短一点，十五分钟就好。"
+     ],
+     [
+      "我自己不会下，能帮忙吗？",
+      "当然。一起上课，你也就学会了。"
+     ],
+     [
+      "孩子输了会哭怎么办？",
+      "先玩小兵游戏，或者选最简单的对手，多聊聊他走出的一步好棋，少谈输赢。"
+     ]
+    ]
    }
   }
  },
@@ -3199,6 +3809,128 @@
     "zw": "黑方贏咗！",
     "ver": "用連結同朋友對戰"
    }
+  },
+  "land": {
+   "computer": {
+    "s": "tung-dinnou-zukkei",
+    "n": "同電腦捉棋",
+    "t": "同電腦捉國際象棋",
+    "d": "免費同電腦捉國際象棋，由好易到好勁都有。唔使開戶口，仲有教練講解。",
+    "x": [
+     "揀對手，揀顏色，即刻開始。最弱嗰個成日送棋俾你，最勁嗰個差唔多乜嘢錯都會捉住你，總有一個啱<strong>你嘅程度</strong>。",
+     "教練會陪你睇棋。大錯之前佢會提你，捉完再話你知點樣行會好啲。想靜啲？熄咗佢就得。"
+    ],
+    "q": [
+     [
+      "應該揀邊個程度？",
+      "先揀圓點少嘅角色。連贏兩盤，就升一級。"
+     ],
+     [
+      "可唔可以悔棋？",
+      "可以。學緊嘅時候，退返一步再諗過係好練習。"
+     ],
+     [
+      "使唔使安裝嘢？",
+      "唔使。手機、平板、電腦都可以直接喺瀏覽器度捉。"
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "jatbou-saat",
+    "n": "一步殺",
+    "t": "一步殺：免費國際象棋謎題",
+    "d": "練習一步將死。五十條免費謎題，啱初學者同小朋友，直接喺棋盤上做。",
+    "x": [
+     "行一步就將死，你搵唔搵到？先睇<strong>所有可以將軍嘅行法</strong>，再睇隻王仲走唔走得甩。",
+     "識咗啲棋之後，一步殺係最好嘅第一種練習。呢啲殺法差唔多盤盤都會遇到。"
+    ],
+    "q": [
+     [
+      "點樣肯定真係將死？",
+      "睇三樣嘢：隻王走唔走得？將軍嗰隻棋食唔食得？中間擋唔擋得？三樣都唔得，就係將死。"
+     ],
+     [
+      "每日做幾多條？",
+      "五至十條就夠。日日做少少，好過一個禮拜做一個鐘。"
+     ],
+     [
+      "太易點算？",
+      "試吓<a href=\"./loengbou-saat.html\">兩步殺</a>。"
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "loengbou-saat",
+    "n": "兩步殺",
+    "t": "兩步殺：免費國際象棋謎題",
+    "d": "練習兩步將死。六十條免費謎題，喺棋盤上一步一步嚟。",
+    "x": [
+     "而家要諗前啲：你行一步，對手應一步，跟住將死。先睇<strong>令對手冇乜選擇嘅行法</strong>，例如將軍或者棄子。",
+     "睇唔到？先諗吓最後將死係點嘅樣，再搵行去嗰度嘅第一步。"
+    ],
+    "q": [
+     [
+      "第一步一定係將軍？",
+      "唔一定。有時一步靜靜哋嘅棋仲勁，因為佢塞咗最後條退路。"
+     ],
+     [
+      "點解要棄子？",
+      "為咗引隻王去差嘅位，或者引開防守嘅棋。將死得，蝕幾分都唔緊要。"
+     ],
+     [
+      "啱邊個做？",
+      "啱已經好輕鬆做到<a href=\"./jatbou-saat.html\">一步殺</a>嘅人。"
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "hoiguk",
+    "n": "國際象棋開局",
+    "t": "啱初學者嘅國際象棋開局",
+    "d": "三種啱初學者嘅好開局，有棋盤有講解。明白點解咁行，唔使死背。",
+    "x": [
+     "唔使學十種。<strong>執白識一種，執黑識一種應法</strong>，已經用得好耐。",
+     "每一步都問吓佢有乜用：霸中間、出子，定係保護隻王？明白咗，對手亂行你都搵到好棋。"
+    ],
+    "q": [
+     [
+      "初學者學邊種開局最好？",
+      "意大利開局。每一步目的都好清楚，仲可以好快易位。"
+     ],
+     [
+      "使唔使背開局？",
+      "唔使。明白頭五步，好過背到十五步。"
+     ],
+     [
+      "開局最緊要係乜？",
+      "中間放隻兵，馬同象出嚟，跟住易位。"
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "siupangjau-gwokzai-zoengkei",
+    "n": "小朋友國際象棋",
+    "t": "小朋友國際象棋：免費學",
+    "d": "小朋友可以玩小遊戲，有教練，仲有得意嘅對手，免費學國際象棋。唔使開戶口，冇廣告。",
+    "x": [
+     "小朋友最啱<strong>逐隻棋學</strong>。先用車捉星星，再用馬跳嚟跳去，遲啲先至捉成盤棋。",
+     "乜都準備好：短課、小遊戲、謎題，同埋都會行錯嘅對手。冇廣告，冇聊天，亦都唔使戶口。"
+    ],
+    "q": [
+     [
+      "幾多歲可以開始？",
+      "好多小朋友大約五六歲就可以開始。短啲就好，十五分鐘啱啱好。"
+     ],
+     [
+      "我自己唔識捉，幫唔幫到手？",
+      "梗係得。一齊上堂，你都會學識。"
+     ],
+     [
+      "小朋友輸咗唔開心點算？",
+      "先玩小兵遊戲，或者揀最易嘅對手，多啲傾佢行得好嘅一步，少啲講輸贏。"
+     ]
+    ]
+   }
   }
  },
  "fr": {
@@ -3732,6 +4464,128 @@
     "ww": "Les Blancs gagnent !",
     "zw": "Les Noirs gagnent !",
     "ver": "Contre un ami avec un lien"
+   }
+  },
+  "land": {
+   "computer": {
+    "s": "jouer-aux-echecs-contre-l-ordinateur",
+    "n": "Contre l’ordinateur",
+    "t": "Jouer aux échecs contre l’ordinateur",
+    "d": "Joue gratuitement aux échecs contre l’ordinateur, de très facile à très fort. Sans compte, avec un coach qui t’explique.",
+    "x": [
+     "Choisis un adversaire, choisis ta couleur et c’est parti. Le plus facile oublie souvent des pièces, le plus fort punit presque chaque erreur. Il y a toujours quelqu’un à <strong>ton niveau</strong>.",
+     "Ton coach regarde avec toi. Il te prévient en cas de grosse erreur et te montre ensuite ce qui était mieux. Tu préfères le silence ? Tu le coupes, tout simplement."
+    ],
+    "q": [
+     [
+      "Quel niveau choisir ?",
+      "Commence par un personnage qui a peu de points. Deux victoires de suite ? Passe au suivant."
+     ],
+     [
+      "Puis-je reprendre un coup ?",
+      "Oui. Quand on apprend, revenir en arrière et réfléchir à nouveau est un bon exercice."
+     ],
+     [
+      "Faut-il installer quelque chose ?",
+      "Non. Tu joues dans ton navigateur, sur téléphone, tablette ou ordinateur."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "mat-en-1",
+    "n": "Mat en 1",
+    "t": "Mat en 1 : problèmes d’échecs gratuits",
+    "d": "Entraîne-toi au mat en un coup. Cinquante problèmes gratuits pour débutants et enfants, à jouer sur l’échiquier.",
+    "x": [
+     "Un coup, et c’est mat. Tu le vois ? Regarde d’abord <strong>tous les coups qui donnent échec</strong>, puis vérifie si le roi peut encore fuir.",
+     "Le mat en un est le meilleur premier exercice quand on connaît les pièces. On y apprend des idées qui reviennent dans presque toutes les parties."
+    ],
+    "q": [
+     [
+      "Comment être sûr que c’est mat ?",
+      "Vérifie trois choses : le roi peut-il fuir, peut-on prendre la pièce qui donne échec, peut-on mettre une pièce entre les deux ? Trois fois non, c’est mat."
+     ],
+     [
+      "Combien de problèmes par jour ?",
+      "Cinq à dix suffisent. Un peu chaque jour vaut mieux qu’une heure par semaine."
+     ],
+     [
+      "Et si c’est trop facile ?",
+      "Essaie le <a href=\"./mat-en-2.html\">mat en 2</a>."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "mat-en-2",
+    "n": "Mat en 2",
+    "t": "Mat en 2 : problèmes d’échecs gratuits",
+    "d": "Entraîne-toi au mat en deux coups. Soixante problèmes gratuits, étape par étape sur l’échiquier.",
+    "x": [
+     "Il faut maintenant prévoir : ton coup, la réponse, puis le mat. Commence par <strong>les coups qui laissent peu de choix</strong>, comme un échec ou un sacrifice.",
+     "Tu ne vois rien ? Imagine d’abord la position de mat, puis cherche le coup qui y mène."
+    ],
+    "q": [
+     [
+      "Le premier coup est-il toujours un échec ?",
+      "Non. Parfois un coup tranquille est plus fort, parce qu’il ferme la dernière issue."
+     ],
+     [
+      "Pourquoi sacrifier une pièce ?",
+      "Pour attirer le roi sur une mauvaise case ou écarter un défenseur. Une fois mat, les points ne comptent plus."
+     ],
+     [
+      "Pour qui est-ce ?",
+      "Pour ceux qui voient facilement le <a href=\"./mat-en-1.html\">mat en 1</a>."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "ouvertures-echecs",
+    "n": "Les ouvertures",
+    "t": "Ouvertures d’échecs pour débutants",
+    "d": "Trois bonnes ouvertures pour débutants, avec échiquier et explications. Comprends les coups au lieu de les réciter.",
+    "x": [
+     "Inutile d’en connaître dix. Avec <strong>une ouverture avec les Blancs et une réponse avec les Noirs</strong>, tu iras déjà loin.",
+     "Demande-toi à quoi sert chaque coup : prendre le centre, sortir une pièce ou protéger le roi. Si tu comprends cela, tu trouveras de bons coups même quand l’adversaire joue bizarrement."
+    ],
+    "q": [
+     [
+      "Quelle ouverture pour débuter ?",
+      "La partie italienne. Chaque coup a un but clair et on peut vite roquer."
+     ],
+     [
+      "Faut-il apprendre les ouvertures par cœur ?",
+      "Non. Comprendre les cinq premiers coups vaut mieux qu’en réciter quinze."
+     ],
+     [
+      "Le plus important dans l’ouverture ?",
+      "Un pion au centre, les cavaliers et les fous dehors, puis le roque."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "echecs-pour-enfants",
+    "n": "Échecs pour enfants",
+    "t": "Apprendre les échecs aux enfants",
+    "d": "Ton enfant apprend les échecs gratuitement avec des mini-jeux, un coach et des adversaires rigolos. Sans compte ni publicité.",
+    "x": [
+     "Les enfants apprennent mieux <strong>une pièce à la fois</strong>. D’abord la chasse aux étoiles avec la tour, puis les sauts du cavalier, et plus tard seulement une vraie partie.",
+     "Tout est prêt : leçons courtes, jeux, problèmes et adversaires qui se trompent aussi. Pas de publicité, pas de chat, et aucun compte nécessaire."
+    ],
+    "q": [
+     [
+      "À quel âge commencer ?",
+      "Beaucoup d’enfants peuvent commencer vers 5 ou 6 ans. Restez brefs : un quart d’heure suffit."
+     ],
+     [
+      "Je ne sais pas jouer. Puis-je aider ?",
+      "Bien sûr. Faites les leçons ensemble et vous apprendrez en même temps."
+     ],
+     [
+      "Et si mon enfant déteste perdre ?",
+      "Commencez par le jeu des pions ou l’adversaire le plus facile, et parlez d’un beau coup plutôt que du résultat."
+     ]
+    ]
    }
   }
  },
@@ -4267,6 +5121,128 @@
     "zw": "கருப்பு வென்றது!",
     "ver": "இணைப்பு மூலம் நண்பருடன்"
    }
+  },
+  "land": {
+   "computer": {
+    "s": "kanini-udan-sathurangam",
+    "n": "கணினியுடன்",
+    "t": "கணினியுடன் சதுரங்கம் ஆடு",
+    "d": "கணினியுடன் இலவசமாகச் சதுரங்கம் ஆடு, மிக எளிதிலிருந்து மிக வலிமை வரை. கணக்கு தேவையில்லை, பயிற்சியாளர் விளக்குவார்.",
+    "x": [
+     "எதிராளியைத் தேர்ந்தெடு, நிறத்தைத் தேர்ந்தெடு, தொடங்கு. மிக எளியவர் அடிக்கடி காய்களை விட்டுவிடுவார்; மிக வலியவர் கிட்டத்தட்ட ஒவ்வொரு தவறையும் பிடிப்பார். <strong>உன் நிலைக்கு</strong> ஏற்றவர் எப்போதும் உண்டு.",
+     "பயிற்சியாளர் கூடவே பார்ப்பார். பெரிய தவறுக்கு முன் எச்சரிப்பார், பிறகு எது சிறந்தது என்று காட்டுவார். அமைதி வேண்டுமா? அவரை அணைத்துவிடு."
+    ],
+    "q": [
+     [
+      "எந்த நிலையைத் தேர்ந்தெடுப்பது?",
+      "குறைந்த புள்ளிகள் உள்ளவரிடம் தொடங்கு. தொடர்ந்து இரண்டு முறை வென்றால் ஒரு படி மேலே போ."
+     ],
+     [
+      "நகர்வைத் திரும்பப் பெறலாமா?",
+      "ஆம். கற்கும்போது திரும்பப் பெற்று மீண்டும் யோசிப்பது நல்ல பயிற்சி."
+     ],
+     [
+      "எதையாவது நிறுவ வேண்டுமா?",
+      "இல்லை. கைபேசி, டேப்லெட் அல்லது கணினியில் உலாவியிலேயே ஆடலாம்."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "oru-nagarvil-mat",
+    "n": "ஒரே நகர்வில் மேட்",
+    "t": "ஒரே நகர்வில் மேட்: இலவச சதுரங்கப் புதிர்கள்",
+    "d": "ஒரே நகர்வில் செக்மேட் பயிற்சி. தொடக்கநிலையினருக்கும் குழந்தைகளுக்கும் ஐம்பது இலவசப் புதிர்கள், நேரடியாகப் பலகையில்.",
+    "x": [
+     "ஒரே நகர்வு, செக்மேட்! கண்டுபிடிப்பாயா? முதலில் <strong>செக் கொடுக்கும் எல்லா நகர்வுகளையும்</strong> பார், பிறகு ராஜா தப்ப முடியுமா என்று பார்.",
+     "காய்களை அறிந்த பின் இதுவே சிறந்த முதல் பயிற்சி. இந்த வடிவங்கள் கிட்டத்தட்ட ஒவ்வொரு ஆட்டத்திலும் வரும்."
+    ],
+    "q": [
+     [
+      "இது மேட் என்று எப்படி உறுதி செய்வது?",
+      "மூன்றைப் பார்: ராஜா விலக முடியுமா, செக் கொடுக்கும் காயை வெட்ட முடியுமா, நடுவில் எதையாவது வைக்க முடியுமா? மூன்றுக்கும் இல்லை என்றால் மேட்."
+     ],
+     [
+      "ஒரு நாளைக்கு எத்தனை புதிர்கள்?",
+      "ஐந்து முதல் பத்து போதும். தினமும் கொஞ்சம், வாரத்தில் ஒரு மணி நேரத்தைவிடச் சிறந்தது."
+     ],
+     [
+      "மிக எளிதாகிவிட்டால்?",
+      "<a href=\"./irandu-nagarvil-mat.html\">இரண்டு நகர்வில் மேட்</a> முயன்று பார்."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "irandu-nagarvil-mat",
+    "n": "இரண்டு நகர்வில் மேட்",
+    "t": "இரண்டு நகர்வில் மேட்: இலவச சதுரங்கப் புதிர்கள்",
+    "d": "இரண்டு நகர்வில் செக்மேட் பயிற்சி. அறுபது இலவசப் புதிர்கள், பலகையில் படிப்படியாக.",
+    "x": [
+     "இப்போது முன்கூட்டியே யோசிக்க வேண்டும்: உன் நகர்வு, எதிராளியின் பதில், பிறகு மேட். <strong>எதிராளிக்குக் குறைந்த வாய்ப்பு தரும் நகர்வுகளில்</strong> தொடங்கு: செக் அல்லது தியாகம்.",
+     "தெரியவில்லையா? முதலில் மேட் நிலையைக் கற்பனை செய், பிறகு அங்கே கொண்டுசெல்லும் நகர்வைத் தேடு."
+    ],
+    "q": [
+     [
+      "முதல் நகர்வு எப்போதும் செக்கா?",
+      "இல்லை. சில நேரம் அமைதியான நகர்வு வலிமையானது; அது கடைசி வழியை அடைக்கிறது."
+     ],
+     [
+      "ஏன் காயைத் தியாகம் செய்ய வேண்டும்?",
+      "ராஜாவை மோசமான கட்டத்துக்கு இழுக்க அல்லது காவலரை அகற்ற. மேட் என்றால் புள்ளிகள் முக்கியமில்லை."
+     ],
+     [
+      "இது யாருக்கு?",
+      "<a href=\"./oru-nagarvil-mat.html\">ஒரே நகர்வில் மேட்</a> எளிதாகக் காண்பவர்களுக்கு."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "sathuranga-thodakkangal",
+    "n": "சதுரங்கத் தொடக்கங்கள்",
+    "t": "தொடக்கநிலையினருக்கான சதுரங்கத் தொடக்கங்கள்",
+    "d": "மூன்று நல்ல தொடக்கங்கள், பலகையுடனும் விளக்கத்துடனும். மனப்பாடம் செய்யாமல் காரணத்தைப் புரிந்துகொள்.",
+    "x": [
+     "பத்து தேவையில்லை. <strong>வெள்ளைக்கு ஒரு தொடக்கம், கருப்புக்கு ஒரு பதில்</strong> போதும், வெகுதூரம் போகலாம்.",
+     "ஒவ்வொரு நகர்வும் என்ன செய்கிறது என்று கேள்: நடுவைப் பிடிக்கிறதா, காயை வெளியே கொண்டுவருகிறதா, ராஜாவைப் பாதுகாக்கிறதா? இது புரிந்தால் எதிராளி விசித்திரமாக ஆடினாலும் நல்ல நகர்வு கிடைக்கும்."
+    ],
+    "q": [
+     [
+      "தொடக்கநிலைக்குச் சிறந்தது எது?",
+      "இத்தாலியத் தொடக்கம். ஒவ்வொரு நகர்வுக்கும் தெளிவான நோக்கம், விரைவில் கோட்டை கட்டலாம்."
+     ],
+     [
+      "மனப்பாடம் செய்ய வேண்டுமா?",
+      "வேண்டாம். முதல் ஐந்து நகர்வுகளைப் புரிந்துகொள்வது பதினைந்தை ஒப்பிப்பதைவிட மேல்."
+     ],
+     [
+      "தொடக்கத்தில் மிக முக்கியமானது எது?",
+      "நடுவில் ஒரு சிப்பாய், குதிரைகளும் மந்திரிகளும் வெளியே, பிறகு கோட்டை."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "kuzhandhaigalukku-sathurangam",
+    "n": "குழந்தைகளுக்குச் சதுரங்கம்",
+    "t": "குழந்தைகளுக்குச் சதுரங்கம்: இலவசமாகக் கற்க",
+    "d": "குட்டி விளையாட்டுகள், பயிற்சியாளர், வேடிக்கையான எதிராளிகளுடன் குழந்தை இலவசமாகச் சதுரங்கம் கற்கட்டும். கணக்கும் இல்லை, விளம்பரமும் இல்லை.",
+    "x": [
+     "குழந்தைகள் <strong>ஒவ்வொரு காயாக</strong>க் கற்பதே சிறந்தது. முதலில் யானையால் நட்சத்திரங்களைப் பிடி, பிறகு குதிரையால் தாவு, முழு ஆட்டம் பிறகுதான்.",
+     "எல்லாம் தயார்: குறும்பாடங்கள், விளையாட்டுகள், புதிர்கள், தவறும் செய்யும் எதிராளிகள். விளம்பரம் இல்லை, அரட்டை இல்லை, கணக்கும் தேவையில்லை."
+    ],
+    "q": [
+     [
+      "எந்த வயதில் தொடங்கலாம்?",
+      "பல குழந்தைகள் 5 அல்லது 6 வயதளவில் தொடங்கலாம். குறுகியதாக இருக்கட்டும்: பதினைந்து நிமிடம் போதும்."
+     ],
+     [
+      "எனக்குச் சதுரங்கம் தெரியாது. உதவ முடியுமா?",
+      "நிச்சயமாக. பாடங்களைச் சேர்ந்து செய்யுங்கள், நீங்களும் கற்றுக்கொள்வீர்கள்."
+     ],
+     [
+      "தோற்றால் குழந்தை வருந்தினால்?",
+      "சிப்பாய் விளையாட்டு அல்லது மிக எளிய எதிராளியுடன் தொடங்குங்கள்; முடிவைவிட ஒரு நல்ல நகர்வைப் பற்றிப் பேசுங்கள்."
+     ]
+    ]
+   }
   }
  },
  "bn": {
@@ -4800,6 +5776,128 @@
     "ww": "সাদা জিতেছে!",
     "zw": "কালো জিতেছে!",
     "ver": "লিঙ্ক দিয়ে বন্ধুর সঙ্গে"
+   }
+  },
+  "land": {
+   "computer": {
+    "s": "computer-er-sathe-daba",
+    "n": "কম্পিউটারের সঙ্গে",
+    "t": "কম্পিউটারের সঙ্গে দাবা খেলো",
+    "d": "কম্পিউটারের সঙ্গে বিনামূল্যে দাবা খেলো, খুব সহজ থেকে খুব শক্তিশালী। অ্যাকাউন্ট লাগে না, কোচ চাল বুঝিয়ে দেয়।",
+    "x": [
+     "প্রতিপক্ষ বাছো, রং বাছো, শুরু করো। সবচেয়ে সহজ জন প্রায়ই ঘুঁটি ফেলে রাখে, সবচেয়ে শক্তিশালী জন প্রায় সব ভুল ধরে ফেলে। <strong>তোমার স্তরের</strong> কেউ না কেউ সবসময় আছে।",
+     "কোচ সঙ্গে সঙ্গে দেখে। বড় ভুলের আগে সাবধান করে, পরে দেখায় কোনটা ভালো ছিল। চুপচাপ খেলতে চাও? তাকে বন্ধ করে দাও।"
+    ],
+    "q": [
+     [
+      "কোন স্তর বাছব?",
+      "কম বিন্দুওয়ালা চরিত্র দিয়ে শুরু করো। পরপর দুবার জিতলে এক ধাপ ওপরে যাও।"
+     ],
+     [
+      "চাল ফেরত নেওয়া যায়?",
+      "হ্যাঁ। শেখার সময় ফেরত নিয়ে আবার ভাবা ভালো অনুশীলন।"
+     ],
+     [
+      "কিছু ইনস্টল করতে হবে?",
+      "না। ফোন, ট্যাবলেট বা কম্পিউটারে সোজা ব্রাউজারেই খেলো।"
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "ek-chale-mat",
+    "n": "এক চালে মাত",
+    "t": "এক চালে মাত: বিনামূল্যে দাবার ধাঁধা",
+    "d": "এক চালে কিস্তিমাত অনুশীলন করো। নতুনদের আর ছোটদের জন্য পঞ্চাশটা বিনামূল্যের ধাঁধা, সরাসরি বোর্ডে।",
+    "x": [
+     "এক চাল, আর মাত। খুঁজে পাবে? আগে <strong>যেসব চালে কিস্তি হয়</strong> সেগুলো দেখো, তারপর দেখো রাজা পালাতে পারে কি না।",
+     "ঘুঁটি চেনার পর এটাই সেরা প্রথম অনুশীলন। এই ছকগুলো প্রায় সব খেলাতেই আসে।"
+    ],
+    "q": [
+     [
+      "মাত হয়েছে কী করে বুঝব?",
+      "তিনটে জিনিস দেখো: রাজা সরতে পারে? কিস্তি দেওয়া ঘুঁটি মারা যায়? মাঝে কিছু বসানো যায়? তিনবার না হলে মাত।"
+     ],
+     [
+      "দিনে কটা ধাঁধা?",
+      "পাঁচ থেকে দশটাই যথেষ্ট। রোজ একটু, সপ্তাহে এক ঘণ্টার চেয়ে ভালো।"
+     ],
+     [
+      "খুব সহজ লাগলে?",
+      "<a href=\"./dui-chale-mat.html\">দুই চালে মাত</a> চেষ্টা করো।"
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "dui-chale-mat",
+    "n": "দুই চালে মাত",
+    "t": "দুই চালে মাত: বিনামূল্যে দাবার ধাঁধা",
+    "d": "দুই চালে কিস্তিমাত অনুশীলন করো। ষাটটা বিনামূল্যের ধাঁধা, বোর্ডে ধাপে ধাপে।",
+    "x": [
+     "এবার আগে থেকে ভাবতে হবে: তোমার চাল, প্রতিপক্ষের জবাব, তারপর মাত। <strong>যেসব চালে তার উপায় কম থাকে</strong> সেগুলো দিয়ে শুরু করো, যেমন কিস্তি বা বলিদান।",
+     "দেখতে পাচ্ছ না? আগে মাতের ছবিটা ভাবো, তারপর সেখানে নিয়ে যাওয়ার চালটা খোঁজো।"
+    ],
+    "q": [
+     [
+      "প্রথম চাল কি সবসময় কিস্তি?",
+      "না। কখনও শান্ত চাল বেশি জোরালো, কারণ সেটা শেষ পালানোর পথ বন্ধ করে।"
+     ],
+     [
+      "ঘুঁটি বলি দেয় কেন?",
+      "রাজাকে খারাপ ঘরে টানতে বা পাহারাদার সরাতে। মাত হলে পয়েন্টের আর দাম নেই।"
+     ],
+     [
+      "এটা কাদের জন্য?",
+      "যারা <a href=\"./ek-chale-mat.html\">এক চালে মাত</a> সহজে দেখতে পায়।"
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "dabar-opening",
+    "n": "দাবার ওপেনিং",
+    "t": "নতুনদের জন্য দাবার ওপেনিং",
+    "d": "নতুনদের জন্য তিনটে ভালো ওপেনিং, বোর্ড আর ব্যাখ্যা সহ। মুখস্থ না করে চালের কারণ বোঝো।",
+    "x": [
+     "দশটা লাগবে না। <strong>সাদায় একটা ওপেনিং আর কালোয় একটা জবাব</strong> দিয়েই অনেক দূর যাওয়া যায়।",
+     "প্রতিটা চাল কী করছে ভাবো: মাঝখান দখল, ঘুঁটি বের করা, নাকি রাজাকে নিরাপদ করা? এটা বুঝলে প্রতিপক্ষ অদ্ভুত কিছু খেললেও ভালো চাল পাবে।"
+    ],
+    "q": [
+     [
+      "নতুনদের জন্য কোনটা সেরা?",
+      "ইতালীয় ওপেনিং। প্রতিটা চালের উদ্দেশ্য পরিষ্কার, আর তাড়াতাড়ি ক্যাসলিং করা যায়।"
+     ],
+     [
+      "মুখস্থ করতে হবে?",
+      "না। প্রথম পাঁচটা চাল বোঝা পনেরোটা মুখস্থ বলার চেয়ে দামি।"
+     ],
+     [
+      "ওপেনিংয়ে সবচেয়ে জরুরি কী?",
+      "মাঝখানে একটা বোড়ে, ঘোড়া আর গজ বের করা, তারপর ক্যাসলিং।"
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "chotoder-daba",
+    "n": "ছোটদের দাবা",
+    "t": "ছোটদের দাবা: বিনামূল্যে শেখো",
+    "d": "ছোট ছোট খেলা, কোচ আর মজার প্রতিপক্ষের সঙ্গে বাচ্চা বিনামূল্যে দাবা শিখুক। অ্যাকাউন্ট নেই, বিজ্ঞাপনও নেই।",
+    "x": [
+     "বাচ্চারা <strong>একটা একটা ঘুঁটি</strong> করে সবচেয়ে ভালো শেখে। আগে নৌকা দিয়ে তারা ধরা, তারপর ঘোড়ায় লাফ, পুরো খেলা পরে।",
+     "সব তৈরি: ছোট পাঠ, খেলা, ধাঁধা আর এমন প্রতিপক্ষ যারা নিজেরাও ভুল করে। বিজ্ঞাপন নেই, চ্যাট নেই, অ্যাকাউন্টও লাগে না।"
+    ],
+    "q": [
+     [
+      "কোন বয়সে শুরু করা যায়?",
+      "অনেক বাচ্চা ৫-৬ বছর নাগাদ শুরু করতে পারে। অল্প সময় রাখুন: পনেরো মিনিটই ভালো।"
+     ],
+     [
+      "আমি দাবা জানি না। তবু সাহায্য করতে পারি?",
+      "নিশ্চয়ই। পাঠগুলো একসঙ্গে করুন, আপনিও শিখে যাবেন।"
+     ],
+     [
+      "হারলে বাচ্চা মন খারাপ করলে?",
+      "বোড়ের খেলা বা সবচেয়ে সহজ প্রতিপক্ষ দিয়ে শুরু করুন, আর ফল নয়, একটা সুন্দর চাল নিয়ে কথা বলুন।"
+     ]
+    ]
    }
   }
  },
@@ -5335,6 +6433,128 @@
     "zw": "काळा जिंकला!",
     "ver": "लिंकने मित्रासोबत"
    }
+  },
+  "land": {
+   "computer": {
+    "s": "sanganakabarobar-buddhibal",
+    "n": "संगणकाबरोबर",
+    "t": "संगणकाबरोबर बुद्धिबळ खेळा",
+    "d": "संगणकाबरोबर मोफत बुद्धिबळ खेळ, अगदी सोप्यापासून खूप ताकदवानपर्यंत. खातं नको, आणि प्रशिक्षक चाली समजावून सांगतो.",
+    "x": [
+     "प्रतिस्पर्धी निवड, रंग निवड आणि सुरू कर. सगळ्यात सोपा अनेकदा मोहरे तसेच सोडतो, सगळ्यात ताकदवान जवळपास प्रत्येक चूक पकडतो. <strong>तुझ्या पातळीचं</strong> कोणीतरी नक्की सापडेल.",
+     "प्रशिक्षक सोबत बघतो. मोठ्या चुकीआधी सावध करतो आणि नंतर काय चांगलं होतं ते दाखवतो. शांतता हवी? त्याला बंद कर."
+    ],
+    "q": [
+     [
+      "कोणती पातळी निवडू?",
+      "कमी ठिपके असलेल्यापासून सुरू कर. सलग दोनदा जिंकलास? एक पायरी वर जा."
+     ],
+     [
+      "चाल मागे घेता येते का?",
+      "हो. शिकताना मागे घेऊन पुन्हा विचार करणं हा चांगला सराव आहे."
+     ],
+     [
+      "काही इन्स्टॉल करावं लागतं का?",
+      "नाही. फोन, टॅबलेट किंवा संगणकावर थेट ब्राउझरमध्ये खेळ."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "eka-chalit-mat",
+    "n": "एका चालीत मात",
+    "t": "एका चालीत मात: मोफत बुद्धिबळ कोडी",
+    "d": "एका चालीत शहमाताचा सराव कर. नवशिक्यांसाठी आणि मुलांसाठी पन्नास मोफत कोडी, थेट पटावर.",
+    "x": [
+     "एक चाल आणि मात. सापडेल का? आधी <strong>शह देणारी प्रत्येक चाल</strong> बघ, मग राजा सुटू शकतो का ते तपास.",
+     "मोहरे ओळखता आले की हा सर्वात चांगला पहिला सराव. हे नमुने जवळपास प्रत्येक डावात येतात."
+    ],
+    "q": [
+     [
+      "मात झाली हे नक्की कसं कळेल?",
+      "तीन गोष्टी बघ: राजा हलू शकतो का, शह देणारा मोहरा मारता येतो का, मध्ये काही ठेवता येतं का? तिन्ही उत्तरं नाही असतील तर मात."
+     ],
+     [
+      "रोज किती कोडी?",
+      "पाच ते दहा पुरेशी. रोज थोडं हे आठवड्यातून एक तासापेक्षा चांगलं."
+     ],
+     [
+      "खूप सोपं वाटलं तर?",
+      "<a href=\"./don-chalit-mat.html\">दोन चालींत मात</a> करून बघ."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "don-chalit-mat",
+    "n": "दोन चालींत मात",
+    "t": "दोन चालींत मात: मोफत बुद्धिबळ कोडी",
+    "d": "दोन चालींत शहमाताचा सराव कर. साठ मोफत कोडी, पटावर पायरीपायरीने.",
+    "x": [
+     "आता पुढचा विचार हवा: तुझी चाल, समोरच्याचं उत्तर, मग मात. <strong>त्याला कमी पर्याय देणाऱ्या चालींपासून</strong> सुरू कर, जसं शह किंवा बलिदान.",
+     "दिसत नाही? आधी मातेचं चित्र डोळ्यांसमोर आण, मग तिथे नेणारी चाल शोध."
+    ],
+    "q": [
+     [
+      "पहिली चाल नेहमी शह असते का?",
+      "नाही. कधीकधी शांत चाल जास्त ताकदवान असते, कारण ती शेवटची वाट बंद करते."
+     ],
+     [
+      "मोहऱ्याचं बलिदान का द्यायचं?",
+      "राजाला वाईट घरात ओढायला किंवा रक्षकाला हटवायला. मात झाली की गुणांना महत्त्व नसतं."
+     ],
+     [
+      "हे कोणासाठी?",
+      "<a href=\"./eka-chalit-mat.html\">एका चालीत मात</a> सहज दिसणाऱ्यांसाठी."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "buddhibal-opening",
+    "n": "बुद्धिबळ ओपनिंग",
+    "t": "नवशिक्यांसाठी बुद्धिबळ ओपनिंग",
+    "d": "नवशिक्यांसाठी तीन चांगल्या ओपनिंग, पट आणि स्पष्टीकरणासह. पाठांतर न करता चालींमागचं कारण समजून घे.",
+    "x": [
+     "दहा ओपनिंगची गरज नाही. <strong>पांढऱ्याने एक ओपनिंग आणि काळ्याने एक उत्तर</strong> एवढ्यावर खूप पुढे जाता येतं.",
+     "प्रत्येक चाल काय करते ते विचार: मध्यभाग घेते, मोहरा बाहेर आणते की राजाला सुरक्षित करते? हे कळलं की समोरचा विचित्र खेळला तरी चांगली चाल सापडते."
+    ],
+    "q": [
+     [
+      "नवशिक्यांसाठी सर्वात चांगली कोणती?",
+      "इटालियन ओपनिंग. प्रत्येक चालीचा हेतू स्पष्ट असतो आणि लवकर कॅसलिंग करता येतं."
+     ],
+     [
+      "ओपनिंग पाठ करायच्या का?",
+      "नाही. पहिल्या पाच चाली समजणं पंधरा पाठ म्हणण्यापेक्षा मोलाचं."
+     ],
+     [
+      "ओपनिंगमध्ये सर्वात महत्त्वाचं काय?",
+      "मध्यभागी एक प्यादं, घोडे आणि उंट बाहेर, आणि कॅसलिंग."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "mulansathi-buddhibal",
+    "n": "मुलांसाठी बुद्धिबळ",
+    "t": "मुलांसाठी बुद्धिबळ: मोफत शिका",
+    "d": "छोटे खेळ, प्रशिक्षक आणि मजेदार प्रतिस्पर्ध्यांसोबत मूल मोफत बुद्धिबळ शिकू दे. खातं नाही, जाहिराती नाहीत.",
+    "x": [
+     "मुलं <strong>एकेक मोहरा</strong> करत सर्वात चांगलं शिकतात. आधी हत्तीने तारे पकडायचे, मग घोड्याने उड्या मारायच्या, पूर्ण डाव नंतर.",
+     "सगळं तयार आहे: छोटे धडे, खेळ, कोडी आणि स्वतःही चुकणारे प्रतिस्पर्धी. जाहिराती नाहीत, गप्पा नाहीत, खातंही लागत नाही."
+    ],
+    "q": [
+     [
+      "कोणत्या वयापासून सुरू करता येतं?",
+      "अनेक मुलं साधारण 5-6 वर्षांची असताना सुरू करू शकतात. वेळ कमी ठेवा: पंधरा मिनिटं पुरेत."
+     ],
+     [
+      "मला बुद्धिबळ येत नाही. तरी मदत करता येईल?",
+      "नक्कीच. धडे एकत्र करा, तुम्हीही शिकाल."
+     ],
+     [
+      "मुलाला हरणं आवडत नसेल तर?",
+      "प्याद्यांचा खेळ किंवा सर्वात सोपा प्रतिस्पर्धी घ्या, आणि निकालाऐवजी एका छान चालीबद्दल बोला."
+     ]
+    ]
+   }
   }
  },
  "te": {
@@ -5868,6 +7088,128 @@
     "ww": "తెలుపు గెలిచింది!",
     "zw": "నలుపు గెలిచింది!",
     "ver": "లింక్‌తో స్నేహితుడితో"
+   }
+  },
+  "land": {
+   "computer": {
+    "s": "computer-tho-chadarangam",
+    "n": "కంప్యూటర్‌తో",
+    "t": "కంప్యూటర్‌తో చదరంగం ఆడు",
+    "d": "కంప్యూటర్‌తో ఉచితంగా చదరంగం ఆడు, చాలా తేలిక నుంచి చాలా బలం వరకు. ఖాతా అక్కర్లేదు, కోచ్ ఎత్తులు వివరిస్తాడు.",
+    "x": [
+     "ప్రత్యర్థిని ఎంచుకో, రంగు ఎంచుకో, మొదలుపెట్టు. అందరికంటే తేలికైనవాడు తరచూ పావులు వదిలేస్తాడు; బలమైనవాడు దాదాపు ప్రతి తప్పును పట్టేస్తాడు. <strong>నీ స్థాయికి</strong> తగినవారు ఎప్పుడూ ఉంటారు.",
+     "కోచ్ కూడా చూస్తుంటాడు. పెద్ద తప్పుకు ముందు హెచ్చరిస్తాడు, తర్వాత ఏది మంచిదో చూపిస్తాడు. నిశ్శబ్దం కావాలా? ఆపేస్తే సరి."
+    ],
+    "q": [
+     [
+      "ఏ స్థాయి ఎంచుకోవాలి?",
+      "తక్కువ చుక్కలున్న పాత్రతో మొదలుపెట్టు. వరుసగా రెండుసార్లు గెలిచావా? ఒక మెట్టు పైకి వెళ్ళు."
+     ],
+     [
+      "ఎత్తును వెనక్కి తీసుకోవచ్చా?",
+      "అవును. నేర్చుకునేటప్పుడు వెనక్కి తీసుకుని మళ్ళీ ఆలోచించడం మంచి సాధన."
+     ],
+     [
+      "ఏదైనా ఇన్‌స్టాల్ చేయాలా?",
+      "అక్కర్లేదు. ఫోన్, టాబ్లెట్ లేదా కంప్యూటర్‌లో నేరుగా బ్రౌజర్‌లోనే ఆడు."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "oka-ettulo-mat",
+    "n": "ఒక ఎత్తులో మేట్",
+    "t": "ఒక ఎత్తులో మేట్: ఉచిత చదరంగం పజిళ్లు",
+    "d": "ఒక ఎత్తులో చెక్‌మేట్ సాధన. కొత్తవారికి, పిల్లలకు యాభై ఉచిత పజిళ్లు, నేరుగా బోర్డు మీద.",
+    "x": [
+     "ఒకే ఎత్తు, మేట్! కనిపెట్టగలవా? ముందు <strong>చెక్ ఇచ్చే ప్రతి ఎత్తును</strong> చూడు, తర్వాత రాజు తప్పించుకోగలడా చూడు.",
+     "పావులు తెలిసిన తర్వాత ఇదే మంచి మొదటి సాధన. ఈ నమూనాలు దాదాపు ప్రతి ఆటలో వస్తాయి."
+    ],
+    "q": [
+     [
+      "ఇది మేట్ అని ఎలా తెలుస్తుంది?",
+      "మూడు చూడు: రాజు కదలగలడా, చెక్ ఇచ్చే పావును చంపగలరా, మధ్యలో ఏదైనా పెట్టగలరా? మూడింటికీ కాదు అయితే మేట్."
+     ],
+     [
+      "రోజుకు ఎన్ని పజిళ్లు?",
+      "ఐదు నుంచి పది చాలు. రోజూ కొంచెం, వారానికి ఒక గంట కంటే మంచిది."
+     ],
+     [
+      "మరీ తేలిక అయితే?",
+      "<a href=\"./rendu-ettullo-mat.html\">రెండు ఎత్తుల్లో మేట్</a> ప్రయత్నించు."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "rendu-ettullo-mat",
+    "n": "రెండు ఎత్తుల్లో మేట్",
+    "t": "రెండు ఎత్తుల్లో మేట్: ఉచిత చదరంగం పజిళ్లు",
+    "d": "రెండు ఎత్తుల్లో చెక్‌మేట్ సాధన. అరవై ఉచిత పజిళ్లు, బోర్డు మీద అంచెలంచెలుగా.",
+    "x": [
+     "ఇప్పుడు ముందుచూపు కావాలి: నీ ఎత్తు, ప్రత్యర్థి జవాబు, తర్వాత మేట్. <strong>అతనికి తక్కువ దారులు మిగిల్చే ఎత్తులతో</strong> మొదలుపెట్టు: చెక్ లేదా త్యాగం.",
+     "కనిపించడం లేదా? ముందు మేట్ చిత్రాన్ని ఊహించు, తర్వాత అక్కడికి చేర్చే ఎత్తు వెతుకు."
+    ],
+    "q": [
+     [
+      "మొదటి ఎత్తు ఎప్పుడూ చెక్కేనా?",
+      "కాదు. కొన్నిసార్లు నిశ్శబ్దమైన ఎత్తు బలమైనది; అది చివరి దారిని మూసేస్తుంది."
+     ],
+     [
+      "పావును ఎందుకు త్యాగం చేస్తారు?",
+      "రాజును చెడ్డ గడిలోకి లాగడానికి లేదా కాపలాదారును తొలగించడానికి. మేట్ అయితే పాయింట్లు లెక్కలోకి రావు."
+     ],
+     [
+      "ఇది ఎవరికి?",
+      "<a href=\"./oka-ettulo-mat.html\">ఒక ఎత్తులో మేట్</a> తేలికగా చూసేవారికి."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "chadarangam-openings",
+    "n": "చదరంగం ఓపెనింగ్‌లు",
+    "t": "కొత్తవారికి చదరంగం ఓపెనింగ్‌లు",
+    "d": "కొత్తవారికి మూడు మంచి ఓపెనింగ్‌లు, బోర్డు, వివరణతో. బట్టీ పట్టకుండా ఎత్తుల కారణం తెలుసుకో.",
+    "x": [
+     "పది అక్కర్లేదు. <strong>తెల్లతో ఒక ఓపెనింగ్, నల్లతో ఒక జవాబు</strong> చాలు, చాలా దూరం వెళ్తావు.",
+     "ప్రతి ఎత్తు ఏం చేస్తుందో అడుగు: మధ్యను పట్టుకుంటుందా, పావును బయటికి తెస్తుందా, రాజును కాపాడుతుందా? ఇది అర్థమైతే ప్రత్యర్థి వింతగా ఆడినా మంచి ఎత్తు దొరుకుతుంది."
+    ],
+    "q": [
+     [
+      "కొత్తవారికి ఏది మంచిది?",
+      "ఇటాలియన్ ఓపెనింగ్. ప్రతి ఎత్తుకూ స్పష్టమైన ఉద్దేశం ఉంటుంది, త్వరగా క్యాస్లింగ్ చేయవచ్చు."
+     ],
+     [
+      "ఓపెనింగ్‌లు బట్టీ పట్టాలా?",
+      "వద్దు. మొదటి ఐదు ఎత్తులు అర్థం చేసుకోవడం పదిహేను అప్పజెప్పడం కంటే విలువైనది."
+     ],
+     [
+      "ఓపెనింగ్‌లో అన్నిటికంటే ముఖ్యం ఏది?",
+      "మధ్యలో ఒక బంటు, గుర్రాలు, శకటాలు బయటికి, తర్వాత క్యాస్లింగ్."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "pillalaku-chadarangam",
+    "n": "పిల్లలకు చదరంగం",
+    "t": "పిల్లలకు చదరంగం: ఉచితంగా నేర్చుకో",
+    "d": "చిన్న ఆటలు, కోచ్, సరదా ప్రత్యర్థులతో పిల్లలు ఉచితంగా చదరంగం నేర్చుకోవచ్చు. ఖాతా లేదు, ప్రకటనలు లేవు.",
+    "x": [
+     "పిల్లలు <strong>ఒక్కో పావుగా</strong> నేర్చుకుంటే బాగా వస్తుంది. ముందు ఏనుగుతో నక్షత్రాలు పట్టడం, తర్వాత గుర్రంతో దూకడం, పూర్తి ఆట తర్వాతే.",
+     "అన్నీ సిద్ధం: చిన్న పాఠాలు, ఆటలు, పజిళ్లు, తామూ తప్పులు చేసే ప్రత్యర్థులు. ప్రకటనలు లేవు, చాట్ లేదు, ఖాతా కూడా అక్కర్లేదు."
+    ],
+    "q": [
+     [
+      "ఏ వయసులో మొదలుపెట్టవచ్చు?",
+      "చాలామంది పిల్లలు 5-6 ఏళ్ళ వయసులో మొదలుపెట్టగలరు. తక్కువసేపు చాలు: పదిహేను నిమిషాలు సరిపోతుంది."
+     ],
+     [
+      "నాకు చదరంగం రాదు. అయినా సాయం చేయగలనా?",
+      "తప్పకుండా. పాఠాలు కలిసి చేయండి, మీరూ నేర్చుకుంటారు."
+     ],
+     [
+      "ఓడిపోతే పిల్లలు బాధపడితే?",
+      "బంట్ల ఆటతో లేదా అందరికంటే తేలికైన ప్రత్యర్థితో మొదలుపెట్టండి; ఫలితం గురించి కాక ఒక మంచి ఎత్తు గురించి మాట్లాడండి."
+     ]
+    ]
    }
   }
  },
@@ -6403,6 +7745,128 @@
     "zw": "Schwarz gewinnt!",
     "ver": "Aus der Ferne mit einem Link"
    }
+  },
+  "land": {
+   "computer": {
+    "s": "schach-gegen-computer",
+    "n": "Gegen den Computer",
+    "t": "Schach gegen den Computer spielen",
+    "d": "Spiel kostenlos Schach gegen den Computer, von ganz leicht bis sehr stark. Ohne Konto und mit einem Trainer, der alles erklärt.",
+    "x": [
+     "Wähl einen Gegner, wähl deine Farbe und leg los. Der leichteste lässt oft Figuren stehen, der stärkste bestraft fast jeden Fehler. So findest du immer jemanden auf <strong>deinem Niveau</strong>.",
+     "Dein Trainer schaut mit. Er warnt dich vor groben Fehlern und zeigt dir danach, was besser war. Du willst lieber Ruhe? Dann schalt ihn einfach aus."
+    ],
+    "q": [
+     [
+      "Welche Stärke soll ich nehmen?",
+      "Fang mit einer Figur mit wenigen Punkten an. Zweimal hintereinander gewonnen? Dann eine Stufe höher."
+     ],
+     [
+      "Kann ich einen Zug zurücknehmen?",
+      "Ja. Beim Lernen ist Zurücknehmen und noch einmal Nachdenken eine gute Übung."
+     ],
+     [
+      "Muss ich etwas installieren?",
+      "Nein. Du spielst direkt im Browser, auf Handy, Tablet oder Computer."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "matt-in-1",
+    "n": "Matt in 1",
+    "t": "Matt in 1: kostenlose Schachaufgaben",
+    "d": "Übe Schachmatt in einem Zug. Fünfzig kostenlose Aufgaben für Anfänger und Kinder, direkt auf dem Brett.",
+    "x": [
+     "Ein Zug, und es ist matt. Findest du ihn? Schau dir zuerst <strong>jeden Zug an, der Schach gibt</strong>, und prüf dann, ob der König noch entkommt.",
+     "Matt in einem Zug ist die beste erste Übung, wenn man die Figuren kennt. Du lernst Muster, die in fast jeder Partie vorkommen."
+    ],
+    "q": [
+     [
+      "Woher weiß ich, dass es matt ist?",
+      "Prüf drei Dinge: Kann der König weg, kann jemand die schachgebende Figur schlagen, kann etwas dazwischen? Dreimal nein heißt matt."
+     ],
+     [
+      "Wie viele Aufgaben am Tag?",
+      "Fünf bis zehn reichen. Jeden Tag ein bisschen ist besser als einmal pro Woche eine Stunde."
+     ],
+     [
+      "Und wenn es zu leicht wird?",
+      "Dann versuch <a href=\"./matt-in-2.html\">Matt in 2</a>."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "matt-in-2",
+    "n": "Matt in 2",
+    "t": "Matt in 2: kostenlose Schachaufgaben",
+    "d": "Übe Schachmatt in zwei Zügen. Sechzig kostenlose Aufgaben, Schritt für Schritt auf dem Brett.",
+    "x": [
+     "Jetzt musst du vorausdenken: dein Zug, die Antwort und dann matt. Beginn mit <strong>Zügen, die wenig Auswahl lassen</strong>, etwa einem Schach oder einem Opfer.",
+     "Du siehst es nicht? Stell dir zuerst das Mattbild vor und such dann den Zug, der dorthin führt."
+    ],
+    "q": [
+     [
+      "Ist der erste Zug immer ein Schach?",
+      "Nein. Manchmal ist ein stiller Zug stärker, weil er den letzten Fluchtweg schließt."
+     ],
+     [
+      "Warum opfert man eine Figur?",
+      "Um den König auf ein schlechtes Feld zu locken oder einen Verteidiger wegzuziehen. Bei Matt zählen die Punkte nicht mehr."
+     ],
+     [
+      "Für wen ist das?",
+      "Für alle, die <a href=\"./matt-in-1.html\">Matt in 1</a> schnell sehen."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "schacheroeffnungen",
+    "n": "Schacheröffnungen",
+    "t": "Schacheröffnungen für Anfänger",
+    "d": "Drei gute Eröffnungen für Anfänger, mit Brett und Erklärung. Versteh die Züge, statt sie auswendig zu lernen.",
+    "x": [
+     "Du brauchst keine zehn. Mit <strong>einer Eröffnung für Weiß und einer Antwort für Schwarz</strong> kommst du schon weit.",
+     "Frag dich bei jedem Zug, was er tut: das Zentrum besetzen, eine Figur entwickeln oder den König sichern. Wer das versteht, findet auch dann gute Züge, wenn der Gegner etwas Seltsames spielt."
+    ],
+    "q": [
+     [
+      "Welche Eröffnung ist für Anfänger am besten?",
+      "Die Italienische Partie. Jeder Zug hat ein klares Ziel und du kannst schnell rochieren."
+     ],
+     [
+      "Muss ich Eröffnungen auswendig lernen?",
+      "Nein. Die ersten fünf Züge zu verstehen ist mehr wert, als fünfzehn aufzusagen."
+     ],
+     [
+      "Was zählt in der Eröffnung am meisten?",
+      "Ein Bauer im Zentrum, Springer und Läufer raus und die Rochade."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "schach-fuer-kinder",
+    "n": "Schach für Kinder",
+    "t": "Schach für Kinder: kostenlos lernen",
+    "d": "Dein Kind lernt kostenlos Schach mit kleinen Spielen, einem Trainer und lustigen Gegnern. Ohne Konto und ohne Werbung.",
+    "x": [
+     "Kinder lernen Schach am besten <strong>Figur für Figur</strong>. Erst mit dem Turm Sterne jagen, dann mit dem Springer hüpfen und erst später eine ganze Partie.",
+     "Alles ist da: kurze Lektionen, Spiele, Aufgaben und Gegner, die auch mal Fehler machen. Keine Werbung, kein Chat, und ein Konto ist nicht nötig."
+    ],
+    "q": [
+     [
+      "Ab welchem Alter geht das?",
+      "Viele Kinder können mit 5 oder 6 Jahren anfangen. Kurz ist gut: Eine Viertelstunde reicht."
+     ],
+     [
+      "Ich kann selbst kein Schach. Kann ich helfen?",
+      "Klar. Macht die Lektionen zusammen, dann lernst du es gleich mit."
+     ],
+     [
+      "Und wenn mein Kind nicht verlieren kann?",
+      "Fangt mit dem Bauernspiel oder dem leichtesten Gegner an und sprecht über einen schönen Zug statt über das Ergebnis."
+     ]
+    ]
+   }
   }
  },
  "pt": {
@@ -6937,6 +8401,128 @@
     "zw": "As pretas vencem!",
     "ver": "Contra um amigo com um link"
    }
+  },
+  "land": {
+   "computer": {
+    "s": "jogar-xadrez-contra-o-computador",
+    "n": "Contra o computador",
+    "t": "Jogar xadrez contra o computador",
+    "d": "Jogue xadrez grátis contra o computador, do muito fácil ao muito forte. Sem conta e com um treinador que explica tudo.",
+    "x": [
+     "Escolha um adversário, escolha a cor e comece. O mais fácil vive deixando peças soltas; o mais forte castiga quase todo erro. Sempre tem alguém do <strong>seu nível</strong>.",
+     "Seu treinador acompanha o jogo. Ele avisa antes de um erro grande e depois mostra o que era melhor. Prefere silêncio? É só desligar."
+    ],
+    "q": [
+     [
+      "Que nível devo escolher?",
+      "Comece com um personagem de poucas bolinhas. Ganhou duas seguidas? Suba um."
+     ],
+     [
+      "Posso voltar um lance?",
+      "Pode. Para quem está aprendendo, voltar e pensar de novo é um ótimo exercício."
+     ],
+     [
+      "Preciso instalar algo?",
+      "Não. Você joga no navegador, no celular, no tablet ou no computador."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "mate-em-1",
+    "n": "Mate em 1",
+    "t": "Mate em 1: problemas de xadrez grátis",
+    "d": "Treine o xeque-mate em um lance. Cinquenta problemas grátis para iniciantes e crianças, direto no tabuleiro.",
+    "x": [
+     "Um lance e é mate. Você acha? Olhe primeiro <strong>todos os lances que dão xeque</strong> e depois veja se o rei ainda escapa.",
+     "Mate em um é o melhor primeiro exercício para quem já conhece as peças. Você aprende ideias que aparecem em quase toda partida."
+    ],
+    "q": [
+     [
+      "Como ter certeza de que é mate?",
+      "Confira três coisas: o rei pode sair, alguém pode capturar a peça que dá xeque, dá para colocar algo no meio? Três vezes não é mate."
+     ],
+     [
+      "Quantos problemas por dia?",
+      "De cinco a dez já basta. Um pouco todo dia vale mais que uma hora por semana."
+     ],
+     [
+      "E se ficar fácil demais?",
+      "Tente o <a href=\"./mate-em-2.html\">mate em 2</a>."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "mate-em-2",
+    "n": "Mate em 2",
+    "t": "Mate em 2: problemas de xadrez grátis",
+    "d": "Treine o xeque-mate em dois lances. Sessenta problemas grátis, passo a passo no tabuleiro.",
+    "x": [
+     "Agora é preciso pensar à frente: seu lance, a resposta e então mate. Comece por <strong>lances que deixam poucas opções</strong>, como um xeque ou um sacrifício.",
+     "Não está vendo? Imagine primeiro a posição final de mate e procure o lance que leva até lá."
+    ],
+    "q": [
+     [
+      "O primeiro lance é sempre xeque?",
+      "Não. Às vezes um lance quieto é mais forte, porque fecha a última saída."
+     ],
+     [
+      "Por que sacrificar uma peça?",
+      "Para atrair o rei a uma casa ruim ou tirar um defensor. Se é mate, os pontos não contam mais."
+     ],
+     [
+      "Para quem é?",
+      "Para quem vê fácil o <a href=\"./mate-em-1.html\">mate em 1</a>."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "aberturas-de-xadrez",
+    "n": "Aberturas de xadrez",
+    "t": "Aberturas de xadrez para iniciantes",
+    "d": "Três boas aberturas para iniciantes, com tabuleiro e explicação. Entenda os lances em vez de decorar.",
+    "x": [
+     "Você não precisa de dez. Com <strong>uma abertura de brancas e uma resposta de pretas</strong> já dá para ir longe.",
+     "Pergunte o que cada lance faz: ocupar o centro, pôr uma peça em jogo ou proteger o rei. Quem entende isso acha bons lances mesmo quando o adversário inventa."
+    ],
+    "q": [
+     [
+      "Qual é a melhor abertura para iniciantes?",
+      "A abertura italiana. Cada lance tem um objetivo claro e o roque vem cedo."
+     ],
+     [
+      "Preciso decorar aberturas?",
+      "Não. Entender os cinco primeiros lances vale mais que recitar quinze."
+     ],
+     [
+      "O que mais importa na abertura?",
+      "Um peão no centro, cavalos e bispos em jogo, e o roque."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "xadrez-para-criancas",
+    "n": "Xadrez para crianças",
+    "t": "Xadrez para crianças: aprender grátis",
+    "d": "A criança aprende xadrez grátis com joguinhos, um treinador e adversários divertidos. Sem conta e sem anúncios.",
+    "x": [
+     "Criança aprende melhor <strong>uma peça de cada vez</strong>. Primeiro caça estrelas com a torre, depois pula com o cavalo e só mais tarde joga uma partida inteira.",
+     "Está tudo pronto: aulas curtas, joguinhos, problemas e adversários que também erram. Sem anúncios, sem chat e sem precisar de conta."
+    ],
+    "q": [
+     [
+      "Com que idade dá para começar?",
+      "Muitas crianças podem começar por volta dos 5 ou 6 anos. Seja breve: quinze minutos já está bom."
+     ],
+     [
+      "Não sei jogar. Posso ajudar mesmo assim?",
+      "Claro. Façam as aulas juntos e você aprende também."
+     ],
+     [
+      "E se a criança não gosta de perder?",
+      "Comece pelo jogo dos peões ou pelo adversário mais fácil, e fale de um lance bonito em vez do resultado."
+     ]
+    ]
+   }
   }
  },
  "tr": {
@@ -7470,6 +9056,128 @@
     "ww": "Beyaz kazandı!",
     "zw": "Siyah kazandı!",
     "ver": "Bağlantıyla arkadaşına karşı"
+   }
+  },
+  "land": {
+   "computer": {
+    "s": "bilgisayara-karsi-satranc",
+    "n": "Bilgisayara karşı",
+    "t": "Bilgisayara karşı satranç oyna",
+    "d": "Bilgisayara karşı ücretsiz satranç oyna, çok kolaydan çok güçlüye. Hesap gerekmez, bir koç hamleleri açıklar.",
+    "x": [
+     "Rakibini seç, rengini seç ve başla. En kolayı sık sık taş bırakır, en güçlüsü neredeyse her hatayı cezalandırır. Yani <strong>senin seviyende</strong> biri mutlaka var.",
+     "Koçun da izler. Büyük bir hatadan önce uyarır, sonra neyin daha iyi olduğunu gösterir. Sessizlik mi istiyorsun? Kapatman yeter."
+    ],
+    "q": [
+     [
+      "Hangi seviyeyi seçmeliyim?",
+      "Az noktalı bir karakterle başla. Üst üste iki kez kazandın mı, bir üste geç."
+     ],
+     [
+      "Hamlemi geri alabilir miyim?",
+      "Evet. Öğrenirken geri alıp yeniden düşünmek iyi bir alıştırmadır."
+     ],
+     [
+      "Bir şey kurmam gerekiyor mu?",
+      "Hayır. Telefonda, tablette ya da bilgisayarda doğrudan tarayıcında oynarsın."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "bir-hamlede-mat",
+    "n": "Bir hamlede mat",
+    "t": "Bir hamlede mat: ücretsiz satranç bulmacaları",
+    "d": "Tek hamlede mat etmeyi çalış. Yeni başlayanlar ve çocuklar için elli ücretsiz bulmaca, doğrudan tahtada.",
+    "x": [
+     "Tek hamle ve mat. Bulabilir misin? Önce <strong>şah çeken bütün hamlelere</strong> bak, sonra şahın kaçıp kaçamayacağını kontrol et.",
+     "Taşları bilen biri için en iyi ilk alıştırma budur. Neredeyse her oyunda karşına çıkan kalıpları öğrenirsin."
+    ],
+    "q": [
+     [
+      "Mat olduğundan nasıl emin olurum?",
+      "Üç şeye bak: Şah kaçabilir mi, şah çeken taş alınabilir mi, araya bir şey konabilir mi? Üçü de hayırsa mattır."
+     ],
+     [
+      "Günde kaç bulmaca?",
+      "Beş ile on arası yeter. Her gün biraz, haftada bir saatten iyidir."
+     ],
+     [
+      "Çok kolay gelirse?",
+      "<a href=\"./iki-hamlede-mat.html\">İki hamlede mat</a> bulmacalarını dene."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "iki-hamlede-mat",
+    "n": "İki hamlede mat",
+    "t": "İki hamlede mat: ücretsiz satranç bulmacaları",
+    "d": "İki hamlede mat etmeyi çalış. Altmış ücretsiz bulmaca, tahtada adım adım.",
+    "x": [
+     "Şimdi ileriyi düşünmelisin: senin hamlen, rakibin cevabı, sonra mat. <strong>Rakibe az seçenek bırakan hamlelerle</strong> başla: şah çekmek ya da taş feda etmek gibi.",
+     "Göremiyor musun? Önce mat resmini hayal et, sonra seni oraya götüren hamleyi ara."
+    ],
+    "q": [
+     [
+      "İlk hamle hep şah mı?",
+      "Hayır. Bazen sakin bir hamle daha güçlüdür, çünkü son kaçış yolunu kapatır."
+     ],
+     [
+      "Neden taş feda edilir?",
+      "Şahı kötü bir kareye çekmek ya da bir savunmacıyı uzaklaştırmak için. Mat olunca puanların önemi kalmaz."
+     ],
+     [
+      "Kimler için?",
+      "<a href=\"./bir-hamlede-mat.html\">Bir hamlede matı</a> kolayca görenler için."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "satranc-acilislari",
+    "n": "Satranç açılışları",
+    "t": "Yeni başlayanlar için satranç açılışları",
+    "d": "Yeni başlayanlar için üç iyi açılış, tahta ve açıklamayla. Ezberlemek yerine hamlelerin nedenini öğren.",
+    "x": [
+     "On tane bilmen gerekmez. <strong>Beyazla bir açılış, siyahla bir cevap</strong> seni epey ileri götürür.",
+     "Her hamlenin ne işe yaradığını sor: merkezi almak, bir taşı oyuna sokmak ya da şahı güvene almak. Bunu anlayan, rakibi tuhaf oynasa da iyi hamle bulur."
+    ],
+    "q": [
+     [
+      "Yeni başlayanlar için en iyi açılış hangisi?",
+      "İtalyan açılışı. Her hamlenin açık bir amacı var ve çabucak rok yapabilirsin."
+     ],
+     [
+      "Açılış ezberlemeli miyim?",
+      "Hayır. İlk beş hamleyi anlamak, on beşini saymaktan değerlidir."
+     ],
+     [
+      "Açılışta en önemli şey ne?",
+      "Merkezde bir piyon, oyuna çıkmış atlar ve filler, sonra da rok."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "cocuklar-icin-satranc",
+    "n": "Çocuklar için satranç",
+    "t": "Çocuklar için satranç: ücretsiz öğren",
+    "d": "Çocuğun oyunlarla, bir koçla ve komik rakiplerle ücretsiz satranç öğrensin. Hesap yok, reklam yok.",
+    "x": [
+     "Çocuklar satrancı en iyi <strong>taş taş</strong> öğrenir. Önce kaleyle yıldız avlar, sonra atla zıplar, tam oyunu ise daha sonra oynar.",
+     "Her şey hazır: kısa dersler, oyunlar, bulmacalar ve kendisi de hata yapan rakipler. Reklam yok, sohbet yok, hesap da gerekmez."
+    ],
+    "q": [
+     [
+      "Kaç yaşında başlanabilir?",
+      "Birçok çocuk 5-6 yaş civarında başlayabilir. Kısa tutun: On beş dakika yeter."
+     ],
+     [
+      "Ben satranç bilmiyorum. Yine de yardım edebilir miyim?",
+      "Elbette. Dersleri birlikte yapın, siz de aynı anda öğrenirsiniz."
+     ],
+     [
+      "Çocuğum kaybetmeye dayanamıyorsa?",
+      "Piyon oyunuyla ya da en kolay rakiple başlayın; sonuçtan değil, güzel bir hamleden söz edin."
+     ]
+    ]
    }
   }
  },
@@ -8006,6 +9714,128 @@
     "zw": "فاز الأسود!",
     "ver": "ضد صديق عبر رابط"
    }
+  },
+  "land": {
+   "computer": {
+    "s": "shatranj-didd-alkombyutar",
+    "n": "ضد الكمبيوتر",
+    "t": "العب الشطرنج ضد الكمبيوتر",
+    "d": "العب الشطرنج مجانًا ضد الكمبيوتر، من السهل جدًا إلى القوي جدًا. بلا حساب، ومع مدرّب يشرح لك النقلات.",
+    "x": [
+     "اختر خصمًا، واختر لونك، وابدأ. أسهلهم يترك قطعه بلا حماية كثيرًا، وأقواهم يعاقب على كل خطأ تقريبًا. ستجد دائمًا من هو في <strong>مستواك</strong>.",
+     "مدرّبك يتابع معك. ينبّهك قبل الخطأ الكبير، ثم يريك ما كان أفضل. تفضّل الهدوء؟ أوقفه بضغطة."
+    ],
+    "q": [
+     [
+      "أيّ مستوى أختار؟",
+      "ابدأ بشخصية نقاطها قليلة. فزت مرتين متتاليتين؟ انتقل إلى التالية."
+     ],
+     [
+      "هل يمكنني التراجع عن نقلة؟",
+      "نعم. التراجع والتفكير من جديد تمرين جيد لمن يتعلّم."
+     ],
+     [
+      "هل أحتاج إلى تثبيت شيء؟",
+      "لا. تلعب مباشرة في المتصفح، على الهاتف أو الجهاز اللوحي أو الكمبيوتر."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "kesh-mat-fi-naqla",
+    "n": "كش مات في نقلة",
+    "t": "كش مات في نقلة واحدة: ألغاز شطرنج مجانية",
+    "d": "تدرّب على كش مات في نقلة واحدة. خمسون لغزًا مجانيًا للمبتدئين والأطفال، تحلّها على الرقعة مباشرة.",
+    "x": [
+     "نقلة واحدة وينتهي الأمر. هل تجدها؟ انظر أولًا إلى <strong>كل نقلة تعطي كش</strong>، ثم تأكّد هل يستطيع الملك الهرب.",
+     "هذا أفضل تمرين أول لمن يعرف القطع. تتعلّم منه أفكارًا تتكرر في كل مباراة تقريبًا."
+    ],
+    "q": [
+     [
+      "كيف أتأكد أنه كش مات؟",
+      "افحص ثلاثة أمور: هل يهرب الملك؟ هل يمكن أكل القطعة المهاجمة؟ هل يمكن وضع قطعة في الطريق؟ إذا كان الجواب لا ثلاث مرات فهو كش مات."
+     ],
+     [
+      "كم لغزًا في اليوم؟",
+      "من خمسة إلى عشرة تكفي. القليل كل يوم أفضل من ساعة في الأسبوع."
+     ],
+     [
+      "وإذا صار سهلًا؟",
+      "جرّب <a href=\"./kesh-mat-fi-naqlatayn.html\">كش مات في نقلتين</a>."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "kesh-mat-fi-naqlatayn",
+    "n": "كش مات في نقلتين",
+    "t": "كش مات في نقلتين: ألغاز شطرنج مجانية",
+    "d": "تدرّب على كش مات في نقلتين. ستون لغزًا مجانيًا، خطوة بخطوة على الرقعة.",
+    "x": [
+     "الآن عليك أن تفكّر إلى الأمام: نقلتك، ثم رد الخصم، ثم كش مات. ابدأ <strong>بالنقلات التي تترك له خيارات قليلة</strong>، مثل الكش أو التضحية.",
+     "لا تراها؟ تخيّل صورة كش مات أولًا، ثم ابحث عن النقلة التي توصلك إليها."
+    ],
+    "q": [
+     [
+      "هل النقلة الأولى كش دائمًا؟",
+      "لا. أحيانًا تكون النقلة الهادئة أقوى لأنها تغلق آخر طريق للهرب."
+     ],
+     [
+      "لماذا نضحّي بقطعة؟",
+      "لنجذب الملك إلى مربع سيئ أو نبعد مدافعًا. عند كش مات لا تهمّ النقاط."
+     ],
+     [
+      "لمن هذه الألغاز؟",
+      "لمن يجد <a href=\"./kesh-mat-fi-naqla.html\">كش مات في نقلة</a> بسهولة."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "iftitahat-alshatranj",
+    "n": "افتتاحيات الشطرنج",
+    "t": "افتتاحيات الشطرنج للمبتدئين",
+    "d": "ثلاث افتتاحيات جيدة للمبتدئين مع رقعة وشرح. افهم سبب النقلات بدل حفظها.",
+    "x": [
+     "لا تحتاج إلى عشر. <strong>افتتاحية واحدة بالأبيض وردّ واحد بالأسود</strong> يكفيان لتتقدّم كثيرًا.",
+     "اسأل عن كل نقلة ماذا تفعل: تأخذ الوسط، أم تُخرج قطعة، أم تؤمّن الملك؟ من يفهم ذلك يجد نقلات جيدة حتى لو لعب الخصم شيئًا غريبًا."
+    ],
+    "q": [
+     [
+      "ما أفضل افتتاحية للمبتدئين؟",
+      "الافتتاحية الإيطالية. لكل نقلة هدف واضح، ويمكنك التبييت بسرعة."
+     ],
+     [
+      "هل يجب أن أحفظ الافتتاحيات؟",
+      "لا. فهم أول خمس نقلات أفضل من ترديد خمس عشرة."
+     ],
+     [
+      "ما الأهم في الافتتاح؟",
+      "بيدق في الوسط، وإخراج الأحصنة والأفيال، ثم التبييت."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "shatranj-lilatfal",
+    "n": "الشطرنج للأطفال",
+    "t": "تعليم الشطرنج للأطفال مجانًا",
+    "d": "دع طفلك يتعلّم الشطرنج مجانًا بألعاب صغيرة ومدرّب وخصوم مرحين. بلا حساب وبلا إعلانات.",
+    "x": [
+     "يتعلّم الأطفال أفضل <strong>قطعة بعد قطعة</strong>: أولًا صيد النجوم بالقلعة، ثم القفز بالحصان، ولاحقًا مباراة كاملة.",
+     "كل شيء جاهز: دروس قصيرة وألعاب وألغاز وخصوم يخطئون أيضًا. لا إعلانات ولا دردشة، ولا حاجة إلى حساب."
+    ],
+    "q": [
+     [
+      "من أي عمر يمكن البدء؟",
+      "كثير من الأطفال يستطيعون البدء في سن الخامسة أو السادسة تقريبًا. اجعلها قصيرة: ربع ساعة يكفي."
+     ],
+     [
+      "لا أعرف الشطرنج، هل أستطيع المساعدة؟",
+      "بالتأكيد. تابعا الدروس معًا وستتعلّم في الوقت نفسه."
+     ],
+     [
+      "وإذا كان طفلي لا يحب الخسارة؟",
+      "ابدآ بلعبة البيادق أو بأسهل خصم، وتحدّثا عن نقلة جميلة بدل النتيجة."
+     ]
+    ]
+   }
   }
  },
  "in": {
@@ -8539,6 +10369,128 @@
     "ww": "White wins!",
     "zw": "Black wins!",
     "ver": "Against a friend with a link"
+   }
+  },
+  "land": {
+   "computer": {
+    "s": "play-chess-against-computer",
+    "n": "Play the computer",
+    "t": "Play chess against the computer",
+    "d": "Play chess against the computer for free, from very easy to very strong. No account needed, and a coach explains your moves.",
+    "x": [
+     "Pick an opponent, pick your colour and go. The easiest one often leaves pieces hanging, the strongest punishes almost every mistake. So there’s always someone at <strong>your level</strong>.",
+     "Your coach watches along. He warns you before a big mistake and shows you afterwards what was better. Prefer silence? Just switch him off."
+    ],
+    "q": [
+     [
+      "Which level should I pick?",
+      "Start with a character that has only a few dots. Win twice in a row? Move up one."
+     ],
+     [
+      "Can I take back a move?",
+      "Yes. While you’re learning, taking a move back and thinking again is good practice."
+     ],
+     [
+      "Do I need to install anything?",
+      "No. You play right in your browser, on a phone, tablet or computer."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "mate-in-1",
+    "n": "Mate in 1",
+    "t": "Mate in 1: free chess puzzles",
+    "d": "Practise checkmate in one move. Fifty free puzzles for beginners and kids, playable right on the board.",
+    "x": [
+     "One move and it’s checkmate. Can you find it? First look at <strong>every move that gives check</strong>, then see whether the king can still get away.",
+     "Mate in one is the best first exercise once you know the pieces. It teaches patterns that turn up in almost every game."
+    ],
+    "q": [
+     [
+      "How can I be sure it’s checkmate?",
+      "Check three things: can the king move away, can anyone capture the checking piece, can something go in between? Three times no means mate."
+     ],
+     [
+      "How many puzzles a day?",
+      "Five to ten is plenty. A little every day beats an hour once a week."
+     ],
+     [
+      "What if it gets too easy?",
+      "Then try <a href=\"./mate-in-2.html\">mate in 2</a>."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "mate-in-2",
+    "n": "Mate in 2",
+    "t": "Mate in 2: free chess puzzles",
+    "d": "Practise checkmate in two moves. Sixty free puzzles, step by step on the board.",
+    "x": [
+     "Now you have to think ahead: your move, the reply, and then mate. Start with <strong>moves that leave few choices</strong>, such as a check or a sacrifice.",
+     "Don’t see it? Picture the final mating position first, then look for the move that gets you there."
+    ],
+    "q": [
+     [
+      "Is the first move always a check?",
+      "No. Sometimes a quiet move is stronger, because it shuts the last escape route."
+     ],
+     [
+      "Why sacrifice a piece?",
+      "To pull the king to a bad square or to remove a defender. Once it’s mate, points no longer count."
+     ],
+     [
+      "Who is this for?",
+      "For anyone who spots <a href=\"./mate-in-1.html\">mate in 1</a> easily."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "chess-openings",
+    "n": "Chess openings",
+    "t": "Chess openings for beginners",
+    "d": "Three good chess openings for beginners, with boards and clear explanations. Learn why the moves work instead of memorising them.",
+    "x": [
+     "You don’t need ten of them. <strong>One opening as White and one reply as Black</strong> will take you a long way.",
+     "Ask what each move does: grab the centre, bring out a piece or get the king safe. Once you understand that, you’ll find good moves even when your opponent plays something odd."
+    ],
+    "q": [
+     [
+      "What is the best opening for beginners?",
+      "The Italian Game. Every move has a clear purpose and you can castle quickly."
+     ],
+     [
+      "Do I have to memorise openings?",
+      "No. Understanding the first five moves is worth more than reciting fifteen."
+     ],
+     [
+      "What matters most in the opening?",
+      "A pawn in the centre, knights and bishops out, and castling."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "chess-for-kids",
+    "n": "Chess for kids",
+    "t": "Chess for kids: learn for free",
+    "d": "Let your child learn chess for free with mini-games, a coach and funny opponents. No account and no ads.",
+    "x": [
+     "Children learn chess best <strong>one piece at a time</strong>. First hunt stars with the rook, then jump with the knight, and only later play a full game.",
+     "It’s all here: short lessons, games, puzzles and opponents who make mistakes too. There are no ads and no chat, and you don’t need an account."
+    ],
+    "q": [
+     [
+      "At what age can a child start?",
+      "Many children can begin around 5 or 6. Keep it short: fifteen minutes is fine."
+     ],
+     [
+      "I can’t play chess myself. Can I still help?",
+      "Of course. Do the lessons together and you’ll learn at the same time."
+     ],
+     [
+      "What if my child hates losing?",
+      "Start with the pawn game or the easiest opponent, and talk about one good move rather than the result."
+     ]
+    ]
    }
   }
  },
@@ -9074,6 +11026,128 @@
     "zw": "Nyeusi ameshinda!",
     "ver": "Dhidi ya rafiki kwa kiungo"
    }
+  },
+  "land": {
+   "computer": {
+    "s": "cheza-dhidi-ya-kompyuta",
+    "n": "Dhidi ya kompyuta",
+    "t": "Cheza sataranji dhidi ya kompyuta",
+    "d": "Cheza sataranji bure dhidi ya kompyuta, kutoka rahisi sana hadi ngumu sana. Bila akaunti, na kocha anayeeleza hatua zako.",
+    "x": [
+     "Chagua mpinzani, chagua rangi na uanze. Aliye rahisi zaidi huacha kete ovyo, aliye hodari zaidi huadhibu karibu kila kosa. Kwa hiyo daima kuna mtu wa <strong>kiwango chako</strong>.",
+     "Kocha wako anatazama pamoja nawe. Anakuonya kabla ya kosa kubwa na baadaye anakuonyesha kilichokuwa bora. Unapenda ukimya? Mzime tu."
+    ],
+    "q": [
+     [
+      "Nichague kiwango kipi?",
+      "Anza na mhusika mwenye vitone vichache. Umeshinda mara mbili mfululizo? Panda ngazi moja."
+     ],
+     [
+      "Naweza kurudisha hatua?",
+      "Ndiyo. Ukiwa unajifunza, kurudi na kufikiri tena ni zoezi zuri."
+     ],
+     [
+      "Ni lazima nisakinishe kitu?",
+      "Hapana. Unacheza kwenye kivinjari, kwa simu, tableti au kompyuta."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "mati-kwa-hatua-1",
+    "n": "Mati kwa hatua 1",
+    "t": "Mati kwa hatua 1: mafumbo ya sataranji bure",
+    "d": "Fanya mazoezi ya shahamati kwa hatua moja. Mafumbo hamsini ya bure kwa wanaoanza na watoto, moja kwa moja ubaoni.",
+    "x": [
+     "Hatua moja na ni shahamati. Utaipata? Tazama kwanza <strong>kila hatua inayotoa shaha</strong>, kisha angalia kama mfalme bado anaweza kukimbia.",
+     "Hili ndilo zoezi bora la kwanza kwa anayezijua kete. Unajifunza mifumo inayotokea karibu kila mchezo."
+    ],
+    "q": [
+     [
+      "Nitajuaje kwa hakika ni mati?",
+      "Angalia mambo matatu: mfalme anaweza kuondoka, kuna anayeweza kula kete inayotoa shaha, kitu kinaweza kuwekwa katikati? Hapana mara tatu ni mati."
+     ],
+     [
+      "Mafumbo mangapi kwa siku?",
+      "Matano hadi kumi yanatosha. Kidogo kila siku ni bora kuliko saa moja kwa wiki."
+     ],
+     [
+      "Yakiwa rahisi mno?",
+      "Jaribu <a href=\"./mati-kwa-hatua-2.html\">mati kwa hatua 2</a>."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "mati-kwa-hatua-2",
+    "n": "Mati kwa hatua 2",
+    "t": "Mati kwa hatua 2: mafumbo ya sataranji bure",
+    "d": "Fanya mazoezi ya shahamati kwa hatua mbili. Mafumbo sitini ya bure, hatua kwa hatua ubaoni.",
+    "x": [
+     "Sasa lazima ufikirie mbele: hatua yako, jibu la mpinzani, kisha mati. Anza na <strong>hatua zinazomwachia chaguo chache</strong>, kama shaha au kutoa kete.",
+     "Huioni? Kwanza fikiria picha ya mwisho ya mati, kisha tafuta hatua inayokufikisha hapo."
+    ],
+    "q": [
+     [
+      "Hatua ya kwanza ni shaha kila mara?",
+      "Hapana. Wakati mwingine hatua ya kimya ina nguvu zaidi, kwa sababu inafunga njia ya mwisho ya kukimbia."
+     ],
+     [
+      "Kwa nini kutoa kete?",
+      "Ili kumvuta mfalme hadi mraba mbaya au kumwondoa mlinzi. Ikiwa ni mati, pointi hazihesabiwi tena."
+     ],
+     [
+      "Haya ni ya nani?",
+      "Ya anayeona <a href=\"./mati-kwa-hatua-1.html\">mati kwa hatua 1</a> kwa urahisi."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "funguzi-za-sataranji",
+    "n": "Funguzi za sataranji",
+    "t": "Funguzi za sataranji kwa wanaoanza",
+    "d": "Funguzi tatu nzuri kwa wanaoanza, pamoja na ubao na maelezo. Elewa kwa nini hatua zinafaa badala ya kukariri.",
+    "x": [
+     "Huhitaji kumi. <strong>Ufunguzi mmoja kwa nyeupe na jibu moja kwa nyeusi</strong> vitakufikisha mbali.",
+     "Jiulize kila hatua inafanya nini: kuchukua katikati, kuleta kete mchezoni au kumweka mfalme salama. Ukielewa hivyo, utapata hatua nzuri hata mpinzani akicheza jambo la ajabu."
+    ],
+    "q": [
+     [
+      "Ufunguzi bora kwa wanaoanza ni upi?",
+      "Ufunguzi wa Kiitaliano. Kila hatua ina lengo wazi na unaweza kufanya rokadi haraka."
+     ],
+     [
+      "Ni lazima nikariri funguzi?",
+      "Hapana. Kuelewa hatua tano za kwanza ni bora kuliko kukariri kumi na tano."
+     ],
+     [
+      "Jambo muhimu zaidi mwanzoni ni nini?",
+      "Kitunda katikati, farasi na maaskofu nje, na rokadi."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "sataranji-kwa-watoto",
+    "n": "Sataranji kwa watoto",
+    "t": "Sataranji kwa watoto: jifunze bure",
+    "d": "Mtoto wako ajifunze sataranji bure kwa michezo midogo, kocha na wapinzani wachekeshaji. Bila akaunti na bila matangazo.",
+    "x": [
+     "Watoto hujifunza vizuri zaidi <strong>kete moja kwa wakati</strong>. Kwanza kuwinda nyota kwa ngome, kisha kuruka na farasi, na baadaye tu mchezo mzima.",
+     "Kila kitu kiko tayari: masomo mafupi, michezo, mafumbo na wapinzani ambao pia hukosea. Hakuna matangazo, hakuna mazungumzo, wala akaunti haihitajiki."
+    ],
+    "q": [
+     [
+      "Mtoto anaweza kuanza akiwa na umri gani?",
+      "Watoto wengi wanaweza kuanza wakiwa na miaka 5 au 6. Iwe fupi: robo saa inatosha."
+     ],
+     [
+      "Mimi sijui sataranji. Naweza kusaidia?",
+      "Bila shaka. Fanyeni masomo pamoja, nawe utajifunza wakati huohuo."
+     ],
+     [
+      "Mtoto wangu akichukia kushindwa?",
+      "Anzeni na mchezo wa vitunda au mpinzani rahisi zaidi, na mzungumzie hatua moja nzuri badala ya matokeo."
+     ]
+    ]
+   }
   }
  },
  "latam": {
@@ -9607,6 +11681,128 @@
     "ww": "¡Ganan las blancas!",
     "zw": "¡Ganan las negras!",
     "ver": "Contra un amigo con un enlace"
+   }
+  },
+  "land": {
+   "computer": {
+    "s": "ajedrez-contra-el-ordenador",
+    "n": "Contra el ordenador",
+    "t": "Jugar al ajedrez contra el ordenador",
+    "d": "Juega gratis al ajedrez contra el ordenador, desde muy fácil hasta muy fuerte. Sin cuenta y con un entrenador que te lo explica.",
+    "x": [
+     "Elige rival, elige color y empieza. El más fácil se deja piezas a menudo; el más fuerte castiga casi cualquier error. Siempre hay alguien de <strong>tu nivel</strong>.",
+     "Tu entrenador mira contigo. Te avisa si vas a cometer un error grave y después te enseña qué era mejor. ¿Prefieres silencio? Lo desactivas y listo."
+    ],
+    "q": [
+     [
+      "¿Qué nivel elijo?",
+      "Empieza con un personaje de pocos puntos. ¿Ganas dos veces seguidas? Sube uno."
+     ],
+     [
+      "¿Puedo deshacer una jugada?",
+      "Sí. Mientras aprendes, volver atrás y pensar otra vez es un buen ejercicio."
+     ],
+     [
+      "¿Hay que instalar algo?",
+      "No. Juegas en el navegador, desde el móvil, la tableta o el ordenador."
+     ]
+    ]
+   },
+   "mat1": {
+    "s": "mate-en-1",
+    "n": "Mate en 1",
+    "t": "Mate en 1: problemas de ajedrez gratis",
+    "d": "Practica el jaque mate en una jugada. Cincuenta problemas gratis para principiantes y niños, directamente en el tablero.",
+    "x": [
+     "Una jugada y es mate. ¿La encuentras? Mira primero <strong>todas las jugadas que dan jaque</strong> y luego comprueba si el rey puede escapar.",
+     "El mate en uno es el mejor primer ejercicio cuando ya conoces las piezas. Aprendes ideas que aparecen en casi todas las partidas."
+    ],
+    "q": [
+     [
+      "¿Cómo sé seguro que es mate?",
+      "Comprueba tres cosas: ¿puede irse el rey?, ¿puede alguien capturar la pieza que da jaque?, ¿se puede poner algo en medio? Tres veces no es mate."
+     ],
+     [
+      "¿Cuántos problemas al día?",
+      "Con cinco o diez basta. Un poco cada día funciona mejor que una hora a la semana."
+     ],
+     [
+      "¿Y si me resulta demasiado fácil?",
+      "Prueba el <a href=\"./mate-en-2.html\">mate en 2</a>."
+     ]
+    ]
+   },
+   "mat2": {
+    "s": "mate-en-2",
+    "n": "Mate en 2",
+    "t": "Mate en 2: problemas de ajedrez gratis",
+    "d": "Practica el jaque mate en dos jugadas. Sesenta problemas gratis, paso a paso en el tablero.",
+    "x": [
+     "Ahora toca pensar por adelantado: tu jugada, la respuesta y después mate. Empieza por <strong>jugadas que dejen pocas opciones</strong>, como un jaque o un sacrificio.",
+     "¿No lo ves? Imagina primero la posición final de mate y busca la jugada que te lleva hasta allí."
+    ],
+    "q": [
+     [
+      "¿La primera jugada siempre es jaque?",
+      "No. A veces una jugada tranquila es más fuerte, porque cierra la última salida."
+     ],
+     [
+      "¿Por qué se sacrifica una pieza?",
+      "Para atraer al rey a una mala casilla o quitar a un defensor. Si es mate, los puntos ya no cuentan."
+     ],
+     [
+      "¿Para quién es?",
+      "Para quien ve con facilidad el <a href=\"./mate-en-1.html\">mate en 1</a>."
+     ]
+    ]
+   },
+   "openingen": {
+    "s": "aperturas-de-ajedrez",
+    "n": "Aperturas de ajedrez",
+    "t": "Aperturas de ajedrez para principiantes",
+    "d": "Tres buenas aperturas para principiantes, con tablero y explicación. Entiende las jugadas en vez de memorizarlas.",
+    "x": [
+     "No necesitas diez. Con <strong>una apertura con blancas y una respuesta con negras</strong> ya llegas muy lejos.",
+     "Pregúntate qué hace cada jugada: ocupar el centro, sacar una pieza o proteger al rey. Si lo entiendes, encontrarás buenas jugadas aunque el rival haga algo raro."
+    ],
+    "q": [
+     [
+      "¿Cuál es la mejor apertura para empezar?",
+      "La apertura italiana. Cada jugada tiene un objetivo claro y puedes enrocar pronto."
+     ],
+     [
+      "¿Tengo que memorizar aperturas?",
+      "No. Entender las cinco primeras jugadas vale más que recitar quince."
+     ],
+     [
+      "¿Qué es lo más importante en la apertura?",
+      "Un peón en el centro, caballos y alfiles fuera, y enrocar."
+     ]
+    ]
+   },
+   "kinderen": {
+    "s": "ajedrez-para-ninos",
+    "n": "Ajedrez para niños",
+    "t": "Ajedrez para niños: aprender gratis",
+    "d": "Tu hijo aprende ajedrez gratis con juegos, un entrenador y rivales divertidos. Sin cuenta y sin publicidad.",
+    "x": [
+     "Los niños aprenden mejor <strong>pieza a pieza</strong>. Primero cazan estrellas con la torre, luego saltan con el caballo y solo después juegan una partida entera.",
+     "Está todo listo: lecciones cortas, juegos, problemas y rivales que también se equivocan. Sin publicidad, sin chat y sin necesidad de cuenta."
+    ],
+    "q": [
+     [
+      "¿A qué edad se puede empezar?",
+      "Muchos niños pueden empezar hacia los 5 o 6 años. Que sea corto: un cuarto de hora está bien."
+     ],
+     [
+      "No sé jugar. ¿Puedo ayudar igualmente?",
+      "Claro. Haced las lecciones juntos y aprenderéis a la vez."
+     ],
+     [
+      "¿Y si no le gusta perder?",
+      "Empezad con el juego de peones o con el rival más fácil, y hablad de una buena jugada en vez del resultado."
+     ]
+    ]
    }
   }
  }

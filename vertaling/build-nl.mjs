@@ -10,6 +10,7 @@ for(const [a,b] of [...startLijst('nl'),...hofLijst('nl','./uitleg/puzzel-van-de
 s=s.split('Vraag het De Ridder').join('Vraag het aan de Ridder');s=startWoorden(s,'nl',new Proxy({},{get:(_,k)=>k}));
 h=h.slice(0,m.index)+'<script type="module">'+s+'</script>'+h.slice(m.index+m[0].length);
 const breed=fs.readFileSync(V+'en-start.css','utf8').split('/* ENGELS */')[1],stijl=startStijl('nl',222,"h1,h2{font-family:'Almendra',Georgia,serif}").replace(/760\/180/g,'1000/131').replace(/assets\/ridder-strijd/g,'assets/cartoon/ridder-strijd');
+const land=Object.values(JSON.parse(fs.readFileSync(V+'uitleg.json','utf8')).nl.land);h=h.replace('<!--LAND-->',()=>land.map(p=>'<a href="./uitleg/'+p.s+'.html">'+p.n+'</a>').join('\n  '));
 h=h.replace(/'sha256-[^']+'/,()=>"'sha256-"+crypto.createHash('sha256').update(s).digest('base64')+"'").replace('</head>',()=>'<style id="indeling">'+stijl+breed+hofStijl({kasteel:'chesselot-kasteel',kinder:'assets/cartoon/',hof:'assets/'})+'</style></head>')
  .replace(/<body>/,()=>'<body><!-- Gemaakt door vertaling/build-nl.mjs: pas vertaling/bron.html aan, niet dit bestand. -->');
 fs.writeFileSync(R+'index.html',h);console.log('Nederlands klaar');
