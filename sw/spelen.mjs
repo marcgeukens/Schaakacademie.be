@@ -262,7 +262,7 @@ const SPELEN={
   doek('dames','');const teken=()=>{const l=[...q],ruzie=l.filter(a=>l.some(b=>ziet(a,b)));tel(l.length+' / '+n);
    $('#spVeld').innerHTML='<div class="sp-rij sp-maten">'+[4,5,6,8].map(m=>'<button type="button" data-m="'+m+'" class="sp-knop'+(m===n?' aan':'')+'">'+m+' × '+m+'</button>').join('')+'</div>'+veld(n,i=>q.has(i)?stuk('Q'):'',i=>ruzie.includes(i)?'v':q.has(i)?'g':'');
    el.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>SPELEN.dames(+b.dataset.m));
-   el.querySelectorAll('.sp-bord [data-i]').forEach(b=>b.onclick=()=>{if(klaar)return;const i=+b.dataset.i;q.has(i)?q.delete(i):q.size<n&&q.add(i);const l2=[...q],r=l2.some(a=>l2.some(b=>ziet(a,b)));if(q.size===n&&!r){klaar=true;teken();return einde(true,n)}zeg(r?'✗':nog(n-q.size),r?'schrik':'');teken()})};teken();
+   el.querySelectorAll('.sp-bord [data-i]').forEach(b=>b.onclick=()=>{if(klaar)return;const i=+b.dataset.i;q.has(i)?q.delete(i):q.size<n&&q.add(i);const l2=[...q],r=l2.some(a=>l2.some(b=>ziet(a,b)));if(q.size===n&&!r){klaar=true;teken();return einde(true,n)}const kan=(rij,l)=>rij===n||(l.some(a=>Math.floor(a/n)===rij)?kan(rij+1,l):[...Array(n).keys()].some(k=>{const v=rij*n+k;return !l.some(a=>ziet(a,v))&&kan(rij+1,[...l,v])})),dood=!r&&!kan(0,l2);zeg(r?'✗':dood?T.vast:nog(n-q.size),r||dood?'schrik':'');teken()})};teken();
  },
  /* Scherp geheugen: elke ronde een stuk meer. */
  geheugen(){

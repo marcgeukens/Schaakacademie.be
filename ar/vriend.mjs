@@ -20,6 +20,10 @@ function duelDead(s){
  return pieces.every(x=>type(x.p)==='B')&&new Set(pieces.map(x=>(x.i%8+Math.floor(x.i/8))%2)).size===1;
 }
 
+import {maakSleep} from './sleep.mjs';
+/* In een schaakklas staat deze pagina in een kader: zonder kop, deelknoppen en lijst. */
+const inKlas=self!==top&&new URLSearchParams(location.search).get('klas')==='1';if(inKlas)document.documentElement.classList.add('in-klas');let gemeld='';
+const klasSter=(k,n)=>{if(inKlas&&gemeld!==k){gemeld=k;parent.postMessage({klasSter:n},location.origin)}};
 const $=s=>document.querySelector(s),D=JSON.parse($('#pz-data').textContent),T=D.t,A64='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
 /* Spelvorm staat vooraan in het kameradres van 13 tekens: p = pionnenoorlog, r = puzzelrace, c d e = samen tegen de computer. */
 const soort=k=>{const b=String(k).split('!')[0];return b==='hierp'?'p':b.length===13&&/^[prcde]/.test(b)?b[0]:''},SP=D.spel,PION='4k3/pppppppp/8/8/8/8/PPPPPPPP/4K3 w - -',COMP={c:['vonk',0,1,.35],d:['kosma',1,4,.1],e:['zwart',8,8,0]};
@@ -89,7 +93,7 @@ function spelers(e,schaak){
 }
 const over=()=>P?.o?{w:duo()?'b':opp(P.o),r:5}:S?.over||null,erbij=()=>Date.now()-gezien<36000;
 const zeg=t=>{$('#pz-zeg').textContent=t||''};
-const link=()=>location.origin+location.pathname+'#'+[P.kamer,P.z,opp(P.c),P.o].filter(Boolean).join('.');
+const link=()=>location.origin+location.pathname+(inKlas?'?klas=1':'')+'#'+[P.kamer,P.z,opp(P.c),P.o].filter(Boolean).join('.');
 const tab=document.title;
 function opent(kamer,c,z='',o='',zelf=false){
  const oud=boek[kamer];P={kamer,m:soort(kamer),c:oud?.c||c,z:'',o:'',v:oud?.v||null,telt:oud?.telt||0,R:{p:0,q:0,i:0,eind:0,fout:0}};clearInterval(raceKlok);
@@ -109,7 +113,7 @@ function teken(){
  /* Enkel hertekenen als er iets veranderd is, anders gaat een klik soms verloren. */
  if(bord!==getoond){getoond=bord;$('#pz-bord').innerHTML=bord}
  $('#vr-start').hidden=!!P;spelers(e,schaak>=0?s.c:'');$('#vr-spel').hidden=!P;$('#vr-promo').hidden=promo===null;
- if(!P)return;telMee(e);
+ if(!P)return;telMee(e);if(e&&S.codes.length>5)klasSter(P.kamer,duo()&&wij(e.w)?5:3);
  const samen=!hier&&erbij(),begonnen=!!P.z||samen;
  $('#pz-bord').classList.toggle('tegenover',hier&&draai==='stukken');$('#vr-draai').hidden=!hier;document.querySelectorAll('[data-draai]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.draai===draai)));
  $('#pz-opdracht').textContent=hier?(e?(e.w?(e.w==='w'?DD.ww:DD.zw):T.remise)+' '+reden(e):(schaak>=0?T.schaak+' ':'')+(s.c==='w'?D.wit:D.zwart)):e?(e.w?(duo()?(wij(e.w)?SP.swin:SP.sverlies.replace('N',compNaam())):e.w===P.c?T.win:T.verlies):T.remise)+' '+reden(e):duo()&&s.c==='b'?SP.denkt.replace('N',compNaam()):(schaak>=0&&beurt?T.schaak+' ':'')+(beurt?T.jij:T.zij);
@@ -149,7 +153,7 @@ async function laadRace(){const k=P.kamer;raceData=raceData||await fetch(D.app+'
  let h=7;for(const c of k)h=(h*31+c.charCodeAt(0))>>>0;const lot=()=>{h=(h+0x6D2B79F5)>>>0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296},pot=['vision','mate','fork'].map(t=>raceData.thema[t].l.slice(0,60)),l=[];
  for(let i=0;i<60;i++){const p=pot[i%3];l.push(p.splice(Math.floor(lot()*p.length),1)[0])}P.R.l=l;teken()}
 const raceVoorbij=()=>P.R.eind&&Date.now()>=P.R.eind;
-function raceStart(){const R=P.R;if(R.eind||!R.l)return;R.eind=Date.now()+DUUR;clearInterval(raceKlok);raceKlok=setInterval(()=>{if(P?.m!=='r')return clearInterval(raceKlok);if(raceVoorbij()){clearInterval(raceKlok);kies=null;roep();teken();if(R.p>=R.q)confetti();return}raceTijd()},500);teken()}
+function raceStart(){const R=P.R;if(R.eind||!R.l)return;R.eind=Date.now()+DUUR;clearInterval(raceKlok);raceKlok=setInterval(()=>{if(P?.m!=='r')return clearInterval(raceKlok);if(raceVoorbij()){clearInterval(raceKlok);kies=null;roep();teken();klasSter(P.kamer,R.p>5?5:R.p>1?3:R.p);if(R.p>=R.q)confetti();return}raceTijd()},500);teken()}
 const raceTijd=()=>{const s=Math.max(0,Math.ceil(((P.R.eind||Date.now()+DUUR)-Date.now())/1000));$('#vr-klok').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 function raceKlik(i){const R=P.R;if(!R.eind||raceVoorbij())return;const o=R.l[R.i%R.l.length],s=parse(o.f),m=kies===null?[]:legal(s).filter(m=>m.f===kies&&m.t===i);
  if(m.length){kies=null;if(m.some(x=>o.a.includes(code(x)))){R.i++;R.p++;R.fout=0;roep();navigator.vibrate?.(10)}else{$('#pz-bord').animate?.([{transform:'translateX(0)'},{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(0)'}],{duration:260});if(++R.fout>2){R.i++;R.fout=0}}return teken()}
@@ -226,5 +230,6 @@ function lees(){
  if(h&&speelNa(h[2]||'',soort(h[1])))return opent(h[1],h[3],h[2],h[4]);
  P=S=null;teken();if(location.hash.length>1)zeg(T.fout);
 }
+maakSleep($('.vr-bord'));
 addEventListener('hashchange',()=>{if(!P||location.href!==link())lees()});
 lees();

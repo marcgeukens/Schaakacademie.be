@@ -1,4 +1,5 @@
 /* Openingenwijzer: speel zetten en zie welke opening het is, wat het idee is en wat nu goed is. Het boek zit in de pagina, alles gebeurt in de browser. */
+import {maakSleep} from './sleep.mjs';
 const FILES='abcdefgh', W='w', B='b';
 const opp=c=>c==='w'?'b':'w', color=p=>p&&(/[A-Z]/.test(p)?'w':'b'), type=p=>p?.toUpperCase(), xy=i=>[i%8,Math.floor(i/8)], at=(x,y)=>x>=0&&x<8&&y>=0&&y<8?y*8+x:-1, sq=i=>FILES[i%8]+(8-Math.floor(i/8)), idx=s=>at(FILES.indexOf(s[0]),8-Number(s[1]));
 const knight=[[1,2],[2,1],[-1,2],[-2,1],[1,-2],[2,-1],[-1,-2],[-2,-1]],diag=[[1,1],[1,-1],[-1,1],[-1,-1]],orth=[[1,0],[-1,0],[0,1],[0,-1]],king=[...orth,...diag];
@@ -59,3 +60,4 @@ function teken(){
 }
 function open_(k){S=S.slice(0,1);for(const z of weg[k]||[]){const s=nu(),m=legal(s).find(m=>code(m)===z);S.push({s:play(s,m),m:{f:m.f,t:m.t,sloeg:!!s.b[m.t]},w:stukNaam(s,m),c:s.b[m.f]})}kies=null;teken();if(innerWidth<800)scrollTo({top:0,behavior:'smooth'})}
 if(T.o[location.hash.slice(1)])open_(location.hash.slice(1));else teken();
+maakSleep(el);

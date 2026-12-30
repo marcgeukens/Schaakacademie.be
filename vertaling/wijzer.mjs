@@ -1,4 +1,5 @@
 /* Openingenwijzer: speel zetten en zie welke opening het is, wat het idee is en wat nu goed is. Het boek zit in de pagina, alles gebeurt in de browser. */
+import {maakSleep} from './sleep.mjs';
 /*REGELS*/
 const $=s=>document.querySelector(s),D=JSON.parse($('#ow-data').textContent),T=D.t,el=$('#ow');
 const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
@@ -40,3 +41,4 @@ function teken(){
 }
 function open_(k){S=S.slice(0,1);for(const z of weg[k]||[]){const s=nu(),m=legal(s).find(m=>code(m)===z);S.push({s:play(s,m),m:{f:m.f,t:m.t,sloeg:!!s.b[m.t]},w:stukNaam(s,m),c:s.b[m.f]})}kies=null;teken();if(innerWidth<800)scrollTo({top:0,behavior:'smooth'})}
 if(T.o[location.hash.slice(1)])open_(location.hash.slice(1));else teken();
+maakSleep(el);

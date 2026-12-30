@@ -14,6 +14,14 @@ function draw(rows){
  const totals=Object.entries(labels).map(([k,label])=>({label,total:sum(k,month)})).sort((a,b)=>b.total-a.total),hi=Math.max(1,...totals.map(x=>x.total));$('sections').replaceChildren();
  for(const x of totals){const row=document.createElement('div');row.className='row';const l=document.createElement('span');l.textContent=x.label;const v=document.createElement('strong');v.textContent=fmt(x.total);const m=document.createElement('div');m.className='meter';const i=document.createElement('i');i.style.width=(100*x.total/hi)+'%';m.append(i);row.append(l,v,m);$('sections').append(row)}
 }
+/* Opsplitsing per site en taal, geteld vanaf 31 december 2026. */
+const SITES={schaakacademie:'Schaakacademie.be',chesselot:'Chesselot.com',chessmahal:'Chessmahal.com'},TALEN={nl:'Nederlands',en:'Engels',es:'Spaans',latam:'Spaans (Latijns-Amerika)',fr:'Frans',de:'Duits',pt:'Portugees',tr:'Turks',sw:'Swahili',ar:'Arabisch',zh:'Chinees',yue:'Kantonees',in:'Engels (India)',hi:'Hindi',ta:'Tamil',bn:'Bengaals',mr:'Marathi',te:'Telugu'},PAGINAS={uitleg:'Uitlegpagina’s',dagpuzzel:'Puzzel van de dag',vriend:'Speel met een vriend',klas:'Schaakklas',spelen:'Schaakspelletjes'};
+function balken(id,lijst){const l=lijst.filter(x=>x.total>0).sort((a,b)=>b.total-a.total),hi=Math.max(1,...l.map(x=>x.total));$(id).replaceChildren();if(!l.length){const p=document.createElement('p');p.textContent='Nog geen bezoeken geteld.';$(id).append(p)}
+ for(const x of l){const row=document.createElement('div');row.className='row';const a=document.createElement('span');a.textContent=x.label;const v=document.createElement('strong');v.textContent=fmt(x.total);const m=document.createElement('div');m.className='meter';const i=document.createElement('i');i.style.width=(100*x.total/hi)+'%';m.append(i);row.append(a,v,m);$(id).append(row)}}
+function drawSplit(rows){const bezoek=rows.filter(r=>r.event==='visit'||PAGINAS[r.event]),som=(l,f)=>l.filter(f).reduce((n,r)=>n+Number(r.total),0);
+ balken('sites',[...Object.entries(SITES).map(([k,label])=>({label,total:som(bezoek,r=>r.site===k)})),{label:'Van vóór de opsplitsing',total:som(bezoek,r=>!r.site)}]);
+ balken('talen',Object.entries(TALEN).map(([k,label])=>({label,total:som(bezoek,r=>r.taal===k)})));
+ balken('paginas',Object.entries(PAGINAS).map(([k,label])=>({label,total:som(rows,r=>r.event===k)})))}
 async function load(){
  if(!cloud.session){access('Meld je aan','Gebruik je bestaande beheerdersaccount op de Schaakacademie. Open daarna deze statistiekenpagina opnieuw.',true);return}
  $('refresh').disabled=true;$('status').textContent='Statistieken ophalen…';
@@ -23,7 +31,8 @@ async function load(){
   const day=localDay(),month=day.slice(0,7)+'-01',period=shift(day,-13),start=month<period?month:period;
   const rows=await cloud.request('/rest/v1/chess_analytics_daily_v1?select=day,event,total&day=gte.'+start+'&day=lte.'+day+'&order=day.asc,event.asc&limit=1000',{auth:true});
   if(!Array.isArray(rows))throw Error('Ongeldige statistieken');
-  draw(rows);$('access').hidden=true;$('dashboard').hidden=false;$('refresh').hidden=false;$('status').textContent='Bijgewerkt: '+new Intl.DateTimeFormat('nl-BE',{timeZone:'Europe/Brussels',dateStyle:'short',timeStyle:'short'}).format(new Date());
+  const maand=await cloud.request('/rest/v1/chess_analytics_month_v1?select=event,site,taal,total&maand=eq.'+month+'&limit=1000',{auth:true}).catch(()=>[]);
+  draw(rows);drawSplit(Array.isArray(maand)?maand:[]);$('access').hidden=true;$('dashboard').hidden=false;$('refresh').hidden=false;$('status').textContent='Bijgewerkt: '+new Intl.DateTimeFormat('nl-BE',{timeZone:'Europe/Brussels',dateStyle:'short',timeStyle:'short'}).format(new Date());
  }catch(e){if(e.status===401||!cloud.session)access('Opnieuw aanmelden','Je sessie is verlopen.',true);else access('Statistieken niet beschikbaar','Probeer het later opnieuw. Je trainingsgegevens blijven ongewijzigd.');}
  finally{$('refresh').disabled=false}
 }

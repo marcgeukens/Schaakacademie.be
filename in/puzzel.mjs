@@ -1,4 +1,5 @@
 /* Puzzel van de dag: elke dag dezelfde stelling voor iedereen, drie pogingen, en een uitslag om te delen. Alles blijft in de browser. */
+import {maakSleep} from './sleep.mjs';
 const $=s=>document.querySelector(s),D=JSON.parse($('#pz-data').textContent),T=D.t,FILES='abcdefgh';
 const START=Date.UTC(2026,11,30),now=new Date(),dag=Math.max(0,Math.round((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-START)/864e5)),OEF=D.oefen,KEY=OEF?'schaakoefen-'+OEF:'schaakpuzzel-v1';
 let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
@@ -28,3 +29,4 @@ $('#pz-bord').onclick=e=>{const q=e.target.closest('button');if(!q||st.klaar||be
 if(OEF)$('#pz-verder').onclick=()=>{Object.assign(st,{stap:0,klaar:0,mis:0});laatst=[];kies=null;kiesPuzzel();lees();zeg('');toonNr();teken()};else $('#pz-deel').onclick=async()=>{const t=T.naam+' #'+nr+'  '+(st.klaar===1?'♥'.repeat(st.levens)+'🤍'.repeat(3-st.levens)+' ♟→♛':'🤍🤍🤍 🙈')+(st.reeks>1?'  🔥'+st.reeks:'')+'\n'+location.origin+location.pathname;
  try{if(navigator.share&&matchMedia('(pointer:coarse)').matches)await navigator.share({text:t});else{await navigator.clipboard.writeText(t);zeg(T.gekopieerd)}}catch(e){if(e?.name!=='AbortError')prompt(T.deel,t)}};
 const toonNr=()=>{$('#pz-nr').textContent=OEF?nr+'/'+D.p.length:'#'+nr};toonNr();teken();
+maakSleep(document.querySelector('.pz-spel')||document.body);
