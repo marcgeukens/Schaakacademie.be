@@ -2,6 +2,8 @@
 import {SUPABASE_URL, SUPABASE_KEY} from './config.mjs?v=c6f192fc';
 const mergeRun=a=>a;
 const SESSION_KEY='liam-dagmissie-session-v2';
+/* Taal van de site, enkel zodat de mails van Supabase in dezelfde taal komen (vertaling/mail.mjs). */
+const siteTaal=()=>{const l=globalThis.document?.documentElement?.lang||'';return ({'en-IN':'in','zh-HK':'yue'})[l]||l.split('-')[0]};
 export class Cloud {
   constructor(sessionKey=SESSION_KEY){this.sessionKey=sessionKey;try{this.session=JSON.parse(localStorage.getItem(this.sessionKey));}catch{this.session=null;}this.refreshing=null;}
   store(session){this.session=session?.access_token?{...session,expires_at:session.expires_at||Math.floor(Date.now()/1000)+(session.expires_in||3600)}:null;try{if(this.session)localStorage.setItem(this.sessionKey,JSON.stringify(this.session));else localStorage.removeItem(this.sessionKey);}catch{}}
@@ -12,10 +14,11 @@ export class Cloud {
     if(!response.ok){const error=new Error(data?.msg||data?.message||data?.error_description||'కనెక్షన్ కుదరలేదు.');error.status=response.status;error.code=data?.code||data?.error_code;throw error;}return data;
   }
   async refresh(){if(this.refreshing)return this.refreshing;this.refreshing=(async()=>{try{const session=await this.request('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:{refresh_token:this.session.refresh_token}});this.store(session);}catch(error){if(error.status===400||error.status===401)this.store(null);throw error;}finally{this.refreshing=null;}})();return this.refreshing;}
-  async login(email,password){const s=await this.request('/auth/v1/token?grant_type=password',{method:'POST',body:{email,password}});this.store(s);return s;}
-  async signup(email,password){const s=await this.request('/auth/v1/signup',{method:'POST',body:{email,password}});if(s.access_token)this.store(s);return s;}
+  async login(email,password){const s=await this.request('/auth/v1/token?grant_type=password',{method:'POST',body:{email,password}});this.store(s);this.bewaarTaal();return s;}
+  async bewaarTaal(){const taal=siteTaal(),u=this.session?.user;if(!taal||!u||u.user_metadata?.taal===taal)return;try{const user=await this.request('/auth/v1/user',{method:'PUT',auth:true,body:{data:{taal}}});if(this.session?.user?.id===user?.id){this.session.user=user;this.store(this.session)}}catch{}}
+  async signup(email,password){const s=await this.request('/auth/v1/signup',{method:'POST',body:{email,password,data:{taal:siteTaal()}}});if(s.access_token)this.store(s);return s;}
   async logout(){try{if(this.session)await this.request('/auth/v1/logout',{method:'POST',auth:true});}finally{this.store(null);}}
-  async validate(){if(!this.session)return;try{const user=await this.request('/auth/v1/user',{auth:true});this.session.user=user;this.store(this.session);}catch(error){if(error.status===401)this.store(null);throw error;}}
+  async validate(){if(!this.session)return;try{const user=await this.request('/auth/v1/user',{auth:true});this.session.user=user;this.store(this.session);this.bewaarTaal();}catch(error){if(error.status===401)this.store(null);throw error;}}
   async listRuns(){return this.request('/rest/v1/exercise_runs?select=id,progress,revision&quiz_key=like.dagmissie-v*&deleted_at=is.null&order=started_at.desc',{auth:true});}
   async deleteRun(id){return this.request('/rest/v1/exercise_runs?id=eq.'+encodeURIComponent(id),{method:'PATCH',auth:true,headers:{Prefer:'return=minimal'},body:{active:false,deleted_at:new Date().toISOString()}});}
   async syncRun(input){

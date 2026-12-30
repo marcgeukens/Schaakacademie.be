@@ -1,0 +1,30 @@
+/* Maakt de twee mailsjablonen voor Supabase (Authentication > Emails) in alle talen: node vertaling/mail.mjs
+   Supabase kiest de taal uit user_metadata.taal; die zet cloud.mjs bij aanmaken en aanmelden. Onbekende taal: Engels en Nederlands onder elkaar.
+   Per taal: naam | onderwerp bevestigen | tekst | knop | onderwerp wachtwoord | tekst | knop | niet van jou? */
+import fs from 'node:fs';
+const T=`nl|Schaakacademie.be|Bevestig je account|Welkom! Klik op de knop om je account te bevestigen. Daarna kun je je aanmelden.|Account bevestigen|Kies een nieuw wachtwoord|Je vroeg een nieuw wachtwoord aan. Klik op de knop om er een te kiezen.|Nieuw wachtwoord kiezen|Heb je dit niet zelf gevraagd? Dan hoef je niets te doen.
+en|Chesselot|Confirm your account|Welcome! Click the button to confirm your account. Then you can sign in.|Confirm account|Choose a new password|You asked for a new password. Click the button to choose one.|Choose new password|Didn’t ask for this? Then you don’t need to do anything.
+es|Chesselot|Confirma tu cuenta|¡Te damos la bienvenida! Haz clic en el botón para confirmar tu cuenta. Después ya puedes entrar.|Confirmar cuenta|Elige una contraseña nueva|Has pedido una contraseña nueva. Haz clic en el botón para elegirla.|Elegir contraseña nueva|¿No lo has pedido tú? Entonces no tienes que hacer nada.
+fr|Chesselot|Confirme ton compte|Bienvenue ! Clique sur le bouton pour confirmer ton compte. Tu pourras ensuite te connecter.|Confirmer le compte|Choisis un nouveau mot de passe|Tu as demandé un nouveau mot de passe. Clique sur le bouton pour en choisir un.|Choisir un mot de passe|Ce n’était pas toi ? Alors tu n’as rien à faire.
+de|Chesselot|Bestätige dein Konto|Willkommen! Klicke auf den Knopf, um dein Konto zu bestätigen. Danach kannst du dich anmelden.|Konto bestätigen|Wähle ein neues Passwort|Du hast ein neues Passwort angefordert. Klicke auf den Knopf, um eines zu wählen.|Neues Passwort wählen|Das warst du nicht? Dann musst du nichts tun.
+pt|Chesselot|Confirme a sua conta|Que bom ter você aqui! Clique no botão para confirmar a sua conta. Depois é só entrar.|Confirmar conta|Escolha uma nova senha|Você pediu uma nova senha. Clique no botão para escolher.|Escolher nova senha|Não foi você? Então não precisa fazer nada.
+tr|Chesselot|Hesabını onayla|Hoş geldin! Hesabını onaylamak için düğmeye tıkla. Sonra giriş yapabilirsin.|Hesabı onayla|Yeni bir şifre seç|Yeni bir şifre istedin. Seçmek için düğmeye tıkla.|Yeni şifre seç|Bunu sen istemedin mi? O zaman hiçbir şey yapmana gerek yok.
+sw|Chesselot|Thibitisha akaunti yako|Karibu! Bofya kitufe ili kuthibitisha akaunti yako. Kisha unaweza kuingia.|Thibitisha akaunti|Chagua nenosiri jipya|Umeomba nenosiri jipya. Bofya kitufe ili kulichagua.|Chagua nenosiri jipya|Hukuomba hili? Basi huhitaji kufanya chochote.
+ar|Chesselot|أكّد حسابك|أهلًا بك! اضغط على الزر لتأكيد حسابك، وبعدها يمكنك تسجيل الدخول.|تأكيد الحساب|اختر كلمة مرور جديدة|طلبتَ كلمة مرور جديدة. اضغط على الزر لاختيارها.|اختيار كلمة مرور جديدة|لم تطلب ذلك؟ إذن لا داعي لفعل أي شيء.
+zh|Chesselot|确认你的账号|欢迎！点击按钮确认你的账号，然后就可以登录了。|确认账号|设置新密码|你申请了新密码。点击按钮进行设置。|设置新密码|不是你本人申请的？那就不用理会这封邮件。
+yue|Chesselot|確認你嘅帳戶|歡迎！撳個掣確認你嘅帳戶，之後就可以登入。|確認帳戶|設定新密碼|你申請咗新密碼。撳個掣嚟設定。|設定新密碼|唔係你申請嘅？咁就唔使理呢封電郵。
+in|Chess Mahal|Confirm your account|Welcome! Click the button to confirm your account. Then you can sign in.|Confirm account|Choose a new password|You asked for a new password. Click the button to choose one.|Choose new password|Didn’t ask for this? Then you don’t need to do anything.
+hi|Chess Mahal|अपना खाता पक्का करो|स्वागत है! अपना खाता पक्का करने के लिए बटन दबाओ। फिर तुम लॉग इन कर सकते हो।|खाता पक्का करो|नया पासवर्ड चुनो|तुमने नया पासवर्ड माँगा है। चुनने के लिए बटन दबाओ।|नया पासवर्ड चुनो|यह तुमने नहीं माँगा? तो कुछ करने की ज़रूरत नहीं।
+ta|Chess Mahal|உன் கணக்கை உறுதிசெய்|வரவேற்கிறோம்! உன் கணக்கை உறுதிசெய்ய பொத்தானை அழுத்து. பிறகு நீ உள்நுழையலாம்.|கணக்கை உறுதிசெய்|புதிய கடவுச்சொல்லைத் தேர்ந்தெடு|நீ புதிய கடவுச்சொல் கேட்டிருக்கிறாய். தேர்ந்தெடுக்க பொத்தானை அழுத்து.|புதிய கடவுச்சொல்|இதை நீ கேட்கவில்லையா? அப்படியென்றால் எதுவும் செய்ய வேண்டாம்.
+te|Chess Mahal|నీ ఖాతాను నిర్ధారించు|స్వాగతం! నీ ఖాతాను నిర్ధారించడానికి బటన్ నొక్కు. తర్వాత లాగిన్ కావచ్చు.|ఖాతాను నిర్ధారించు|కొత్త పాస్‌వర్డ్ ఎంచుకో|నువ్వు కొత్త పాస్‌వర్డ్ అడిగావు. ఎంచుకోవడానికి బటన్ నొక్కు.|కొత్త పాస్‌వర్డ్ ఎంచుకో|ఇది నువ్వు అడగలేదా? అయితే ఏమీ చేయనక్కర్లేదు.
+bn|Chess Mahal|তোমার অ্যাকাউন্ট নিশ্চিত করো|স্বাগতম! অ্যাকাউন্ট নিশ্চিত করতে বোতামে চাপ দাও। তারপর লগ ইন করতে পারবে।|অ্যাকাউন্ট নিশ্চিত করো|নতুন পাসওয়ার্ড বেছে নাও|তুমি নতুন পাসওয়ার্ড চেয়েছ। বেছে নিতে বোতামে চাপ দাও।|নতুন পাসওয়ার্ড বেছে নাও|তুমি এটা চাওনি? তাহলে কিছু করতে হবে না।
+mr|Chess Mahal|तुझं खातं निश्चित कर|स्वागत आहे! तुझं खातं निश्चित करण्यासाठी बटण दाब. मग लॉग इन करता येईल.|खातं निश्चित कर|नवीन पासवर्ड निवड|तू नवीन पासवर्ड मागितला आहेस. निवडण्यासाठी बटण दाब.|नवीन पासवर्ड निवड|हे तू मागितलं नाहीस? मग काहीच करायची गरज नाही.`.split('\n').map(r=>{const a=r.split('|');if(a.length!==9)throw Error(a[0]+' '+a.length);return a});
+const TAAL={yue:'zh-HK',zh:'zh-Hans',in:'en-IN'},blok=(r,i)=>`<div lang="${TAAL[r[0]]||r[0]}"${r[0]==='ar'?' dir="rtl"':''}><h2 style="color:#123a6b">${r[i]}</h2><p>${r[i+1]}</p><p><a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:12px 22px;background:#123a6b;color:#ffffff;border-radius:8px;text-decoration:none;font-weight:bold">${r[i+2]}</a></p><p style="color:#666666;font-size:13px">${r[8]}</p><p>♞ ${r[1]}</p></div>`;
+const kies=(f,rest)=>'{{ $t := printf "%v" .Data.taal }}'+T.map((r,n)=>`{{ ${n?'else if':'if'} eq $t "${r[0]}" }}${f(r)}`).join('')+`{{ else }}${rest}{{ end }}`;
+fs.mkdirSync(new URL('mail/',import.meta.url),{recursive:true});
+for(const [naam,i] of [['account-bevestigen',2],['wachtwoord-herstellen',5]]){
+ const [nl,en]=T,w=(f,s)=>fs.writeFileSync(new URL('mail/'+naam+f,import.meta.url),s+'\n');
+ w('-onderwerp.txt',kies(r=>r[i],en[i]+' · '+nl[i]));
+ w('-inhoud.html','<div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.5;max-width:520px">\n'+kies(r=>'\n'+blok(r,i)+'\n','\n'+blok(en,i)+'\n<hr>\n'+blok(nl,i)+'\n')+'\n</div>');
+}
+console.log('mails klaar');
