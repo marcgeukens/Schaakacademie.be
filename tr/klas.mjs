@@ -48,19 +48,23 @@ const GEV=()=>[[T.niveaus[4],BOEK.ms.map((_,i)=>'ms:'+i)],[T.niveaus[3],[...[16,
 const THEMA=['materiaal','dreiging','veilig'].reduce((o,x)=>(o[x]='vision',o),{verdedigen:'defense',mat:'mate',vork:'fork',aftrek:'fork',spies:'pin',lokken:'mate2',bewaker:'mate2',tussen:'mate2',rij:'mate2',aanval:'mate2',eind:'endgame'});
 const deel=(m,n)=>{const l=BOEK.thema[m].l,g=Math.floor(l.length/4);return l.slice(n*g,n===3?l.length:(n+1)*g)};
 const kiesUit=(l,n)=>{const k=[...l];for(let i=k.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[k[i],k[j]]=[k[j],k[i]]}return k.slice(0,n)};
-const oefVraag=o=>({k:'vraag',fen:o.f,prompt:o.p,goed:o.a,why:o.e});
+const oefVraag=o=>({k:'vraag',fen:o.f,prompt:o.p,goed:o.a,why:o.e,reeks:{f:o.f,z:o.r||[o.a[0]],n:0}});
 function lesTitel(code){const [s,a,b]=code.split(':');return s==='eigen'?eigenLes(a)?.t||'':s==='les'?BOEK.les[a].t:s==='ms'?BOEK.ms[a].t:s==='th'?BOEK.thema[a].t+' '+['I','II','III','IV'][b]:(BOEK.opening[a].g?BOEK.opening[a].g+': ':'')+BOEK.opening[a].t}
 function lesStappen(code,vorige){
  const [s,a,b]=code.split(':'),st=[];if(s==='eigen')return (eigenLes(a)?.s||[]).map(eigenStap);
  if(vorige){const [vs,va,vb]=vorige.split(':');const v=vs==='les'?kiesUit(BOEK.les[va].v.filter(x=>x.a||x.c),2).map(itemVraag):vs==='th'?kiesUit(deel(va,+vb),2).map(oefVraag):kiesUit(deel('vision',1),2).map(oefVraag);st.push(...v.map(x=>({...x,op:1})))}
  if(s==='les'){const L=BOEK.les[a];st.push({k:'uitleg',titel:L.t,tekst:L.i,fen:L.v.find(x=>x.f)?.f||BEGIN});st.push(...L.v.map(itemVraag));const th=THEMA[L.id];if(th)st.push({k:'race',th,deel:0});else st.push({k:'zelf',les:a});if(L.id==='pion')st.push({k:'duo',pion:1});st.push({k:'slot',tekst:L.r,fen:L.v.find(x=>x.f)?.f||BEGIN})}
- if(s==='ms'){const M=BOEK.ms[a];st.push({k:'uitleg',titel:M.t,tekst:M.i,fen:M.v[0].f},...M.v.map(x=>({k:'vraag',fen:x.f,prompt:T.welke,goed:x.a,why:x.e})),{k:'duo'},{k:'slot',tekst:M.r,fen:M.v[0].f})}
+ if(s==='ms'){const M=BOEK.ms[a];st.push({k:'uitleg',titel:M.t,tekst:M.i,fen:M.v[0].f},...M.v.map(x=>({k:'vraag',fen:x.f,prompt:T.welke,goed:x.a,why:x.e,reeks:{f:x.f,z:x.r,n:0}})),{k:'duo'},{k:'slot',tekst:M.r,fen:M.v[0].f})}
  if(s==='th'){const M=BOEK.thema[a],l=deel(a,+b),v=kiesUit(l,5);st.push({k:'uitleg',titel:M.t,tekst:M.h.join(' ')||M.s,fen:v[0].f});st.push(...v.map(oefVraag),{k:'race',th:a,deel:+b},{k:'slot',tekst:M.tip,fen:v[4].f})}
- if(s==='op'){const O=BOEK.opening[a];st.push({k:'uitleg',titel:O.t,tekst:O.d+' '+O.p,fen:BEGIN});let p=parse(BEGIN);O.l.forEach(([z,why,ook],i)=>{const m=legal(p).find(m=>code_(m)===z),f=fen4(p),n=play(p,m);if(p.c===O.w&&i>1&&i%2===(O.w==='w'?0:1))st.push({k:'vraag',fen:f,prompt:T.welke,goed:[z,...ook||[]],why});else st.push({k:'uitleg',titel:O.t,tekst:why,fen:fen4(n),laatst:[m.f,m.t]});p=n});st.push({k:'duo'},{k:'slot',tekst:O.p,fen:fen4(p)})}
+ if(s==='op'){const O=BOEK.opening[a];st.push({k:'uitleg',titel:O.t,tekst:O.d+' '+O.p,fen:BEGIN});let p=parse(BEGIN);const heel=O.l.map(x=>x[0]);O.l.forEach(([z,why,ook],i)=>{const m=legal(p).find(m=>code_(m)===z),f=fen4(p),n=play(p,m);if(p.c===O.w&&i>1&&i%2===(O.w==='w'?0:1))st.push({k:'vraag',fen:f,prompt:T.welke,goed:[z,...ook||[]],why,reeks:{f:BEGIN,z:heel.slice(0,i+1),n:i}});else st.push({k:'uitleg',titel:O.t,tekst:why,fen:fen4(n),laatst:[m.f,m.t],reeks:{f:BEGIN,z:heel.slice(0,i+1),n:i+1}});p=n});st.push({k:'duo'},{k:'slot',tekst:O.p,fen:fen4(p),reeks:{f:BEGIN,z:heel,n:heel.length}})}
  return st;
 }
 const code_=m=>code(m),fen4=s=>fen(s).split(' ').slice(0,4).join(' ');
-const itemVraag=x=>({k:'vraag',fen:x.f||BEGIN,prompt:x.p,goed:x.a||null,keuze:x.c||null,juist:x.j,why:x.w});
+const itemVraag=x=>({k:'vraag',fen:x.f||BEGIN,prompt:x.p,goed:x.a||null,keuze:x.c||null,juist:x.j,why:x.w,...(x.a?.[0]?.length>2?{reeks:{f:x.f||BEGIN,z:[x.a[0]],n:0}}:{})});
+/* Een reeks zetten naspelen: f = begin, z = zetten, n = hoeveel er al gespeeld zijn, b = waar de vraag begon. */
+const reeksStand=r=>{let q=veilig(r.f),l=[];for(const z of (Array.isArray(r.z)?r.z:[]).slice(0,Math.max(0,r.n|0))){const m=legal(q).find(m=>code(m)===z);if(!m)break;q=play(q,m);l=[m.f,m.t]}return {q,l}};
+/* Onder elk bord: wie is er aan zet? */
+const beurt=q=>'<p class="kl-beurt '+q.c+'"><i aria-hidden="true"></i>'+esc(q.c==='w'?D.wit:D.zwart)+'</p>';
 /* ---- eigen lessen: enkel op dit toestel, per klas, zonder account en zonder namen van leerlingen ---- */
 const MK='schaakklas-mijn',mijn=()=>{const m=haal(MK,localStorage)||{};return {klassen:[],nu:'',lessen:[],log:{},...m}},mijnOp=f=>{const m=mijn();f(m);slaOp(MK,m,localStorage);return m},eigenLes=id=>mijn().lessen.find(x=>x.id===id);
 const mijnLessen=()=>{const m=mijn();return m.lessen.filter(x=>!x.k||!m.nu||x.k===m.nu)};
@@ -160,8 +164,8 @@ const MAX=35;let zt=0,lt=0;const zendStraks=()=>{if(!zt)zt=setTimeout(()=>{zt=0;
 const nieuwNr=()=>Math.random().toString(36).slice(2,8);
 function toonStap(i){
  K.apart=null;K.i=i;const s=K.stappen[i];K.ant.clear();K.undo=[];K.teken='zet';kiesT=null;
- K.scherm=!s?{k:'wacht'}:s.k==='uitleg'?{k:'bord',fen:s.fen,laatst:s.laatst||[],titel:s.titel,tekst:s.tekst,pijl:s.pijl||[],kleur:s.kleur||[]}:s.k==='vraag'?{k:'vraag',x:nieuwNr(),fen:s.fen,prompt:s.prompt,keuze:s.keuze,tik:!!s.goed&&s.goed[0].length===2,op:s.op}
-  :s.k==='race'?{k:'klaar',th:s.th,deel:s.deel}:s.k==='zelf'?{k:'zelf',les:s.les}:s.k==='duo'?{k:'duoklaar',...(s.pion?{pion:1}:{})}:{k:'bord',fen:s.fen,titel:T.slot,tekst:s.tekst+' '+T.buur,slot:1};
+ K.scherm=!s?{k:'wacht'}:s.k==='uitleg'?{k:'bord',fen:s.fen,laatst:s.laatst||[],titel:s.titel,tekst:s.tekst,pijl:s.pijl||[],kleur:s.kleur||[],...(s.reeks?{reeks:s.reeks}:{})}:s.k==='vraag'?{k:'vraag',x:nieuwNr(),fen:s.fen,prompt:s.prompt,keuze:s.keuze,tik:!!s.goed&&s.goed[0].length===2,op:s.op}
+  :s.k==='race'?{k:'klaar',th:s.th,deel:s.deel}:s.k==='zelf'?{k:'zelf',les:s.les}:s.k==='duo'?{k:'duoklaar',...(s.pion?{pion:1}:{})}:{k:'bord',fen:s.fen,titel:T.slot,tekst:s.tekst+' '+T.buur,slot:1,...(s.reeks?{reeks:s.reeks}:{})};
  zend();leraar();
 }
 /* Zijbord: midden in een les iets tonen op dit bord of op een leeg bord. De stap en de antwoorden blijven bewaard. */
@@ -208,11 +212,13 @@ let kiesT=null;
 const knop=(id,t,c='')=>'<button type="button" id="'+id+'" class="kl-knop '+c+'">'+t+'</button>';
 const bezig=a=>{document.body.classList.toggle('bezig',a);if(a)document.body.classList.remove('scan')};
 function leraar(){
- if(!K)return;bezig(true);const s=K.scherm,st=K.stappen[K.i],pos=veilig(s.fen||BEGIN),l=actief(),link=location.origin+location.pathname+'#k'+K.code+'.'+K.vinger,open=el.querySelector('details[open]')?.id,antw=[...K.ant].filter(([id])=>K.leden.has(id));
+ if(!K)return;bezig(true);const s=K.scherm,st=K.stappen[K.i];let pos=veilig(s.fen||BEGIN),l=actief(),link=location.origin+location.pathname+'#k'+K.code+'.'+K.vinger,open=el.querySelector('details[open]')?.id,antw=[...K.ant].filter(([id])=>K.leden.has(id));
  let bord='',paneel='';
  if(['bord','vraag'].includes(s.k)){
   const legaal=s.k==='bord'&&K.teken==='zet'&&kiesT!==null?legal(pos).filter(m=>m.f===kiesT).map(m=>m.t):[],goed=s.toon?(s.goed||[]).flatMap(g=>[idx(g),...(g.length>2?[idx(g.slice(2))]:[])]):[];
-  bord=bordHTML(pos,{kies:kiesT,doel:legaal,laatst:s.laatst||[],kleur:s.kleur||[],pijl:[...(s.pijl||[]),...(s.toon&&s.goed?.[0]?.length>2?[[idx(s.goed[0]),idx(s.goed[0].slice(2))]]:[])],goed,kant:s.k==='vraag'&&pos.c==='b'&&!s.tik&&!s.keuze?'b':'w'});
+  const na_=s.k==='vraag'&&s.toon&&s.reeks?reeksStand(s.reeks):null,ver=na_&&s.reeks.n!==s.reeks.b;if(na_)pos=na_.q;
+  bord=bordHTML(pos,{kies:kiesT,doel:legaal,laatst:ver?na_.l:s.laatst||[],kleur:s.kleur||[],pijl:[...(s.pijl||[]),...(!ver&&s.toon&&s.goed?.[0]?.length>2?[[idx(s.goed[0]),idx(s.goed[0].slice(2))]]:[])],goed:ver?[]:goed,kant:s.k==='vraag'&&veilig(s.fen).c==='b'&&!s.tik&&!s.keuze?'b':'w'});
+  bord+='<div class="kl-onder">'+(s.tik?'':beurt(pos))+(s.reeks&&(s.toon||s.k==='bord')?'<div class="kl-reeks" role="group">'+[['0','⏮',T.begin],['-','◀',T.vorige],['+','▶',T.volgende],['9','⏭',T.klaar]].map(([d,i,t])=>'<button type="button" data-reeks="'+d+'" aria-label="'+esc(t)+'"'+((/[0-]/.test(d)?s.reeks.n<1:s.reeks.n>=s.reeks.z.length)?' disabled':'')+'>'+i+'</button>').join('')+'<span>'+s.reeks.n+' / '+s.reeks.z.length+'</span></div>':'')+'</div>';
   if(s.k==='bord')bord+='<div class="kl-werk">'+knop('kZet','♞ '+T.zet,K.teken==='zet'?'aan':'')+knop('kPijl','➜ '+T.pijl,K.teken==='pijl'?'aan':'')+knop('kZetop','♙ '+T.stelop,K.teken==='zetop'?'aan':'')+knop('kTerug','↶ '+T.terug)+knop('kBegin',T.begin)+knop('kLeeg',T.leeg)+'</div>'
    +(K.teken==='zetop'?'<div class="kl-bank">'+['K','Q','R','B','N','P','k','q','r','b','n','p'].map(c=>'<button type="button" data-bank="'+c+'" class="'+(K.bank===c?'aan':'')+'">'+stuk(c)+'</button>').join('')+'<button type="button" data-bank="x" class="'+(K.bank==='x'?'aan':'')+'">✕</button><button type="button" id="kBeurt">'+(pos.c==='w'?D.wit:D.zwart)+'</button></div>':'');
  }else if(s.k==='race'){
@@ -264,7 +270,8 @@ function bindLeraar(pos){
   if(K.teken==='pijl'){if(kiesT===null){kiesT=i;return leraar()}const a=kiesT;if(a===i){const k=s.kleur||[];return wijzig({kleur:k.includes(i)?k.filter(x=>x!==i):[...k,i]})}const p=s.pijl||[],zelfde=p.findIndex(x=>x[0]===a&&x[1]===i);return wijzig({pijl:zelfde>=0?p.filter((_,j)=>j!==zelfde):[...p,[a,i]].slice(-12)})}
   const m=kiesT===null?[]:legal(pos).filter(m=>m.f===kiesT&&m.t===i);if(m.length){const z=m.find(x=>x.p==='Q')||m[0],n=play(pos,z);return wijzig({fen:fen4(n),laatst:[z.f,z.t],pijl:[],kleur:[]})}
   if(!pos.b[i])kiesT=null;else if(color(pos.b[i])!==pos.c){/* de leraar mag ook met de andere kleur laten zien */const f=s.fen.split(' ');f[1]=color(pos.b[i]);f[3]='-';s.fen=f.join(' ');kiesT=i}else kiesT=kiesT===i?null:i;leraar()});
- op('kAntw',()=>{const st=K.stappen[K.i]||{};if(!s.eigen&&(st.goed||st.keuze)){const a=[...K.ant].filter(([id])=>K.leden.has(id));if(a.length)K.rap=[...K.rap,{l:lesTitel(K.les),p:st.prompt,n:a.length,j:a.filter(([,z])=>st.keuze?+z===st.juist:st.goed.includes(z)).length}].slice(-200)}Object.assign(s,{toon:1,goed:s.eigen?null:st.goed||null,juist:st.juist,why:s.eigen?'':st.why||''});zend();leraar()});
+ op('kAntw',()=>{const st=K.stappen[K.i]||{};if(!s.eigen&&(st.goed||st.keuze)){const a=[...K.ant].filter(([id])=>K.leden.has(id));if(a.length)K.rap=[...K.rap,{l:lesTitel(K.les),p:st.prompt,n:a.length,j:a.filter(([,z])=>st.keuze?+z===st.juist:st.goed.includes(z)).length}].slice(-200)}Object.assign(s,{toon:1,goed:s.eigen?null:st.goed||null,juist:st.juist,why:s.eigen?'':st.why||'',...(!s.eigen&&st.reeks?{reeks:{...st.reeks,b:st.reeks.n}}:{})});zend();leraar()});
+ el.querySelectorAll('[data-reeks]').forEach(b=>b.onclick=()=>{const r=s.reeks,d=b.dataset.reeks,n=d==='0'?0:d==='9'?r.z.length:Math.max(0,Math.min(r.z.length,r.n+(d==='+'?1:-1)));s.reeks={...r,n};if(s.k==='bord'){const x=reeksStand(s.reeks);s.fen=fen4(x.q);s.laatst=x.l;s.pijl=[];s.kleur=[]}zend();leraar();el.querySelector('[data-reeks="'+d+'"]')?.focus({preventScroll:true})});
  op('kVraag',()=>{K.ant.clear();K.scherm={k:'vraag',x:nieuwNr(),fen:s.fen,prompt:T.welke,eigen:1};zend();leraar()});
  op('kVorige',()=>K.i>0?toonStap(K.i-1):null);op('kVolgende',()=>toonStap(K.i+1));op('kKlaar',()=>{K.apart=null;K.les=null;K.stappen=[];K.scherm={k:'wacht'};zend();leraar()});
  el.querySelectorAll('[data-stap]').forEach(b=>b.onclick=()=>toonStap(+b.dataset.stap));el.querySelectorAll('[data-niv]').forEach(b=>b.onclick=()=>{K.niveau=+b.dataset.niv;leraar();const d=$('#kdLes');if(d)d.open=true});
@@ -309,7 +316,7 @@ async function vanLeraar(m){
   if(x.w?.includes(L.id)){slaOp('schaakklas-ik',null,localStorage);L.lijn.sluit();clearInterval(L.puls);L.s={k:'dicht'};return leerling()}
   if(x.v?.includes(L.id)){if(L.s?.k!=='vol'){L.s={k:'vol'};leerling()}return}
   if(x.n<=L.n&&L.n-x.n<50)return;L.n=x.n;await data();const s=x.s,zelfde=L.s&&JSON.stringify(L.s)===JSON.stringify(s),vorig=L.s;L.s=s;if(zelfde)return;
-  if(s.k==='vraag'&&vorig?.x!==s.x){const a=haal('schaakklas-ant');L.ant=a?.x===s.x?a.a:'';L.kies=null}if(s.k==='vraag'&&s.toon&&goedOp(s))feest();
+  if(s.k==='vraag'&&vorig?.x!==s.x){const a=haal('schaakklas-ant');L.ant=a?.x===s.x?a.a:'';L.kies=null}if(s.k==='vraag'&&s.toon&&!(vorig?.x===s.x&&vorig.toon)&&goedOp(s))feest();
   if(s.k==='race'&&L.race?.x!==s.x){const oud=haal('schaakklas-race');L.race=oud?.x===s.x?oud:{x:s.x,i:0,p:0,eind:Date.now()+Math.min(s.duur,Math.max(5000,s.eind-Date.now()))};L.kies=null;nieuweRace()}
   if(s.k==='duo'&&s.t&&vorig?.x!==s.x){const u=haal('schaakklas-uit');L.uit=u?.x===s.x?u:null}
   if(s.k==='pauze'&&L.p?.x!==s.x)L.p={x:s.x,spel:'',wil:'',n:0,eind:s.eind?Date.now()+Math.min(s.duur,Math.max(3000,s.eind-Date.now())):0};if(s.k==='pauzeklaar'&&s.som)feest();
@@ -338,10 +345,10 @@ addEventListener('message',e=>{if(e.origin===location.origin&&L?.s?.k==='pauze'&
 function leerling(){
  if(!L)return;if(L.s?.k==='pauze'&&L.p){bezig(true);return pauzeScherm()}stopSpel?.();stopSpel=null;if(L.s?.k==='duo'&&!L.s.t&&L.s.p[L.id]&&el.querySelector('[data-duokamer]')?.dataset.duokamer===L.s.p[L.id][0])return;bezig(true);const s=L.s,ik='<div class="kl-ik"><img src="'+prent(mij.f)+'" alt=""><strong>'+esc(heet(mij))+'</strong></div>';let h='';
  if(!s)h='<div class="kl-vak midden"><p class="kl-groot">'+(DRUK?drukTekst():Date.now()-L.sinds>6500?T.nietgevonden:T.zoek)+'</p>'+(Date.now()-L.sinds>6500?knop('lOpnieuw',T.andere,'hoofd'):'')+'</div>';
- else if(s.k==='bord'){h='<div class="kl-links">'+bordHTML(veilig(s.fen),{laatst:(s.laatst||[]).filter(nr),kleur:(s.kleur||[]).filter(nr),pijl:(s.pijl||[]).filter(p=>nr(p[0])&&nr(p[1]))})+'</div><div class="kl-rechts"><section class="kl-vak">'+(s.titel?'<h2>'+esc(s.titel)+'</h2>':'')+'<p class="kl-groot">'+esc(s.tekst||T.kijk)+'</p></section>'+ik+'</div>'}
+ else if(s.k==='bord'){h='<div class="kl-links">'+bordHTML(veilig(s.fen),{laatst:(s.laatst||[]).filter(nr),kleur:(s.kleur||[]).filter(nr),pijl:(s.pijl||[]).filter(p=>nr(p[0])&&nr(p[1]))})+'<div class="kl-onder">'+beurt(veilig(s.fen))+'</div></div><div class="kl-rechts"><section class="kl-vak">'+(s.titel?'<h2>'+esc(s.titel)+'</h2>':'')+'<p class="kl-groot">'+esc(s.tekst||T.kijk)+'</p></section>'+ik+'</div>'}
  else if(s.k==='vraag'){
-  const p0=veilig(s.fen),z=L.ant,af=s.toon,mz=!af&&z.length>2?legal(p0).find(m=>code(m)===z):null,p=mz?{...play(p0,mz),c:p0.c}:p0,doel=!af&&!mz&&L.kies!==null&&!s.tik?legal(p).filter(m=>m.f===L.kies).map(m=>m.t):[],goed=af?(s.goed||[]).flatMap(g=>[idx(g),...(g.length>2?[idx(g.slice(2))]:[])]):[];
-  h='<div class="kl-links">'+bordHTML(p,{kies:L.kies,doel,kleur:z&&!s.keuze?[idx(z),...(z.length>2?[idx(z.slice(2))]:[])]:[],pijl:z.length>2?[[idx(z),idx(z.slice(2))]]:[],goed,kant:p.c==='b'&&!s.tik&&!s.keuze?'b':'w'})+'</div><div class="kl-rechts"><section class="kl-vak"><h2>'+(s.op?T.opfris:T.vraag)+'</h2><p class="kl-groot">'+esc(s.prompt)+'</p>'
+  const p0=veilig(s.fen),nw=s.toon&&s.reeks?reeksStand(s.reeks):null,ver=nw&&s.reeks.n!==s.reeks.b,z=L.ant,af=s.toon,mz=!af&&z.length>2?legal(p0).find(m=>code(m)===z):null,p=ver?nw.q:mz?{...play(p0,mz),c:p0.c}:p0,doel=!af&&!mz&&L.kies!==null&&!s.tik?legal(p).filter(m=>m.f===L.kies).map(m=>m.t):[],goed=af?(s.goed||[]).flatMap(g=>[idx(g),...(g.length>2?[idx(g.slice(2))]:[])]):[];
+  h='<div class="kl-links">'+bordHTML(p,{laatst:ver?nw.l:[],kies:L.kies,doel,kleur:!ver&&z&&!s.keuze?[idx(z),...(z.length>2?[idx(z.slice(2))]:[])]:[],pijl:!ver&&z.length>2?[[idx(z),idx(z.slice(2))]]:[],goed:ver?[]:goed,kant:p0.c==='b'&&!s.tik&&!s.keuze?'b':'w'})+(s.tik?'':'<div class="kl-onder">'+beurt(p)+'</div>')+'</div><div class="kl-rechts"><section class="kl-vak"><h2>'+(s.op?T.opfris:T.vraag)+'</h2><p class="kl-groot">'+esc(s.prompt)+'</p>'
    +(s.keuze?'<div class="kl-kiezen">'+s.keuze.map((c,i)=>'<button type="button" data-keuze="'+i+'" class="'+(z===String(i)?'aan':'')+(af&&i===s.juist?' goed':'')+'"'+(af?' disabled':'')+'>'+esc(c)+'</button>').join('')+'</div>':'')
    +'<p class="kl-staat '+(af?(s.goed||s.keuze?goedOp(s)?'goed':'fout':''):z?'weg':'')+'">'+(af?(s.goed||s.keuze?(goedOp(s)?T.juist:T.fout):T.kijk):z?T.verstuurd:T.denk)+'</p>'+(!af&&z&&!s.keuze?knop('lTerug','↶ '+T.terug):'')+(af&&s.why?'<p>'+esc(s.why)+'</p>':'')+'</section>'+ik+'</div>';
  }else if(s.k==='race'&&L.race){

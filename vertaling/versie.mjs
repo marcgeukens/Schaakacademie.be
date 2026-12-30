@@ -1,12 +1,15 @@
 /* Geeft elk script en stijlblad een versienummer op basis van de inhoud (…?v=1a2b3c4d). Zo gebruikt een browser na een update
    nooit een oud bestand bij een nieuwe pagina. Draait als laatste stap, na alle bouwscripts, en past ook de CSP-code aan. */
 import fs from 'node:fs';import {createHash} from 'node:crypto';import {TALEN} from './talen.mjs';
-import {werkSeoBij} from './seo.mjs';
+import {werkSeoBij} from './seo.mjs';import {ingang,INGANGSTIJL} from './build-rijk.mjs';
 const R=new URL('../',import.meta.url).pathname,rd=f=>fs.readFileSync(f,'utf8'),h=t=>createHash('sha256').update(t).digest('hex').slice(0,8),sha=t=>'sha256-'+createHash('sha256').update(t).digest('base64');
 /* Balk naar de schaakklas op de startpagina, onder de puzzel van de dag. */
 const X=JSON.parse(rd(R+'vertaling/uitleg.json')),balk=(s,taal)=>{const L=X[taal],pad='./'+(taal==='nl'?L.dir:L.dir.split('/').slice(1).join('/'))+L.klas.s+'.html',[a,b]=L.klas.balk;
- s=s.replace(/<a class="klas-strip"[\s\S]*?<\/a>/g,'');let n=0;s=s.replace(/<a class="day-strip"[\s\S]*?<\/a>/g,m=>{n++;return m+'<a class="klas-strip" href="'+pad+'"><b aria-hidden="true">✎</b><span><strong>'+a+'</strong><small>'+b+'</small></span><i aria-hidden="true">›</i></a>'});if(n!==2)throw Error('balk '+taal+' '+n);return s};
-const BALKSTIJL='<style id="klas-balk">.klas-strip{display:flex;align-items:center;gap:14px;margin:10px 0 0;padding:9px 18px;border:1px solid #c8973f88;border-radius:14px;background:#0b152499;color:#fff!important;text-decoration:none!important}.klas-strip:hover{border-color:#efbd59}.klas-strip b{width:30px;text-align:center;font-size:22px;line-height:1;color:#efbd59}.klas-strip strong{display:block;font-size:16px;color:#ffd98d}.klas-strip small{font-size:14px;color:#e8e4da}.klas-strip i{margin-inline-start:auto;font-size:24px;font-style:normal;color:#efbd59}[dir=rtl] .klas-strip i{transform:scaleX(-1)}</style>';
+ s=s.replace(/<a class="klas-strip"[\s\S]*?<\/a>/g,'');let n=0;s=s.replace(/<a class="day-strip"[\s\S]*?<\/a>/g,m=>{n++;return m+'<a class="klas-strip" href="'+pad+'"><b aria-hidden="true">✎</b><span><strong>'+a+'</strong><small>'+b+'</small></span><i aria-hidden="true">›</i></a>'});if(n!==2)throw Error('balk '+taal+' '+n);
+ /* Bovenaan de startpagina: de poort naar het rijk, waar die taal bestaat. */
+ const poort=ingang(taal),plek='<div class="club-home">';if(poort){s=s.replace(/<a class="rijk-poort"[\s\S]*?<\/a>/g,'');if(!s.includes("innerHTML='"+plek))throw Error('poort '+taal);s=s.replaceAll("innerHTML='"+plek,()=>"innerHTML='"+plek+poort)}
+ return s};
+const BALKSTIJL='<style id="klas-balk">'+INGANGSTIJL+'.klas-strip{display:flex;align-items:center;gap:14px;margin:10px 0 0;padding:9px 18px;border:1px solid #c8973f88;border-radius:14px;background:#0b152499;color:#fff!important;text-decoration:none!important}.klas-strip:hover{border-color:#efbd59}.klas-strip b{width:30px;text-align:center;font-size:22px;line-height:1;color:#efbd59}.klas-strip strong{display:block;font-size:16px;color:#ffd98d}.klas-strip small{font-size:14px;color:#e8e4da}.klas-strip i{margin-inline-start:auto;font-size:24px;font-style:normal;color:#efbd59}[dir=rtl] .klas-strip i{transform:scaleX(-1)}</style>';
 for(const [taal,,,map] of TALEN){const D=R+map;if(!fs.existsSync(D+'index.html'))continue;
  const v=(m,q,n)=>fs.existsSync(D+n)?q+'./'+n+'?v='+h(rd(D+n))+q:m,imp=t=>t.replace(/(from\s*)(['"])\.\/([\w-]+\.mjs)(?:\?v=[^'"]*)?['"]/g,(m,f,q,n)=>f+v(q+'./'+n+q,q,n));
  for(let i=0;i<3;i++)for(const f of fs.readdirSync(D).filter(f=>/^(beginners|cloud|openings|ridders|stockfish-client|lesspellen|config|engine)\.mjs$/.test(f))){const a=rd(D+f),b=imp(a);if(a!==b)fs.writeFileSync(D+f,b)}
@@ -15,6 +18,7 @@ for(const [taal,,,map] of TALEN){const D=R+map;if(!fs.existsSync(D+'index.html')
  p=p.split(sha(oud)).join(sha(nieuw)).replace('<script type="module">'+oud,()=>'<script type="module">'+nieuw).replace(/href="(\.\/)?([\w-]+\.css)(\?v=[^"]*)?"/g,(m,d='',n)=>fs.existsSync(D+n)?'href="'+d+n+'?v='+h(rd(D+n))+'"':m);
  p=p.replace(/<style id="klas-balk">[\s\S]*?<\/style>/,'').replace('</head>',()=>BALKSTIJL+'</head>');
  fs.writeFileSync(D+'index.html',p)}
+for(const f of ['rijk.html','en/realm.html'])if(fs.existsSync(R+f)){const D=R+(f.includes('/')?'en/':'');for(const n of ['rijk.mjs'])fs.writeFileSync(D+n,rd(D+n).replace(/(from\s*')\.\/(sleep\.mjs)(?:\?v=\w+)?'/g,(m,a,x)=>a+'./'+x+'?v='+h(rd(D+x))+"'"));fs.writeFileSync(R+f,rd(R+f).replace(/(src|href)="(rijk\.(?:mjs|css))(?:\?v=\w+)?"/g,(m,a,n)=>a+'="'+n+'?v='+h(rd(D+n))+'"'))}
 /* Elke site heeft haar eigen contactadres; de Nederlandse site houdt info@schaakacademie.be. Alle drie komen bij Marc aan. */
 const CHESSELOT_MAIL='info@chesselot.com',ADRES=/info@(?:schaakacademie\.be|chesselot\.com|chessmahal\.com)/g;
 const MAHAL=['in','hi','ta','bn','mr','te'],paginas=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?(/^(assets|vendor)$/.test(e.name)?[]:paginas(d+e.name+'/')):e.name.endsWith('.html')?[d+e.name]:[]);

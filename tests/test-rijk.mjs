@@ -1,0 +1,24 @@
+/* Het rijk van Chesselot: elke stelling, elk antwoord, elke route, elke relikwie en alle teksten in beide talen. */
+import fs from 'node:fs';import assert from 'node:assert';import {GEBIED,RELIK,KUNDE,TEKST,kiesTaal} from '../vertaling/rijk-inhoud.mjs';
+const R=new URL('../',import.meta.url).pathname,js=fs.readFileSync(R+'rijk.mjs','utf8'),a=js.slice(js.indexOf("const FILES='abcdefgh'"),js.indexOf('const $=s=>')),stuk=(n,e)=>{const i=js.indexOf(n);return js.slice(i,js.indexOf(e,i)).replace(/^export /,'')};
+const K=new Function(a+"const fen4=s=>fen(s).split(' ').slice(0,4).join(' ');"+stuk('const WAARDE=','/* Uitslag')+stuk('export function uitslag','async function denk')+stuk('export function route','/* =====')+';return {parse,legal,code,play,idx,inCheck,route,uitslag,fen4,type}')();
+const plat=(o,p='')=>o&&typeof o==='object'?Object.entries(o).flatMap(([k,v])=>plat(v,p+'.'+k)):[[p,o]];
+for(const o of [GEBIED,RELIK,KUNDE,TEKST]){const nl=plat(kiesTaal(o,'nl')),en=plat(kiesTaal(o,'en'));assert.deepEqual(nl.map(x=>x[0]),en.map(x=>x[0]));for(const [p,v] of [...nl,...en])assert(v!==undefined&&(v!==''||/\.r\.\d+\.1$/.test(p)),p)}
+assert.equal(GEBIED.length,10);assert.equal(RELIK.length,64);const soorten=new Set(),ids=new Set(),telbaar={},B=JSON.parse(fs.readFileSync(R+'klas.json','utf8')).thema;let n=0;
+const BANK=['vision','defense','mate','fork','pin','endgame','mate2','tactic'];
+const vraag=(g,s)=>{assert(TEKST&&s.b,g.id);if(s.k==='zeg'){assert(s.r.length);return}if(s.k==='bank'){assert(B[s.th].l.length>=s.n*3);soorten.add(s.th);return}if(s.k==='herhaal')return;
+ n++;assert(KUNDE[s.s],s.s);const id=g.id+':'+s.s+(s.id||'');assert(!ids.has(id),'dubbel '+id);ids.add(id);(telbaar[s.s]??=new Set()).add(id);soorten.add(s.s);
+ const p=s.f&&K.parse(s.f);if(s.f){assert.equal(p.b.length,64,s.f)}
+ if(s.k==='zet'){const l=K.legal(p),c=l.map(K.code);assert(s.a.length&&s.a.every(x=>c.includes(x)),id+s.a);assert(!K.inCheck({...p,c:p.c==='w'?'b':'w'}),id);if(/ladder|achterlijn/.test(s.s)||id==='marsh:patc'){const q=K.play(p,l.find(m=>K.code(m)===s.a[0]));assert(K.inCheck(q)&&!K.legal(q).length,id+' geen mat');assert.equal(l.filter(m=>{const q=K.play(p,m);return K.inCheck(q)&&!K.legal(q).length}).length,1,id+' meer dan één mat')}}
+ if(s.k==='pad'){const w=K.route(p,s.d.map(K.idx),s.m||9);assert(w.length,id+' geen route');if(s.m)assert(w.length<=s.m,id)}
+ if(s.k==='kies'){assert(s.c[s.j],id);if(s.s==='pat')assert.equal(K.legal(p).length,0,id)}
+ if(s.k==='veld')assert(s.d.every(x=>/^[a-h][1-8]$/.test(x)))};
+for(const g of GEBIED){for(const s of g.st)vraag(g,s);for(const h of g.her)typeof h==='string'?assert(B[h]):vraag(g,h);assert.equal(g.duel.f.length,4);for(const f of g.duel.f){const p=K.parse(f);assert.equal(p.c,'w',g.id);assert(K.legal(p).length>0&&!K.inCheck({...p,c:'b'}),g.id+f);assert.equal(K.uitslag([f],g.duel.doel),null,g.id)}
+ for(let l=0;l<4;l++)assert(g.st.filter(s=>!s.v||s.v.includes(l)).length>=4,g.id+l)}
+/* Geen enkele relikwie is onbereikbaar. */
+for(const [t,v] of RELIK){if(v.s)assert(BANK.includes(v.s)?v.n<=B[v.s].l.length*.4:(telbaar[v.s]?.size||0)>=v.n,t.nl);else assert(v.g||v.d?GEBIED.some(g=>g.id===(v.g||v.d)):v.x,t.nl)}
+/* Uitslagen: mat, pat, remise, promotie en opening. */
+const speel=(f,...z)=>{const l=[f];for(const x of z){const p=K.parse(l.at(-1)),m=K.legal(p).find(m=>K.code(m)===x);assert(m,x);l.push(K.fen4(K.play(p,m)))}return l};
+assert.equal(K.uitslag(speel('7k/8/5K2/6Q1/8/8/8/8 w - -','g5g7'),'mat').u,'w');assert.equal(K.uitslag(speel('7k/5K2/8/8/8/6Q1/8/8 w - -','g3g6'),'mat').r,'r_pat');assert.equal(K.uitslag(speel('8/P6k/8/8/8/8/8/K7 w - -','a7a8q'),'promo').u,'w');assert.equal(K.uitslag(speel('7k/P7/8/8/8/8/8/K7 w - -','a7a8r'),'dame').u,'w');assert.equal(K.uitslag(speel('8/P1k5/8/8/8/8/8/K7 w - -','a7a8q'),'dame').u,'w');assert.equal(K.uitslag(speel('8/Pk6/8/8/8/8/8/K7 w - -','a7a8q'),'dame'),null);
+assert.equal(K.uitslag(speel('7k/8/8/8/8/8/7p/K7 b - -','h2h1q'),'promo').u,'v');const heen=['g1f3','g8f6','f3g1','f6g8'];assert.equal(K.uitslag(speel('rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -',...heen,...heen),'mat').r,'r_drie');
+console.log('rijk ok',n,'opdrachten');
