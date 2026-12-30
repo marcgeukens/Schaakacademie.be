@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-29",
+   "section": "世界超快棋賽",
+   "title": "宋宇新首日領先",
+   "summary": "超快棋每盤得幾分鐘，諗嘢要快！中國棋手宋宇新10盤攞9分，喺女子組排第一。公開組就由美國棋手尼曼帶頭，13盤攞咗10½分。",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-29",
+   "section": "世界超快棋賽",
+   "title": "11歲博達娜連贏三位名將",
+   "summary": "落咗十盤，一盤都冇輸！11歲嘅英格蘭棋手博達娜·西瓦南丹首日攞到8½分，喺女子組排第二，淨係差宋宇新半分。佢仲贏咗三屆世界超快棋冠軍阿薩烏巴耶娃。",
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship"
+  },
   {
    "region": "world",
    "date": "2026-12-28",

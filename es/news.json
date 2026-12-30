@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-29",
+   "section": "Mundial de blitz",
+   "title": "Bodhana (11) vence a tres campeonas",
+   "summary": "¡Diez partidas y ninguna derrota! Bodhana Sivanandan, inglesa de 11 años, es segunda tras el primer día del Mundial femenino de blitz, con 8½ puntos. Entre otras, ganó a Bibisara Assaubayeva, tres veces campeona mundial de blitz.",
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-29",
+   "section": "Mundial de blitz",
+   "title": "Líderes sorpresa tras el primer día",
+   "summary": "En blitz solo tienes unos minutos: ¡hay que pensar rápido! El estadounidense Hans Niemann manda en el torneo abierto con 10½ puntos en 13 partidas. En el femenino lidera la china Song Yuxin, con 9 de 10. Ojo también con el turco Ediz Gurel: empezó el 45.º de la lista y comparte el segundo puesto.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+  },
   {
    "region": "world",
    "date": "2026-12-28",
