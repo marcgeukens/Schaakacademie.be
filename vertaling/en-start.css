@@ -1,11 +1,10 @@
 
 /* Chesselot (Engels): kasteel bij maanlicht achter de grote coach */
 body{background:#142040 radial-gradient(circle at 50% -10%,#2c4478 0,transparent 60%) no-repeat}
-.mahal-hero{background-color:#14264f;background-position:60% 100%}
+.mahal-hero{background-color:#14264f}
 .mahal-hero h1{text-shadow:0 3px 0 #0a1433,0 6px 18px #050b1c}.mahal-hero h1 em{color:#ffe09a}
 .nav-symbol{letter-spacing:0}
 #main .mahal-link{color:#b8c4e0}
-@media(max-width:720px){.mahal-hero{background-position:78% 100%}}
 
 /* Rustiger dan het Indiase paleis: zachte kleuren, goud als enige accent */
 .nav-symbol{font-family:inherit!important;color:#e6b557}

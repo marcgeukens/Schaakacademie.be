@@ -1,7 +1,7 @@
 /* Bouwt een taaleditie van Chesselot uit de Nederlandse bronbestanden: /fr, /de, /pt, /tr, /ar, …
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-taal.mjs fr
    Per taal: nl-XX.json (teksten), taal-XX.json (site, losse woorden, taalregels en samengestelde zinnen; nummers = plaats in hi-zinnen.mjs), chesselot-XX.css, XX-assets en XX-paginas. ω² of §² = tweede stuk of veld. */
-import fs from 'node:fs';import {startLijst,startWoorden,startStijl,SPELLETJES} from './start.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks,mahalTalen} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
+import fs from 'node:fs';import {eigenLetter} from './start.mjs';import {hofLijst,hofStijl,hofWoorden} from './hof.mjs';import {startLijst,startWoorden,startStijl,SPELLETJES} from './start.mjs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks,mahalTalen} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
 const L=process.argv[2],conf=new URL('taal-'+L+'.json',import.meta.url);if(!L||!fs.existsSync(conf))throw Error('onbekende taal');const T=JSON.parse(fs.readFileSync(conf,'utf8')),Z=T.zinnen;
 /* Een los woord in een vertaalde zin mag niet nog eens als Nederlands woord vertaald worden (Frans 'en' is geen Nederlands 'en'): U+E000 houdt het vast. */
 const vast=t=>t.replace(new RegExp("(['`}]\\s?)("+['van','en','de','op','een','was','bij','kan','ze','mijn','zet','zijn','aan','het','hij','uit','wit'].join('|')+")(?=\\s?['`$])",'g'),'$1\uE000$2');
@@ -61,14 +61,14 @@ function build(){
  let h=fs.readFileSync(R+'vertaling/bron.html','utf8');h=h.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
  const a=s.indexOf('function coachTalk(d,text){'),b=s.indexOf('function coachTalkAll(',a);
  s=patch(s,[
-  ...startLijst(L),
+  ...startLijst(L),...hofLijst(L,undefined,true),
   ...rij(P1,'A'),...rij(P2,'B'),...(T.kleur?[["side=c=>c==='w'?'Wit':'Zwart'","side=c=>c==='w'?'"+T.kleur[0]+"':'"+T.kleur[1]+"'"],["colorName=c=>c==='w'?'Wit':'Zwart'","colorName=c=>c==='w'?'"+T.kleur[0]+"':'"+T.kleur[1]+"'"],["side=d.human==='w'?'Zwart':'Wit'","side=d.human==='w'?'"+T.kleur[1]+"':'"+T.kleur[0]+"'"]]:[]),
   [/\/\^nl\[-_\]BE\/i/g,T.stem],[/\/\^nl\/i/g,T.stem],["esc=s=>String(s).replace(","esc=s=>esFix(s).replace("],[/^/,FIX+'\n'],  //["if(piece==='N')text=text.replace(/\\b([Dd])e paard/g,(_,c)=>c==='D'?'Het paard':'het paard').replace(/\\b([Dd])ie paard/g,'$1at paard').replace(/\\b(trouw|klein|onbewaakt|echt)e paard/g,'$1 paard');",""],
   ["'assets/bots/'","'../assets/bots/'"]
  ].filter(([x])=>true),'index.html');
  const a2=s.indexOf('function coachTalk(d,text){'),b2=s.indexOf('function coachTalkAll(',a2);s=s.slice(0,a2)+'/*COACH*/'+s.slice(b2);
  s=code(s).replace(/\uE000/g,'').replace('/*COACH*/',()=>coachEN);
- s=startWoorden(s,L,D);if(!T.merk&&L!=='fr')s=s.replace(/\n  \+newsLink\('https:\/\/blog\.frbe[^\n]*/,'').replace(/https:\/\/schaakbond\.nl\/spelers\/jeugd\/zoek-een-jeugdschaakclub\//,'https://directory.fide.com/list/member_federations/main').replace(/(newsLink\('https:\/\/directory\.fide\.com[^']*',)'[^']*'/,"$1'FIDE'");
+ s=hofWoorden(startWoorden(s,L,D),L);
  if(T.punt)s=s.replace("esc(bot.title)+'.</strong>","esc(bot.title)+'"+T.punt+"</strong>").replace("turn+'. '+","turn+'"+T.punt+" '+").replace("esc(progress)+'.</p>","esc(progress)+'"+T.punt+"</p>").replace("d.hintMove)+'. '","d.hintMove)+'"+T.punt+" '");
  s=s.replace(/(src=\\?"|src="|url\()assets\//g,'$1../assets/').replace(/\.\/vendor\/stockfish\/NOTICE/g,'../vendor/stockfish/NOTICE').replace(/\.\/leren-schaken\.html/g,'./'+T.map+'/').replace(/\.\/statistieken\.html/g,'../statistieken.html').replace(/\.\/wachtwoord\.html/g,'../wachtwoord.html');
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
@@ -90,7 +90,7 @@ function build(){
   .replace('<a href="./uitleg/">Schaakregels</a>','<a href="./'+T.map+'/">'+T.regels+'</a>').replace('./privacy.html">Privacy<','./privacy.html">'+T.privacy+'<').replace('info@schaakacademie.be">Contact<','info@schaakacademie.be">'+T.contact+'<');
  top=top.replace('content="Schaakacademie.be"','content="Chesselot"').replace('"name":"Schaakacademie.be"','"name":"Chesselot"').replace('content="Schaakacademie"','content="Chesselot"')
   .replace('src="../assets/schaakacademie-wapen.webp" width="1000" height="131" alt="schaakacademie.be"','src="../assets/chesselot-logo.webp" width="760" height="180" alt="Chesselot"')
-  .replace('</head>','<style id="chesselot-taal">'+fs.readFileSync(R+'vertaling/chesselot-'+L+'.css','utf8')+startStijl(L,T.H[0],fs.readFileSync(R+'vertaling/chesselot-'+L+'.css','utf8'))+'</style>\n</head>');
+  .replace('</head>','<style id="chesselot-taal">'+fs.readFileSync(R+'vertaling/chesselot-'+L+'.css','utf8')+startStijl(L,T.H[0],fs.readFileSync(R+'vertaling/chesselot-'+L+'.css','utf8'))+hofStijl({kasteel:L==='fr'?'loire':'kust',H:T.H[0],letter:eigenLetter(L,fs.readFileSync(R+'vertaling/chesselot-'+L+'.css','utf8'))})+'</style>\n</head>');
  s=s.replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chesselot</p>');
  const h2='sha256-'+crypto.createHash('sha256').update(s).digest('base64');top=top.replace(hash,h2);
  fs.writeFileSync(R+L+'/index.html',top+'<script type="module">'+s+'</script>'+end);

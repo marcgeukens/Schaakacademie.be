@@ -1,7 +1,7 @@
 /* Bouwt de Engelse site in /en uit de Nederlandse bronbestanden.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build.mjs
    Nieuwe Nederlandse zinnen zonder vertaling worden op het einde gemeld: zet ze in nl-en.json en bouw opnieuw. */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {hofLijst,hofStijl} from './hof.mjs';import {START,SPELLETJES,stijl} from './en-start.mjs';
+import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {hofLijst,hofStijl,clubs} from './hof.mjs';import {START,SPELLETJES,stijl} from './en-start.mjs';
 const R=new URL('../',import.meta.url).pathname,D=JSON.parse(fs.readFileSync(R+'vertaling/nl-en.json','utf8')),missing=new Map();
 const EN={pion:'pawn',paard:'knight',loper:'bishop',toren:'rook',dame:'queen',koning:'king'};
 const cap=t=>t[0].toUpperCase()+t.slice(1),piece=p=>p[0]<'a'?cap(EN[p.toLowerCase()]):EN[p];
@@ -92,7 +92,7 @@ function build(){
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
  {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://schaakacademie.be/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · Chess in Hindi</small></a></div>'`)}
  s=dagLinks(s,'en');
- const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
+ s=clubs(s,'en');const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64');
  h=zetTaal(h,'en');{const m2=/<script type="module">([\s\S]*?)<\/script>/.exec(h);m.index=m2.index}
  let top=h.slice(0,m.index),end=h.slice(m.index+m[0].length);top=dagLinks(top,'en');end=dagLinks(end,'en');
  top=top.replace(/'sha256-[^']+'/,"'"+hash+"'").replace('<html lang="nl">','<html lang="en">')
@@ -108,7 +108,7 @@ function build(){
   .replace('<a href="./uitleg/">Schaakregels</a>','<a href="./learn/">Chess rules</a>');
  top=top.replace('content="Schaakacademie.be"','content="Chesselot"').replace('"name":"Schaakacademie.be"','"name":"Chesselot"').replace('content="Schaakacademie"','content="Chesselot"')
   .replace('src="../assets/schaakacademie-wapen.webp" width="1000" height="131" alt="schaakacademie.be"','src="../assets/chesselot-logo.webp" width="760" height="180" alt="Chesselot"')
-  .replace('</head>','<style id="chesselot">'+fs.readFileSync(R+'vertaling/chesselot.css','utf8')+stijl(fs.readFileSync(R+'vertaling/chessmahal.css','utf8'))+fs.readFileSync(R+'vertaling/en-start.css','utf8')+hofStijl({hof:'assets/hof/'})+'</style>\n</head>');
+  .replace('</head>','<style id="chesselot">'+fs.readFileSync(R+'vertaling/chesselot.css','utf8')+stijl(fs.readFileSync(R+'vertaling/chessmahal.css','utf8'))+fs.readFileSync(R+'vertaling/en-start.css','utf8')+hofStijl({kasteel:'chesselot-kasteel',hof:'assets/hof/'})+'</style>\n</head>');
  s=s.replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chesselot</p>');
  const h2='sha256-'+crypto.createHash('sha256').update(s).digest('base64');top=top.replace(hash,h2);
  fs.writeFileSync(R+'en/index.html',top+'<script type="module">'+s+'</script>'+end);
