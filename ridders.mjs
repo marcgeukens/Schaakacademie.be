@@ -102,7 +102,7 @@ export const ridders={
 };
 /*LIAM*/
 /* Schildknaap Liam speelt mee in het Nederlands en het Engels, in beide groepen. */
-export const liam={stars:2,level:0,wild:.22,miss:.5,slip:.35,missMate:.4,his:'zijn',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Schildknaap',
+export const liam={stars:2.5,level:0,wild:.22,miss:.5,slip:.35,missMate:.4,his:'zijn',moods:{lose:'blij',poke:'blij',check:'blij',ahead:'blij',crown:'blij',take:'blij'},name:'Liam',title:'Schildknaap',
  about:'Liam is de schildknaap van De Ridder en heeft de grootste grijns van de hele burcht. Zijn zwaard is van hout, zijn plannen zijn van goud.',
  tip:'Liam speelt snel en laat soms iets staan omdat hij moet lachen. Kijk bij elke zet of je een stuk veilig kunt slaan.',
  hello:['Hoi! Ik ben Liam. Ik word ridder, jij ook?','Mag ik wit? Ach, het maakt niet uit. Ik win toch. Misschien.','Mijn zwaard is van hout, maar mijn schaakzetten zijn echt!'],
@@ -110,12 +110,12 @@ export const liam={stars:2,level:0,wild:.22,miss:.5,slip:.35,missMate:.4,his:'zi
  lost:['Hé! Mijn {stuk}! Ik was net even aan het lachen!','Oké, die {stuk} mag je lenen.','Dat telde niet. Of wel? Oké, het telde.','Mijn {stuk}! Wacht maar, ik heb nog een geheim plan.'],
  check:['Schaak! Dat klinkt zo stoer, hè?','SCHAAK! Sorry, ik roep altijd hard.','Pas op je koning! Schaak!'],
  checked:['Oei! Rennen, koning, rennen!','Schaak? Bij mij? Even mijn schild zoeken.'],
- idle:['Dit paard springt in een L. De L van Liam!','Ik mis een tand, maar ik mis nooit een grap.','De Zwarte Ridder heeft gelachen om mijn mop. Echt! Zijn helm schudde.','Later krijg ik een echt paard. En een draak. Mama weet het nog niet.','Zal ik een dansje doen terwijl jij nadenkt?','Ik heb al drie zetten bedacht. Welke was de goede ook alweer?','Een ridder geeft nooit op. Alleen voor pannenkoeken.','Mijn schild is ook heel goed als slee.','Psst. De koning is eigenlijk heel traag. Niet doorvertellen.'],
+ idle:['Dit paard springt in een L. De L van Liam!','Mijn dinopak is géén pyjama. Het is een harnas met een staart.','Ik mis een tand, maar ik mis nooit een grap.','De Zwarte Ridder heeft gelachen om mijn mop. Echt! Zijn helm schudde.','Later krijg ik een echt paard. En een draak. Mama weet het nog niet.','Zal ik een dansje doen terwijl jij nadenkt?','Ik heb al drie zetten bedacht. Welke was de goede ook alweer?','Een ridder geeft nooit op. Alleen voor pannenkoeken.','Mijn schild is ook heel goed als slee.','Psst. De koning is eigenlijk heel traag. Niet doorvertellen.'],
  win:['GEWONNEN! Highfive! Nog eens? Nog eens? Nog eens?'],lose:['Wauw, jij bent goed! Leer je me dat trucje?','Verloren? Nee hoor, ik heb geoefend!'],draw:['Gelijk! Dan zijn we samen de beste!'],
  big:['WAT?! Je DAME?! Dit is de mooiste dag van mijn leven!'],ouch:['Mijn dame! Neeee! Oké… plan B!'],
  castle:['Mijn koning zit in zijn fort. Net als mijn kamp van kussens!'],crown:['Mijn pion is een dame geworden! En ik word straks ridder!'],youcrown:['Jouw pion kan toveren! Mag ik dat ook?'],
  undo:['Doe maar opnieuw. Eerlijk is eerlijk.'],ahead:['Ik sta voor! Dat ga ik aan iedereen vertellen!'],behind:['Ik sta een beetje achter. Maar ridders houden van spannend.'],
- poke:['Haha, dat kietelt!','Hé, afblijven van mijn zwaard!','Wil je een geheim weten? De dame is de baas.']};
+ poke:['ROAR! Schrok je?','Haha, dat kietelt!','Hé, afblijven van mijn zwaard!','Wil je een geheim weten? De dame is de baas.']};
 /*LIAM-EINDE*/
 export const ridderMoods={
  joris:{lose:'blij',lost:'sip',poke:'blij',big:'schrik',youcrown:'schrik'},

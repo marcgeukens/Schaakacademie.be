@@ -313,7 +313,7 @@ try{
  app.journeyChoose('basis');
 
  // Zeven bots: eigen stem, De Ridder coacht, en winst wordt per bot bewaard zonder de ridderproef te behalen.
- const ids=Object.keys(app.bots);assert.equal(ids.length,15);assert.deepEqual(ids.map(id=>app.bots[id].stars),[1,2,3,4,5,6,7,1,2,3,4,5,6,7,2]);
+ const ids=Object.keys(app.bots);assert.equal(ids.length,15);assert.deepEqual(ids.map(id=>app.bots[id].stars),[1,2,3,4,5,6,7,1,2,3,4,5,6,7,2.5]);
  for(let i=0;i<7;i++)for(const k of ['level','wild','miss','slip','missMate','sfSkill','style'])assert.equal(app.bots[ids[i]][k],app.bots[ids[i+7]][k],ids[i+7]+' '+k);
  for(const id of ids){
   assert(readFileSync(new URL('../assets/bots/'+id+'.svg',import.meta.url),'utf8').includes('<svg'));
