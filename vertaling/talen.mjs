@@ -11,4 +11,30 @@ export const zetTaal=(h,nu,rel)=>{const a=/<(div|details) class="lang-pick"[\s\S
 /* Links naar de puzzel van de dag en de werkbladen in de juiste taal. */
 import {readFileSync} from 'node:fs';const X=JSON.parse(readFileSync(new URL('uitleg.json',import.meta.url),'utf8'));
 export const dagLinks=(t,l)=>{const L=X[l],d='./'+L.dir.split('/').slice(1).join('/');return t.replace(/\.\/uitleg\/puzzel-van-de-dag\.html/g,d+L.puzzel.s+'.html').replace(/<a href="\.\/uitleg\/werkbladen\.html">Werkbladen<\/a>/,'<a href="'+d+L.werkblad.s+'.html">'+L.werkblad.n+'</a>').replace(/data-vraag="[^"]*"( href="[^"]*">)[^<]*/,(_,a)=>'data-vraag="'+L.meld[1]+'"'+a+L.meld[0])};
+/* Het geschilderde portret vervangt de sprite in de lokale edities. */
+export function lokaalCoachportret(head){
+ const preload=/<link rel="preload" as="image" href="(?:\.\/)?assets\/ridder-armour\.webp"[^>]*>/;
+ if(!head.includes('</head>'))throw Error('Hoofd van de pagina ontbreekt');
+ return head.replace(preload,'').replace('</head>',`<link rel="preload" as="image" href="./assets/coach-portret.webp" type="image/webp">
+<style id="lokaal-coachportret">
+@layer lokaal-coachportret {
+ #main :is(.ridder-sprite, .role-face) {
+  background-image:url('./assets/coach-portret.webp') !important;
+  background-size:cover !important;
+  background-position:center !important;
+  background-repeat:no-repeat !important;
+  animation:none !important;
+ }
+ #main .mahal-coach .ridder-sprite {
+  border-radius:20px !important;
+ }
+ @media (min-width:721px) {
+  #main .welcome .welcome-art {
+   width:clamp(125px,38%,175px) !important;
+  }
+ }
+}
+</style>
+</head>`);
+}
 if(process.argv[1]?.endsWith('talen.mjs')){const fs=await import('node:fs'),f=new URL('../index.html',import.meta.url);fs.writeFileSync(f,zetTaal(fs.readFileSync(f,'utf8'),'nl',true))}

@@ -1,7 +1,7 @@
 /* Bouwt een taaleditie van Chesselot uit de Nederlandse bronbestanden: /fr, /de, /pt, /tr, /ar, …
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build-taal.mjs fr
    Per taal: nl-XX.json (teksten), taal-XX.json (site, losse woorden, taalregels en samengestelde zinnen; nummers = plaats in hi-zinnen.mjs), chesselot-XX.css, XX-assets en XX-paginas. ω² of §² = tweede stuk of veld. */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks,mahalTalen} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
+import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks,mahalTalen,lokaalCoachportret} from './talen.mjs';import {P1,P2} from './hi-zinnen.mjs';
 const L=process.argv[2],conf=new URL('taal-'+L+'.json',import.meta.url);if(!L||!fs.existsSync(conf))throw Error('onbekende taal');const T=JSON.parse(fs.readFileSync(conf,'utf8')),Z=T.zinnen;
 /* Een los woord in een vertaalde zin mag niet nog eens als Nederlands woord vertaald worden (Frans 'en' is geen Nederlands 'en'): U+E000 houdt het vast. */
 const vast=t=>t.replace(new RegExp("(['`}]\\s?)("+['van','en','de','op','een','was','bij','kan','ze','mijn','zet','zijn','aan','het','hij','uit','wit'].join('|')+")(?=\\s?['`$])",'g'),'$1\uE000$2');
@@ -90,7 +90,7 @@ function build(){
   .replace('</head>','<style id="chesselot-taal">'+fs.readFileSync(R+'vertaling/chesselot-'+L+'.css','utf8')+'</style>\n</head>');
  s=s.replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chesselot</p>');
  const h2='sha256-'+crypto.createHash('sha256').update(s).digest('base64');top=top.replace(hash,h2);
- fs.writeFileSync(R+L+'/index.html',top+'<script type="module">'+s+'</script>'+end);
+ fs.writeFileSync(R+L+'/index.html',lokaalCoachportret(top)+'<script type="module">'+s+'</script>'+end);
 }
 /* Nachtblauw krijgt de kleur van de taal; goud, bord en stukken blijven. */
 function recolor(css){return css.replace(/#([0-9a-f]{6}|[0-9a-f]{3})([0-9a-f]{2})?\b/gi,(all,h,al='')=>{
