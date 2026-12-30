@@ -43,10 +43,9 @@ html.hof #main .opponent-grid.big button{border-radius:10px;border:1px solid var
 html.hof #main .pic-tile{border-radius:10px;background:var(--hof-vlak)!important;border:1px solid var(--hof-lijn);box-shadow:none}html.hof .pic-tile strong{font-family:Georgia,"Times New Roman",serif!important;font-weight:400!important;text-shadow:none}
 html.hof #main :is(.find-card,.find-fact){background:var(--hof-vlak);border:1px solid var(--hof-lijn);box-shadow:none}
 html.hof .pic-emoji.strijd,html.hof #main .final-foe .ridder-sprite{background:#111f31 url(HOFMAP/ridder-harnas-gezichten.webp) 100% 0/300% 300% no-repeat!important;border-radius:10px!important}
-html.hof .role-face:not(.adventure,.newsreader){background:#121f31 url(HOFMAP/ridder-rollen.webp) 0 0/200% 200% no-repeat!important;border-color:var(--hof-lijn)}html.hof .role-face.strategist{background-position:100% 0!important}html.hof .role-face.sports{background-position:100% 100%!important}
-/* uitleg in pak, spelen in harnas */
-html.hof body .mentor-strip .ridder-sprite.ridder-sprite.ridder-sprite.ridder-sprite[data-mood]{background-image:url(HOFMAP/ridder-rollen.webp)!important;background-size:200% 200%!important;background-position:0 100%!important}
-html.hof body .mentor-strip:has(#trainRound,.training-round-actions) .ridder-sprite.ridder-sprite.ridder-sprite.ridder-sprite[data-mood]{background-position:100% 0!important}
+html.hof .role-face:not(.adventure,.newsreader){background:#121f31 url(HOFMAP/ridder-armour.webp) 0 0/300% 200% no-repeat!important;border-color:var(--hof-lijn)}html.hof .role-face.sports{background-position:50% 0!important}html.hof .role-face.strategist{background:#121f31 url(HOFMAP/ridder-rollen.webp) 100% 0/200% 200% no-repeat!important}
+/* overal in harnas; alleen bij de training en de openingen in pak */
+html.hof body .mentor-strip:has(#trainRound,.training-round-actions) .ridder-sprite.ridder-sprite.ridder-sprite.ridder-sprite[data-mood]{background-image:url(HOFMAP/ridder-rollen.webp)!important;background-size:200% 200%!important;background-position:100% 0!important}
 html.hof .mentor-strip{background:#111f31!important;border:1px solid var(--hof-lijn)!important;border-radius:12px}
 html.hof .role-face.teacher{background-position:0 0!important}
 html.hof #main :is(.panel,.mentor-tile,.training-tool,.training-topic,.lesson-box,.begin-task){background-color:var(--hof-vlak);background-image:none;border-color:var(--hof-lijn)!important}

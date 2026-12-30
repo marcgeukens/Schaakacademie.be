@@ -40,10 +40,26 @@ ta|நீ தனியாக ஆடுவதில்லை. நானும் 
 bn|তুমি কখনও একা খেলো না। আমি সঙ্গে দেখি আর বুঝিয়ে দিই, একটা চাল কেন ভালো বা ভুল।|তুমি খেলো! কীভাবে আরও ভালো হবে, আমি বলে দেব।
 mr|तू कधीच एकटा खेळत नाहीस. मी सोबत बघते आणि चाल चांगली की चुकीची, ते समजावते.|तू खेळ! अजून चांगलं कसं खेळायचं ते मी सांगते.
 te|నువ్వు ఎప్పుడూ ఒంటరిగా ఆడవు. నేనూ చూస్తూ, ఒక ఎత్తు ఎందుకు మంచిదో, ఎందుకు తప్పో వివరిస్తాను.|నువ్వు ఆడు! ఇంకా బాగా ఎలా ఆడాలో నేను చెబుతాను.`.split('\n').map(r=>{const [l,...t]=r.split('|');return [l,t]}));
-for(const l in HOFTEKST)[HOFTEKST[l].coach,HOFTEKST[l].kind]=COACH[l];
+const OVERAL=Object.fromEntries(`nl|Met dezelfde account kun je aanmelden op schaakacademie.be, chesselot.com en chessmahal.com.
+en|The same account works on schaakacademie.be, chesselot.com and chessmahal.com.
+es|La misma cuenta sirve en schaakacademie.be, chesselot.com y chessmahal.com.
+fr|Le même compte fonctionne sur schaakacademie.be, chesselot.com et chessmahal.com.
+de|Dasselbe Konto gilt auf schaakacademie.be, chesselot.com und chessmahal.com.
+pt|A mesma conta funciona em schaakacademie.be, chesselot.com e chessmahal.com.
+tr|Aynı hesap schaakacademie.be, chesselot.com ve chessmahal.com sitelerinde geçerlidir.
+ar|الحساب نفسه يعمل على schaakacademie.be وchesselot.com وchessmahal.com.
+zh|同一个账号可以在 schaakacademie.be、chesselot.com 和 chessmahal.com 登录。
+yue|同一個帳戶可以喺 schaakacademie.be、chesselot.com 同 chessmahal.com 登入。
+in|The same account works on schaakacademie.be, chesselot.com and chessmahal.com.
+hi|यही खाता schaakacademie.be, chesselot.com और chessmahal.com पर भी चलता है।
+ta|இதே கணக்கு schaakacademie.be, chesselot.com, chessmahal.com ஆகிய தளங்களிலும் வேலை செய்யும்.
+bn|এই একই অ্যাকাউন্ট schaakacademie.be, chesselot.com আর chessmahal.com-এও চলে।
+mr|हेच खाते schaakacademie.be, chesselot.com आणि chessmahal.com वरही चालते.
+te|ఇదే ఖాతా schaakacademie.be, chesselot.com, chessmahal.com లలో కూడా పనిచేస్తుంది.`.split('\n').map(r=>r.split('|')));
+for(const l in HOFTEKST)[HOFTEKST[l].coach,HOFTEKST[l].kind]=COACH[l];for(const l in HOFTEKST)HOFTEKST[l].overal=OVERAL[l];
 /* Wijzigingen in de code, na die van de eenvoudige indeling. */
-const plat=t=>[t.kop,...t.titel,t.speel,t.verder,t.puzzel,...t.tegels.flat(),t.coach,t.kind];
-const genummerd=()=>{let n=0;const w=()=>'\uE102'+n+++'\uE103';return {kop:w(),titel:[w(),w(),w(),w()],speel:w(),verder:w(),puzzel:w(),tegels:[0,1,2,3].map(()=>[w(),w()]),coach:w(),kind:w()}};
+const plat=t=>[t.kop,...t.titel,t.speel,t.verder,t.puzzel,...t.tegels.flat(),t.coach,t.kind,t.overal];
+const genummerd=()=>{let n=0;const w=()=>'\uE102'+n+++'\uE103';return {kop:w(),titel:[w(),w(),w(),w()],speel:w(),verder:w(),puzzel:w(),tegels:[0,1,2,3].map(()=>[w(),w()]),coach:w(),kind:w(),overal:w()}};
 /* Zet na het vertalen van de rest de echte woorden op hun plaats. */
 /* Clubs: buiten het Nederlands geen Belgische en Nederlandse clubs, wel de eigen bond en de wereldlijst van FIDE. */
 const AICF=['https://aicf.in/','All India Chess Federation'],BOND={en:[['https://new.uschess.org/club-search-and-affiliate-directory','Clubs in the USA'],['https://www.englishchess.org.uk/','English Chess Federation']],es:[['https://feda.org/','Federación Española de Ajedrez']],fr:[['http://www.echecs.asso.fr/','Fédération Française des Échecs']],de:[['https://www.schachbund.de/','Deutscher Schachbund']],in:[AICF],hi:[AICF],ta:[AICF],bn:[AICF],mr:[AICF],te:[AICF]};
@@ -65,6 +81,8 @@ function dubbedNow(){const d=justDubbed;justDubbed=false;return d}
 function mahalHTML(){
  if(isKnight())return hofHTML();`],
  ["<p class=\"mahal-say\">'+hello+'</p>",`<p class="mahal-say"><b>'+hello+'</b><small>${q(t.kind).slice(1,-1)}</small></p>`],
+ ["Je oefeningen en partijlessen worden gesynchroniseerd met je account.'","Je oefeningen en partijlessen worden gesynchroniseerd met je account.'+' '+${q(t.overal)}"].map(x=>x.replace('${q(t.overal)}',q(t.overal))),
+ ["Dan kun je je hier aanmelden.'","Dan kun je je hier aanmelden.'+' '+"+q(t.overal)],
  ["(theme?roleFace('adventure '+theme)","(theme&&!isKnight()?roleFace('adventure '+theme)"],
  [":roleFace(view==='progress'?'sports':view==='module'?",":roleFace(isKnight()?(view==='progress'?'sports':'teacher'):view==='progress'?'sports':view==='module'?"],
  ["data-open=\"'+m.id+'\">'+roleFace('adventure '+m.id)","data-open=\"'+m.id+'\">'+(isKnight()?'<span class=\"hof-stuk\" aria-hidden=\"true\">'+pieceMarkup({mate:'Q',mate2:'Q',fork:'N',tactic:'N',pin:'B',defense:'R',vision:'K'}[m.id]||'P')+'</span>':roleFace('adventure '+m.id))"],
