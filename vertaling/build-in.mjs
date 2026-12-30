@@ -94,6 +94,8 @@ s=patch(s,[
 s=vertaal(s);s=patch(s,[['<h1>Chess Mahal</h1>','<h1>Born in India. <em>Your move!</em></h1>']],'start');s=hofWoorden(vertaal(code(s)),'in').replace('/*COACH*/',()=>coachEN).replace(/\.\/leren-schaken\.html/g,'./learn/').replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chess Mahal</p>');
 if(/[\u0900-\u097f]/.test(s))throw Error('nog Hindi in de code: '+s.match(/.{0,40}[\u0900-\u097f]+.{0,40}/)[0]);
 s=dagLinks(s,'in');
+/* Wachtwoord en statistieken staan alleen op de bronsite; het schildje op de oorkonde is dat van Chess Mahal. */
+s=s.replace(/\.\/(statistieken|wachtwoord)\.html/g,'https://schaakacademie.be/$1.html').replace(/assets\/schaakacademie-schild\.svg/g,'assets/icoon-mahal.png');
 const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64'),T='Chess Mahal | Free chess for kids in India',DS='Learn and play chess for free with Vikram Ustad. Lessons, puzzles and mini-games for kids and beginners, in English, Hindi, Tamil, Bengali, Marathi and Telugu.',U=BASE;
 let top=h.slice(0,m.index);const st=top.indexOf('<style>'),en=top.lastIndexOf('</style>');
 const kop='<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#3a1230"><meta name="referrer" content="no-referrer">'
