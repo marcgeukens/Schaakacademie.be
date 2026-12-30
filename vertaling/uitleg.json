@@ -744,6 +744,7 @@
      "60 kant-en-klare lessen in vijf niveaus",
      "Vragen aan de hele klas, met de antwoorden op jouw scherm",
      "Klasrace, duo’s en een vrij bord",
+     "Tot 35 leerlingen per klas",
      "Geen accounts en geen e-mailadressen nodig"
     ],
     "niveaus": [
@@ -752,7 +753,9 @@
      "Slim spelen",
      "Combineren",
      "Meester"
-    ]
+    ],
+    "vol": "Deze klas zit vol (35 leerlingen). Vraag het even aan je leraar.",
+    "druk": "Het is nu heel druk: alle plaatsen op de site zijn bezet. We proberen het vanzelf opnieuw."
    },
    "q": [
     [
@@ -1515,6 +1518,7 @@
      "60 ready-made lessons in five levels",
      "Ask the whole class and see the answers on your screen",
      "Class race, pairs and a free board",
+     "Up to 35 students per class",
      "No accounts or email addresses needed"
     ],
     "niveaus": [
@@ -1523,7 +1527,9 @@
      "Play smart",
      "Combine",
      "Master"
-    ]
+    ],
+    "vol": "This class is full (35 students). Please ask your teacher.",
+    "druk": "It’s very busy right now: every place on the site is taken. We’ll keep trying for you."
    },
    "q": [
     [
@@ -2286,6 +2292,7 @@
      "60 lecciones listas en cinco niveles",
      "Pregunta a toda la clase y ve las respuestas en tu pantalla",
      "Carrera, parejas y tablero libre",
+     "Hasta 35 alumnos por clase",
      "Sin cuentas ni correos electrónicos"
     ],
     "niveaus": [
@@ -2294,7 +2301,9 @@
      "Jugar con cabeza",
      "Combinar",
      "Maestría"
-    ]
+    ],
+    "vol": "Esta clase está llena (35 alumnos). Pregunta a tu profe.",
+    "druk": "Ahora hay muchísima gente: todas las plazas del sitio están ocupadas. Seguimos intentándolo automáticamente."
    },
    "q": [
     [
@@ -3057,6 +3066,7 @@
      "पाँच स्तरों में 60 तैयार पाठ",
      "पूरी कक्षा से पूछें और जवाब अपनी स्क्रीन पर देखें",
      "कक्षा की दौड़, जोड़ियाँ और खुला बोर्ड",
+     "एक कक्षा में 35 तक छात्र",
      "न खाता चाहिए, न ईमेल"
     ],
     "niveaus": [
@@ -3065,7 +3075,9 @@
      "समझदारी से खेल",
      "संयोजन",
      "महारत"
-    ]
+    ],
+    "vol": "यह कक्षा भर गई है (35 छात्र)। अपने शिक्षक से पूछो।",
+    "druk": "अभी बहुत भीड़ है: साइट पर सारी जगहें भर गई हैं। हम अपने-आप फिर कोशिश कर रहे हैं।"
    },
    "q": [
     [
@@ -3826,6 +3838,7 @@
      "五个级别，60节现成课程",
      "向全班提问，答案显示在你的屏幕上",
      "全班竞赛、两人对弈和自由棋盘",
+     "每个班最多35名学生",
      "无需账号，无需邮箱"
     ],
     "niveaus": [
@@ -3834,7 +3847,9 @@
      "巧下",
      "组合",
      "大师"
-    ]
+    ],
+    "vol": "这个班已经满了（35名学生）。问问你的老师吧。",
+    "druk": "现在人太多了：网站的位置已满。我们会自动重试。"
    },
    "q": [
     [
@@ -4597,6 +4612,7 @@
      "五個級別，60堂現成課程",
      "問全班問題，答案喺你個螢幕度睇到",
      "全班比賽、兩人對弈同自由棋盤",
+     "每班最多35個學生",
      "唔使帳號，唔使電郵"
     ],
     "niveaus": [
@@ -4605,7 +4621,9 @@
      "醒目捉棋",
      "組合",
      "大師"
-    ]
+    ],
+    "vol": "呢班已經滿咗（35個學生）。問下你老師啦。",
+    "druk": "而家好多人：網站啲位已經滿咗。我哋會自動再試。"
    },
    "q": [
     [
@@ -5368,6 +5386,7 @@
      "60 leçons prêtes en cinq niveaux",
      "Pose une question à toute la classe et vois les réponses à l’écran",
      "Course, duos et échiquier libre",
+     "Jusqu’à 35 élèves par classe",
      "Ni compte ni adresse e-mail"
     ],
     "niveaus": [
@@ -5376,7 +5395,9 @@
      "Jouer malin",
      "Combiner",
      "Maîtriser"
-    ]
+    ],
+    "vol": "Cette classe est complète (35 élèves). Demande à ton professeur.",
+    "druk": "Il y a beaucoup de monde : toutes les places du site sont prises. On réessaie automatiquement."
    },
    "q": [
     [
@@ -6139,6 +6160,7 @@
      "ஐந்து நிலைகளில் 60 தயாரான பாடங்கள்",
      "முழு வகுப்பையும் கேட்டு, பதில்களை உங்கள் திரையில் பாருங்கள்",
      "வகுப்புப் பந்தயம், ஜோடி ஆட்டம், திறந்த பலகை",
+     "ஒரு வகுப்பில் 35 மாணவர்கள் வரை",
      "கணக்கோ மின்னஞ்சலோ தேவையில்லை"
     ],
     "niveaus": [
@@ -6147,7 +6169,9 @@
      "புத்திசாலி ஆட்டம்",
      "இணைத்தல்",
      "தேர்ச்சி"
-    ]
+    ],
+    "vol": "இந்த வகுப்பு நிரம்பிவிட்டது (35 மாணவர்கள்). உன் ஆசிரியரிடம் கேள்.",
+    "druk": "இப்போது கூட்டம் அதிகம்: தளத்தில் எல்லா இடங்களும் நிரம்பிவிட்டன. தானாகவே மீண்டும் முயல்கிறோம்."
    },
    "q": [
     [
@@ -6910,6 +6934,7 @@
      "পাঁচ ধাপে ৬০টি তৈরি পাঠ",
      "পুরো ক্লাসকে প্রশ্ন করুন, উত্তর দেখুন নিজের পর্দায়",
      "ক্লাসের দৌড়, জুটি আর খোলা বোর্ড",
+     "এক ক্লাসে সর্বোচ্চ ৩৫ জন শিক্ষার্থী",
      "অ্যাকাউন্ট বা ইমেল লাগে না"
     ],
     "niveaus": [
@@ -6918,7 +6943,9 @@
      "বুদ্ধির খেলা",
      "কম্বিনেশন",
      "দক্ষতা"
-    ]
+    ],
+    "vol": "এই ক্লাসে আর জায়গা নেই (৩৫ জন শিক্ষার্থী)। তোমার শিক্ষককে জিজ্ঞাসা করো।",
+    "druk": "এখন খুব ভিড়: সাইটের সব জায়গা ভরে গেছে। আমরা নিজে থেকেই আবার চেষ্টা করছি।"
    },
    "q": [
     [
@@ -7681,6 +7708,7 @@
      "पाच स्तरांत ६० तयार धडे",
      "संपूर्ण वर्गाला विचारा आणि उत्तरे तुमच्या स्क्रीनवर पाहा",
      "वर्गाची शर्यत, जोड्या आणि मोकळा पट",
+     "एका वर्गात 35 पर्यंत विद्यार्थी",
      "खाते किंवा ईमेल लागत नाही"
     ],
     "niveaus": [
@@ -7689,7 +7717,9 @@
      "हुशारीने खेळ",
      "संयोजन",
      "प्रावीण्य"
-    ]
+    ],
+    "vol": "हा वर्ग भरला आहे (35 विद्यार्थी). तुझ्या शिक्षकांना विचार.",
+    "druk": "आत्ता खूप गर्दी आहे: साइटवरच्या सगळ्या जागा भरल्या आहेत. आम्ही आपोआप पुन्हा प्रयत्न करतोय."
    },
    "q": [
     [
@@ -8452,6 +8482,7 @@
      "ఐదు స్థాయిల్లో 60 సిద్ధమైన పాఠాలు",
      "తరగతి మొత్తాన్ని అడిగి, జవాబులు మీ తెరపై చూడండి",
      "తరగతి పరుగు, జంటలు, స్వేచ్ఛా బోర్డు",
+     "ఒక తరగతిలో 35 మంది విద్యార్థుల వరకు",
      "ఖాతా గానీ ఈమెయిల్ గానీ అక్కర్లేదు"
     ],
     "niveaus": [
@@ -8460,7 +8491,9 @@
      "తెలివైన ఆట",
      "కలయిక",
      "నైపుణ్యం"
-    ]
+    ],
+    "vol": "ఈ తరగతి నిండిపోయింది (35 మంది విద్యార్థులు). మీ టీచర్‌ను అడుగు.",
+    "druk": "ఇప్పుడు చాలా రద్దీగా ఉంది: సైట్‌లో అన్ని చోట్లూ నిండిపోయాయి. మేము మళ్ళీ మళ్ళీ ప్రయత్నిస్తున్నాం."
    },
    "q": [
     [
@@ -9223,6 +9256,7 @@
      "60 fertige Stunden in fünf Stufen",
      "Fragen an alle, mit den Antworten auf deinem Bildschirm",
      "Klassenrennen, Paare und freies Brett",
+     "Bis zu 35 Kinder pro Klasse",
      "Keine Konten, keine E-Mail-Adressen"
     ],
     "niveaus": [
@@ -9231,7 +9265,9 @@
      "Schlau spielen",
      "Kombinieren",
      "Meisterklasse"
-    ]
+    ],
+    "vol": "Diese Klasse ist voll (35 Kinder). Frag kurz deine Lehrkraft.",
+    "druk": "Gerade ist sehr viel los: Alle Plätze auf der Website sind belegt. Wir versuchen es automatisch weiter."
    },
    "q": [
     [
@@ -9994,6 +10030,7 @@
      "60 aulas prontas em cinco níveis",
      "Pergunte à turma toda e veja as respostas na sua tela",
      "Corrida, duplas e tabuleiro livre",
+     "Até 35 alunos por turma",
      "Sem contas e sem e-mails"
     ],
     "niveaus": [
@@ -10002,7 +10039,9 @@
      "Jogar com cabeça",
      "Combinar",
      "Maestria"
-    ]
+    ],
+    "vol": "Esta turma está cheia (35 alunos). Fale com o seu professor.",
+    "druk": "Há muita gente neste momento: todos os lugares do site estão ocupados. Continuamos a tentar automaticamente."
    },
    "q": [
     [
@@ -10765,6 +10804,7 @@
      "Beş seviyede 60 hazır ders",
      "Bütün sınıfa sor, cevapları ekranında gör",
      "Sınıf yarışı, ikili oyunlar ve serbest tahta",
+     "Sınıf başına en fazla 35 öğrenci",
      "Hesap ya da e-posta gerekmez"
     ],
     "niveaus": [
@@ -10773,7 +10813,9 @@
      "Akıllı oyna",
      "Kombinasyon",
      "Ustalık"
-    ]
+    ],
+    "vol": "Bu sınıf dolu (35 öğrenci). Öğretmenine sor.",
+    "druk": "Şu anda çok yoğunuz: sitedeki tüm yerler dolu. Otomatik olarak yeniden deniyoruz."
    },
    "q": [
     [
@@ -11537,6 +11579,7 @@
      "60 درسًا جاهزًا في خمسة مستويات",
      "اسأل الصف كله وشاهد الإجابات على شاشتك",
      "سباق الصف ولعب ثنائي ورقعة حرة",
+     "حتى 35 تلميذًا في الصف",
      "بلا حسابات ولا بريد إلكتروني"
     ],
     "niveaus": [
@@ -11545,7 +11588,9 @@
      "لعب ذكي",
      "تركيب",
      "إتقان"
-    ]
+    ],
+    "vol": "هذا الصف ممتلئ (35 تلميذًا). اسأل معلّمك.",
+    "druk": "الموقع مزدحم جدًا الآن: كل الأماكن مشغولة. سنعيد المحاولة تلقائيًا."
    },
    "q": [
     [
@@ -12308,6 +12353,7 @@
      "60 ready-made lessons in five levels",
      "Ask the whole class and see the answers on your screen",
      "Class race, pairs and a free board",
+     "Up to 35 students per class",
      "No accounts or email addresses needed"
     ],
     "niveaus": [
@@ -12316,7 +12362,9 @@
      "Play smart",
      "Combine",
      "Master"
-    ]
+    ],
+    "vol": "This class is full (35 students). Please ask your teacher.",
+    "druk": "It’s very busy right now: every place on the site is taken. We’ll keep trying for you."
    },
    "q": [
     [
@@ -13079,6 +13127,7 @@
      "Masomo 60 tayari katika viwango vitano",
      "Uliza darasa zima na uone majibu kwenye skrini yako",
      "Mbio za darasa, wawili wawili na ubao huru",
+     "Hadi wanafunzi 35 kwa darasa",
      "Hakuna akaunti wala barua pepe"
     ],
     "niveaus": [
@@ -13087,7 +13136,9 @@
      "Cheza kwa akili",
      "Kuunganisha",
      "Ustadi"
-    ]
+    ],
+    "vol": "Darasa hili limejaa (wanafunzi 35). Muulize mwalimu wako.",
+    "druk": "Kuna watu wengi sana sasa: nafasi zote kwenye tovuti zimejaa. Tunaendelea kujaribu tena."
    },
    "q": [
     [
@@ -13850,6 +13901,7 @@
      "60 lecciones listas en cinco niveles",
      "Pregunta a toda la clase y ve las respuestas en tu pantalla",
      "Carrera, parejas y tablero libre",
+     "Hasta 35 alumnos por clase",
      "Sin cuentas ni correos electrónicos"
     ],
     "niveaus": [
@@ -13858,7 +13910,9 @@
      "Jugar con cabeza",
      "Combinar",
      "Maestría"
-    ]
+    ],
+    "vol": "Esta clase está llena (35 alumnos). Pregúntale a tu profe.",
+    "druk": "Ahora hay muchísima gente: todas las plazas del sitio están ocupadas. Seguimos intentándolo automáticamente."
    },
    "q": [
     [

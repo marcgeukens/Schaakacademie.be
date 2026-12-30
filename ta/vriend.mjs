@@ -112,7 +112,7 @@ function teken(){
  $('#pz-bord').classList.toggle('tegenover',hier&&draai==='stukken');$('#vr-draai').hidden=!hier;document.querySelectorAll('[data-draai]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.draai===draai)));
  $('#pz-opdracht').textContent=hier?(e?(e.w?(e.w==='w'?DD.ww:DD.zw):T.remise)+' '+reden(e):(schaak>=0?T.schaak+' ':'')+(s.c==='w'?D.wit:D.zwart)):e?(e.w?(duo()?(wij(e.w)?SP.swin:SP.sverlies.replace('N',compNaam())):e.w===P.c?T.win:T.verlies):T.remise)+' '+reden(e):duo()&&s.c==='b'?SP.denkt.replace('N',compNaam()):(schaak>=0&&beurt?T.schaak+' ':'')+(beurt?T.jij:T.zij);
  $('#vr-coach').dataset.m=e?(e.w&&(hier||wij(e.w))?'win':'leg'):beurt?'leg':'rust';if(e?.w&&(hier||wij(e.w))&&feest!==P.kamer+P.z){feest=P.kamer+P.z;confetti()}
- $('#vr-status').className=samen?'aan':'';$('#vr-status').textContent=e||hier?'':samen?T.online:begonnen?T.weg:T.wacht;
+ $('#vr-status').className=samen?'aan':'';$('#vr-status').textContent=e||hier?'':DRUK?DD.druk:samen?T.online:begonnen?T.weg:T.wacht;
  const moet=!e&&!samen&&(!begonnen||(!beurt&&P.z!==verstuurd));
  $('#vr-deel').hidden=!!e||samen||hier;$('#vr-deel').classList.toggle('stil',!moet);$('#vr-deelkop').textContent=P.z?DD.stuurzet:DD.stuur;if(e||samen)$('#vr-qr').hidden=true;
  $('#vr-emo').hidden=!samen;$('#vr-op').hidden=!!e||!P.z;$('#vr-na').hidden=!e;
@@ -157,7 +157,7 @@ function tekenRace(){
  const bord=[...Array(64).keys()].map(k=>{const i=kant==='w'?k:63-k,c=s.b[i];return '<button type="button" data-i="'+i+'" class="'+((i%8+(i>>3))%2?'d':'l')+(kies===i?' k':'')+(o&&R.fout>1&&idx(o.a[0])===i?' z':'')+(doel.includes(i)?(c?' v':' p'):'')+'" aria-label="'+sq(i)+(c?' '+D.stuk[c.toUpperCase()]:'')+'">'+(c?'<svg viewBox="0 0 64 64" class="'+(c<'a'?'w':'b')+'" aria-hidden="true"><use href="#pz-'+c.toUpperCase()+'"/></svg>':'')+'</button>'}).join('');if(bord!==getoond){getoond=bord;$('#pz-bord').innerHTML=bord}
  $('#vr-start').hidden=true;$('#vr-spel').hidden=false;$('#vr-promo').hidden=true;$('#vr-draai').hidden=true;$('#pz-bord').classList.remove('tegenover');spelers(null,'');
  $('#pz-opdracht').textContent=klaar?(R.p>R.q?SP.rwin:R.p<R.q?SP.rverlies:SP.gelijk)+' '+R.p+' – '+R.q:bezig?(s.c==='w'?D.wit:D.zwart)+' '+o.p:samen?SP.klaar:SP.race_d;
- $('#vr-coach').dataset.m=klaar&&R.p>=R.q?'win':bezig?'rust':'leg';$('#vr-status').textContent=bezig||klaar?'':samen?T.online:T.wacht;$('#vr-status').className=samen?'aan':'';
+ $('#vr-coach').dataset.m=klaar&&R.p>=R.q?'win':bezig?'rust':'leg';$('#vr-status').textContent=bezig||klaar?'':DRUK?DD.druk:samen?T.online:T.wacht;$('#vr-status').className=samen?'aan':'';
  $('#vr-deel').hidden=samen||bezig||klaar;$('#vr-deel').classList.remove('stil');$('#vr-deelkop').textContent=DD.stuur;if(samen)$('#vr-qr').hidden=true;
  $('#vr-race').hidden=klaar;$('#vr-los').hidden=!samen||bezig;raceTijd();$('#vr-emo').hidden=!samen||bezig;$('#vr-op').hidden=true;$('#vr-na').hidden=!klaar;$('#vr-kijk').hidden=true;$('#vr-opnieuw').textContent=vraag?T.vraag:T.opnieuw;
 }
@@ -189,13 +189,14 @@ function toon(x){const b=$('#vr-toon');b.textContent=x;b.animate?.([{opacity:0,t
 /* Doorgeefluik: berichten gaan rechtstreeks naar de andere speler en worden nergens bewaard. */
 const stuur=(topic,event,payload)=>{if(ws?.readyState===1)ws.send(JSON.stringify({topic,event,payload,ref:String(++ref)}))};
 const roep=(extra={})=>P&&!P.hier&&stuur('realtime:schaak-'+P.kamer,'broadcast',{type:'broadcast',event:'stand',payload:{ik,z:P.z,o:P.o,f:mij.f,a:mij.a,...(sterk()?{r:sterk()}:{}),...(P.m==='r'?{rp:P.R.p}:{}),...extra}});
+let DRUK=false;const TEVEEL=/too_many|RateLimit/i;
 function verbind(){
  if(ws){ws.onclose=null;ws.close();ws=null}clearInterval(hart);clearTimeout(klok);if(!P||P.hier)return;
  let w;try{w=ws=new WebSocket(D.ws)}catch{return}
  const kanaal='realtime:schaak-'+P.kamer;
  w.onopen=()=>{wachtTot=1000;stuur(kanaal,'phx_join',{config:{broadcast:{ack:false,self:false},presence:{key:''},postgres_changes:[],private:false}});hart=setInterval(()=>{stuur('phoenix','heartbeat',{});roep();teken()},14000)};
- w.onmessage=ev=>{let b;try{b=JSON.parse(ev.data)}catch{return}if(b.topic!==kanaal)return;
-  if(b.event==='phx_reply'&&b.payload?.status==='ok'&&b.ref==='1'){roep({h:1});return}
+ w.onmessage=ev=>{let b;try{b=JSON.parse(ev.data)}catch{return}if(b.event!=='broadcast'&&b.payload?.status==='error'&&TEVEEL.test(ev.data)){DRUK=true;wachtTot=10000;teken();return w.close()}if(b.topic!==kanaal)return;
+  if(b.event==='phx_reply'&&b.payload?.status==='ok'&&b.ref==='1'){if(DRUK){DRUK=false;teken()}roep({h:1});return}
   if(b.event!=='broadcast'||b.payload?.event!=='stand')return;const x=b.payload.payload;if(!x||x.ik===ik)return;
   const nieuwkomer=!erbij();gezien=Date.now();
   if(figuur(x.f)){const v={f:x.f,a:naam(x.a),r:over()?P.v?.r||0:Math.max(0,Math.min(3000,Math.round(Number(x.r))||0))};if(v.f!==P.v?.f||v.a!==P.v?.a||v.r!==(P.v?.r||0)){P.v=v;bewaar()}}
