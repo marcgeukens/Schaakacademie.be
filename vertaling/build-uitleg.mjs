@@ -1,6 +1,6 @@
 /* Maakt voor elk schaakbegrip een eigen pagina met een eigen adres, zodat zoekmachines ze kunnen vinden.
    node vertaling/build-uitleg.mjs (na build.mjs en build-hi.mjs). */
-import fs from 'node:fs';import {hrefl} from './talen.mjs';
+import fs from 'node:fs';import {hrefl,TALEN} from './talen.mjs';
 const R=new URL('../',import.meta.url).pathname,src=fs.readFileSync(R+'index.html','utf8'),shapes=new Function('return '+/const pieceShapes=(\{[\s\S]*?\});/.exec(src)[1])();
 const X=JSON.parse(fs.readFileSync(R+'vertaling/uitleg.json','utf8'));
 /* bord per onderwerp: stelling, bereikbare velden, gemarkeerde velden */
@@ -36,8 +36,9 @@ for(const [lang,L] of Object.entries(X)){taal=lang;
   wrap(Q.s,Q.t,Q.d,'<h1>'+Q.t+'</h1><p>'+Q.i+'</p><p><button class="uitleg-cta" type="button" id="print">'+Q.p+'</button></p><script type="module">document.querySelector("#print").onclick=()=>print()</script><div class="bladen">'+h+'</div><h2>'+L.more+'</h2>'+list('werkblad'),{'@context':'https://schema.org','@type':'LearningResource',name:Q.t,description:Q.d,inLanguage:hrefl(lang),url:u,isAccessibleForFree:true,learningResourceType:'Worksheet',educationalLevel:'Beginner',publisher:{'@type':'Organization',name:L.site}})}
  nu='index';wrap('index',L.index[1],L.index[2],'<h1>'+L.index[1]+'</h1><p>'+L.index[2]+'</p>'+list()+'<p><a class="uitleg-cta" href="'+rel+'?beginner=1">'+L.cta+'</a></p>');
 }
-const vast=[['https://schaakacademie.be/'],['https://schaakacademie.be/leren-schaken.html'],['https://schaakacademie.be/over.html']],en=['https://schaakacademie.be/en/','https://schaakacademie.be/en/learn-chess.html','https://schaakacademie.be/en/about.html'],es=['https://schaakacademie.be/es/','https://schaakacademie.be/es/about.html'],zh=['https://schaakacademie.be/zh/','https://schaakacademie.be/zh/about.html'],yue=['https://schaakacademie.be/yue/','https://schaakacademie.be/yue/about.html'],hi=['https://schaakacademie.be/hi/','https://schaakacademie.be/hi/about.html'];
+const B0='https://schaakacademie.be/';
+const vast=[['https://schaakacademie.be/'],['https://schaakacademie.be/leren-schaken.html'],['https://schaakacademie.be/over.html']],en=['https://schaakacademie.be/en/','https://schaakacademie.be/en/learn-chess.html','https://schaakacademie.be/en/about.html'],es=['https://schaakacademie.be/es/','https://schaakacademie.be/es/about.html'],zh=['https://schaakacademie.be/zh/','https://schaakacademie.be/zh/about.html'],yue=['https://schaakacademie.be/yue/','https://schaakacademie.be/yue/about.html'],nieuw=TALEN.filter(t=>!['nl','en','es','zh','yue','hi'].includes(t[0])).map(t=>[t[3],[B0+t[3],B0+t[3]+'about.html']]),hi=['https://schaakacademie.be/hi/','https://schaakacademie.be/hi/about.html'];
 const map=l=>'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+l.map(u=>'  <url><loc>'+u+'</loc></url>').join('\n')+'\n</urlset>\n';
-fs.writeFileSync(R+'sitemap.xml',map([...vast.flat(),...en,...es,...zh,...yue,...hi,...urls]));
-for(const [d,l] of [['en/',en],['es/',es],['zh/',zh],['yue/',yue],['hi/',hi]])fs.writeFileSync(R+d+'sitemap.xml',map([...l,...urls.filter(u=>u.startsWith('https://schaakacademie.be/'+d))]));
+fs.writeFileSync(R+'sitemap.xml',map([...vast.flat(),...en,...es,...zh,...yue,...hi,...nieuw.flatMap(n=>n[1]),...urls]));
+for(const [d,l] of [['en/',en],['es/',es],['zh/',zh],['yue/',yue],['hi/',hi],...nieuw])fs.writeFileSync(R+d+'sitemap.xml',map([...l,...urls.filter(u=>u.startsWith('https://schaakacademie.be/'+d))]));
 console.log(urls.length,'uitlegpagina’s');

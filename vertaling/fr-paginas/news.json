@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-29",
+ "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-28",
+   "section": "Mondial de parties rapides",
+   "title": "Pranav (20 ans) devance Magnus Carlsen",
+   "summary": "Personne n’a pu l’arrêter : Pranav Venkatesh, un Indien de 20 ans, a marqué 10 points en 13 parties et devient champion du monde de parties rapides. Il n’était pourtant que 45e sur la liste de départ. Magnus Carlsen termine à un demi-point.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-28",
+   "section": "Mondial de parties rapides",
+   "title": "Défaite au départ, victoire à l’arrivée",
+   "summary": "Lei Tingjie a perdu sa première partie, mais n’a pas baissé les bras. Elle a gagné les quatre dernières d’affilée. Dans la partie décisive, le temps de Kateryna Lagno est tombé à zéro, et Lei a remporté le titre mondial féminin.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-10",
+   "section": "Champion du monde",
+   "title": "Sindarov (21 ans) est le nouveau champion du monde",
+   "summary": "À 21 ans, Javokhir Sindarov a battu Gukesh 7½–5½. Rejoue la dernière partie et cherche un moment où tu aurais fait autre chose.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
+   "extra": {
+    "label": "Rejouer la partie 13",
+    "url": "https://worldchampionship.fide.com/game13"
+   }
+  }
+ ]
+}

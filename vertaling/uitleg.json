@@ -2794,5 +2794,471 @@
    "有嘢唔妥？",
    "邊度唔妥？"
   ]
+ },
+ "fr": {
+  "dir": "fr/apprendre/",
+  "base": "https://schaakacademie.be/fr/apprendre/",
+  "rel": "../",
+  "theme": "#14204a",
+  "site": "Chesselot en français",
+  "logo": [
+   "assets/chesselot-logo.webp",
+   760,
+   180
+  ],
+  "home": "Accueil",
+  "index": [
+   "Règles des échecs",
+   "Règles des échecs : comment se déplace chaque pièce",
+   "Toutes les règles des échecs en bref, chacune avec un échiquier bien clair. Pour les enfants et les débutants."
+  ],
+  "about": [
+   "about.html",
+   "À propos"
+  ],
+  "cta": "Entraîne-toi gratuitement avec Cyrano",
+  "more": "À lire aussi",
+  "p": {
+   "paard": {
+    "s": "cavalier",
+    "n": "Le cavalier",
+    "t": "Comment se déplace le cavalier aux échecs ?",
+    "d": "Le cavalier saute en L : deux cases tout droit et une sur le côté. Regarde-le sur l’échiquier et entraîne-toi gratuitement.",
+    "x": [
+     "Le cavalier saute en forme de <strong>L</strong> : deux cases tout droit, puis une sur le côté. Sur cet échiquier, il peut aller sur chaque point vert.",
+     "C’est la seule pièce qui peut <strong>sauter par-dessus les autres</strong>, et il arrive toujours sur l’autre couleur."
+    ],
+    "q": [
+     [
+      "Combien vaut un cavalier ?",
+      "Environ 3 points, autant qu’un fou."
+     ],
+     [
+      "Qu’est-ce qu’une fourchette de cavalier ?",
+      "Un seul saut qui attaque deux pièces à la fois. Ton adversaire ne peut souvent en sauver qu’une."
+     ]
+    ]
+   },
+   "toren": {
+    "s": "tour",
+    "n": "La tour",
+    "t": "Comment se déplace la tour aux échecs ?",
+    "d": "La tour va tout droit, aussi loin qu’elle veut. Regarde-la sur l’échiquier et entraîne-toi gratuitement.",
+    "x": [
+     "La tour se déplace <strong>tout droit</strong> : en avant, en arrière, à gauche et à droite. Elle va aussi loin qu’elle veut tant que la voie est libre.",
+     "Elle ne va jamais en diagonale et ne saute pas par-dessus les pièces."
+    ],
+    "q": [
+     [
+      "Combien vaut une tour ?",
+      "Environ 5 points, plus qu’un cavalier ou un fou."
+     ],
+     [
+      "Où commencent les tours ?",
+      "Dans les coins : a1 et h1 pour les Blancs, a8 et h8 pour les Noirs."
+     ]
+    ]
+   },
+   "loper": {
+    "s": "fou",
+    "n": "Le fou",
+    "t": "Comment se déplace le fou aux échecs ?",
+    "d": "Le fou va en diagonale et reste toujours sur la même couleur. Regarde-le sur l’échiquier et entraîne-toi gratuitement.",
+    "x": [
+     "Le fou se déplace <strong>en diagonale</strong>, aussi loin qu’il veut.",
+     "Un fou passe toute la partie sur <strong>une seule couleur</strong>. C’est pour cela que tu en as deux : un pour les cases claires, un pour les cases foncées."
+    ],
+    "q": [
+     [
+      "Combien vaut un fou ?",
+      "Environ 3 points, comme un cavalier."
+     ],
+     [
+      "Un fou peut-il sauter ?",
+      "Non. Si une pièce lui barre la route, il doit s’arrêter, ou la prendre si elle appartient à l’adversaire."
+     ]
+    ]
+   },
+   "dame": {
+    "s": "dame",
+    "n": "La dame",
+    "t": "Comment se déplace la dame aux échecs ?",
+    "d": "La dame est la pièce la plus forte : tout droit et en diagonale, aussi loin qu’elle veut. Regarde-la sur l’échiquier.",
+    "x": [
+     "La dame est la <strong>pièce la plus forte</strong>. Elle va tout droit comme une tour et en diagonale comme un fou, aussi loin qu’elle veut.",
+     "Elle ne saute pas. Ne la sors pas trop tôt : elle se fait souvent pourchasser à travers tout l’échiquier."
+    ],
+    "q": [
+     [
+      "On dit la dame ou la reine ?",
+      "Les joueurs disent « la dame ». Dans la vie de tous les jours, beaucoup de gens disent « la reine » : c’est la même pièce."
+     ],
+     [
+      "Combien vaut la dame, et où commence-t-elle ?",
+      "Environ 9 points. Elle commence sur sa couleur : la dame blanche en d1, la dame noire en d8."
+     ]
+    ]
+   },
+   "koning": {
+    "s": "roi",
+    "n": "Le roi",
+    "t": "Comment se déplace le roi aux échecs ?",
+    "d": "Le roi avance d’une case dans toutes les directions, mais jamais sur une case attaquée. Regarde-le sur l’échiquier.",
+    "x": [
+     "Le roi se déplace d’<strong>une seule case</strong>, dans n’importe quelle direction.",
+     "Il ne peut jamais aller sur une case où il pourrait être pris. C’est pour cela que deux rois ne sont jamais côte à côte."
+    ],
+    "q": [
+     [
+      "Que faire si le roi est attaqué ?",
+      "Il est en échec. Il faut réagir tout de suite : bouger le roi, prendre l’attaquant ou placer une pièce entre les deux."
+     ],
+     [
+      "Le roi peut-il parfois avancer de deux cases ?",
+      "Oui, une seule fois : quand il <a href=\"./roque.html\">roque</a>."
+     ]
+    ]
+   },
+   "pion": {
+    "s": "pion",
+    "n": "Le pion",
+    "t": "Comment se déplace le pion aux échecs ?",
+    "d": "Le pion avance d’une case, parfois de deux à son premier coup, et prend en diagonale. Regarde-le sur l’échiquier.",
+    "x": [
+     "Le pion avance d’<strong>une case</strong>. Depuis sa case de départ, il peut aussi avancer de deux. Il ne recule jamais.",
+     "Il prend autrement : <strong>d’une case en diagonale vers l’avant</strong>. Ici, le pion en d4 peut aller en d5 ou prendre en c5 ou en e5."
+    ],
+    "q": [
+     [
+      "Que se passe-t-il quand un pion arrive au bout ?",
+      "C’est la promotion : il devient une dame, une tour, un fou ou un cavalier. On choisit presque toujours la dame."
+     ],
+     [
+      "Combien vaut un pion ?",
+      "1 point."
+     ]
+    ]
+   },
+   "rokade": {
+    "s": "roque",
+    "n": "Le roque",
+    "t": "Qu’est-ce que le roque aux échecs ?",
+    "d": "Le roque déplace le roi et une tour en un seul coup. Apprends quand il est permis, avec un échiquier bien clair.",
+    "x": [
+     "Le roque déplace <strong>deux pièces en un seul coup</strong>. Le roi avance de deux cases vers une tour, et cette tour passe de l’autre côté.",
+     "Ton roi se met à l’abri et ta tour se réveille. Avec le petit roque, le roi va en g1 ; avec le grand roque, en c1."
+    ],
+    "q": [
+     [
+      "Quand peut-on roquer ?",
+      "Quand le roi et cette tour n’ont pas encore bougé et qu’il n’y a rien entre eux. Le roi ne peut pas être en échec, ni passer ou arriver sur une case attaquée."
+     ],
+     [
+      "Peut-on roquer si la tour est attaquée ?",
+      "Oui. Ces règles ne concernent que le roi."
+     ]
+    ]
+   },
+   "enpassant": {
+    "s": "prise-en-passant",
+    "n": "La prise en passant",
+    "t": "Qu’est-ce que la prise en passant ?",
+    "d": "La prise en passant est une prise spéciale du pion, juste après une avance de deux cases. Vois comment ça marche.",
+    "x": [
+     "Si un pion adverse avance de deux cases et arrive à côté du tien, tu peux le prendre <strong>comme s’il n’avait avancé que d’une case</strong>.",
+     "Ici, les Noirs viennent de jouer d7-d5. Le pion blanc en e5 prend en diagonale en d6, et le pion noir en d5 quitte l’échiquier."
+    ],
+    "q": [
+     [
+      "Quand est-ce permis ?",
+      "Seulement au coup suivant. Un coup plus tard, c’est trop tard."
+     ],
+     [
+      "Est-on obligé de prendre en passant ?",
+      "Non, sauf si c’est ton seul coup légal."
+     ]
+    ]
+   },
+   "schaakmat": {
+    "s": "echec-et-mat",
+    "n": "L’échec et mat",
+    "t": "Qu’est-ce que l’échec et mat ?",
+    "d": "Il y a échec et mat quand le roi est attaqué et ne peut plus s’échapper. Regarde un exemple et entraîne-toi.",
+    "x": [
+     "Il y a échec et mat quand le roi est <strong>attaqué et ne peut plus s’échapper</strong>. La partie s’arrête aussitôt.",
+     "Ici, la tour blanche donne échec sur la dernière rangée. Le roi noir ne peut pas fuir, parce que ses propres pions le gênent."
+    ],
+    "q": [
+     [
+      "Quelle différence entre échec et échec et mat ?",
+      "En échec, le roi peut encore être sauvé. En échec et mat, non."
+     ],
+     [
+      "Prend-on vraiment le roi ?",
+      "Non. La partie s’arrête dès qu’il y a mat."
+     ]
+    ]
+   },
+   "pat": {
+    "s": "pat",
+    "n": "Le pat",
+    "t": "Qu’est-ce que le pat aux échecs ?",
+    "d": "Il y a pat quand le roi n’est pas en échec, mais qu’aucun coup légal n’est possible. La partie est nulle.",
+    "x": [
+     "Il y a pat quand le roi <strong>n’est pas en échec</strong>, mais que le joueur n’a <strong>aucun coup légal</strong>. La partie est nulle.",
+     "Ici, c’est aux Noirs de jouer. Le roi en h8 n’est pas attaqué, mais toutes les cases autour de lui le sont."
+    ],
+    "q": [
+     [
+      "Qui gagne en cas de pat ?",
+      "Personne. La partie est nulle et chacun reçoit un demi-point."
+     ],
+     [
+      "Comment l’éviter quand on gagne ?",
+      "Avant chaque coup, vérifie que ton adversaire pourra encore jouer quelque chose."
+     ]
+    ]
+   },
+   "opstelling": {
+    "s": "placer-les-pieces",
+    "n": "Placer les pièces",
+    "t": "Comment placer les pièces sur un échiquier ?",
+    "d": "Case claire à droite, dame sur sa couleur. Vois comment installer l’échiquier au début de la partie.",
+    "x": [
+     "Pose l’échiquier pour que chaque joueur ait une <strong>case claire en bas à droite</strong>. Sur la dernière rangée, de l’extérieur vers l’intérieur : tour, cavalier, fou. La dame et le roi vont au milieu.",
+     "La <strong>dame se place sur sa couleur</strong> : la dame blanche sur une case claire, la dame noire sur une case foncée. Les huit pions vont devant."
+    ],
+    "q": [
+     [
+      "Qui commence ?",
+      "Les Blancs jouent toujours le premier coup."
+     ],
+     [
+      "Combien de pièces a chaque joueur ?",
+      "Seize : huit pions, deux tours, deux cavaliers, deux fous, une dame et un roi."
+     ]
+    ]
+   },
+   "waarde": {
+    "s": "valeur-des-pieces",
+    "n": "La valeur des pièces",
+    "t": "Combien valent les pièces d’échecs ?",
+    "d": "Pion 1, cavalier 3, fou 3, tour 5, dame 9. Apprends quand un échange est bon pour toi.",
+    "x": [
+     "Pour juger un échange, on compte en points : <strong>pion 1, cavalier 3, fou 3, tour 5 et dame 9</strong>. Le roi n’a pas de valeur en points, parce qu’on ne peut pas s’en passer.",
+     "Les points ne décident pas qui gagne, mais ils aident à choisir. Donner une tour contre un cavalier est en général une mauvaise affaire."
+    ],
+    "q": [
+     [
+      "Un fou vaut-il mieux qu’un cavalier ?",
+      "Ils valent à peu près autant. Le fou aime les positions ouvertes, le cavalier les positions encombrées."
+     ],
+     [
+      "Peut-on voir les points pendant la partie ?",
+      "Oui. À côté de notre échiquier, tu vois qui est en avance, par exemple +3."
+     ]
+    ]
+   },
+   "herdersmat": {
+    "s": "mat-du-berger",
+    "n": "Le mat du berger",
+    "t": "Qu’est-ce que le mat du berger ?",
+    "d": "Le mat du berger, c’est un mat en quatre coups sur f7. Vois comment il marche et surtout comment l’éviter.",
+    "x": [
+     "Dans le mat du berger, la dame et le fou attaquent ensemble <strong>f7</strong>, le point le plus faible des Noirs. Les coups : 1.e4 e5 2.Fc4 Cc6 3.Dh5 Cf6? 4.Dxf7 mat.",
+     "Le fou en c4 protège la dame. C’est pour cela que le roi ne peut pas la prendre."
+    ],
+    "q": [
+     [
+      "Comment éviter le mat du berger ?",
+      "Après 3.Dh5, joue d’abord 3...g6. Tu attaques la dame et f7 est en sécurité. Ensuite, Cf6 est un bon coup."
+     ],
+     [
+      "Est-ce un bon plan ?",
+      "Il marche parfois contre des débutants. Si ton adversaire le connaît, ta dame est sortie trop tôt et tu perds du temps."
+     ]
+    ]
+   },
+   "vork": {
+    "s": "fourchette",
+    "n": "La fourchette",
+    "t": "Qu’est-ce qu’une fourchette aux échecs ?",
+    "d": "Une fourchette, c’est une pièce qui en attaque deux à la fois. Regarde une fourchette de cavalier sur l’échiquier.",
+    "x": [
+     "Dans une fourchette, <strong>une seule pièce en attaque deux à la fois</strong>. Ton adversaire ne peut souvent en sauver qu’une.",
+     "Ici, le cavalier en c7 donne échec au roi et attaque aussi la tour en a8. Le roi doit bouger, et la tour est à toi."
+    ],
+    "q": [
+     [
+      "Quelle pièce fait les meilleures fourchettes ?",
+      "Le cavalier est redoutable, parce qu’il saute et que ses victimes ne peuvent en général pas le prendre. Mais toutes les pièces le peuvent, même un pion."
+     ],
+     [
+      "Comment trouver une fourchette ?",
+      "Cherche des pièces sans protection, puis une case d’où tu en attaques deux à la fois."
+     ]
+    ]
+   },
+   "penning": {
+    "s": "clouage",
+    "n": "Le clouage",
+    "t": "Qu’est-ce qu’un clouage aux échecs ?",
+    "d": "Une pièce clouée ne peut pas partir, parce qu’une pièce plus importante est derrière elle. Regarde sur l’échiquier.",
+    "x": [
+     "Une pièce clouée est <strong>bloquée</strong>, parce qu’une pièce plus importante se trouve derrière elle.",
+     "Ici, le cavalier noir est entre ta tour et le roi noir. Il ne peut pas bouger, sinon le roi serait en échec."
+    ],
+    "q": [
+     [
+      "Quelles pièces peuvent clouer ?",
+      "Le fou, la tour et la dame, parce qu’ils attaquent sur de longues lignes."
+     ],
+     [
+      "Que faire d’une pièce clouée ?",
+      "Attaque-la encore, si possible avec un pion. Elle ne peut pas se sauver."
+     ]
+    ]
+   },
+   "openingsregels": {
+    "s": "bien-commencer",
+    "n": "Bien commencer",
+    "t": "Comment bien commencer une partie d’échecs ?",
+    "d": "Trois règles simples pour une bonne ouverture : le centre, les pièces, le roque. Avec un échiquier bien clair.",
+    "x": [
+     "Pas besoin d’apprendre des ouvertures par cœur. Trois règles suffisent : <strong>mets un pion au centre, sors tes cavaliers et tes fous, et roque</strong>.",
+     "Sur cet échiquier, c’est ce que les Blancs ont fait : un pion en e4, un cavalier en f3, un fou en c4 et un roi à l’abri."
+    ],
+    "q": [
+     [
+      "Quel est le meilleur premier coup ?",
+      "1.e4 et 1.d4 sont les plus populaires. Les deux prennent de la place au centre."
+     ],
+     [
+      "Que faut-il éviter ?",
+      "Sortir la dame trop tôt, jouer deux fois la même pièce et laisser son roi au milieu."
+     ]
+    ]
+   },
+   "italiaans": {
+    "s": "partie-italienne",
+    "n": "La partie italienne",
+    "t": "Qu’est-ce que la partie italienne ?",
+    "d": "1.e4 e5 2.Cf3 Cc6 3.Fc4 : la partie italienne est une première ouverture parfaite. Vois les coups sur l’échiquier.",
+    "x": [
+     "La partie italienne commence par <strong>1.e4 e5 2.Cf3 Cc6 3.Fc4</strong>. Le fou regarde droit vers f7.",
+     "Les Noirs répondent souvent Fc5. Des deux côtés, les pièces sortent vite et on peut bientôt roquer."
+    ],
+    "q": [
+     [
+      "Convient-elle aux débutants ?",
+      "Oui. Chaque coup a un but clair et tu apprends tout de suite à bien développer tes pièces."
+     ],
+     [
+      "Que jouent les Blancs ensuite ?",
+      "Souvent c3 et d3, ou simplement le roque."
+     ]
+    ]
+   },
+   "spaans": {
+    "s": "partie-espagnole",
+    "n": "La partie espagnole",
+    "t": "Qu’est-ce que la partie espagnole ?",
+    "d": "1.e4 e5 2.Cf3 Cc6 3.Fb5 : la partie espagnole, aussi appelée Ruy Lopez. Vois les coups sur l’échiquier.",
+    "x": [
+     "La partie espagnole commence par <strong>1.e4 e5 2.Cf3 Cc6 3.Fb5</strong>. Le fou attaque le cavalier qui protège le pion en e5.",
+     "Elle porte aussi le nom de <strong>Ruy Lopez</strong>, un prêtre espagnol qui en parla dans son livre de 1561."
+    ],
+    "q": [
+     [
+      "Les Blancs gagnent-ils tout de suite le pion e5 ?",
+      "Non. Après 3...a6 4.Fxc6 dxc6 5.Cxe5, les Noirs le regagnent avec Dd4."
+     ],
+     [
+      "Quelle différence avec la partie italienne ?",
+      "Le fou va en b5 au lieu de c4."
+     ]
+    ]
+   },
+   "siciliaans": {
+    "s": "defense-sicilienne",
+    "n": "La défense sicilienne",
+    "t": "Qu’est-ce que la défense sicilienne ?",
+    "d": "1.e4 c5 : les Noirs cherchent tout de suite la bagarre. Vois pourquoi tant de joueurs choisissent la sicilienne.",
+    "x": [
+     "La défense sicilienne, c’est la réponse <strong>1...c5</strong> à 1.e4. Les Noirs surveillent d4 sans copier les Blancs.",
+     "Après 2.Cf3 et 3.d4, les Noirs échangent leur pion c contre le pion d des Blancs. Cela donne des parties passionnantes."
+    ],
+    "q": [
+     [
+      "Convient-elle aux débutants ?",
+      "On peut la jouer, mais il y a beaucoup de variantes. Quand on débute, 1...e5 est plus simple."
+     ],
+     [
+      "Qu’est-ce que la Najdorf ?",
+      "Une variante célèbre où les Noirs jouent tôt a6 pour contrôler b5."
+     ]
+    ]
+   }
+  },
+  "puzzel": {
+   "s": "probleme-du-jour",
+   "n": "Problème du jour",
+   "t": "Problème d’échecs du jour",
+   "d": "Un nouveau problème d’échecs chaque jour : trouve le mat en trois essais et défie tes amis. Gratuit et sans compte.",
+   "i": "Trois essais. Aujourd’hui, tout le monde a le même problème.",
+   "m": "Demain, un nouveau t’attend.",
+   "k": "Encore des échecs",
+   "T": {
+    "naam": "Problème d’échecs du jour",
+    "wit": "Les Blancs jouent :",
+    "zwart": "Les Noirs jouent :",
+    "mat1": "mat en un coup.",
+    "mat2": "mat en deux coups.",
+    "goed": [
+     "Magnifique, du premier coup !",
+     "Trouvé !",
+     "Ouf, de justesse !"
+    ],
+    "mis": "Pas aujourd’hui. Demain, nouveau problème, nouvelle chance !",
+    "oplossing": "Solution :",
+    "fout": "Pas tout à fait. Regarde encore.",
+    "nog": "Joli ! Et maintenant, conclus.",
+    "gekopieerd": "Copié. Colle-le dans un message !",
+    "deel": "Partager ton résultat",
+    "stuk": {
+     "P": "pion",
+     "N": "cavalier",
+     "B": "fou",
+     "R": "tour",
+     "Q": "dame",
+     "K": "roi"
+    }
+   }
+  },
+  "werkblad": {
+   "s": "fiches-a-imprimer",
+   "n": "Fiches à imprimer",
+   "t": "Fiches d’échecs gratuites à imprimer pour les enfants",
+   "d": "Quatre fiches d’exercices d’échecs gratuites avec les solutions. Pour la classe, le club ou la table de la cuisine.",
+   "i": "Quatre fiches et une feuille de solutions. À utiliser librement en classe, au club et à la maison.",
+   "p": "Imprimer les fiches",
+   "b": [
+    "Mat en un coup",
+    "Où cette pièce peut-elle aller ?"
+   ],
+   "o": [
+    "Dessine une flèche pour le coup qui fait échec et mat.",
+    "Fais une croix sur chaque case où la pièce peut aller."
+   ],
+   "w": "Les Blancs jouent",
+   "z": "Les Noirs jouent",
+   "naam": "Prénom",
+   "a": "Solutions",
+   "blad": "Fiche"
+  },
+  "meld": [
+   "Un problème ?",
+   "Que s’est-il passé ?"
+  ]
  }
 }
