@@ -56,6 +56,11 @@ export function werkSeoBij(root = fileURLToPath(new URL('../', import.meta.url))
  for (const [taal, , , map] of TALEN) {
   const basis = path.join(root, map);
   if (!fs.existsSync(basis)) continue;
+  const icoon = UITGAVEN.get(taal)?.includes('chessmahal') ? 'icoon-mahal.png' : 'icoon-schild.png';
+  if (map && fs.existsSync(path.join(root, 'assets', icoon))) {
+   fs.mkdirSync(path.join(basis, 'assets'), {recursive: true});
+   fs.copyFileSync(path.join(root, 'assets', icoon), path.join(basis, 'assets', icoon));
+  }
   const bestanden = fs.readdirSync(basis, {recursive: Boolean(map)});
   const uitleg = path.join(basis, 'uitleg');
   if (!map && fs.existsSync(uitleg)) {
@@ -71,8 +76,9 @@ export function werkSeoBij(root = fileURLToPath(new URL('../', import.meta.url))
     const einde = html.indexOf('</head>');
     if (einde < 0) return html;
     let kop = herschrijfKop(html.slice(0, einde), canonical);
-    // Icoon: De Ridder voor Nederlands en Engels, elders de eigen coach.
-    if (map && taal !== 'en') kop = kop.replace('sizes="192x192" href="/assets/favicon-ridder.png"', 'sizes="96x96" href="./assets/ridder-icon-blue.png"');
+    // Icoon in het tabblad: het schildje, en voor Chess Mahal het poortje.
+    kop = kop.replace(/<link rel="icon"[^>]*href="([^"]*)assets\/[^"]*"[^>]*>/, (_, pad) =>
+     `<link rel="icon" type="image/png" sizes="192x192" href="${pad === '/' ? './' : pad}assets/${icoon}">`);
     const rest = html.slice(einde);
     const module = rest.indexOf('<script type="module">');
     const voorSpel = (module < 0 ? rest : rest.slice(0, module)).replace(
