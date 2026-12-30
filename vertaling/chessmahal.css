@@ -90,7 +90,7 @@ h1,h2,#main .journey-rank h2,.pic-tile strong{font-family:'Yatra One',"Noto Sans
 @media(max-width:720px){.find-stars{grid-template-columns:1fr 1fr}}
 /* Borden passen altijd op het scherm */
 #main .begin-boardarea{max-width:min(100%,max(216px,calc(100svh - 215px)))}#main .gamegrid>.boardpanel .boardwrap{max-width:min(100%,max(215px,calc(100svh - 195px)))}
-@media(max-width:859px) and (orientation:portrait),(max-width:699px){#main .begin-boardarea{max-width:min(100%,max(216px,calc(100svh - 370px)))}#main .begin-mobileprompt{font-size:17px!important;margin:0 0 4px!important}#main .gamegrid>.boardpanel .boardwrap{max-width:min(100%,max(216px,calc(100svh - 300px)))}}
+@media(max-width:859px) and (orientation:portrait),(max-width:699px){#main .begin-boardarea{max-width:min(100%,max(216px,calc(100svh - 370px)))}#main .begin-mobileprompt{font-size:17px!important;margin:0 0 4px!important}#main .gamegrid>.boardpanel .boardwrap{max-width:min(100%,max(216px,calc(100svh - 352px)))}}
 
 /* Kleine extra's: eigen partijen, vraag aan de coach, sterkte, partij van de week */
 #main .home-extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:10px 0 18px}#main .home-extra .mentor-tile{min-height:56px;border-radius:16px}

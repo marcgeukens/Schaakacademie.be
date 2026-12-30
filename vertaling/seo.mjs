@@ -5,6 +5,8 @@ import {fileURLToPath, pathToFileURL} from 'node:url';
 import {TALEN} from './talen.mjs';
 
 const BRON = 'https://schaakacademie.be/';
+// Pas op true zetten als chesselot.com en chessmahal.com echt openen met https (nagekeken op een gewone gsm); anders botst het taalmenu op een foutpagina.
+const MENU_NAAR_EIGEN_DOMEIN = false;
 const UITGAVEN = new Map([
  ['en', 'https://chesselot.com/'],
  ...['es', 'fr', 'de', 'pt', 'tr', 'ar', 'zh', 'yue'].map(taal => [taal, `https://chesselot.com/${taal}/`]),
@@ -73,7 +75,7 @@ export function werkSeoBij(root = fileURLToPath(new URL('../', import.meta.url))
     const module = rest.indexOf('<script type="module">');
     const voorSpel = (module < 0 ? rest : rest.slice(0, module)).replace(
      /<a\b[^>]*\bhreflang="[^"]+"[^>]*>/g,
-     tag => tag.replace(/\bhref="([^"]+)"/, (_, url) => `href="${voorkeursadres(url)}"`));
+     tag => tag.replace(/\bhref="([^"]+)"/, (_, url) => `href="${MENU_NAAR_EIGEN_DOMEIN ? voorkeursadres(url) : url}"`));
     return kop + voorSpel + (module < 0 ? '' : rest.slice(module));
    });
   }

@@ -60,7 +60,7 @@ function build(){
   s=code(s).replace(/(from\s*')\.\/((?:config|engine|lesspellen)\.mjs)/g,'$1../$2').replace("new URL('./vendor/","new URL('../vendor/");
   fs.writeFileSync(R+L+'/'+f,'// Automatisch gebouwd met vertaling/build.mjs. Pas het Nederlandse bestand of nl-'+L+'.json aan.\n'+s);
  }
- let h=fs.readFileSync(R+'index.html','utf8');h=h.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
+ let h=fs.readFileSync(R+'vertaling/bron.html','utf8');h=h.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
  const a=s.indexOf('function coachTalk(d,text){'),b=s.indexOf('function coachTalkAll(',a);
  s=patch(s,[
   ...startLijst(L),

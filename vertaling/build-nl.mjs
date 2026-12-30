@@ -1,0 +1,15 @@
+/* Maakt de Nederlandse index.html uit vertaling/bron.html: de eenvoudige indeling voor kinderen en de strakke versie voor volwassenen.
+   Pas dus altijd vertaling/bron.html aan, nooit index.html zelf. */
+import fs from 'node:fs';import crypto from 'node:crypto';import {startLijst,startWoorden,startStijl} from './start.mjs';import {hofLijst,hofStijl} from './hof.mjs';
+const R=new URL('../',import.meta.url).pathname,V=R+'vertaling/';
+let h=fs.readFileSync(V+'bron.html','utf8');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
+for(const [a,b] of [...startLijst('nl'),...hofLijst('nl','./uitleg/puzzel-van-de-dag.html')]){
+ if(typeof a==='string'?!s.includes(a):!a.test(s))throw Error('Niet gevonden in bron.html: '+String(a).slice(0,90));
+ s=typeof a==='string'?s.split(a).join(b):s.replace(a,()=>b);
+}
+s=startWoorden(s,'nl',new Proxy({},{get:(_,k)=>k}));
+h=h.slice(0,m.index)+'<script type="module">'+s+'</script>'+h.slice(m.index+m[0].length);
+const breed=fs.readFileSync(V+'en-start.css','utf8').split('/* ENGELS */')[1],stijl=startStijl('nl',222,"h1,h2{font-family:'Almendra',Georgia,serif}").replace(/760\/180/g,'1000/131').replace(/assets\/ridder-strijd/g,'assets/cartoon/ridder-strijd');
+h=h.replace(/'sha256-[^']+'/,()=>"'sha256-"+crypto.createHash('sha256').update(s).digest('base64')+"'").replace('</head>',()=>'<style id="indeling">'+stijl+breed+hofStijl({kinder:'assets/cartoon/',hof:'assets/'})+'</style></head>')
+ .replace(/<body>/,()=>'<body><!-- Gemaakt door vertaling/build-nl.mjs: pas vertaling/bron.html aan, niet dit bestand. -->');
+fs.writeFileSync(R+'index.html',h);console.log('Nederlands klaar');

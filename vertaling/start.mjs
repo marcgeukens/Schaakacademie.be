@@ -42,7 +42,7 @@ const codeer=t=>N(t).replace(RE,x=>'\uE100'+LIJST.indexOf(x)+'\uE101');
 const MAHAL=['ta','bn','mr','te'];
 /* Vervangingen voor index.html, met nummers in plaats van woorden. */
 export function startLijst(L){const m=MAHAL.includes(L);
- return HOME.filter(([a])=>!/trackEvent|clubFinder|nl\[-_\]BE|\^nl|^const links|nav-long/.test(String(a))).map(([a,b])=>[a,codeer(!m&&String(a).startsWith('function newsPage()')?DISCOVER:b)]).concat([[/<button id="setPick"[\s\S]*?<\/button>/,''],["bind('setPick',()=>{setPieces(!indianSet);duelPage()});",'']]);}
+ return HOME.filter(([a])=>!/trackEvent|clubFinder|nl\[-_\]BE|\^nl|^const links|nav-long/.test(String(a))).map(([a,b])=>[a,codeer(!m&&String(a).startsWith('function newsPage()')?DISCOVER:L==='nl'?b.replace('🪁','🐎'):b)]).concat([[/<button id="setPick"[\s\S]*?<\/button>/,''],["bind('setPick',()=>{setPieces(!indianSet);duelPage()});",'']]);}
 export const SPELLETJES=KERMIS;
 /* Nummers weer woorden maken, na het vertalen van de rest. */
 export function startWoorden(s,L,D){

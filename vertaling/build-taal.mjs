@@ -58,7 +58,7 @@ function build(){
   s=code(s).replace(/(from\s*')\.\/((?:config|engine|lesspellen)\.mjs)/g,'$1../$2').replace("new URL('./vendor/","new URL('../vendor/");
   fs.writeFileSync(R+L+'/'+f,'// Automatisch gebouwd met vertaling/build.mjs. Pas het Nederlandse bestand of nl-'+L+'.json aan.\n'+s);
  }
- let h=fs.readFileSync(R+'index.html','utf8');h=h.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
+ let h=fs.readFileSync(R+'vertaling/bron.html','utf8');h=h.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
  const a=s.indexOf('function coachTalk(d,text){'),b=s.indexOf('function coachTalkAll(',a);
  s=patch(s,[
   ...startLijst(L),
@@ -123,4 +123,4 @@ build();
  /* Editie onder een ander merk, bijvoorbeeld Chess Mahal voor de Indiase talen. */
  if(T.merk){const M=T.merk;h=h.replace(/<body[^>]*>/,x=>x+mahalTalen(L)).replace('<style id="chesselot-taal">',()=>'<style id="chesselot-taal">'+fs.readFileSync(R+'vertaling/mahal-talen.css','utf8'));h=h.replace(/chesselot-logo\.webp" width="760" height="180"/g,M.logo+'" width="'+M.w+'" height="'+M.h+'"').replace(/chesselot-logo\.webp/g,M.logo).replace(/\bChesselot\b/g,M.naam);const j2=/<script type="module">([\s\S]*?)<\/script>/.exec(h)[1];h=h.replace(/'sha256-[^']+'/,"'sha256-"+crypto.createHash('sha256').update(j2).digest('base64')+"'")}
  fs.writeFileSync(E+'index.html',h)}
-console.log('Klaar.',missing.size,'teksten zonder vertaling');const nlBron=['index.html','beginners.mjs','openings.mjs','ridders.mjs','cloud.mjs','stockfish-client.mjs'].map(f=>fs.readFileSync(R+f,'utf8').replace(/\\'/g,"'")).join('');for(const k of [...missing.keys()])if(!nlBron.includes(k))missing.delete(k);console.log('waarvan Nederlands:',missing.size);for(const [k,a] of missing)console.log('  -',a,JSON.stringify(k));
+console.log('Klaar.',missing.size,'teksten zonder vertaling');const nlBron=['vertaling/bron.html','beginners.mjs','openings.mjs','ridders.mjs','cloud.mjs','stockfish-client.mjs'].map(f=>fs.readFileSync(R+f,'utf8').replace(/\\'/g,"'")).join('');for(const k of [...missing.keys()])if(!nlBron.includes(k))missing.delete(k);console.log('waarvan Nederlands:',missing.size);for(const [k,a] of missing)console.log('  -',a,JSON.stringify(k));

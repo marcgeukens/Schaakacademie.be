@@ -11,7 +11,7 @@ globalThis.Worker=class{
  terminate(){workers.delete(this);this.proc.kill()}
 };
 import {families,openingLessons,mergeOpeningProgress,nextOpening} from '../openings.mjs';
-let html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+let html=readFileSync(new URL('../vertaling/bron.html',import.meta.url),'utf8');
 let source=html.match(/<script type="module">([\s\S]*?)<\/script>/)[1];
 assert(html.includes('sha256-'+createHash('sha256').update(source).digest('base64')));
 const nodes=new Map();

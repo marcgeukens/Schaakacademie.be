@@ -1,7 +1,7 @@
 /* Bouwt de Engelse site in /en uit de Nederlandse bronbestanden.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build.mjs
    Nieuwe Nederlandse zinnen zonder vertaling worden op het einde gemeld: zet ze in nl-en.json en bouw opnieuw. */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {START,SPELLETJES,stijl} from './en-start.mjs';
+import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {hofLijst,hofStijl} from './hof.mjs';import {START,SPELLETJES,stijl} from './en-start.mjs';
 const R=new URL('../',import.meta.url).pathname,D=JSON.parse(fs.readFileSync(R+'vertaling/nl-en.json','utf8')),missing=new Map();
 const EN={pion:'pawn',paard:'knight',loper:'bishop',toren:'rook',dame:'queen',koning:'king'};
 const cap=t=>t[0].toUpperCase()+t.slice(1),piece=p=>p[0]<'a'?cap(EN[p.toLowerCase()]):EN[p];
@@ -73,7 +73,7 @@ function build(){
   s=code(s).replace(/(from\s*')\.\/((?:config|engine|lesspellen)\.mjs)/g,'$1../$2').replace("new URL('./vendor/","new URL('../vendor/");
   fs.writeFileSync(R+'en/'+f,'// Automatisch gebouwd met vertaling/build.mjs. Pas het Nederlandse bestand of nl-en.json aan.\n'+s);
  }
- let h=fs.readFileSync(R+'index.html','utf8');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
+ let h=fs.readFileSync(R+'vertaling/bron.html','utf8');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
  const a=s.indexOf('function coachTalk(d,text){'),b=s.indexOf('function coachTalkAll(',a);
  s=patch(s,[
   ["(names[captured]==='paard'?'het':'de')+' '+names[captured]","names[captured]"],
@@ -83,6 +83,7 @@ function build(){
   [/\/\^nl\[-_\]BE\/i/g,'/^en[-_]GB/i'],[/\/\^nl\/i/g,'/^en/i'],["'nl-BE'","'en-GB'"],
   ["if(piece==='N')text=text.replace(/\\b([Dd])e paard/g,(_,c)=>c==='D'?'Het paard':'het paard').replace(/\\b([Dd])ie paard/g,'$1at paard').replace(/\\b(trouw|klein|onbewaakt|echt)e paard/g,'$1 paard');",""],
   ...START,
+  ...hofLijst('en','./uitleg/puzzel-van-de-dag.html'),
   ["'assets/bots/'","'../assets/bots/'"]
  ].filter(([x])=>x!=="'nl-BE'"||s.includes(x)),'index.html');
  const a2=s.indexOf('function coachTalk(d,text){'),b2=s.indexOf('function coachTalkAll(',a2);s=s.slice(0,a2)+'/*COACH*/'+s.slice(b2);
@@ -107,7 +108,7 @@ function build(){
   .replace('<a href="./uitleg/">Schaakregels</a>','<a href="./learn/">Chess rules</a>');
  top=top.replace('content="Schaakacademie.be"','content="Chesselot"').replace('"name":"Schaakacademie.be"','"name":"Chesselot"').replace('content="Schaakacademie"','content="Chesselot"')
   .replace('src="../assets/schaakacademie-wapen.webp" width="1000" height="131" alt="schaakacademie.be"','src="../assets/chesselot-logo.webp" width="760" height="180" alt="Chesselot"')
-  .replace('</head>','<style id="chesselot">'+fs.readFileSync(R+'vertaling/chesselot.css','utf8')+stijl(fs.readFileSync(R+'vertaling/chessmahal.css','utf8'))+fs.readFileSync(R+'vertaling/en-start.css','utf8')+'</style>\n</head>');
+  .replace('</head>','<style id="chesselot">'+fs.readFileSync(R+'vertaling/chesselot.css','utf8')+stijl(fs.readFileSync(R+'vertaling/chessmahal.css','utf8'))+fs.readFileSync(R+'vertaling/en-start.css','utf8')+hofStijl({hof:'assets/hof/'})+'</style>\n</head>');
  s=s.replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chesselot</p>');
  const h2='sha256-'+crypto.createHash('sha256').update(s).digest('base64');top=top.replace(hash,h2);
  fs.writeFileSync(R+'en/index.html',top+'<script type="module">'+s+'</script>'+end);
