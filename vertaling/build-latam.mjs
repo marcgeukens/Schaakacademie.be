@@ -20,7 +20,7 @@ const P=[
  ['con honores de caballería','con todos los honores'],['aprendiz de caballero','aprendiz'],['Trucos de caballería','Trucos de viajero'],
  ['Totalmente cierto, Dulcinea','Totalmente cierto, Adelita'],['La puerta de atrás, Cid','La puerta de atrás, Fierro'],['Ataque a la descubierta, Lazarillo','Ataque a la descubierta, Candela'],
  ['Las jugadas llegan al otro jugador a través de nuestro proveedor Supabase. No se guardan allí y no pedimos ningún nombre. La partida solo queda en vuestros dispositivos y en el enlace.','Las jugadas llegan al otro jugador a través de nuestro proveedor Supabase. No se guardan allí y no pedimos ningún nombre. La partida solo queda en los dispositivos de ustedes y en el enlace.'],
- ['jugad juntos al ajedrez','jueguen ajedrez juntos'],['paramos, ¿vale?','paramos, ¿sí?'],['recomendada en el móvil','recomendada en el celular'],['¡Bajad el puente!','¡Bajen el puente!'],
+ ['jugad juntos al ajedrez','jueguen ajedrez juntos'],['paramos, ¿vale?','paramos, ¿sí?'],['¡Bajad el puente!','¡Bajen el puente!'],
  ["Don Quijote y sus amigos","Pedro y sus amigos"],['Don Quijote · tu maestro de ajedrez',N+' · tu maestro de ajedrez'],['Don Quijote',N],['Sancho Panza','Juan Bobo'],['Dulcinea','Adelita'],['Lazarillo','Candela'],['doña Urraca','la Reina'],['Fray Ruy','Tío Conejo'],
  ['Tu amigo no está ahora','Tu amigo no está en este momento'],
 ];
