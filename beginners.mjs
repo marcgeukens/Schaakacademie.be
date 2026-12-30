@@ -288,6 +288,9 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
   good:{joris:'Raak! Daar hoort een appel bij.',anselmus:'Halleluja. Zachtjes.',fabiaan:'Tadaa!',machteld:'Dat vertel ik door.',roderik:'ZO DOE JE DAT!',isabeau:'Verstandig.',zwart:'Goed.',blub:'Blub, hebbes!',piep:'Piep, knap!',kwak:'Kwaak! Lekker!',bliep:'Bliep. Doel bereikt.',vonk:'HA! Nog een!',oehoe:'Zeer goed.',kosma:'Niet onaardig.'},
   caught:{blub:'Oei blub, betrapt!',piep:'Iiiep! Hij zag je!',kwak:'Kwek! Snel terug!',bliep:'Alarm. Veld bewaakt.',vonk:'AU! Dat brandt!',oehoe:'Ach, een wachter.',kosma:'Tut tut. Bewaakt gebied.'},
   win:{joris:'Ik ren naar de stal om het te vertellen!',anselmus:'Een klein wonder. En jij deed het.',fabiaan:'Staande ovatie!',machteld:'Tegen het avondmaal weet iedereen het.',roderik:'OVERWINNING!',isabeau:'Eindelijk iemand die nadenkt.',zwart:'Je hebt mijn respect. En een roos.',blub:'Blub blub hoera!',piep:'Piep piep, joepie!',kwak:'Kwaaak! Salto!',bliep:'Bliep! Confetti!',vonk:'ROAAAR! JAAA!',oehoe:'Uitstekend werk!',kosma:'Wij applaudisseren. Zachtjes.'}};
+/*LIAM*/
+cheers.oops.joris='Oeps! Nog eens proberen!';cheers.start.joris='Op uw plaatsen, klaar, Liam!';cheers.good.joris='Raak! Boem!';cheers.win.joris='YES! Highfive!';
+/*LIAM-EINDE*/
  function guestLine(k){return cheers[k][guests[lessons[l].id][0]]}
  function coordsTap(i){
   if(solved)return;const q=lessons[l].items[j];game.ufo=i;

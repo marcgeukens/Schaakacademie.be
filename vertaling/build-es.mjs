@@ -64,12 +64,12 @@ const head=(t,d,url,nl)=>({t,d,url,nl});
 function build(){
  fs.mkdirSync(R+'es',{recursive:true});
  for(const f of ['beginners.mjs','openings.mjs','ridders.mjs','cloud.mjs','stockfish-client.mjs']){
-  let s=fs.readFileSync(R+f,'utf8');
+  let s=fs.readFileSync(R+f,'utf8');s=s.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');
   if(f==='beginners.mjs')s=patch(s,[["const esc=s=>String(s??'')",FIX+"\nconst esc=s=>esFix(s??'')"],["'assets/bots/","'../assets/bots/"],['"assets/bots/','"../assets/bots/']].filter(([a])=>s.includes(a)),f);
   s=code(s).replace(/(from\s*')\.\/((?:config|engine|lesspellen)\.mjs)/g,'$1../$2').replace("new URL('./vendor/","new URL('../vendor/");
   fs.writeFileSync(R+'es/'+f,'// Automatisch gebouwd met vertaling/build.mjs. Pas het Nederlandse bestand of nl-es.json aan.\n'+s);
  }
- let h=fs.readFileSync(R+'index.html','utf8');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
+ let h=fs.readFileSync(R+'index.html','utf8');h=h.replace(/\/\*LIAM\*\/[\s\S]*?\/\*LIAM-EINDE\*\/\n?/g,'');const m=/<script type="module">([\s\S]*?)<\/script>/.exec(h);let s=m[1];
  const a=s.indexOf('function coachTalk(d,text){'),b=s.indexOf('function coachTalkAll(',a);
  s=patch(s,[
   ["(names[captured]==='paard'?'het':'de')+' '+names[captured]","names[captured]"],

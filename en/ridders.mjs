@@ -101,6 +101,23 @@ export const ridders={
   undo:['Time turns back once. For you.'],ahead:['The shadows are growing longer.'],behind:['You have more pieces. I have more night.'],
   poke:['That leaves a dent.','Nobody pokes the Black Knight. Except you, apparently.','You wanted to see if there was anyone in here. Yes.']}
 };
+/*LIAM*/
+/* Schildknaap Liam vervangt Joris in het Nederlands en het Engels; de andere talen hebben hun eigen figuur. */
+Object.assign(ridders.joris,{name:'Liam the Squire',short:'Liam',title:'Knight in training',
+ about:'Liam is the youngest at court and has the biggest grin. His sword is made of wood, but his plans are pure gold.',
+ tip:'Liam plays fast and sometimes forgets to look. On every move, check whether you can capture something for free. But careful: he learns something new every day!',
+ hello:['Hi! I\'m Liam. I\'m going to be a knight. You too?','Can I be White? Oh, never mind. I\'ll win anyway. Maybe.','My sword is made of wood, but my chess moves are real!'],
+ take:['Gotcha! Your {stuk} goes in my pocket!','Yes! A {stuk}! Did you see that?','One {stuk} for Team Liam!','Boom! Bye-bye, {stuk}!'],
+ lost:['Hey! My {stuk}! I was busy laughing!','OK, you can borrow that {stuk}.','That didn\'t count. Or did it? OK, it counted.','My {stuk}! Just you wait, I\'ve got a secret plan.'],
+ check:['Check! Sounds so cool, right?','CHECK! Sorry, I always shout.','Watch your king! Check!'],
+ checked:['Uh-oh! Run, king, run!','Check? Me? Hang on, where\'s my shield?'],
+ idle:['This knight jumps in an L. L for Liam!','I\'m missing a tooth, but I never miss a joke.','The Black Knight laughed at my joke. Really! His helmet was shaking.','One day I\'ll have a real horse. And a dragon. Mum doesn\'t know yet.','Shall I do a little dance while you think?','I\'ve already thought of three moves. Which one was the good one again?','A knight never gives up. Except for pancakes.','My shield also makes a great sledge.','Psst. The king is actually really slow. Don\'t tell anyone.'],
+ win:['I WON! High five! Again? Again? Again?'],lose:['Wow, you\'re good! Will you teach me that trick?','Lost? No way, I was practising!'],draw:['A draw! So we\'re both the best!'],
+ big:['WHAT?! Your QUEEN?! This is the best day of my life!'],ouch:['My queen! Nooo! OK… plan B!'],
+ castle:['My king is in his fort. Just like my pillow fort!'],crown:['My pawn became a queen! And soon I\'ll be a knight!'],youcrown:['Your pawn can do magic! Can I try?'],
+ undo:['Go on, try again. Fair\'s fair.'],ahead:['I\'m ahead! I\'m telling everybody!'],behind:['I\'m a bit behind. But knights like it exciting.'],
+ poke:['Haha, that tickles!','Hey, hands off my sword!','Want to know a secret? The queen is the boss.']});
+/*LIAM-EINDE*/
 export const ridderMoods={
  joris:{lose:'blij',lost:'sip',poke:'blij',big:'schrik',youcrown:'schrik'},
  anselmus:{hello:'rest',take:'sip',big:'schrik',check:'rest',win:'schrik',ahead:'schrik',lose:'blij'},

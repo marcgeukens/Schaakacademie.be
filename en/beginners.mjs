@@ -289,6 +289,9 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
   good:{joris:'Got it! That earns an apple.',anselmus:'Hallelujah. Softly.',fabiaan:'Ta-da!',machteld:'I\'ll be telling people.',roderik:'THAT\'S HOW IT\'S DONE!',isabeau:'Sensible.',zwart:'Good.',blub:'Blub, gotcha!',piep:'Squeak, clever!',kwak:'Croaak! Yummy!',bliep:'Bleep. Target reached.',vonk:'HA! Another one!',oehoe:'Very good.',kosma:'Not bad at all.'},
   caught:{blub:'Oops blub, caught!',piep:'Eeek! He saw you!',kwak:'Quack! Quick, go back!',bliep:'Alarm. Square guarded.',vonk:'OW! That burns!',oehoe:'Ah, a guard.',kosma:'Tut tut. Guarded territory.'},
   win:{joris:'I\'m off to the stable to tell everyone!',anselmus:'A small miracle. And you did it.',fabiaan:'Standing ovation!',machteld:'By supper everyone will know.',roderik:'VICTORY!',isabeau:'Finally, someone who thinks.',zwart:'You have my respect. And a rose.',blub:'Blub blub hooray!',piep:'Squeak squeak, yippee!',kwak:'Crooaak! Somersault!',bliep:'Bleep! Confetti!',vonk:'ROAAAR! YEEES!',oehoe:'Excellent work!',kosma:'We applaud. Softly.'}};
+/*LIAM*/
+cheers.oops.joris='Oops! Try again!';cheers.start.joris='Ready, steady, Liam!';cheers.good.joris='Bullseye! Boom!';cheers.win.joris='YES! High five!';
+/*LIAM-EINDE*/
  function guestLine(k){return cheers[k][guests[lessons[l].id][0]]}
  function coordsTap(i){
   if(solved)return;const q=lessons[l].items[j];game.ufo=i;
