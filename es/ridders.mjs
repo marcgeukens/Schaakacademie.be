@@ -88,7 +88,7 @@ export const ridders={
   poke:['Está tocando a una infanta. Qué valor, o qué locura.','Mi corona se sujeta con nueve horquillas. Cuidado.','¿Sí? ¿Necesita ayuda con su posición?']},
  zwart:{als:'kosma',name:'El Caballero de la Luna',title:'Venció al mismísimo Don Quijote',his:'su',
   about:'El Caballero de la Blanca Luna aparece al anochecer, habla poco y casi nunca pierde. Cuentan que hace unas croquetas buenísimas.',
-  tip:'Es la rival más dura de los siete. Juega con calma, protege todo y cambia piezas si tienes ventaja.',
+  tip:'Es el rival más duro de los siete. Juega con calma, protege todo y cambia piezas si tienes ventaja.',
   hello:['Le estaba esperando. Desde el martes.','¿Mi nombre? Se perdió hace mucho. Como mis llaves.','La niebla se levanta. Los cuervos callan. Su jugada.'],
   take:['Su {stuk} ha caído.','{Stuk} menos. Los cuervos también cuentan.','Llega la noche. Para su {stuk}, ya ha llegado.','Adiós, {stuk}. No era nada personal.'],
   lost:['Su {stuk}. Ya había oscuridad en mi corazón. Ahora, también en esa casilla.','Ha alcanzado mi {stuk}. Casi he sentido algo.','…','Buen golpe. En las ventas nadie dirá nada.'],

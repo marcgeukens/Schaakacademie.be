@@ -117,7 +117,7 @@ export const guests={
  bord:['blub','噗噗！好漂亮的地砖。我的飞碟停哪儿？','每个格子都有名字，噗噗：一个字母加一个数字。记住了，就能找到你的停机坪。'],
  toren:['bliep','嘟。提问：车可以抄近路拐弯吗？','不行，嘟嘟。车像高铁：直着开。要拐弯，得再走一步。'],
  loper:['vonk','吼！为什么这个象不能直着冲？','因为斜着走才是他的本事，火火。更好玩的是：他一辈子都不会踩到另一种颜色。'],
- dame:['kosma','本宫以为，后什么都可以做。毕竟是一宫之主。','差不多，陛下。直的斜的，想走多远都行。不过她不会跳。'],
+ dame:['kosma','本王以为，后什么都可以做。毕竟是一宫之主。','差不多，陛下。直的斜的，想走多远都行。不过她不会跳。'],
  paard:['kwak','呱——！终于有个会跳的子了！它能跳多远？','永远一样远，呱呱：直两格，横一格。马走日，看出来了吗？'],
  koning:['piep','为什么王只走一小步？他也有点害怕吗？','他是小心，米米。他被抓住，棋就输了。所以每一步都看清楚。'],
  pion:['blub','这么小！兵到底有什么用呀，噗？','兵小志气大，噗噗。走到对岸，就能变成后。小兵也能当将军！'],
@@ -126,7 +126,7 @@ export const guests={
  veilig:['vonk','我见子就吃！通通吃！很聪明吧？','没人吃回来才行，火火。先看，再下嘴。'],
  verdedigen:['piep','他们攻击我的马，我就想赶紧跑。可以吗？','当然，米米。三十六计，走为上计。不过也可以吃回去，或者在中间垫一个子。'],
  schaak:['oehoe','经典问题，同行：被将军，有几种解法？','三种，教授：走开、吃掉、垫子。没有第四种。'],
- mat:['kosma','本宫想要对方的王。可以吃掉他吗？','不必，陛下。他无路可走，您就赢了。这叫将死。'],
+ mat:['kosma','本王想要对方的王。可以吃掉他吗？','不必，陛下。他无路可走，您就赢了。这叫将死。'],
  beginstelling:['oehoe','我的学生喜欢先走边兵。您怎么看？','走中间，教授。再把马和象带出来。士兵都在睡觉，仗怎么打？'],
  bijzonder:['blub','噗？！王和车一起走？这不是作弊吗？','真的可以，噗噗。每盘一次，而且路要空、要安全。这叫王车易位。'],
  vork:['kwak','呱！我的马能同时盯上两份点心吗？','能，呱呱。对方只能救一个。所以叫“捉双”！'],
@@ -136,7 +136,7 @@ export const guests={
  bewaker:['machteld','听说那个象之所以安全，全靠旁边的马看着。真的吗？','千真万确。所以把马请走，象就没人管了。'],
  tussen:['zwart','有人打我。我不还手。还不是时候。','高明。先走谁也没料到的一步，再跟他算账。'],
  rij:['roderik','我大门口站着三个人！还能出什么事？','后门啊。后门没人，敌人大摇大摆就进来了。'],
- aanval:['kosma','本宫要攻打一座宫殿。该派几艘星舰？','一艘太少，陛下。三艘才叫进攻。先集合，再破墙。'],
+ aanval:['kosma','本王要攻打一座宫殿。该派几艘星舰？','一艘太少，陛下。三艘才叫进攻。先集合，再破墙。'],
  eind:['anselmus','棋盘上都快没子了。要不先歇会儿，喝口茶？','好戏才刚开始呢。王要穿上靴子，亲自上阵。']
 };
 const huntTexts={
@@ -286,10 +286,10 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  function seriesShow(){const [,answers,,why]=lessons[l].items[j].list[game.round],m=legal(position).find(m=>answers.includes(code(m)));if(m){game.helped=true;seriesDone(m,why,true)}}
  const cheers={
   oops:{joris:'哎呀，味道不对。',anselmus:'没关系，再来。',fabiaan:'没中！不过挺好笑。',machteld:'我什么都没看见。',roderik:'呸！再来！',isabeau:'差一点。上次那位王子也这么走。',zwart:'不。',blub:'噗？差一点点。',piep:'哎……差一点。',kwak:'嘎，跳歪了！',bliep:'嘟。需要另一步。',vonk:'吼！再来！',oehoe:'就差一点，同学。',kosma:'不对。再高贵一点。'},
-  start:{joris:'走起！',anselmus:'慢慢来，不着急。',fabiaan:'各位看官，瞧好了！',machteld:'我看着呢。大家都看着呢。',roderik:'冲啊！',isabeau:'先想清楚，很有用的。',zwart:'开始吧。乌鸦在看。',blub:'噗，嗖地出发吧！',piep:'轻一点哦？',kwak:'跳跳，预备——！',bliep:'嘟。游戏已加载。',vonk:'冲啊！',oehoe:'先看清楚，同学。',kosma:'让本宫开开眼吧，地球人。'},
+  start:{joris:'走起！',anselmus:'慢慢来，不着急。',fabiaan:'各位看官，瞧好了！',machteld:'我看着呢。大家都看着呢。',roderik:'冲啊！',isabeau:'先想清楚，很有用的。',zwart:'开始吧。乌鸦在看。',blub:'噗，嗖地出发吧！',piep:'轻一点哦？',kwak:'跳跳，预备——！',bliep:'嘟。游戏已加载。',vonk:'冲啊！',oehoe:'先看清楚，同学。',kosma:'让本王开开眼吧，地球人。'},
   good:{joris:'好！奖励一个肉包子。',anselmus:'善哉善哉。',fabiaan:'当当当当！',machteld:'这事我得说出去。',roderik:'就该这样！',isabeau:'聪明。',zwart:'好。',blub:'噗，抓到啦！',piep:'吱，真棒！',kwak:'呱——！好吃！',bliep:'嘟。到达目标。',vonk:'哈！再来一个！',oehoe:'非常好。',kosma:'还不赖。'},
   caught:{blub:'哎呀噗，被发现了！',piep:'吱——！他看见你了！',kwak:'嘎！快回去！',bliep:'警报。此格有守卫。',vonk:'嗷！好烫！',oehoe:'啊，有守卫。',kosma:'啧啧。此处有人看守。'},
-  win:{joris:'我这就跑去告诉大家！',anselmus:'小小奇迹，是你创造的。',fabiaan:'全场起立鼓掌！',machteld:'晚饭前，全城都会知道。',roderik:'大获全胜！',isabeau:'终于有人动脑子了。',zwart:'你赢得了我的敬意，还有一朵花。',blub:'噗噗，万岁！',piep:'吱吱，好耶！',kwak:'呱——！后空翻！',bliep:'嘟！撒彩纸！',vonk:'嗷吼——！太棒了！',oehoe:'优秀！',kosma:'本宫鼓掌了。轻轻地。'}};
+  win:{joris:'我这就跑去告诉大家！',anselmus:'小小奇迹，是你创造的。',fabiaan:'全场起立鼓掌！',machteld:'晚饭前，全城都会知道。',roderik:'大获全胜！',isabeau:'终于有人动脑子了。',zwart:'你赢得了我的敬意，还有一朵花。',blub:'噗噗，万岁！',piep:'吱吱，好耶！',kwak:'呱——！后空翻！',bliep:'嘟！撒彩纸！',vonk:'嗷吼——！太棒了！',oehoe:'优秀！',kosma:'本王鼓掌了。轻轻地。'}};
  function guestLine(k){return cheers[k][guests[lessons[l].id][0]]}
  function coordsTap(i){
   if(solved)return;const q=lessons[l].items[j];game.ufo=i;

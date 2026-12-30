@@ -20,4 +20,6 @@ te|డ్రాగన్ విజేత|సేనాని|దిగ్గజ�
 TERUG.nl=NL;
 /* De kaart bij Spelen en de partij met een vriend: zelfde woorden als op de eigen pagina. */
 {const X=JSON.parse(readFileSync(new URL('uitleg.json',import.meta.url),'utf8')),W=l=>[NAAM[l],X[l].vriend.opgaf,X[l].vriend.n,X[l].vriend.d],nl=W('nl');for(const l in TERUG)if(l!=='nl')TERUG[l].push(...W(l));NL.push(...nl)}
+/* Knop van de live coach. */
+{const W={"en": "Show me why", "in": "Show me why", "es": "Muéstrame por qué", "fr": "Montre-moi pourquoi", "de": "Zeig mir, warum", "pt": "Me mostre por quê", "tr": "Bana nedenini göster", "ar": "أرِني السبب", "zh": "告诉我为什么", "yue": "話我知點解", "hi": "दिखाओ क्यों", "ta": "ஏன் என்று காட்டு", "bn": "কেন, দেখাও", "mr": "का ते दाखव", "te": "ఎందుకో చూపించు"};for(const l in TERUG)if(l!=='nl')TERUG[l].push(W[l]);NL.push('Toon me waarom')}
 export const terugLijst=(t,q)=>NL.map((z,i)=>["'"+z+"'",q(t[i])]);

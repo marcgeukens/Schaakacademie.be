@@ -117,7 +117,7 @@ export const guests={
  bord:['blub','噗噗！啲階磚好靚呀。我隻飛碟泊邊？','每格都有個名㗎，噗噗：一個字母加一個數字。記住佢，就搵到你個停機坪。'],
  toren:['bliep','嘟。提問：車可唔可以抄捷徑轉彎？','唔得，嘟嘟。車好似港鐵咁：直路行。要轉線，就要行多一步。'],
  loper:['vonk','吼！點解隻象唔可以直衝？','因為打斜行先係佢嘅本領，火火。仲好笑嘅係：佢一世都唔會踩到另一隻色。'],
- dame:['kosma','本宮認為，后乜都做得。始終係一宮之主。','差唔多，陛下。直又得斜又得，想行幾遠都得。不過佢唔識跳。'],
+ dame:['kosma','本王認為，后乜都做得。始終係一宮之主。','差唔多，陛下。直又得斜又得，想行幾遠都得。不過佢唔識跳。'],
  paard:['kwak','呱——！終於有隻識跳嘅子喇！佢跳得幾遠？','永遠一樣遠，呱呱：直兩格，橫一格。馬行日，睇唔睇到？'],
  koning:['piep','點解個王淨係行一小步？佢都有啲驚呀？','佢係小心啫，米米。佢畀人捉到，盤棋就輸。所以每步都要睇清楚。'],
  pion:['blub','咁細隻！兵有咩用㗎，噗？','兵細志氣大，噗噗。行到對岸，就可以變做后。邊個話兵仔冇將來？'],
@@ -126,7 +126,7 @@ export const guests={
  veilig:['vonk','我見子就食！食晒佢！係咪好醒？','冇人食返先得，火火。睇咗先，再擘大口。'],
  verdedigen:['piep','佢哋攻擊我隻馬，我就想即刻走人。得唔得？','梗係得，米米。三十六計，走為上計。不過都可以食返佢，或者喺中間墊隻子。'],
  schaak:['oehoe','經典問題，同行：畀人將軍，有幾多種解法？','三種，教授：走開、食咗、墊子。冇第四種。'],
- mat:['kosma','本宮想要對方個王。可唔可以食咗佢？','唔使，陛下。佢冇路走，你就贏咗。呢樣叫將死。'],
+ mat:['kosma','本王想要對方個王。可唔可以食咗佢？','唔使，陛下。佢冇路走，你就贏咗。呢樣叫將死。'],
  beginstelling:['oehoe','我啲學生鍾意先行邊兵。你點睇？','行中間，教授。再帶啲馬同象出嚟。啲兵仲瞓緊覺，點打仗？'],
  bijzonder:['blub','噗？！王同車一齊郁？咁唔係出貓咩？','真係得㗎，噗噗。每盤一次，而且條路要通、要安全。呢樣叫王車易位。'],
  vork:['kwak','呱！我隻馬可唔可以同時睇中兩籠點心？','得，呱呱。對方只可以救一隻。所以叫「捉雙」！'],
@@ -136,7 +136,7 @@ export const guests={
  bewaker:['machteld','聽講嗰隻象咁安全，全靠隻馬睇住。真㗎？','千真萬確。所以請走隻馬，隻象就冇人理喇。'],
  tussen:['zwart','有人打我。我唔還手。未係時候。','高招。行咗步冇人估到嘅先，再同佢計數。'],
  rij:['roderik','我大門口企住三個人！仲有乜嘢可以出事？','後門囉。後門冇人睇，敵人大搖大擺就行入嚟。'],
- aanval:['kosma','本宮要攻打一座宮殿。派幾多艘星艦好？','一艘太少，陛下。三艘先叫進攻。集合咗先，再拆牆。'],
+ aanval:['kosma','本王要攻打一座宮殿。派幾多艘星艦好？','一艘太少，陛下。三艘先叫進攻。集合咗先，再拆牆。'],
  eind:['anselmus','棋盤就快冇晒棋。不如抖陣，飲啖茶先？','好戲先啱啱開始。個王着返對靴，親自上陣。']
 };
 const huntTexts={
@@ -286,10 +286,10 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
  function seriesShow(){const [,answers,,why]=lessons[l].items[j].list[game.round],m=legal(position).find(m=>answers.includes(code(m)));if(m){game.helped=true;seriesDone(m,why,true)}}
  const cheers={
   oops:{joris:'哎吔，陣味唔對路。',anselmus:'唔緊要，再嚟過。',fabiaan:'射失！不過幾好笑。',machteld:'我咩都睇唔到。',roderik:'唓！再嚟！',isabeau:'爭少少。上次嗰位王子都係咁行。',zwart:'唔係。',blub:'噗？差少少。',piep:'哎……差少少。',kwak:'嘎，跳歪咗！',bliep:'嘟。需要另一步。',vonk:'吼！再嚟！',oehoe:'差少少，同學。',kosma:'唔啱。高貴啲。'},
-  start:{joris:'行得喇！',anselmus:'慢慢嚟，唔使急。',fabiaan:'各位觀眾，睇住喇！',machteld:'我睇住㗎。個個都睇住㗎。',roderik:'衝呀！',isabeau:'諗清楚先，好有用㗎。',zwart:'開始啦。啲烏鴉睇緊。',blub:'噗，嗖一聲出發啦！',piep:'輕手啲呀？',kwak:'跳跳，預備——！',bliep:'嘟。遊戲已載入。',vonk:'衝呀！',oehoe:'睇清楚先，同學。',kosma:'畀本宮開下眼界啦，地球人。'},
+  start:{joris:'行得喇！',anselmus:'慢慢嚟，唔使急。',fabiaan:'各位觀眾，睇住喇！',machteld:'我睇住㗎。個個都睇住㗎。',roderik:'衝呀！',isabeau:'諗清楚先，好有用㗎。',zwart:'開始啦。啲烏鴉睇緊。',blub:'噗，嗖一聲出發啦！',piep:'輕手啲呀？',kwak:'跳跳，預備——！',bliep:'嘟。遊戲已載入。',vonk:'衝呀！',oehoe:'睇清楚先，同學。',kosma:'畀本王開下眼界啦，地球人。'},
   good:{joris:'正！獎個菠蘿包你。',anselmus:'善哉善哉。',fabiaan:'登登登登！',machteld:'呢單嘢我要講畀人聽。',roderik:'係咁先啱！',isabeau:'醒目。',zwart:'好。',blub:'噗，捉到喇！',piep:'吱，好叻！',kwak:'呱——！好味！',bliep:'嘟。到達目標。',vonk:'哈！再嚟一隻！',oehoe:'非常好。',kosma:'唔錯吖。'},
   caught:{blub:'哎吔噗，畀人發現咗！',piep:'吱——！佢見到你呀！',kwak:'嘎！快啲返去！',bliep:'警報。呢格有看更。',vonk:'嗷！好燙！',oehoe:'呀，有看更。',kosma:'嘖嘖。呢度有人睇住。'},
-  win:{joris:'我即刻跑去話畀人知！',anselmus:'小小奇蹟，係你創造嘅。',fabiaan:'全場起立拍掌！',machteld:'食晚飯之前，成條街都會知。',roderik:'大獲全勝！',isabeau:'終於有個識用腦嘅。',zwart:'你贏得我嘅敬意，仲有朵花。',blub:'噗噗，好嘢！',piep:'吱吱，正呀！',kwak:'呱——！後空翻！',bliep:'嘟！撒彩紙！',vonk:'嗷吼——！好嘢！',oehoe:'優秀！',kosma:'本宮拍手。輕輕咁。'}};
+  win:{joris:'我即刻跑去話畀人知！',anselmus:'小小奇蹟，係你創造嘅。',fabiaan:'全場起立拍掌！',machteld:'食晚飯之前，成條街都會知。',roderik:'大獲全勝！',isabeau:'終於有個識用腦嘅。',zwart:'你贏得我嘅敬意，仲有朵花。',blub:'噗噗，好嘢！',piep:'吱吱，正呀！',kwak:'呱——！後空翻！',bliep:'嘟！撒彩紙！',vonk:'嗷吼——！好嘢！',oehoe:'優秀！',kosma:'本王拍手。輕輕咁。'}};
  function guestLine(k){return cheers[k][guests[lessons[l].id][0]]}
  function coordsTap(i){
   if(solved)return;const q=lessons[l].items[j];game.ufo=i;

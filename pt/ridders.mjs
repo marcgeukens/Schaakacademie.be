@@ -88,7 +88,7 @@ export const ridders={
   poke:['Você cutucou uma princesa. Coragem ou distração.','Minha coroa está presa com nove grampos. Cuidado.','Sim? Precisa de ajuda com a sua posição?']},
  zwart:{als:'kosma',name:'O Cavaleiro das Sombras',title:'Ninguém sabe o nome dele',his:'o seu',
   about:'Ele aparece ao pôr do sol, fala pouco e quase nunca perde. Dizem que faz crochê muito bem.',
-  tip:'É a adversária mais difícil dos sete. Jogue com calma, proteja tudo e troque peças quando estiver na frente.',
+  tip:'É o adversário mais difícil dos sete. Jogue com calma, proteja tudo e troque peças quando estiver na frente.',
   hello:['Eu estava esperando você. Desde terça-feira.','Meu nome? Perdi há muito tempo. Junto com as chaves.','A neblina se abre. Os urubus se calam. Sua vez.'],
   take:['Caiu o seu {stuk}.','Caiu: {stuk}. Os urubus estão contando.','A noite vem chegando. Já chegou para o seu {stuk}.','Adeus, {stuk}. Não foi nada pessoal.'],
   lost:['Já estava escuro no meu coração. Agora também na casa onde ficava o seu {stuk}.','Você acertou o meu {stuk}. Quase senti alguma coisa.','…','Belo golpe. Nas tabernas, ninguém vai falar disso.'],

@@ -88,7 +88,7 @@ export const ridders={
   poke:['Sie tippen eine Prinzessin an. Mutig oder dumm.','Meine Krone hält mit neun Nadeln. Vorsichtig.','Ja? Brauchen Sie Hilfe mit Ihrer Stellung?']},
  zwart:{als:'kosma',name:'Der Schwarze Ritter',title:'Niemand kennt seinen Namen',his:'sein',
   about:'Er erscheint bei Sonnenuntergang, sagt wenig und verliert fast nie. Man munkelt, er könne sehr schön stricken.',
-  tip:'Das ist die schwerste Gegnerin der sieben. Spiel ruhig, deck alles und tausche, wenn du vorn liegst.',
+  tip:'Das ist der schwerste Gegner der sieben. Spiel ruhig, deck alles und tausche, wenn du vorn liegst.',
   hello:['Ich habe auf Sie gewartet. Schon seit Dienstag.','Mein Name? Der ist lange verloren. Genau wie meine Schlüssel.','Der Nebel lichtet sich. Die Raben schweigen. Ihr Zug.'],
   take:['Gefallen ist Ihr {stuk}.','Gefallen: {stuk}. Die Raben zählen mit.','Die Nacht kommt. Schon da ist sie für Ihren {stuk}.','Leb wohl, {stuk}. Es war nichts Persönliches.'],
   lost:['Es war schon dunkel in meinem Herzen. Jetzt auch auf dem Feld, wo er stand, Ihr {stuk}.','Sie trafen meinen {stuk}. Beinahe hätte ich etwas gefühlt.','…','Gut gestochen. In den Wirtshäusern wird man darüber schweigen.'],
