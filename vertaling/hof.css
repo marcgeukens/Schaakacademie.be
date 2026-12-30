@@ -101,3 +101,6 @@ html.hof .level-pick button[aria-pressed=true]{outline:1px solid #efc05c;outline
 .toon-knop{margin:0 0 10px}#main .toon-knop button{width:100%;min-height:46px;border:1px solid #efc05c;background:transparent;color:#ffd98d}.toon-tekst{padding:10px 14px;border-inline-start:4px solid #efc05c;border-radius:6px;background:#ffffff12;font-weight:600}
 @media(max-width:720px){.duel-mate-warning:has(.toon-tekst){padding:10px 12px!important}.duel-mate-warning:has(.toon-tekst) h2{font-size:18px!important;margin:0 0 4px!important}.duel-mate-warning .toon-tekst{margin:0 0 6px!important;padding:8px 10px;font-size:14.5px;line-height:1.35}.duel-mate-warning:has(.toon-tekst) .controls{margin:0!important}}
 @media(min-width:721px){.duel-live-actions .duel-bot.duel-bot{gap:16px}.duel-active .duel-bot>div{gap:6px}.duel-bot>div>span[role=status]{line-height:1.35;margin-bottom:4px}.duel-bot .bot-say.bot-say{padding:10px 15px;line-height:1.4}}
+/* In het ridderhof geen kinderfiguurtjes in de beginnerslessen. */
+html.hof :is(.lesson-talk,.lesson-guest){display:none!important}
+html.hof .hof-spelen{margin:16px 0}

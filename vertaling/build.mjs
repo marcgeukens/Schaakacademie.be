@@ -1,7 +1,7 @@
 /* Bouwt de Engelse site in /en uit de Nederlandse bronbestanden.
    Gebruik: npm i --no-save acorn acorn-walk && node vertaling/build.mjs
    Nieuwe Nederlandse zinnen zonder vertaling worden op het einde gemeld: zet ze in nl-en.json en bouw opnieuw. */
-import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {hofLijst,hofStijl,clubs} from './hof.mjs';import {START,SPELLETJES,stijl} from './en-start.mjs';
+import {reactieWoorden} from './reactie.mjs';import fs from 'node:fs';import crypto from 'node:crypto';import {segs,literals,tplP,sent} from './seg.mjs';import {zetTaal,dagLinks} from './talen.mjs';import {hofLijst,hofStijl,clubs} from './hof.mjs';import {START,SPELLETJES,stijl} from './en-start.mjs';
 const R=new URL('../',import.meta.url).pathname,D=JSON.parse(fs.readFileSync(R+'vertaling/nl-en.json','utf8')),missing=new Map();
 const EN={pion:'pawn',paard:'knight',loper:'bishop',toren:'rook',dame:'queen',koning:'king'};
 const cap=t=>t[0].toUpperCase()+t.slice(1),piece=p=>p[0]<'a'?cap(EN[p.toLowerCase()]):EN[p];
@@ -88,7 +88,7 @@ function build(){
   ["'assets/bots/'","'../assets/bots/'"]
  ].filter(([x])=>x!=="'nl-BE'"||s.includes(x)),'index.html');
  const a2=s.indexOf('function coachTalk(d,text){'),b2=s.indexOf('function coachTalkAll(',a2);s=s.slice(0,a2)+'/*COACH*/'+s.slice(b2);
- s=code(s).replace('/*COACH*/',()=>coachEN);
+ s=reactieWoorden(code(s).replace('/*COACH*/',()=>coachEN),'en');
  s=s.replace(/(src=\\?"|src="|url\()assets\//g,'$1../assets/').replace(/\.\/vendor\/stockfish\/NOTICE/g,'../vendor/stockfish/NOTICE').replace(/\.\/leren-schaken\.html/g,'./learn-chess.html').replace(/\.\/statistieken\.html/g,'../statistieken.html').replace(/\.\/wachtwoord\.html/g,'../wachtwoord.html');
  /* Knipoog voor bezoekers uit India: het paleis van Chess Mahal. */
  {const w="+(isKnight()?homeKnightHTML():homeBotsHTML())+'</div>'";if(!s.includes(w))throw Error('startpagina');s=s.replace(w,()=>w.slice(0,-7)+`<a class="mahal-link" href="https://chessmahal.com/hi/" hreflang="hi"><span lang="hi"><strong>भारत से हो?</strong><span>शतरंज महल में तुम्हारा स्वागत है!</span></span><small>Chess Mahal · Chess in Hindi</small></a></div>'`)}

@@ -46,6 +46,7 @@ const MAHAL=['ta','bn','mr','te'];
 export function startLijst(L){const m=MAHAL.includes(L);
  return HOME.filter(([a])=>!/trackEvent|clubFinder|nl\[-_\]BE|\^nl|^const links|nav-long/.test(String(a))).map(([a,b])=>[a,codeer(!m&&String(a).startsWith('function newsPage()')?DISCOVER:L==='nl'?b.replace('🪁','🐎'):b)]).concat([[/<button id="setPick"[\s\S]*?<\/button>/,''],["bind('setPick',()=>{setPieces(!indianSet);duelPage()});",'']]);}
 export const SPELLETJES=KERMIS;
+export const KORT={bron:BRON,nl:TALEN.nl.split('\n')[0].split('|')};
 /* Nummers weer woorden maken, na het vertalen van de rest. */
 export function startWoorden(s,L,D){
  const [a,b]=TALEN[L].split('\n').map(x=>x.split('|')),m=MAHAL.includes(L),woord=Array(LIJST.length).fill(null);

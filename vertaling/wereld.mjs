@@ -25,7 +25,7 @@ const NAMEN={
  mr:['Pandu','Shantaram','Gampu','Kaku','Pailwan','Tara','Kala Mukhavata']};
 const som=f=>crypto.createHash('md5').update(fs.readFileSync(f)).digest('hex'),map=l=>l==='nl'?'':l+'/',ALLES=[],gezien=new Set();
 const erbij=(l,i,n,h)=>{const w=map(l)+'assets/bots/'+(h?'hof/':'')+i,e=h?'.webp':'.svg';for(const m of ['','-blij','-sip','-schrik','-denk'])if(!fs.existsSync(R+w+m+e))throw Error('prent '+w+m);const s=som(R+w+e);if(!gezien.has(s)){gezien.add(s);ALLES.push({i:l+'-'+i,n,...(h?{h:1}:{}),w,s})}};
-erbij('nl','liam-dino','Liam');erbij('nl','liam','Liam',1);
+erbij('nl','liam-dino','Liamosaurus');erbij('nl','liam','Liam',1);
 for(const [l,n] of Object.entries(NAMEN))ROL.forEach((i,k)=>erbij(l,i,n[k],1));
 const GRAPPIG=GRAP.map(({i,n})=>{const w='assets/bots/grap/'+i;for(const m of ['','-blij','-sip','-schrik','-denk'])if(!fs.existsSync(R+w+m+'.svg'))throw Error('teken eerst: node vertaling/figuurtjes.mjs');return {i:'g-'+i,n,w}});
 /* d: gekend maar niet getoond (dezelfde prent staat al bij de eigen figuren, of ze zit niet in de selectie). */

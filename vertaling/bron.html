@@ -2543,6 +2543,18 @@ function duelForcedKnightFork(start,m){
  }
  return null;
 }
+/* Wat kan de tegenstander terugdoen? Altijd verteld vanuit de speler; de zinnen per taal staan in vertaling/reactie.mjs. */
+const REACTIE=JSON.parse('[]');
+const reactieZin=(k,s,x={})=>Object.entries({K:REACTIE[s==='w'?0:1],...x}).reduce((t,[a,b])=>t.split('{'+a+'}').join(b),REACTIE[k]);
+function duelReactie(s,r){
+ const n=play(s,r),mij=opp(s.c),z=describem(s,r),jouw=t=>REACTIE[13+'PNBRQ'.indexOf(t)],zin=(k,x)=>reactieZin(k,s.c,{z,...x});
+ if(mate(n))return zin(2);
+ const slag=r.ep?'P':s.b[r.t]?type(s.b[r.t]):null;
+ if(slag)return zin(legal(n).some(a=>a.t===r.t)?4:3,{p:jouw(slag),v:sq(r.ep?r.t+(s.c==='w'?8:-8):r.t),n:REACTIE[val[slag]===1?11:12].replace('{n}',val[slag])});
+ if(inCheck(n))return zin(7);
+ const los=duelLoose(n,mij).filter(x=>val[x.piece]>=3&&x.by===r.t);
+ return los.length>1?zin(6,{p:jouw(los[0].piece),v:sq(los[0].i),q:jouw(los[1].piece),w:sq(los[1].i)}):los.length?zin(5,{p:jouw(los[0].piece),v:sq(los[0].i)}):zin(8);
+}
 function duelMoveAnalysis(start,m,next){
  const own=start.c,op=opp(own),side=c=>c==='w'?'Wit':'Zwart',piece=type(start.b[m.f]),captured=m.ep?'P':type(start.b[m.t]),from=sq(m.f),to=sq(m.t);
  const replies=legal(next),check=inCheck(next),base=materialFor(start,own),notes=[],article=t=>(t==='N'?'het ':'de ')+names[t],capArticle=t=>article(t)[0].toUpperCase()+article(t).slice(1);
@@ -2573,8 +2585,8 @@ function duelMoveAnalysis(start,m,next){
   notes.push('Let op: '+side(op)+' kan '+describem(next,danger.r)+'. '+(danger.recaptures.length?'In die directe ruil verliest '+side(own).toLowerCase()+' mogelijk '+danger.loss+' '+(danger.loss===1?'punt':'punten')+'.':'Het geslagen stuk kan niet onmiddellijk worden teruggewonnen met een slag op dat veld.'));
  }else if(captured&&replies.length){
   const net=materialFor(next,own)-base,takenBack=replies.some(r=>r.t===m.t);
-  if(net>0&&!takenBack){cls='good';mood='approve';notes.push('De tegenstander kan het stuk op '+to+' niet direct terugslaan.')}
-  else if(takenBack)notes.push('De tegenstander kan op '+to+' terugslaan; reken die ruil eerst uit.');
+  if(net>0&&!takenBack){cls='good';mood='approve';notes.push(reactieZin(9,op,{v:to}))}
+  else if(takenBack)notes.push(reactieZin(10,op,{v:to}));
  }
  if(replies.length&&!check&&!targets.length&&!forced&&!(danger?.loss>0)&&!captured&&!m.castle&&!m.p){
   const center=attacks(next.b,m.t).filter(i=>[idx('d4'),idx('e4'),idx('d5'),idx('e5')].includes(i));
@@ -2882,7 +2894,7 @@ function duelJudgment(start,played,best,actual){
  const alternative=better?duelMoveAnalysis(start,better,play(start,better)):null;
  let consequence='';
  const reply=after&&actual.pv?.[0]===played&&actual.pv[1]?move(after,actual.pv[1]):null;
- if(kind==='warning'&&reply){const follow=duelMoveAnalysis(after,reply,play(after,reply));consequence='Na jouw zet is '+describem(after,reply)+' een mogelijke reactie. '+(follow.head!=='Wat verandert er?'?follow.body:'Kijk in de variant hoe de stelling verandert.');}
+ if(kind==='warning'&&reply)consequence=duelReactie(after,reply);
 
  return {loss,bestScore:best.score,playedScore:actual.score,engineMove:best.move,head,kind,body,liveBody,consequence,alternative:alternative?.body||'',bestMove:better?describem(start,better):'',pv:duelPV(start,best.pv),playedPV:duelPV(start,actual.pv,3),same,depth:Math.min(best.depth||0,actual.depth||0)};
 }
