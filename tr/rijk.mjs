@@ -513,7 +513,7 @@ async function zaakpuzzel(){
 let WERELD=null,Wbezig=null,hier='';
 const spreker=s=>s.k==='zeg'?s.r[0][0]:s.g||'ridder';
 function doelVan(id){const n=S.nu,L=D.level[id],g=geb(id);if(n?.r!==id||n.f==='loon')return null;const l=stappen(g);if(n.f==='stap'&&n.i<l.length){const w=spreker(l[n.i]),h=hoofdstuk(l).filter(i=>i<=n.i).length-1;return {g:w,f:D.figuur[w],plek:L.post[h%L.post.length]}}return {g:g.gast,f:D.figuur[g.gast],plek:L.poort,duel:1}}
-const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=019a46fb').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
+const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=c516ba90').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
   kistOpen:i=>S.schat.includes(i),klank:n=>K.speel(n),plek:(x,y)=>{K.speel('stap');$('.rk-welkom')?.click();{const o=$('#hudOnder');if(o?.querySelector('.rk-praat')){o.innerHTML='';knopHUD(nabij)}}S.plek={r:hier,x,y};if(!wereld.t)wereld.t=setTimeout(()=>{wereld.t=0;bewaar()},900)},dichtbij:q=>knopHUD(q),doe:q=>doe(q),waar:LB.waar,deurNaam}})))};
 async function wereld(id){
  id=geb(id)?.id||S.nu?.r||S.plek?.r;if(!id||!open(id))return ga('kaart');if(!S.loop&&(S.nu?.r===id||geb(id).kamer))return ga(S.nu?'verhaal':'kaart');
@@ -528,7 +528,7 @@ async function wereld(id){
 }
 /* Bij elk binnenkomen: in één zin wat hier te doen is. Tikken of wandelen haalt het weg. */
 const watNu=(id,g,d)=>g.kamer?T[id==='castle-library'?'wm_boek':'wm_kamer']:!d?T.wm_klaar:n_(T[d.duel?'wm_duel':'wm_stap'],naam(d.g),naam(g.gast));
-function welkom(id,g,d){const o=document.createElement('button');o.type='button';o.className='rk-welkom';o.innerHTML='<strong>'+esc(g.n)+'</strong><span>'+esc(watNu(id,g,d))+'</span>';const weg=()=>{if(!o.isConnected||o.weg)return;o.weg=1;if(stil())return o.remove();o.animate([{opacity:1},{opacity:0}],{duration:350,fill:'both'}).onfinish=()=>o.remove()};o.onclick=weg;$('#rkHud').append(o);setTimeout(weg,6500)}
+function welkom(id,g,d){const o=document.createElement('button');o.type='button';o.className='rk-welkom';o.innerHTML='<strong>'+esc(g.n)+'</strong><span>'+esc(watNu(id,g,d))+'</span>';const weg=()=>{if(!o.isConnected||o.weg)return;o.weg=1;if(stil())return o.remove();o.animate([{opacity:1},{opacity:0}],{duration:350,fill:'both'}).onfinish=()=>o.remove()};o.onclick=weg;const h=$('#rkHud .rk-gids');if(innerWidth<1240&&h)o.style.top=h.offsetTop+h.offsetHeight+10+'px';$('#rkHud').append(o);setTimeout(weg,6500)}
 /* Hoe je loopt, hoef je maar één keer te lezen. */
 const uitlegNodig=()=>{try{if(localStorage.getItem('rijk-loopuitleg'))return false;localStorage.setItem('rijk-loopuitleg','1');return true}catch{return false}};
 let nabij=null,net=false,beurtW={};

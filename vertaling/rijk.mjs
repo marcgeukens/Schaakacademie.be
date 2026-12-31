@@ -509,7 +509,7 @@ async function wereld(id){
 }
 /* Bij elk binnenkomen: in één zin wat hier te doen is. Tikken of wandelen haalt het weg. */
 const watNu=(id,g,d)=>g.kamer?T[id==='castle-library'?'wm_boek':'wm_kamer']:!d?T.wm_klaar:n_(T[d.duel?'wm_duel':'wm_stap'],naam(d.g),naam(g.gast));
-function welkom(id,g,d){const o=document.createElement('button');o.type='button';o.className='rk-welkom';o.innerHTML='<strong>'+esc(g.n)+'</strong><span>'+esc(watNu(id,g,d))+'</span>';const weg=()=>{if(!o.isConnected||o.weg)return;o.weg=1;if(stil())return o.remove();o.animate([{opacity:1},{opacity:0}],{duration:350,fill:'both'}).onfinish=()=>o.remove()};o.onclick=weg;$('#rkHud').append(o);setTimeout(weg,6500)}
+function welkom(id,g,d){const o=document.createElement('button');o.type='button';o.className='rk-welkom';o.innerHTML='<strong>'+esc(g.n)+'</strong><span>'+esc(watNu(id,g,d))+'</span>';const weg=()=>{if(!o.isConnected||o.weg)return;o.weg=1;if(stil())return o.remove();o.animate([{opacity:1},{opacity:0}],{duration:350,fill:'both'}).onfinish=()=>o.remove()};o.onclick=weg;const h=$('#rkHud .rk-gids');if(innerWidth<1240&&h)o.style.top=h.offsetTop+h.offsetHeight+10+'px';$('#rkHud').append(o);setTimeout(weg,6500)}
 /* Hoe je loopt, hoef je maar één keer te lezen. */
 const uitlegNodig=()=>{try{if(localStorage.getItem('rijk-loopuitleg'))return false;localStorage.setItem('rijk-loopuitleg','1');return true}catch{return false}};
 let nabij=null,net=false,beurtW={};
