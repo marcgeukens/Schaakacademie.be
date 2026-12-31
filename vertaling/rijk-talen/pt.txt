@@ -1121,3 +1121,4 @@
 1121|Leia uma partida em voz alta e você ouvirá os cavalos saltarem.
 1122|Cartógrafo
 1123|O mundo é redondo. Menos o tabuleiro, ainda bem.
+1124|Mostrar as lutas

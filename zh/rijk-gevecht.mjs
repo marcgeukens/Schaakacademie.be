@@ -2,12 +2,14 @@
 const w=ms=>new Promise(f=>setTimeout(f,ms)),stil=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const beelden=new Map(),laad=u=>{if(!beelden.has(u)){const i=new Image();i.src=u;beelden.set(u,i.decode().then(()=>1,()=>{beelden.delete(u);return 0}))}return beelden.get(u)};
 let rij=Promise.resolve();
+/* Wie de gevechten niet wil zien, zet ze uit. En hetzelfde gevecht komt maar één keer per partij. */
+let gehad=new Set();export const toont=()=>{try{return localStorage.getItem('schaak-gevecht')!=='off'}catch{return true}},wisselToont=()=>{const v=!toont();try{localStorage.setItem('schaak-gevecht',v?'on':'off')}catch{}return v},opnieuw=()=>{gehad=new Set()};
 /* pad = map met de zes bladen; wie/wat = stukletters zoals op het bord (hoofdletter is wit); bord = het element waarover het gevecht speelt */
 export const vooraf=pad=>{if(!stil())for(const s of 'PNBRQK')laad(pad+s+'.webp')};
 export const bezig=()=>rij;
 export const gevecht=o=>rij=rij.then(()=>speel(o)).catch(()=>{});
 async function speel({pad,wie,wat,bord,zeg=()=>{},snel=1}){
- if(stil()||document.hidden||!bord?.isConnected)return;
+ if(stil()||!toont()||document.hidden||!bord?.isConnected)return;const paar=(wie+wat).toUpperCase();if(gehad.has(paar))return;gehad.add(paar);
  const A=pad+wie.toUpperCase()+'.webp',B=pad+wat.toUpperCase()+'.webp';if((await Promise.race([Promise.all([laad(A),laad(B)]),w(900)]))?.every?.(Boolean)!==true)return;
  const r=bord.getBoundingClientRect();if(r.width<120||r.bottom<60||r.top>innerHeight-60)return;
  const wit=s=>s===s.toUpperCase(),o=document.createElement('div');o.className='gv';o.setAttribute('aria-hidden','true');o.style.cssText='left:'+r.left+'px;top:'+r.top+'px;width:'+r.width+'px;height:'+r.height+'px';

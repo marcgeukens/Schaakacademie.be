@@ -16,7 +16,8 @@ export const KIND={
 "Lekker geslagen!",
 "Goed gered!",
 "Je koning zit veilig!",
-"Schaak! Goed zo!"
+"Schaak! Goed zo!",
+"Gevechten tonen"
 ],
 "en": [
 "Watch out: {stuk}!",
@@ -34,7 +35,8 @@ export const KIND={
 "Nice capture!",
 "Good save!",
 "Your king is safe!",
-"Check! Well done!"
+"Check! Well done!",
+"Show the fights"
 ],
 "es": [
 "¡Cuidado: {stuk}!",
@@ -52,7 +54,8 @@ export const KIND={
 "¡Buena captura!",
 "¡Bien salvado!",
 "¡Tu rey está a salvo!",
-"¡Jaque! ¡Muy bien!"
+"¡Jaque! ¡Muy bien!",
+"Mostrar los combates"
 ],
 "fr": [
 "Attention : {stuk} !",
@@ -70,7 +73,8 @@ export const KIND={
 "Belle prise !",
 "Bien sauvé !",
 "Ton roi est à l’abri !",
-"Échec ! Bravo !"
+"Échec ! Bravo !",
+"Montrer les combats"
 ],
 "de": [
 "Achtung: {stuk}!",
@@ -88,7 +92,8 @@ export const KIND={
 "Gut geschlagen!",
 "Gut gerettet!",
 "Dein König ist sicher!",
-"Schach! Gut gemacht!"
+"Schach! Gut gemacht!",
+"Kämpfe zeigen"
 ],
 "pt": [
 "Cuidado: {stuk}!",
@@ -106,7 +111,8 @@ export const KIND={
 "Bela captura!",
 "Boa defesa!",
 "Seu rei está seguro!",
-"Xeque! Muito bem!"
+"Xeque! Muito bem!",
+"Mostrar as lutas"
 ],
 "tr": [
 "Dikkat: {stuk}!",
@@ -124,7 +130,8 @@ export const KIND={
 "Güzel aldın!",
 "İyi kurtardın!",
 "Şahın güvende!",
-"Şah! Aferin!"
+"Şah! Aferin!",
+"Dövüşleri göster"
 ],
 "ar": [
 "انتبه: {stuk}!",
@@ -142,7 +149,8 @@ export const KIND={
 "أخذة رائعة!",
 "إنقاذ جيد!",
 "ملكك في أمان!",
-"كش! أحسنت!"
+"كش! أحسنت!",
+"إظهار المعارك"
 ],
 "sw": [
 "Angalia: {stuk}!",
@@ -160,7 +168,8 @@ export const KIND={
 "Umekula vizuri!",
 "Umeokoa vizuri!",
 "Mfalme wako yuko salama!",
-"Shaha! Safi sana!"
+"Shaha! Safi sana!",
+"Onyesha mapigano"
 ],
 "zh": [
 "小心：{stuk}！",
@@ -178,7 +187,8 @@ export const KIND={
 "吃得漂亮！",
 "救得好！",
 "你的王安全了！",
-"将军！真棒！"
+"将军！真棒！",
+"显示战斗动画"
 ],
 "yue": [
 "小心：{stuk}！",
@@ -196,7 +206,8 @@ export const KIND={
 "食得靚！",
 "救得好！",
 "你個王安全晒！",
-"將軍！叻呀！"
+"將軍！叻呀！",
+"顯示打鬥動畫"
 ],
 "hi": [
 "ध्यान दो: {stuk}!",
@@ -214,7 +225,8 @@ export const KIND={
 "बढ़िया मारा!",
 "अच्छा बचाया!",
 "तुम्हारा राजा सुरक्षित है!",
-"शह! शाबाश!"
+"शह! शाबाश!",
+"मुक़ाबले दिखाओ"
 ],
 "mr": [
 "सांभाळ: {stuk}!",
@@ -232,7 +244,8 @@ export const KIND={
 "छान मारलं!",
 "छान वाचवलं!",
 "तुझा राजा सुरक्षित आहे!",
-"शह! शाब्बास!"
+"शह! शाब्बास!",
+"लढती दाखवा"
 ],
 "bn": [
 "সাবধান: {stuk}!",
@@ -250,7 +263,8 @@ export const KIND={
 "চমৎকার খেয়েছ!",
 "ভালো বাঁচিয়েছ!",
 "তোমার রাজা নিরাপদ!",
-"কিস্তি! শাবাশ!"
+"কিস্তি! শাবাশ!",
+"লড়াই দেখাও"
 ],
 "ta": [
 "கவனம்: {stuk}!",
@@ -268,7 +282,8 @@ export const KIND={
 "அருமையா வெட்டின!",
 "நல்லா காப்பாத்தின!",
 "உன் ராஜா பத்திரம்!",
-"செக்! சபாஷ்!"
+"செக்! சபாஷ்!",
+"சண்டைகளைக் காட்டு"
 ],
 "te": [
 "జాగ్రత్త: {stuk}!",
@@ -286,7 +301,8 @@ export const KIND={
 "బాగా తీశావు!",
 "బాగా కాపాడావు!",
 "నీ రాజు క్షేమం!",
-"చెక్! శభాష్!"
+"చెక్! శభాష్!",
+"పోరాటాలు చూపించు"
 ]
 };
 KIND.in=KIND.en;KIND.latam=KIND.es;

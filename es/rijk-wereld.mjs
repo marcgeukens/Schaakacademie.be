@@ -26,8 +26,8 @@ export function rooster(L){
 }
 const basis=h=>h.replace(/-\d+$/,''),blad=h=>/-\d+$/.test(h)?h:'w';
 export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',level,vloer,stil,op}){
- await haalPhaser(app);const P=window.Phaser;const veldVan=id=>(map.includes('mahal')?MVELD:VELD)[id];let scene=null,doel=null,nu=null,wacht=null,klaarF;const klaar=new Promise(f=>klaarF=f);
- const dpr=()=>Math.min(2,window.devicePixelRatio||1),maat=()=>[houder.clientWidth||innerWidth,houder.clientHeight||innerHeight];
+ await Promise.all([haalPhaser(app),Promise.race([document.fonts?.load('700 40px Kop').catch(()=>{}),new Promise(f=>setTimeout(f,1500))])]);const P=window.Phaser;const veldVan=id=>(map.includes('mahal')?MVELD:VELD)[id];let scene=null,doel=null,nu=null,wacht=null,klaarF;const klaar=new Promise(f=>klaarF=f);
+ const dpr=()=>Math.min(innerWidth<821?2.6:2,window.devicePixelRatio||1),maat=()=>[houder.clientWidth||innerWidth,houder.clientHeight||innerHeight];
  class Rijk extends P.Scene{
   constructor(){super('rijk')}
   preload(){if(coach)this.load.spritesheet('coach',coach,{frameWidth:360,frameHeight:360});this.load.image('ridderfiguur',app+'assets/rijk/ridder-figuur.webp');this.load.atlas('w',map+'wereld.webp',map+'wereld.json')}
@@ -119,7 +119,14 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
     if(groot&&!stil())for(let j=0;j<10;j++){const [a,o]=iso(ox+.5,oy+.5),e=this.add.circle(a+(Math.random()-.5)*110,o-6-Math.random()*70,1.6,0xffffff,.9).setDepth(diep+1);this.groep.push(e);this.tweens.add({targets:e,y:'+=26',alpha:0,duration:700+Math.random()*500,delay:Math.random()*1200,repeat:-1})}});
   }
   /* Deuren: een gouden gloed op de drempel en een naambordje erboven. */
-  deuren(L){for(const d of L.deur||[]){const [a,b]=iso(d.x,d.y),e=this.add.ellipse(a,b+2,104,48,0xffd25a,.35).setDepth(-60).setBlendMode('ADD'),r=this.add.ellipse(a,b+2,104,48).setStrokeStyle(3,0xffd98d,.9).setDepth(-59),t=this.add.text(a,b-(L.kamer?128:158),'▲ '+op.deurNaam(d.naar),{fontFamily:'system-ui,sans-serif',fontSize:'20px',fontStyle:'bold',color:'#231606',backgroundColor:'#ffd98d',padding:{x:10,y:5},resolution:2}).setOrigin(.5,1).setDepth(6500).setInteractive({useHandCursor:true});t.on('pointerdown',(p,x,y,ev)=>{ev.stopPropagation();const q=this.plekken().find(q=>q.soort==='deur'&&q.naar===d.naar);if(q&&this.actief)this.naarPlek(q)});this.groep.push(e,r,t);if(!stil())this.tweens.add({targets:[e,r],scale:1.16,alpha:.5,duration:900,yoyo:true,repeat:-1,ease:'Sine.inOut'})}}
+  /* Uithangbord aan een smeedijzeren haak: blauw doek, gouden rand, sierletters. */
+  uithang(naam){const k='bord-'+naam;if(this.textures.exists(k))return k;const c=document.createElement('canvas'),g=c.getContext('2d'),f='700 72px Kop,Georgia,serif';g.font=f;const B=Math.ceil(g.measureText(naam).width)+150,H=230;c.width=B;c.height=H;
+   const goud=g.createLinearGradient(0,40,0,H);goud.addColorStop(0,'#fff0b8');goud.addColorStop(.45,'#e3ae4a');goud.addColorStop(1,'#8d5c17');const vorm=(m)=>{const t=58+m,o=196-m,l=8+m,r=B-8-m,p=26;g.beginPath();g.moveTo(l+p,t);g.lineTo(r-p,t);g.quadraticCurveTo(r-p,t+p,r,t+p);g.lineTo(r,o-p);g.quadraticCurveTo(r-p,o-p,r-p,o);g.lineTo(B/2+34,o);g.lineTo(B/2,o+24-m/2);g.lineTo(B/2-34,o);g.lineTo(l+p,o);g.quadraticCurveTo(l+p,o-p,l,o-p);g.lineTo(l,t+p);g.quadraticCurveTo(l+p,t+p,l+p,t);g.closePath()};
+   g.strokeStyle=goud;g.lineWidth=7;for(const x of [B*.22,B*.78]){g.beginPath();g.moveTo(B/2,10);g.lineTo(x,62);g.stroke()}g.fillStyle=goud;g.beginPath();g.arc(B/2,13,11,0,7);g.fill();
+   g.save();g.shadowColor='#000b';g.shadowBlur=16;g.shadowOffsetY=7;vorm(0);g.fillStyle=goud;g.fill();g.restore();vorm(9);const bl=g.createLinearGradient(0,60,0,200);bl.addColorStop(0,'#26437c');bl.addColorStop(1,'#101f42');g.fillStyle=bl;g.fill();vorm(17);g.lineWidth=2.5;g.strokeStyle='#e3ae4a99';g.stroke();
+   g.fillStyle='#ffe6a3';for(const x of [40,B-40]){g.save();g.translate(x,127);g.rotate(Math.PI/4);g.fillRect(-8,-8,16,16);g.restore()}
+   g.font=f;g.textAlign='center';g.textBaseline='middle';g.shadowColor='#000c';g.shadowBlur=6;g.shadowOffsetY=3;g.fillText(naam,B/2,130);this.textures.addCanvas(k,c);return k}
+  deuren(L){for(const d of L.deur||[]){const [a0,b0]=iso(d.x,d.y),[ma,mb]=d.mid||[0,0],a=a0+ma,b=b0+mb,e=this.add.ellipse(a,b+2,104,48,0xffd25a,.35).setDepth(-60).setBlendMode('ADD'),r=this.add.ellipse(a,b+2,104,48).setStrokeStyle(3,0xffd98d,.9).setDepth(-59),t=this.add.image(a,b-(L.kamer?150:176),this.uithang(op.deurNaam(d.naar))).setOrigin(.5,0).setScale(1/3).setDepth(6500).setInteractive({useHandCursor:true});if(!stil()){t.setAngle(-1.6);this.tweens.add({targets:t,angle:1.6,duration:1900,yoyo:true,repeat:-1,ease:'Sine.inOut'})}t.on('pointerdown',(p,x,y,ev)=>{ev.stopPropagation();const q=this.plekken().find(q=>q.soort==='deur'&&q.naar===d.naar);if(q&&this.actief)this.naarPlek(q)});this.groep.push(e,r,t);if(!stil())this.tweens.add({targets:[e,r],scale:1.16,alpha:.5,duration:900,yoyo:true,repeat:-1,ease:'Sine.inOut'})}}
   /* Rond elk gebied loopt het land gewoon door tot voorbij de rand van het scherm: rivieren en paden lopen verder, met bosjes, open plekken, akkers of plassen. Vlak vóór het speelveld blijft het laag, zodat niemand verstopt raakt. */
   omgeving(id,L,v){
    const W={
@@ -277,7 +284,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
   }
  }
  const pivot={};const j=await fetch(map+'wereld.json').then(r=>r.json());for(const [n,f] of Object.entries(j.frames))pivot[n]={p:f.p,q:f.q};
- const [w,h]=maat(),spel=new P.Game({type:P.AUTO,parent:houder,width:w*dpr(),height:h*dpr(),transparent:true,banner:false,scale:{mode:P.Scale.NONE,zoom:1/dpr()},audio:{noAudio:true},render:{antialias:true},input:{keyboard:true},scene:Rijk});
+ const [w,h]=maat(),spel=new P.Game({type:P.AUTO,parent:houder,width:w*dpr(),height:h*dpr(),transparent:true,banner:false,scale:{mode:P.Scale.NONE,zoom:1/dpr()},audio:{noAudio:true},render:{antialias:true,pixelArt:false,roundPixels:false},input:{keyboard:true},scene:Rijk});
  const pas=()=>{const [w,h]=maat();if(!w||!h||!scene)return;spel.scale.setZoom(1/dpr());spel.scale.resize(w*dpr(),h*dpr());spel.canvas.style.width=w+'px';spel.canvas.style.height=h+'px';spel.scale.updateBounds();spel.scale.refresh?.();spel.canvas.style.width=w+'px';spel.canvas.style.height=h+'px';scene.zoom()};new ResizeObserver(()=>{if(!houder.hidden)pas()}).observe(houder);
  await Promise.race([klaar,new Promise((_,n)=>setTimeout(()=>n(Error('traag')),20000))]);
  if(location.hostname==='localhost')window.rkScene=()=>scene;if(location.hostname==='localhost')window.rkXY=i=>{const [a,b]=iso(i%8,i>>3),c=scene.cameras.main,r=spel.canvas.getBoundingClientRect(),v=c.worldView,q=r.width/v.width,z=r.height/v.height;return [r.left+(a-v.x)*q,r.top+(b-v.y)*z]};

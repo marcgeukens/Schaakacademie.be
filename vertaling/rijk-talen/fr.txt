@@ -1121,3 +1121,4 @@
 1121|Lis une partie à voix haute et tu entendras sauter les cavaliers.
 1122|Cartographe
 1123|Le monde est rond. Sauf l’échiquier, heureusement.
+1124|Montrer les combats

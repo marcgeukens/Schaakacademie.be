@@ -1121,3 +1121,4 @@
 1121|Bir oyunu yüksek sesle oku, atların sıçradığını duyarsın.
 1122|Haritacı
 1123|Dünya yuvarlak. Neyse ki satranç tahtası değil.
+1124|Dövüşleri göster

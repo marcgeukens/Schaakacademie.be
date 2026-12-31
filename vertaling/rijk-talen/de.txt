@@ -1121,3 +1121,4 @@
 1121|Lies eine Partie laut vor, dann hörst du die Springer springen.
 1122|Kartenmacher
 1123|Die Welt ist rund. Nur das Schachbrett zum Glück nicht.
+1124|Kämpfe zeigen
