@@ -101,9 +101,9 @@ export async function maakWereld({houder,app,coach='',level,vloer,stil,op}){
   async zetHeld(s){this.mij?.destroy();const [a,b]=iso(s.i%8,s.i>>3);if(s.t==='K'){const o=this.mij=this.add.container(a,b).setDepth(b+3);this.mijS=this.add.sprite(0,14,'w',this.held_+'-NE-2').setOrigin(.5,1).setScale(1/1.35);o.add([this.add.ellipse(0,6,70,34,0xffd25a,.6),this.mijS])}else{this.mij=await this.beeldje(s.t,s.i,true);this.mijS=null}this.mij.scaleY=1/(this.F||1);this.recht?.push(this.mij);this.groep.push(this.mij)}
   /* Goud = daar mag je heen, rood = bewaakt. */
   bordStand(B,s,o){this.lagen?.forEach(x=>x.destroy());this.lagen=[];this.bordTik=o.tik;this.kan=o.doelen;const v=(i,kl,al,d)=>{const [a,b]=iso(i%8,i>>3),p=this.add.polygon(a,b,[0,32,64,0,128,32,64,64],kl,al).setDepth(d);this.lagen.push(p);return p};for(const i of o.gevaar)v(i,0xe0261c,.42,-75);
-   for(const i of o.doelen){const [a,b]=iso(i%8,i>>3),r=this.add.ellipse(a,b,58,28,0xffd25a,.28).setStrokeStyle(4,0xffd25a).setDepth(-70);this.lagen.push(r);if(i===o.tip&&!stil())this.tweens.add({targets:r,scale:1.5,duration:420,yoyo:true,repeat:-1})}
+   for(const i of o.doelen){const [a,b]=iso(i%8,i>>3),mis=o.gevaar.includes(i),r=this.add.ellipse(a,b,mis?30:62,mis?14:30,mis?0x8a1410:0xffd25a,mis?.5:.38).setStrokeStyle(mis?3:5,mis?0xff6a55:0xffd25a).setDepth(-70);this.lagen.push(r);if(i===o.tip&&!stil())this.tweens.add({targets:r,scale:1.5,duration:420,yoyo:true,repeat:-1})}
    if(o.fout){v(o.fout.i,0xff2a1a,.7,-72);v(o.fout.jij,0xff2a1a,.7,-72);const [a,b]=iso(o.fout.i%8,o.fout.i>>3),[c,d]=iso(o.fout.jij%8,o.fout.jij>>3),l=this.add.graphics().setDepth(-71);l.lineStyle(8,0xff5a3c,.95).lineBetween(a,b,c,d);this.lagen.push(l)}
-   this.uit.setAlpha(s.j===(1<<B.juweel.length)-1?1:.28);this.juw.forEach((j,k)=>j.setVisible(!(s.j>>k&1)))}
+   this.uit.setAlpha(s.j===(1<<B.juweel.length)-1?1:.6);this.juw.forEach((j,k)=>j.setVisible(!(s.j>>k&1)))}
   ga(o,i,t,spring){return new Promise(f=>{const [a,b]=iso(i%8,i>>3);if(stil()||!o?.scene){o?.setPosition(a,b).setDepth(b+3);return f()}const y0=o.y;if(spring)this.tweens.addCounter({from:0,to:1,duration:t,onUpdate:q=>{const v=q.getValue();o.y=y0+(b-y0)*v-Math.sin(v*Math.PI)*110;o.setDepth(5000)}});this.tweens.add({targets:o,x:a,...(spring?{}:{y:b}),duration:t,ease:'Sine.inOut',onUpdate:()=>{if(!spring)o.setDepth(o.y+3)},onComplete:()=>{o.setPosition(a,b).setDepth(b+3);f()}})})}
   async bordZet(B,s,q,i){
    this.lagen?.forEach(x=>x.destroy());this.lagen=[];const o=this.mij,x=i%8-s.i%8,y=(i>>3)-(s.i>>3);if(this.mijS){const k=(x+y<0?'N':'S')+(x-y<0?'W':'E');this.mijS.play(this.held_+k)}
@@ -112,7 +112,7 @@ export async function maakWereld({houder,app,coach='',level,vloer,stil,op}){
    if(q.gezien){const g=this.w[q.gezien.k];await new Promise(f=>setTimeout(f,120));this.cameras.main.flash(260,190,20,10);if(g){await this.ga(g,i,330,q.gezien.t==='n');this.cameras.main.shake(260,.012);if(o.scene)this.tweens.add({targets:o,alpha:0,scale:.4,duration:240})}await new Promise(f=>setTimeout(f,900));return}
    const j=B.juweel.indexOf(i);if(j>=0&&!(s.j>>j&1)){this.juw[j].setVisible(false);const [a,b]=iso(i%8,i>>3),e=this.add.sprite(a,b,'w','effect-spark-1').setDepth(6000);e.play('spark').once('animationcomplete',()=>e.destroy())}
    if(q.s.t!==s.t){const [a,b]=iso(i%8,i>>3),e=this.add.sprite(a,b+16,'w','effect-unlock-1').setOrigin(.5,1).setScale(1.1).setDepth(6000);e.play('unlock').once('animationcomplete',()=>e.destroy());await this.zetHeld(q.s)}
-   if(q.klaar){if(o.scene)await new Promise(f=>this.tweens.add({targets:this.mij,alpha:0,scale:.2,y:'-=60',duration:stil()?1:520,onComplete:f}));return}
+   if(q.klaar){if(o.scene)await new Promise(f=>this.tweens.add({targets:this.mij,y:'-=46',duration:stil()?1:240,yoyo:true,repeat:1,ease:'Quad.out',onComplete:f}));return}
    const lp=[];for(const [k,g] of Object.entries(this.w)){if(!g.scene)continue;const p=op.waar(B,q.s,+k),[a,b]=iso(p%8,p>>3);if(Math.abs(g.x-a)>1||Math.abs(g.y-b)>1)lp.push(this.ga(g,p,320))}await Promise.all(lp);
   }
   zetDoel(d,oud){
