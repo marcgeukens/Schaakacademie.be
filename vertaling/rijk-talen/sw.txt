@@ -1122,3 +1122,35 @@
 1122|Mchora ramani
 1123|Dunia ni duara. Isipokuwa ubao wa chesi, kwa bahati nzuri.
 1124|Onyesha mapigano
+1125|Ngazi Isiyoisha
+1126|Juu ya ngazi ya mzunguko kuna ubao unaokusubiri. Na juu yake mwingine. Utafika juu kiasi gani?
+1127|Piga hatua moja hadi mraba wa jirani, au cheza kama kete ya mwisho uliyokula.
+1128|Kijani ni salama. Kwenye nyekundu unaliwa: inagharimu moyo mmoja.
+1129|Kula kete zote za mawe, kisha chagua nguvu ya uchawi kwa ghorofa inayofuata.
+1130|Anza kupanda
+1131|Ngazi ya leo
+1132|Leo kila mtu anapanda ngazi ileile.
+1133|Ghorofa N
+1134|Endelea kutoka ghorofa N
+1135|Unasonga kama
+1136|Subiri
+1137|Chagua nguvu moja ya uchawi
+1138|Mkubwa wao!
+1139|Uko juu ya maktaba! Lakini ngazi inaendelea tu…
+1140|Umefika ghorofa N
+1141|Rekodi mpya!
+1142|Mara nyingine
+1143|Kitabu kitupu
+1144|Hakuna hata herufi moja bado. Kitabu hiki kinasubiri upande mara ya kwanza.
+1145|Shiriki
+1146|Moyo mmoja zaidi
+1147|Huponya mioyo miwili
+1148|Pigo la kwanza katika kila ghorofa halina gharama
+1149|Katika kila ghorofa mawe hayasogei kwenye zamu zako mbili za kwanza
+1150|Unaruka juu ya kete na vitabu
+1151|Unaweza daima kuruka pia kama farasi
+1152|Unaweza daima kusonga pia kama tembo
+1153|Unaweza daima kusonga pia kama ngome
+1154|Kila unapokula, vitunda vya jirani vinaondolewa pia
+1155|Katika kila ghorofa unaweza kurudisha hatua moja
+1156|Kula mara tatu mfululizo hurudisha moyo mmoja

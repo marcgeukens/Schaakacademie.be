@@ -1122,3 +1122,35 @@
 1122|Kartenmacher
 1123|Die Welt ist rund. Nur das Schachbrett zum Glück nicht.
 1124|Kämpfe zeigen
+1125|Die endlose Treppe
+1126|Oben an der Wendeltreppe wartet ein Brett. Und darüber noch eins. Wie hoch kommst du?
+1127|Geh einen Schritt auf ein Nachbarfeld oder zieh wie die Figur, die du zuletzt geschlagen hast.
+1128|Grün ist sicher. Auf Rot wirst du geschlagen: Das kostet ein Herz.
+1129|Schlag alle Steinfiguren und wähle dann eine Zauberkraft für das nächste Stockwerk.
+1130|Hinaufsteigen
+1131|Treppe des Tages
+1132|Heute steigen alle dieselbe Treppe hinauf.
+1133|Stockwerk N
+1134|Weiter ab Stockwerk N
+1135|Du ziehst wie
+1136|Warten
+1137|Wähle eine Zauberkraft
+1138|Endgegner!
+1139|Du bist über der Bibliothek! Aber die Treppe geht einfach weiter …
+1140|Du kamst bis Stockwerk N
+1141|Neuer Rekord!
+1142|Noch einmal
+1143|Das leere Buch
+1144|Noch kein Buchstabe. Dieses Buch wartet auf deinen ersten Aufstieg.
+1145|Teilen
+1146|Ein Herz mehr
+1147|Heilt zwei Herzen
+1148|Der erste Treffer in jedem Stockwerk kostet nichts
+1149|In jedem Stockwerk stehen die Steine in deinen ersten zwei Zügen still
+1150|Du springst über Figuren und Bücher hinweg
+1151|Du darfst immer auch wie ein Springer springen
+1152|Du darfst immer auch wie ein Läufer ziehen
+1153|Du darfst immer auch wie ein Turm ziehen
+1154|Jeder Schlag fegt auch die Bauern daneben weg
+1155|In jedem Stockwerk darfst du einen Zug zurücknehmen
+1156|Dreimal hintereinander schlagen gibt ein Herz zurück

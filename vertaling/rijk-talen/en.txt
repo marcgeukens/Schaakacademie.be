@@ -1123,3 +1123,35 @@
 1122|Mapmaker
 1123|The world is round. Except the chessboard, luckily.
 1124|Show the fights
+1125|Endless Staircase
+1126|A board waits at the top of the spiral stairs. And above it, another one. How high can you climb?
+1127|Take one step to any square next to you, or make a move like the last piece you captured.
+1128|Green is safe. On red you get captured: that costs a heart.
+1129|Capture every stone piece, then choose a magic power for the next floor.
+1130|Start climbing
+1131|Staircase of the day
+1132|Today everyone climbs the same staircase.
+1133|Floor N
+1134|Continue from floor N
+1135|You move like
+1136|Wait
+1137|Choose one magic power
+1138|Boss!
+1139|You are above the library! But the stairs just keep going…
+1140|You reached floor N
+1141|New record!
+1142|Once more
+1143|The empty book
+1144|Not a word yet. This book is waiting for your first climb.
+1145|Share
+1146|One extra heart
+1147|Heal two hearts
+1148|The first hit on each floor costs nothing
+1149|On each floor the stones stand still for your first two turns
+1150|You leap over pieces and books
+1151|You can always jump like a knight too
+1152|You can always move like a bishop too
+1153|You can always move like a rook too
+1154|Every capture also blasts the pawns next to it
+1155|Take back one move on each floor
+1156|Three captures in a row give back a heart

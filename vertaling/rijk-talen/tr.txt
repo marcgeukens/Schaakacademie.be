@@ -1122,3 +1122,35 @@
 1122|Haritacı
 1123|Dünya yuvarlak. Neyse ki satranç tahtası değil.
 1124|Dövüşleri göster
+1125|Sonsuz Merdiven
+1126|Döner merdivenin tepesinde bir tahta bekliyor. Onun üstünde bir tane daha. Ne kadar yükseğe çıkabilirsin?
+1127|Komşu bir kareye bir adım at ya da en son aldığın taş gibi bir hamle yap.
+1128|Yeşil güvenlidir. Kırmızıda alınırsın: bir kalbe mal olur.
+1129|Bütün taş heykelleri al, sonra sonraki kat için bir büyü gücü seç.
+1130|Tırmanmaya başla
+1131|Günün merdiveni
+1132|Bugün herkes aynı merdiveni çıkıyor.
+1133|Kat N
+1134|Kat N: devam et
+1135|Şöyle hareket edersin
+1136|Bekle
+1137|Bir büyü gücü seç
+1138|Büyük rakip!
+1139|Kütüphanenin üstündesin! Ama merdiven devam ediyor…
+1140|Ulaştığın kat: N
+1141|Yeni rekor!
+1142|Bir daha
+1143|Boş kitap
+1144|Henüz tek harf yok. Bu kitap ilk tırmanışını bekliyor.
+1145|Paylaş
+1146|Bir kalp daha
+1147|İki kalp iyileştirir
+1148|Her katta ilk darbe bedavadır
+1149|Her katta ilk iki sıranda heykeller kıpırdamaz
+1150|Taşların ve kitapların üstünden atlarsın
+1151|Her zaman at gibi de sıçrayabilirsin
+1152|Her zaman fil gibi de gidebilirsin
+1153|Her zaman kale gibi de gidebilirsin
+1154|Her alış yandaki piyonları da uçurur
+1155|Her katta bir hamleni geri alabilirsin
+1156|Art arda üç taş almak bir kalp geri verir

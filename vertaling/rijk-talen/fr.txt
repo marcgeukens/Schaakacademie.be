@@ -1122,3 +1122,35 @@
 1122|Cartographe
 1123|Le monde est rond. Sauf l’échiquier, heureusement.
 1124|Montrer les combats
+1125|L’escalier sans fin
+1126|En haut de l’escalier en colimaçon t’attend un échiquier. Et au-dessus, encore un. Jusqu’où monteras-tu ?
+1127|Fais un pas vers une case voisine, ou un coup de la dernière pièce que tu as prise.
+1128|Le vert est sûr. Sur le rouge, tu te fais prendre : cela coûte un cœur.
+1129|Prends toutes les pièces de pierre, puis choisis un pouvoir magique pour l’étage suivant.
+1130|Commencer à monter
+1131|Escalier du jour
+1132|Aujourd’hui, tout le monde monte le même escalier.
+1133|Étage N
+1134|Continuer à l’étage N
+1135|Tu te déplaces comme
+1136|Attendre
+1137|Choisis un pouvoir magique
+1138|Boss !
+1139|Tu es au-dessus de la bibliothèque ! Mais l’escalier continue encore…
+1140|Tu as atteint l’étage N
+1141|Nouveau record !
+1142|Encore une fois
+1143|Le livre vide
+1144|Pas encore une lettre. Ce livre attend ta première montée.
+1145|Partager
+1146|Un cœur de plus
+1147|Soigne deux cœurs
+1148|À chaque étage, le premier coup reçu ne coûte rien
+1149|À chaque étage, les pierres ne bougent pas pendant tes deux premiers tours
+1150|Tu sautes par-dessus les pièces et les livres
+1151|Tu peux toujours sauter aussi comme un cavalier
+1152|Tu peux toujours te déplacer aussi comme un fou
+1153|Tu peux toujours te déplacer aussi comme une tour
+1154|Chaque prise fait aussi sauter les pions voisins
+1155|À chaque étage, tu peux reprendre un coup
+1156|Trois prises de suite rendent un cœur

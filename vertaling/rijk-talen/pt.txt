@@ -1122,3 +1122,35 @@
 1122|Cartógrafo
 1123|O mundo é redondo. Menos o tabuleiro, ainda bem.
 1124|Mostrar as lutas
+1125|Escada sem fim
+1126|No alto da escada em caracol espera um tabuleiro. E acima dele, outro. Até onde você chega?
+1127|Dê um passo para uma casa vizinha ou faça um lance da última peça que você capturou.
+1128|Verde é seguro. No vermelho você é capturado: custa um coração.
+1129|Capture todas as peças de pedra e escolha um poder mágico para o próximo andar.
+1130|Começar a subir
+1131|Escada do dia
+1132|Hoje todos sobem a mesma escada.
+1133|Andar N
+1134|Continuar do andar N
+1135|Você se move como
+1136|Esperar
+1137|Escolha um poder mágico
+1138|Chefão!
+1139|Você está acima da biblioteca! Mas a escada continua…
+1140|Você chegou ao andar N
+1141|Novo recorde!
+1142|Mais uma vez
+1143|O livro vazio
+1144|Nenhuma letra ainda. Este livro espera a sua primeira subida.
+1145|Compartilhar
+1146|Um coração a mais
+1147|Cura dois corações
+1148|O primeiro golpe em cada andar não custa nada
+1149|Em cada andar, as pedras ficam paradas nos seus dois primeiros turnos
+1150|Você salta por cima de peças e livros
+1151|Você sempre pode saltar também como um cavalo
+1152|Você sempre pode andar também como um bispo
+1153|Você sempre pode andar também como uma torre
+1154|Cada captura também derruba os peões ao lado
+1155|Em cada andar você pode voltar um lance
+1156|Três capturas seguidas devolvem um coração
