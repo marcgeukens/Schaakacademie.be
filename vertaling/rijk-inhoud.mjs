@@ -157,7 +157,7 @@ export const GEBIED=[
   {k:'bank',b:'berg',th:'tactic',n:2,nt:1,g:'ridder',i:t('Nu de echte draak. Zoek eerst alle schaakzetten, dan alles wat je kunt slaan.','Now the real dragon. First look for every check, then for everything you can capture.')}
  ],
  duel:{b:'berg',doel:'mat',i:t('Ik vecht als een draak. Ik heb alleen geen vleugels. Of vuur.','I fight like a dragon. I just don’t have wings. Or fire.'),tip:t('Bekijk elke beurt eerst de schaakzetten, dan de slagzetten, dan de dreigingen.','Every turn, look at checks first, then captures, then threats.'),f:['r3k3/ppp2ppp/2n5/8/8/2N5/PPPQ1PPP/R3K2R w KQq -','r3k2r/ppp2ppp/2n5/8/8/2N5/PPPQ1PPP/R3K2R w KQkq -',MID,MID]},
- win:t('Gawein salueert. De draak doet één oog dicht. Dat is haar versie van applaus.','Gawein salutes. The dragon closes one eye. That’s her version of applause.'),her:['mate','fork'],
+ win:t('Gawein salueert. De draak doet één oog dicht. Dat is haar versie van applaus.','Gawain salutes. The dragon closes one eye. That’s her version of applause.'),her:['mate','fork'],
  loon:t('De draak laat je passeren. Ze vraagt wel of Wannes wil blijven. Als stalknecht. Voor haar.','The dragon lets you pass. She does ask whether Walter would like to stay. As her stable boy.')},
 {id:'marsh',n:t('Moeras der Vergissingen','Marsh of Mistakes'),x:53,y:37,bg:'moeras',gast:'liam',les:t('Pat of mat, en opnieuw proberen wat je eerder miste','Stalemate or mate, and another try at what you missed before'),
  st:[

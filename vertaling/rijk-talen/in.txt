@@ -1,0 +1,22 @@
+# Engels voor India: enkel wat afwijkt van en.txt.
+9999|Vikram Ustad
+151|Bishop’s Palace
+153|In this palace everyone walks diagonally. Those who insist on going straight walk into a pillar.
+166|The longest corridor of the palace runs from a1 to h8. Stand there and you see everything.
+174|In the innermost hall you walk diagonally or not at all.
+179|Three questions. No rush. The palace has been here for nine hundred years.
+183|The palace doors open. Diagonally, of course.
+205|Your king is safe behind his pawns and your rook has joined in.
+353|Walk the slanted corridor in the Bishop’s Palace without help.
+409|Win the duel in the Bishop’s Palace.
+421|Find the discovered check in the palace without help.
+474|The Realm of Chess Mahal
+475|Chess adventure: the Realm of Chess Mahal
+485|Back to Chess Mahal
+604|Painted map of the realm with castles, a forest, a palace, a fiery mountain and a dark tower
+605|Enter the Realm of Chess Mahal
+625|I only build straight walls. Slanted ones are for the palace on the hill.
+635|Palace keeper
+641|“Day 22. Asked for the exit in the palace. They pointed diagonally. I am now in the kitchen.”
+756|Someone walked right through my clay last night. Find out where he came from and you know who it was. Works with goats.
+805|Scholar. Speaks in riddles, writes in ink.

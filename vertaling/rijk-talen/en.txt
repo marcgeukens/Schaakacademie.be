@@ -1,0 +1,840 @@
+# Brontekst voor alle talen van het rijk. Nummers nooit wijzigen; nieuwe regels onderaan toevoegen.
+0|Royal Castle
+1|Board, turns, pawn, king and rook
+2|The Royal Chessboard is incomplete. The rook is gone, and nobody knows where.
+3|I don’t have it! A steward doesn’t steal, he stores. Look: three biscuits and a map, that’s all.
+4|That map will come in handy. First, we follow the trail.
+5|The map is divided into squares, just like a chessboard. Letters go left to right, numbers go bottom to top.
+6|Tap a1 first, then h8.
+7|Find the letter at the bottom and the number on the left.
+8|I guard this door. One colour always goes first. Which one was it again?
+9|Which colour starts a chess game?
+10|White
+11|Black
+12|White always starts. After that, players take turns, one move at a time.
+13|Think of the colour of snow.
+14|This pawn has to cross the bridge. It’s still on its starting square, so it may move one or two squares forward.
+15|Move the pawn from e2 to e4.
+16|From its starting square a pawn may move two squares forward, if both squares are free.
+17|Tap the pawn and count two squares forward.
+18|The king walks with dignity: one square at a time, in any direction. He considers hurrying improper.
+19|Bring the king to b2.
+20|The king moves one square, diagonally too. He may never step onto a square where he could be captured.
+21|b2 is diagonally next to the king.
+22|A rook travels in straight lines, as far as it likes. Just the road our missing rook took.
+23|Move the rook to a7.
+24|The rook may move any distance forward, back or sideways, as long as nothing is in the way.
+25|a7 is on the same file as a1.
+26|There’s a black pawn in front of the gate. It won’t move. I asked nicely.
+27|Capture the black pawn on a5.
+28|You capture by moving onto the other piece’s square. You can’t jump past it.
+29|Put your rook on the pawn’s square.
+30|If you attack the king, he’s in check. Your opponent must deal with that right away.
+31|Give check: move the rook to h7.
+32|The rook attacks the king. Be careful though: here it’s unprotected, so the king may capture it. Check isn’t always a good move.
+33|Slide the rook all the way to the right.
+34|You’re already good at this! Shall we play something? I know three games. I won two of them. Against myself.
+35|Square finder
+36|There are treasures hidden under the squares of the library. No rush.
+37|Find c3, f6 and then b7.
+38|First the letter, then the number.
+39|The garden behind the castle is one big chessboard. The stone rooks never sleep, so stay out of their lines.
+40|Gate route
+41|Every lantern must be lit. The rook only travels in straight lines.
+42|Take the rook past d4, h4 and h7.
+43|Drive forward first, then right, then forward again.
+44|Treasure hunt
+45|Capture all the black pawns. They don’t mind. They’re actors.
+46|Capture the three pawns with your rook.
+47|Start with the pawn straight ahead of your rook.
+48|You can already play, so I’ll skip the explanations. Show the guards what you’re made of.
+49|Look, the black king is locked in behind his own pawns. He shouldn’t have done that.
+50|Give checkmate with the rook.
+51|The king is in check and can’t escape: his own pawns block him. That’s checkmate.
+52|Put the rook on the same rank as the king.
+53|I’ve got the key to the gate! It’s yours if you beat me. Or if you can explain how a key works.
+54|Before every move, ask: is my king safe, and what is my opponent threatening?
+55|Baldwin bows so low that his hat falls into the fountain. You’ve earned the key fair and square.
+56|Even knights stumble. The exit is close by.
+57|Move the rook to the exit on d4.
+58|Straight ahead, and you’re out again.
+59|d4 is straight ahead of the rook.
+60|The rook is back where it belongs. According to Baldwin, it was in the biscuit cupboard all along.
+61|Pawnlands
+62|Capturing, promoting, en passant and passed pawns
+63|The bridge is broken! The farmers can’t reach the village and the soup is getting cold!
+64|Can’t a pawn go back if it forgot something?
+65|Never. That’s why a good pawn thinks before it leaves.
+66|A pawn walks straight but captures diagonally. It thinks that’s odd too.
+67|Capture the black pawn on d5.
+68|Pawns capture one square diagonally forward.
+69|One square diagonally forward.
+70|Two pawns stand nose to nose on the bridge. Neither says hello.
+71|Can the white pawn move forward now?
+72|No, it’s blocked
+73|Yes, it captures straight ahead
+74|Yes, it jumps over
+75|A pawn can’t capture straight ahead and can’t jump. This is called a blockade.
+76|How does a pawn capture again?
+77|Slalom
+78|Slalom! Capture left and right all the way across!
+79|Capture the three pawns with one pawn.
+80|Start with c3.
+81|A pawn is passed when no enemy pawn can stop it or capture it any more.
+82|Tap White’s passed pawn.
+83|There are no black pawns on the a-file or the b-file. This pawn has a clear road.
+84|Look where there are no black pawns.
+85|The scarecrows are pawns. They strike diagonally; straight ahead they’re harmless.
+86|One more step! There’s a crown waiting on the other side!
+87|Promote the pawn to a queen.
+88|A pawn on the last rank becomes a queen, rook, bishop or knight. You almost always choose the queen.
+89|Move the pawn to a8 and choose the queen.
+90|Black just played d7-d5, hoping to slip past your pawn. You may capture it as if it had moved only one square.
+91|Capture en passant.
+92|Your pawn lands on d6 and the black pawn disappears from d5. You may only do this straight away, on the very next move.
+93|Move your pawn diagonally to d6.
+94|First one across gets soup!
+95|Count how many moves each pawn still needs. A passed pawn runs fastest.
+96|Walter dances on the bridge. Carefully, because he built it himself.
+97|The bridge is mended and the soup is still lukewarm. A great day for the village.
+98|Rookfort
+99|Open files, teamwork between rooks and the ladder mate
+100|Two watchtowers, and they can’t even see each other. Who drew this up?
+101|Rooks love open files. Block their view and they become expensive statues.
+102|An open file is a file without pawns. From there a rook sees across the whole board.
+103|Put your rook on an open file.
+104|There are no pawns on the d-file or the e-file. From there your rook even threatens mate on the back rank.
+105|Look for a file without pawns.
+106|Patrol
+107|The guard’s patrol. Four moves, not a step too many.
+108|Capture the four pawns in four moves.
+109|Start with the pawn on a5.
+110|One rook guards the seventh rank. The other delivers the final blow. That’s how the ladder mate works.
+111|Finish the ladder mate.
+112|The rook on a7 keeps the king on the edge while the other rook gives checkmate.
+113|Give check on the eighth rank.
+114|The armoury tests every visitor. You are now a rook yourself.
+115|Two positions. One move each is enough, as long as it’s the right one.
+116|A lady never raises her voice. She puts her rooks on the right file.
+117|Use your rooks together: one closes off a rank, the other gives check.
+118|Alice snaps her book shut. Around here, that’s a standing ovation.
+119|There’s a lesson on the dungeon wall: always leave your king a little window.
+120|Give mate on the back rank.
+121|Black’s pawns lock in their own king.
+122|Play the rook to the eighth rank.
+123|The two towers can see each other again. They wave, as far as a tower can wave.
+124|Knightwood
+125|The knight’s jump, outposts and double attacks
+126|Many roads lead through this forest. I suggest we write them all down first.
+127|Or we just jump!
+128|For once, Gawain is right. Don’t tell him.
+129|Stepping stones
+130|Two squares straight, one to the side. And jump over everything!
+131|Jump your knight past c3, e4 and g5.
+132|From b1 you can go straight to c3.
+133|Mushroom picking
+134|Pick all the mushrooms! They look like pawns, so we call them pawns.
+135|Capture the four pawns in four jumps.
+136|Every jump captures a pawn right away.
+137|An outpost is a square where your knight is safe: protected by a pawn, and no enemy pawn can chase it away any more.
+138|Put your knight on the outpost.
+139|On d5 your knight is protected by the pawn on e4. Black has no pawn left that can attack it.
+140|Look for a square protected by your pawn on e4.
+141|Here you turn into a knight! This is the best day of my life, and it isn’t even my turn!
+142|Two targets at once! One knight! This is why I get up in the morning!
+143|Attack the king and the rook at the same time.
+144|This is called a fork. The king has to move, and then you capture the rook.
+145|Find a square from which the knight hits both a8 and e8.
+146|Now without explanations. Find the square where your knight hits two pieces.
+147|I always attack! Sometimes even the right piece!
+148|Put your knights in the centre. That’s where they hit the most squares.
+149|Gawain is quiet for a moment. That has never happened here before.
+150|The messenger has been found. He wasn’t lost, he just couldn’t go straight.
+151|Bishop’s Temple
+152|Diagonals, pins and discovered attacks
+153|In this temple everyone walks diagonally. Those who insist on going straight walk into a pillar.
+154|Ambrose rarely speaks, but when he does, it takes all evening.
+155|This bishop stands on a light square. It dreams of a dark one.
+156|Can it ever get there?
+157|No, a bishop always stays on its colour
+158|Yes, after two moves
+159|Yes, by capturing
+160|A light square’s diagonal neighbour is always light. That’s why two bishops complement each other so well.
+161|What colour is the square diagonally next to d5?
+162|Slanted corridor
+163|Three candles, three moves. Calm is the shortest road.
+164|Capture the three pawns with your bishop.
+165|Look from c1 towards the upper right first.
+166|The longest corridor of the temple runs from a1 to h8. Stand there and you see everything.
+167|Put your bishop on the long diagonal.
+168|From b2 the bishop looks across the whole board, right up to the black king.
+169|One small step is enough.
+170|If a piece stands between your bishop and the king, it isn’t allowed to move. It’s stuck, like a coat in a door.
+171|Pin the black knight.
+172|The knight can’t move, because then its king would be in check. That’s called a pin.
+173|Find the diagonal that holds both the knight and the king.
+174|In the inner sanctum you walk diagonally or not at all.
+175|Sometimes the piece that leaves is less dangerous than the piece that stays.
+176|Win the queen with a discovered check.
+177|The bishop captures the queen, and the rook behind it gives check.
+178|What happens when the bishop leaves the e-file?
+179|Three questions. No rush. The temple has been here for nine hundred years.
+180|Let us play. I’ll close my eyes, I see better that way.
+181|Don’t put your pawns on your bishop’s colour. It will get in its own way.
+182|Ambrose opens one eye. “Aha,” he says. There is no higher praise.
+183|The temple doors open. Diagonally, of course.
+184|Queen’s Court
+185|Developing, castling and keeping your queen safe
+186|I’ll fix it myself. Everything. At once.
+187|Two moves in, Her Majesty is standing in the middle of the board, wondering why everyone is attacking her.
+188|First, my place at court. A white queen starts on her own colour.
+189|Tap the square where the white queen belongs.
+190|The white queen stands on d1, a light square. The black queen stands on d8, a dark square.
+191|Which square is still empty?
+192|Court letters are short. “Nf3” means: the knight goes to f3. No letter means it’s a pawn.
+193|Play Nf3.
+194|A knight towards the centre is an excellent first move: it joins in right away.
+195|Which knight can reach f3?
+196|Here I am after two moves. Magnificent, aren’t I?
+197|Why is this usually a bad idea?
+198|Black attacks the queen and develops with gain of time
+199|The queen isn’t allowed to move yet
+200|White is checkmated at once
+201|For example Nc6 and Nf6: Black brings out pieces while your queen has to run.
+202|What happens when Black plays a knight to f6?
+203|Once per game the king may move two squares. The rook then jumps over him. That’s castling.
+204|Castle: move the king to g1.
+205|Your king is safe behind his pawns and your rook has joined in.
+206|Move the king two squares to the right.
+207|My stone double guards the ballroom. She sees everything. Almost.
+208|Someone is attacking a member of my court. Do something. Politely, but quickly.
+209|Always check what’s there for free. And whether it’s really free.
+210|Ten moves. Show me how a court should work together.
+211|Centre, knights, bishops, castle. And leave the queen at home for a while.
+212|Eleanor nods approvingly. She has just discovered that she has an entire court.
+213|From now on the queen lets others play too. The court is relieved.
+214|Dragon Mountain
+215|Combinations: the skewer, the trade and mate in two
+216|The dragon sees everything at once. King, queen, rook. And what you had for breakfast.
+217|So there’s a chance she DOESN’T see us?
+218|No. So we look first, and only then do we leap. Walter, back behind me.
+219|In a skewer the most valuable piece stands in front. It has to move, and you capture what’s behind it.
+220|Win the queen with a skewer.
+221|The king is in check and must leave the e-file. Then your rook captures the queen on e8.
+222|The king and the queen are on the same file.
+223|When you’re ahead, trades are your friend. The fewer pieces, the bigger your lead becomes.
+224|Trade the queens.
+225|After the trade you have a rook and Black has nothing. Here it even decides at once: Black can’t defend the back rank any more.
+226|Your queen and Black’s queen are facing each other.
+227|I won’t tell you what to look for any more. Neither does the dragon.
+228|The pillars on this path transform you. Don’t ask how. Ask when.
+229|Calculate one move further. Checks, captures, threats: in that order.
+230|Now the real dragon. First look for every check, then for everything you can capture.
+231|I fight like a dragon. I just don’t have wings. Or fire.
+232|Every turn, look at checks first, then captures, then threats.
+233|Gawain salutes. The dragon closes one eye. That’s her version of applause.
+234|The dragon lets you pass. She does ask whether Walter would like to stay. As her stable boy.
+235|Marsh of Mistakes
+236|Stalemate or mate, and another try at what you missed before
+237|My opponent couldn’t move any more, so I won! Fourteen times already!
+238|That was stalemate fourteen times, dear Toby. Fourteen draws.
+239|…Oh.
+240|Look! That’s how I did it!
+241|Black to move. What is this?
+242|Stalemate: a draw
+243|Checkmate: White wins
+244|The king isn’t in check but has nowhere to go. That’s stalemate, so it’s a draw.
+245|Is the black king being attacked right now?
+246|And this one? It’s only one square different.
+247|Now the king is in check and can’t escape. The queen is protected by her king. That’s mate.
+248|These guards walk in rounds. I counted them. Three times. A different number each time.
+249|Properly this time! No stalemate! I’m holding my breath!
+250|Give checkmate, not stalemate.
+251|Mate, with your king’s support. That way your opponent can’t escape into stalemate.
+252|Put the queen right in front of the king, protected by your own king.
+253|In this marsh, everything you missed before floats back up. It isn’t a punishment. It’s a second chance.
+254|I’ve only got one piece left. But I’m a master of escaping!
+255|Box in the king, bring your own king closer, and always leave him a move until you give mate.
+256|Toby throws his scroll into the air. He learned more today than in a whole month.
+257|The marsh clears up. Toby is now practising checkmate. Fourteen times a day.
+258|Valley of Kings
+259|Opposition, breakthrough and promotion in the endgame
+260|This is where kings come to walk when everyone else has gone home. The stars like to watch.
+261|In the endgame the king is no longer a frightened man. He’s an attacker.
+262|Let your king lead the way and the pawn will follow.
+263|Put your king in front of your pawn, as far as possible.
+264|Your king clears the road. The black king can no longer stop the pawn.
+265|Walk forward with the king, not the pawn.
+266|Two kings, one square between them. Whoever has to move must give way.
+267|Take the opposition.
+268|The kings face each other and Black has to move. That’s how you get past.
+269|Stand directly opposite the black king.
+270|Sometimes waiting is the strongest move. Don’t rush straight to the pawn here.
+271|Find the only winning king move.
+272|After Kd4 you play Kf5 and Black has to let go of the pawn. If you go to f5 at once, Black plays Kd4 and you have to let go.
+273|Come closer, but not right next to your own pawn.
+274|Two kings never stand side by side. Keep your distance, even from a stone king.
+275|Three pawns against three. Nobody has a passed pawn. Not yet.
+276|Break through.
+277|If Black captures with the c-pawn, you play a6. If he captures with the a-pawn, you play c6. One of them always slips through.
+278|Sacrifice the middle pawn.
+279|Three pawns, three wishes. Choose your squares with care.
+280|Cross the river. I won’t help you. That would offend the stars.
+281|King first, and take the opposition. Only then does the pawn move.
+282|Ambrose smiles. Somewhere a star falls, right on cue.
+283|The valley is quiet again. One tower remains on the horizon. There’s a light burning inside.
+284|Black Tower
+285|Five gates and a full game
+286|I took the last key into safekeeping. The realm is safe as long as nobody makes reckless moves.
+287|A realm where nobody moves isn’t a realm. It’s a painting.
+288|Prove it. Four gates. Then me.
+289|The first gate: defence. Protect nothing, lose everything.
+290|The second gate: tactics. There is one move that wins.
+291|My courtyard. Nobody ever crossed it unseen. Not even me.
+292|The third gate: calculation. Looking one move ahead isn’t enough here.
+293|The fourth gate: patience. Stop this pawn.
+294|Find the only move that holds the draw.
+295|Straight back. That way you can take the opposition wherever the white king goes.
+296|Go straight back, not sideways.
+297|No pawn race. No half measures. A whole game. Bow, and begin.
+298|Develop, castle, and ask yourself what he wants with every move. He’s strong, but he’s in a hurry.
+299|“I thought strength mattered most. You reminded me of patience. The realm is yours, chess knight.”
+300|The Royal Chessboard is complete again. The gates are open, the soup is warm, and the Black Knight is learning to dance. Badly.
+301|finding squares
+302|who moves first
+303|the pawn move
+304|capturing with a pawn
+305|en passant
+306|promotion
+307|the blockade
+308|the passed pawn
+309|the pawn route
+310|the king move
+311|the rook move
+312|capturing
+313|giving check
+314|the open file
+315|the rook route
+316|the ladder mate
+317|the knight route
+318|the knight jump
+319|the outpost
+320|the double attack
+321|the bishop route
+322|the bishop’s colour
+323|the long diagonal
+324|the pin
+325|the discovered attack
+326|the starting position
+327|reading moves
+328|castling
+329|the opening principles
+330|defending
+331|unprotected pieces
+332|the skewer
+333|the good trade
+334|mate in one
+335|mate in two
+336|winning combinations
+337|the back-rank mate
+338|detective work on the board
+339|the Living Chessboard
+340|stalemate and mate
+341|the opposition
+342|zugzwang
+343|the breakthrough
+344|endgames
+345|the active king
+346|Silver Horseshoe
+347|Find 3 knight forks without help.
+348|Unbreakable Shield
+349|Save 5 attacked pieces without help.
+350|Lost Crown
+351|Promote a pawn without help in the Pawnlands.
+352|Diagonal Key
+353|Walk the slanted corridor in the Bishop’s Temple without help.
+354|Double Arrow
+355|Find 8 knight forks without help.
+356|Toby’s Key
+357|Show Toby the difference between stalemate and mate three times without help.
+358|Book of Openings
+359|Pass the opening trial in the Queen’s Court.
+360|Black Knight’s Sword
+361|Win the final game in the Black Tower.
+362|Silver Rook
+363|Take the rook past every lantern without help.
+364|Golden Pawn
+365|Run the slalom in the Pawnlands without help.
+366|Bishop’s Seal
+367|Answer Ambrose’s question about colours without help.
+368|Hourglass
+369|Find 2 winning combinations without help.
+370|Compass
+371|Finish the Royal Castle.
+372|Royal Charter
+373|Mend the bridge in the Pawnlands.
+374|Gatekeeper’s Cup
+375|Win the duel in the Royal Castle.
+376|Blue Gem
+377|Give mate in one 3 times without help.
+378|Board of the Realm
+379|Put the queen in her place without help.
+380|Truce Flag
+381|Draw a duel.
+382|King Statue
+383|Let your king lead the way in the Valley without help.
+384|Connected Pawns
+385|Find the pawn breakthrough in the Valley without help.
+386|Bridge Pin
+387|Spot the passed pawn without help.
+388|Diagonal Arrow
+389|Capture with a pawn without help.
+390|Eight-pointed Star
+391|Find Gawain’s fork without help.
+392|Silver Knight
+393|Complete both knight routes in the forest without help.
+394|Black Watchtower
+395|Put your rook on an open file without help.
+396|Lantern
+397|Give mate on the back rank without help.
+398|Golden Quill
+399|Read a move from a court letter without help.
+400|Court Helmet
+401|Castle without help in the Queen’s Court.
+402|Iron Gauntlet
+403|Capture all the pawns in Baldwin’s treasure hunt without help.
+404|Double Guard
+405|Let the towers of Rookfort see each other again.
+406|Palace Queen
+407|Finish the Queen’s Court.
+408|Golden Bishop
+409|Win the duel in the Bishop’s Temple.
+410|Crystal Orb
+411|Find mate in two 6 times without help.
+412|Silver Chain
+413|Find 3 pins without help.
+414|Alarm Bell
+415|Save 2 attacked pieces without help.
+416|Magnifier
+417|Win 2 unprotected pieces without help.
+418|Target
+419|Find 5 winning combinations without help.
+420|Two Keys
+421|Find the discovered check in the temple without help.
+422|Red Gem
+423|Find the skewer on Dragon Mountain without help.
+424|Knight’s Glasses
+425|Win 6 unprotected pieces without help.
+426|Anchor
+427|Put your knight on an outpost without help.
+428|Blue Medallion
+429|Save 10 attacked pieces without help.
+430|Realm Map
+431|Restore five regions.
+432|Silver Feather
+433|Capture en passant without help.
+434|Sun Disc
+435|Win a duel without a hint and without taking back a move.
+436|Crescent Moon
+437|Find the quiet king move in the Valley without help.
+438|Red Seal
+439|Give mate in one 10 times without help.
+440|Riddle Key
+441|Find mate in two 2 times without help.
+442|Scales
+443|Find the good trade on Dragon Mountain without help.
+444|Silver Lock
+445|Recognise the blockade on the bridge without help.
+446|Torch
+447|Take the opposition without help.
+448|Telescope
+449|Put your bishop on the long diagonal without help.
+450|King’s Crown
+451|Finish the Valley of Kings.
+452|Bronze Rook
+453|Win the duel in Rookfort.
+454|Dice
+455|Win a duel you lost or drew before.
+456|Blue Hourglass
+457|Win Walter’s pawn race.
+458|Star Shield
+459|Find 10 winning combinations without help.
+460|Tower Key
+461|Finish the ladder mate without help.
+462|Laurel Wreath
+463|Checkmate Toby, without stalemate.
+464|Valley Banner
+465|Solve 6 endgames without help.
+466|Compass Rose
+467|Solve a puzzle you missed before, this time without help.
+468|Chronicle Scroll
+469|Replay a region you had already restored.
+470|Royal Cup
+471|Restore all ten regions.
+472|Golden Chess Knight
+473|Find all 63 other relics.
+474|The Realm of Chesselot
+475|Chess adventure: the Realm of Chesselot
+476|A free chess adventure with a world map, ten regions, real games and 64 relics. No account needed.
+477|Enter the realm
+478|Continue your adventure
+479|The relics of the Royal Chessboard have vanished. Travel through ten regions, solve chess puzzles and challenge the Black Knight.
+480|Map
+481|My castle
+482|My chronicle
+483|Relics
+484|Knight’s file
+485|Back to Chesselot
+486|Choose your next quest
+487|Completed
+488|In progress
+489|Ready to go
+490|Still closed
+491|Finish this region first: 
+492|Play again
+493|Set off
+494|Continue
+495|Skip the conversation
+496|Give me a hint
+497|Show the solution
+498|Try again
+499|Next
+500|Start over
+501|Correct!
+502|Well spotted!
+503|Exactly!
+504|Nicely done!
+505|Not yet. Take another calm look.
+506|Close. Try a different move.
+507|That isn’t it. Take your time.
+508|Solved without help
+509|Solved with help
+510|Your move
+511|is thinking…
+512|Check!
+513|White to move
+514|Black to move
+515|Choose a piece
+516|Take back
+517|Finish with guidance
+518|To the duel
+519|Play a rematch
+520|Return to the map
+521|You asked for help in this duel. That’s allowed.
+522|N moves played
+523|Previous move
+524|Next move
+525|Last move
+526|Task N of M
+527|Puzzle N of M
+528|Practice variant: Black stands still.
+529|New relics
+530|A new road opens: 
+531|How do you earn this?
+532|Earned on 
+533|Still to be discovered
+534|N of 64 found
+535|Practise this
+536|Your castle grows with what you really learn.
+537|Your chronicle is still empty. Your first adventure will write the first page.
+538|Everything here really happened.
+539|This counts how many different tasks you solved per skill. It isn’t a grade.
+540|Not enough evidence yet
+541|Needs practice
+542|Developing
+543|Independent
+544|Firmly mastered
+545|N without help, H with help
+546|Saved on this device
+547|This device can’t save anything. You can play, but your adventure is gone once you close the page.
+548|Save as a file
+549|Open a file
+550|Erase my adventure
+551|Erase your whole adventure? This can’t be undone.
+552|Yes, erase everything
+553|No
+554|I can’t read this file.
+555|Your adventure has been loaded.
+556|Nederlands
+557|Level
+558|Never played
+559|Know some pieces
+560|Can play a game
+561|Want a challenge
+562|What is the strongest move here?
+563|What would you like to practise?
+564|Good practice! N of M without help.
+565|You haven’t missed anything yet, so I’ll just pick some new ones.
+566|Checkmate.
+567|Stalemate.
+568|Neither side can still give checkmate.
+569|The same position three times.
+570|Fifty moves without a capture or pawn move.
+571|The first pawn has made it across.
+572|Checkmate your opponent.
+573|Practice variant: whoever promotes a pawn first wins.
+574|Promote your pawn without losing it.
+575|Play ten moves: bring out three knights or bishops and don’t lose any material.
+576|Your pieces are ready and you lost nothing.
+577|You lost nothing, but too few pieces have joined in.
+578|You lost too much material in the opening.
+579|The realm is yours
+580|Library
+581|Regions restored: N
+582|Trophy hall
+583|Duels won: N
+584|Stables
+585|Knight forks and jumps: N
+586|Puzzle garden
+587|Solved without help: N
+588|Lookout
+589|Relics found: N
+590|Banquet hall
+591|Residents met: N
+592|Still empty
+593|You unmasked the Whisperer.
+594|You restored N.
+595|You finished N with guidance.
+596|You won the duel in N.
+597|The duel in N ended in a draw. The gatekeeper nodded politely.
+598|You lost a duel in N. The dungeon had surprisingly good cushions.
+599|You found a relic: N.
+600|Solved without help for the first time: N.
+601|You opened the treasure chest in N and found a diary page.
+602|You arrived in the realm.
+603|You defeated the Black Knight. He bowed first.
+604|Painted map of the realm with castles, a forest, a temple, a fiery mountain and a dark tower
+605|Enter the Realm of Chesselot
+606|New: a chess adventure with ten regions and 64 relics
+607|Librarian
+608|Quiet in the library! The knights are reading.
+609|Every square has a name: first the letter, then the number. Just like a street and a house number.
+610|Baker
+611|Fresh rolls! One pawn each.
+612|White always starts. Just like flour.
+613|“Day 1. I borrowed the rook to get a better view. I’ll put it back tomorrow.” The handwriting is messy and smells of biscuits.
+614|Farmer
+615|My pawns grow one square forward every year. Never backward.
+616|A pawn that reaches the other side becomes a queen. My sister-in-law says the same about herself.
+617|Gardener
+618|Put your pawns side by side and they guard the squares in front of each other.
+619|This flower is called en passant. You must pick it right away or not at all.
+620|“Day 4. The bridge creaked when I crossed it. I no longer walk across bridges. I now walk behind them.”
+621|Gatekeeper
+622|Halt! Who goes there? Straight on or sideways?
+623|One rook is strong. Two rooks on one file are a problem. For the other side.
+624|Mason
+625|I only build straight walls. Slanted ones are for the temple.
+626|Leave your king a little window. One pawn move and he can always breathe.
+627|“Day 9. Saw two rooks. They didn’t see me, because a pawn was in the way. Pawns make lovely walls.”
+628|Stablehand
+629|My horse never goes straight. Three postmen have quit because of us.
+630|A knight on the edge sees few squares. In the centre it sees eight.
+631|Messenger
+632|I have an urgent message! I just can’t remember who for.
+633|Attack two pieces at once and only one can get away.
+634|“Day 15. A white horse looked at me. It said nothing. But it said it in an L-shape.”
+635|Temple keeper
+636|I’ve walked diagonally for forty years. My hip has opinions about it.
+637|One bishop sees half the board. Two bishops see everything.
+638|Apprentice
+639|A pinned piece is still there, but it often protects nothing any more.
+640|I have to mop the floor. Only the dark tiles, he says.
+641|“Day 22. Asked for the exit in the temple. They pointed diagonally. I am now in the kitchen.”
+642|Old chamberlain
+643|In my day a queen stayed home for ten moves. And the coffee was better.
+644|Castle early. Your king dislikes a draught.
+645|Court supplier
+646|I’ll trade you a bishop for a rook! No? Clever. That’s a bad deal.
+647|Queen nine, rook five, bishop and knight three, pawn one. That’s all you need to know about business.
+648|“Day 30. The queen asked if I could dance. I said: in every direction. That was a lie.”
+649|Souvenir seller
+650|Dragon teeth! Genuine! The dragon asked for them herself.
+651|See a good move? Look for a better one. The dragon does.
+652|Dragon guard
+653|I guard the dragon. Or the dragon guards me. My contract doesn’t say.
+654|Check the checks first, then the captures, then the threats. In that order you won’t get roasted.
+655|“Day 41. The dragon can look left and right at the same time. I can trip and fall at the same time. A draw.”
+656|Herbalist
+657|Regret grows here. Very healthy, if you learn from it.
+658|If your opponent can’t move and is NOT in check, it’s stalemate. A draw. What a waste of a queen.
+659|Lost courier
+660|I’ve been looking for the exit for a week. It’s not a mistake. It’s a tradition.
+661|Making the same mistake twice is bad luck. Three times is a hobby.
+662|“Day 58. Lost a boot in the marsh. Threw the other one after it, so at least they’re together.”
+663|Old counsellor
+664|I served seven kings. They all walked one square at a time. Very tiring.
+665|If you have the opposition, the other king must give way. It’s called manners.
+666|Ferryman
+667|There’s a bridge, but nobody chats with a bridge.
+668|King in front of the pawn. Never behind it. Otherwise you’re just pushing.
+669|“Day 71. A king greeted me. I greeted him back. Then he had to move. Zugzwang, he said, and looked very sad.”
+670|Tower guard
+671|He practises his menacing laugh every night. He sounds like a door.
+672|He doesn’t like losing. But he does lose fairly.
+673|Candle maker
+674|A hundred and twelve candles a day. “Atmosphere”, he calls it.
+675|Ahead? Trade pieces. Behind? Keep them.
+676|“Day 80. This diary belongs to nobody. Certainly not to a steward with a feather in his hat. The end.”
+677|Baldwin
+678|Walter
+679|Alice
+680|Gawain
+681|Ambrose
+682|Eleanor
+683|Toby
+684|The Black Knight
+685|The Living Chessboard
+686|Living board
+687|You are the piece. Grab the gems, stay out of the stone guards’ sight and reach the gate. Thirty boards, three stars each.
+688|Gems
+689|Moves:
+690|possible in
+691|Take every gem and walk to the gate. Never stand on a square a guard can capture.
+692|Guarded squares
+693|It can’t be done from here. Take back a move or start over.
+694|Try N.
+695|Spotted! The N on M could capture you.
+696|A rook guards its whole file and rank until something is in the way.
+697|A bishop guards its diagonals until something is in the way.
+698|A queen looks both straight and diagonally, as far as she can.
+699|A knight jumps in an L and looks over everything.
+700|A king guards the eight squares around him.
+701|A pawn captures diagonally forward, so towards you.
+702|Magic! You now move like a N.
+703|Captured! You may take a guard that nobody protects.
+704|A gem! Onwards.
+705|All the gems! The gate opens.
+706|You made it! You’ll earn more stars without help or without being spotted.
+707|Well done! A little shorter and unseen, and you’ll have three stars.
+708|Perfect! Nobody saw you.
+709|Return to the realm
+710|Next task
+711|Talk to 
+712|Challenge 
+713|Walk there
+714|Open the treasure chest
+715|Read the page again
+716|The lock is a chess puzzle. Solve it and the chest opens.
+717|Click! The chest opens. Inside is a page from a diary.
+718|Diary pages
+719|Every region hides one page in a treasure chest.
+720|Back to the map
+721|Tap or click to walk, or use the arrow keys. Talk: space bar or the button.
+722|Play without walking around
+723|Walk around the realm
+724|The walking world won’t start here. You can simply play on without it.
+725|Explore
+726|Who are you?
+727|Squire with short hair
+728|Squire with a ponytail
+729|This region has been restored. Feel free to look around.
+730|The realm awakens…
+731|The stone queen? But I tell her everything! I thought she was such a good listener!
+732|She is indeed standing one square too far to the left. I did think it rather bold of her.
+733|At last. I was wondering whether you would ever suspect someone who says nothing.
+734|You did not accuse seven innocent people. That’s harder than finding one guilty one. We’ll put her in the garden. There’s nobody to tell anything to there but the blackbirds.
+735|Mystery
+736|The Mystery of the Whisperer
+737|Someone at court whispers every secret to the Black Knight. Every region you complete holds a clue. Solve it, read the evidence and cross off whoever can’t have done it.
+738|Clues
+739|Investigate
+740|Complete N first.
+741|Suspects
+742|Tap a suspect to cross them off.
+743|N more to find before you can accuse anyone.
+744|Cross off everyone except the culprit.
+745|I accuse N!
+746|the stone queen
+747|That can’t be right. Read this again:
+748|Solved: it was the stone queen.
+749|There’s a new clue
+750|Evidence
+751|A note, under my throne! Everything I said in the ballroom last night is written on it. And below: “For my lord in the tower. The Whisperer.”
+752|There’s a board on the back. The white king is in check. Which black piece is giving it?
+753|For each black piece, see whether something is in the way. One piece doesn’t care about that.
+754|The knight on e2. The queen runs into f2, the rook into f1.
+755|The note was delivered at midnight. The king was playing chess with two guards at the time. He lost to both, in front of witnesses.
+756|Someone walked right through my clay last night. Find out where he came from and you know who it was. Works with cows.
+757|The pawn on c3 captured something on the way. On which square did it start?
+758|Every pawn starts on the second rank. Which place there is empty?
+759|From b2. All the other pawns are still at home, and a pawn only changes files by capturing.
+760|The footprint in the ballroom is bone dry and square. Walter leaves clay everywhere, even on ceilings.
+761|Three guards, three stories. One is lying. I’d hold all three upside down, but I’m sure you have a better way.
+762|“The rook on h8 attacks the queen on h2.”
+763|“The rook on a1 has a clear view all the way to a8.”
+764|“The rook on e1 is giving check.”
+765|Who is lying?
+766|Follow each rook’s line with your finger until you bump into something.
+767|The first one. The pawn on h5 is in between.
+768|At midnight the whole fort heard hammering. Alice was mending a bridge that wasn’t broken. It took until morning.
+769|I followed a knight’s tracks! Three jumps from g1! Then I lost count! Or the horse! One of the two!
+770|The knight jumped exactly three times. On which square can it NOT be now?
+771|A knight changes colour with every jump. What colour is it on after three jumps?
+772|d4. It left from a dark square, so after three jumps it’s on a light one. d4 is dark.
+773|Nobody heard the Whisperer come or go. Gawain has never arrived anywhere without announcing it.
+774|One of these bishops is lying with his whole body. He stands where he could never have arrived.
+775|Which bishop can’t possibly be here?
+776|A bishop has to leave home first. Is his door even open?
+777|The one on g5. He came from c1, but the pawns on b2 and d2 haven’t moved. He could never have got out.
+778|The words weren’t written but scratched into the paper, with something very hard. Ambrose writes with a goose quill, and his hand trembles.
+779|Two pieces are giving check at once. That never just happens. Tell me what has only now taken place, and tell it properly.
+780|The queen and the knight on f6 are both giving check. Which square did the knight come from?
+781|Before this move the king wasn’t in check yet. So the knight was in the way.
+782|From e4. There it stood between the queen and the king. It jumped away, and then both gave check.
+783|Eleanor danced the last waltz at midnight. Yet a cook swore that at that very moment she was standing dead still in the corner. Two queens, then.
+784|Three of the dragon’s dragoons! One of them lied! I asked which, and they all pointed at me!
+785|“The bishop on c8 can capture the bishop on g5.”
+786|“The knight on c6 isn’t allowed to move.”
+787|“If the knight on f6 leaves, the queen falls.”
+788|Two knights are pinned. And a bishop always stays on its own colour.
+789|The first one. The bishop on c8 walks on light squares, and g5 is dark.
+790|There are deep scratches in the ballroom floor, both straight and diagonal. Something immensely heavy has been moving there.
+791|In the fog you see things that can’t be. One piece on this board doesn’t exist. I said hello to it, just in case.
+792|Which piece can never be here?
+793|All pawns walk forward. Is there one that can’t have come from anywhere?
+794|The white pawn on b1. White pawns start on the second rank and never go back. The black pawn on d2 is real, and dangerous.
+795|Toby was stuck in the mud that night, counting owls to stay awake. He once counted the ballroom, too: eight statues by day, seven at midnight.
+796|The culprit is nearly cornered. One door is still open. Whoever finds it will find the rest as well.
+797|The black king is in check. Which square can he still escape to?
+798|Cross off what the queen guards, what the rook guards and where his own pawn stands.
+799|To f8. The rook guards d7 and d8, the queen e7, and his own pawn is on f7.
+800|There is a thin grey layer on the note. Not ash, not flour. Stone dust.
+801|King. Would have had to betray himself. Sleeps badly.
+802|Pawn. Known everywhere, mostly by his boots.
+803|Blacksmith. Can do anything except quietly.
+804|Knight. Never kept a secret for longer than a sentence.
+805|Abbot. Speaks in riddles, writes in ink.
+806|Queen. Knows everything. Says so, too.
+807|Wanderer. Suspected of nearly everything, most days.
+808|The stone queen. Has stood in the ballroom for a hundred years. Says nothing.
+809|Ah, there you are at last. They told me you’d come to help us. Can you actually play chess?
+810|I know some pieces
+811|I can play a game
+812|I want a challenge
+813|Excellent. At least there are no bad habits to unlearn.
+814|Good. I’ll introduce you to the other pieces along the way.
+815|Then I’ll skip the talk about pawns. They’ll be relieved.
+816|That’s what I like to hear. So does the Black Knight, I’m afraid.
+817|No winner today. One extra exercise, and then we’ll try again.
+818|Even knights stumble. This is the dungeon. The exit is close by: we practise one thing and go back.
+819|Take a calm look. Two positions and you’re out again.
+820|Back at the gate. Do you want a rematch, or shall we finish this together? The story goes on either way.
+821|Start with this piece.
+822|Take your time. There’s no clock.
+823|First check what your opponent is threatening.
+824|Look first, then move.
+825|You’ll see it. I’m sure of it.
+826|Ouch.
+827|I still needed that piece!
+828|This isn’t going to plan.
+829|Hm. Well spotted.
+830|Ha! Got you!
+831|This is going well. For me, that is.
+832|Did you see that coming?
+833|Careful, I’m on a roll!
+834|Interesting…
+835|Exciting, isn’t it?
+836|I’ll have to think about that.
+837|Your turn. I’ll wait.
+838|Nice position.

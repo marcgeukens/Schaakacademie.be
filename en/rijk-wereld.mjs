@@ -17,12 +17,12 @@ export function rooster(L){
  for(const [b,x,y,s] of L.o){if(s===0)continue;dicht.add(x+','+y);if(b==='prop-fountain')for(const [i,j] of [[1,0],[0,1],[1,1]])dicht.add((x+i)+','+(y+j))}
  for(const w of L.w)dicht.add(w.x+','+w.y);dicht.add(L.kist.join());return {v,dicht};
 }
-export async function maakWereld({houder,app,level,vloer,stil,op}){
+export async function maakWereld({houder,app,coach='',level,vloer,stil,op}){
  await haalPhaser(app);const P=window.Phaser;let scene=null,doel=null,nu=null,wacht=null,klaarF;const klaar=new Promise(f=>klaarF=f);
  const dpr=()=>Math.min(2,window.devicePixelRatio||1),maat=()=>[houder.clientWidth||innerWidth,houder.clientHeight||innerHeight];
  class Rijk extends P.Scene{
   constructor(){super('rijk')}
-  preload(){this.load.atlas('w',app+'assets/rijk/wereld.webp',app+'assets/rijk/wereld.json')}
+  preload(){if(coach)this.load.spritesheet('coach',coach,{frameWidth:360,frameHeight:360});this.load.atlas('w',app+'assets/rijk/wereld.webp',app+'assets/rijk/wereld.json')}
   create(){
    const F=this.textures.get('w');this.meta={};for(const [n,f] of Object.entries(F.frames))this.meta[n]=f.customData||{};
    for(const p of ['player','player-alt','ridder'])for(const r of ['SE','SW','NW','NE'])this.anims.create({key:p+r,frames:[1,2,3,4].map(i=>({key:'w',frame:p+'-'+r+'-'+i})).filter(f=>F.has(f.frame)),frameRate:8,repeat:-1});
@@ -122,13 +122,15 @@ export async function maakWereld({houder,app,level,vloer,stil,op}){
    const [a,b]=iso(x,y),alles=[],r=d.g==='ridder';let f;
    const ring=this.add.ellipse(a,b+6,96,46).setStrokeStyle(4,0xffd25a).setDepth(-65);alles.push(ring,this.add.ellipse(a,b+12,52,22,0,.35).setDepth(-50));if(!stil())this.tweens.add({targets:ring,scale:1.22,alpha:.25,duration:1000,yoyo:true,repeat:-1});
    /* De Ridder heeft wandelbeelden, het hof staat er als figuur uit de atlas. */
-   if(r)f=this.add.sprite(a,b+14,'w','ridder-SW-2').setOrigin(.5,1).setScale(1/1.35);else{const m=pivot[d.f];f=this.add.image(a,b+14,'w',d.f).setOrigin(m.p[0],1).setScale(1.06/m.q)}
+   if(r&&coach){/* Elke taal heeft een eigen coach: diens portret in een gouden medaillon, als een baken in het landschap. */
+    const q=this.add.graphics();q.fillStyle(0xd9a441).fillTriangle(-20,-44,20,-44,0,2).fillCircle(0,-82,56).fillStyle(0x14223c).fillCircle(0,-82,50);const i=this.add.image(0,-80,'coach',5).setScale(.262),m=this.make.graphics({add:false});f=this.add.container(a,b+10,[q,i])}
+   else if(r)f=this.add.sprite(a,b+14,'w','ridder-SW-2').setOrigin(.5,1).setScale(1/1.35);else{const m=pivot[d.f];f=this.add.image(a,b+14,'w',d.f).setOrigin(m.p[0],1).setScale(1.06/m.q)}
    f.setDepth(b+1);alles.push(f);if(!stil()&&!r)this.tweens.add({targets:f,scaleY:f.scaleY*1.018,duration:1300,yoyo:true,repeat:-1,ease:'Sine.inOut'});
-   const u=this.add.container(a,b-150),ug=this.add.graphics();ug.fillStyle(0xffd25a).fillCircle(0,0,17).fillTriangle(-8,13,8,13,0,27).fillStyle(0x231606);d.duel?ug.fillRect(-2.5,-10,5,20).fillRect(-8,3,16,4):ug.fillRect(-2.5,-10,5,12).fillCircle(0,7,3.2);u.add(ug).setDepth(6000);alles.push(u);if(!stil())this.tweens.add({targets:u,y:u.y-9,duration:620,yoyo:true,repeat:-1,ease:'Sine.inOut'});
+   const u=this.add.container(a,b-(r&&coach?172:150)),ug=this.add.graphics();ug.fillStyle(0xffd25a).fillCircle(0,0,17).fillTriangle(-8,13,8,13,0,27).fillStyle(0x231606);d.duel?ug.fillRect(-2.5,-10,5,20).fillRect(-8,3,16,4):ug.fillRect(-2.5,-10,5,12).fillCircle(0,7,3.2);u.add(ug).setDepth(6000);alles.push(u);if(!stil())this.tweens.add({targets:u,y:u.y-9,duration:620,yoyo:true,repeat:-1,ease:'Sine.inOut'});
    this.gast=[{x,y,q:{soort:'doel',g:d.g},alles}];
    this.pijl=this.add.container(0,0,[this.add.triangle(0,0,-14,-15,-14,15,16,0,0xffd25a).setStrokeStyle(3,0x231606)]).setDepth(7000).setVisible(false);alles.push(this.pijl);
    /* De Ridder loopt zelf naar de volgende plek als hij hier al stond. */
-   if(r&&vorige?.q.g==='ridder'&&!stil()&&(vorige.x!==x||vorige.y!==y)){const w=zoekPad((i,j)=>this.vrij(i,j)||i===x&&j===y,[vorige.x,vorige.y],[x,y]);if(w?.length){const [va,vb]=iso(vorige.x,vorige.y);f.setPosition(va,vb+14);const punten=w.map(([i,j])=>iso(i,j));let px=vorige.x,py=vorige.y;const kl=this.tweens.chain({targets:f,tweens:punten.map(([i,j],n)=>{const s=(w[n][0]-w[n][1])-(px-py),h=(w[n][0]+w[n][1])-(px+py);[px,py]=w[n];const kant=h<0?(s<0?'NW':'NE'):s<0?'SW':'SE';return {x:i,y:j+14,duration:Math.hypot(s*64,h*42)*2.7,onStart:()=>f.scene&&f.play('ridder'+kant,true),onUpdate:()=>f.setDepth(f.y-13)}}),onComplete:()=>{if(f.scene){f.stop();f.setFrame('ridder-SW-2')}}})}}
+   if(r&&!coach&&vorige?.q.g==='ridder'&&!stil()&&(vorige.x!==x||vorige.y!==y)){const w=zoekPad((i,j)=>this.vrij(i,j)||i===x&&j===y,[vorige.x,vorige.y],[x,y]);if(w?.length){const [va,vb]=iso(vorige.x,vorige.y);f.setPosition(va,vb+14);const punten=w.map(([i,j])=>iso(i,j));let px=vorige.x,py=vorige.y;const kl=this.tweens.chain({targets:f,tweens:punten.map(([i,j],n)=>{const s=(w[n][0]-w[n][1])-(px-py),h=(w[n][0]+w[n][1])-(px+py);[px,py]=w[n];const kant=h<0?(s<0?'NW':'NE'):s<0?'SW':'SE';return {x:i,y:j+14,duration:Math.hypot(s*64,h*42)*2.7,onStart:()=>f.scene&&f.play('ridder'+kant,true),onUpdate:()=>f.setDepth(f.y-13)}}),onComplete:()=>{if(f.scene){f.stop();f.setFrame('ridder-SW-2')}}})}}
   }
  }
  const pivot={};const j=await fetch(app+'assets/rijk/wereld.json').then(r=>r.json());for(const [n,f] of Object.entries(j.frames))pivot[n]={p:f.p,q:f.q};

@@ -39,3 +39,9 @@ for(const f of ['vertaling/bron.html','index.html','en/index.html','ar/index.htm
 
 /* Het mysterie: precies één verdachte blijft over, elk ander wordt door één spoor vrijgepleit; antwoorden bestaan op het bord. */
 {const {SPOOR,VERDACHT,DADER}=await import('../vertaling/rijk-mysterie.mjs'),u=SPOOR.map(x=>x.uit).filter(Boolean);assert.equal(new Set(u).size,u.length);assert.deepEqual([...Object.keys(VERDACHT)].filter(k=>!u.includes(k)),[DADER]);for(const x of SPOOR){assert(GEBIED.some(g=>g.id===x.r));assert(x.o.k==='kies'?x.o.c[x.o.j]:x.o.d.length===1);assert(x.o.p&&x.o.h&&x.o.w&&x.z&&x.v)}console.log('mysterie ok',SPOOR.length)}
+
+/* Vertalingen: zelfde nummers, dezelfde velden, dezelfde plaatshouders (N, M, H) en dezelfde spatie op het einde als in het Engels. */
+{const T=new URL('../vertaling/rijk-talen/',import.meta.url),lees=f=>new Map(fs.readFileSync(new URL(f,T),'utf8').split('\n').filter(x=>/^\d+\|/.test(x)).map(x=>[+x.slice(0,x.indexOf('|')),x.slice(x.indexOf('|')+1)])),EN=lees('en.txt'),fout=[];
+ const velden=t=>[...new Set(t.match(/[a-h][1-8]/g)||[])].sort().join(),ph=t=>/^(A knight|A pawn)/.test(t)?'':(t.match(/(?<![\w-])[NMH](?![\w-])/g)||[]).sort().join('');
+ for(const f of fs.readdirSync(T).filter(f=>f!=='en.txt')){const v=lees(f);assert(v.get(9999),f);for(const [i,t] of v){if(i===9999)continue;const e=EN.get(i);if(!e){fout.push(f+' '+i+' onbekend');continue}if(velden(t)!==velden(e))fout.push(f+' '+i+' velden: '+t);if(ph(e)&&![192].includes(i)&&ph(t)!==ph(e))fout.push(f+' '+i+' plaatshouder: '+t);if(/ $/.test(e)!==/ $/.test(t)&&!/^(zh|yue)/.test(f))fout.push(f+' '+i+' spatie');if(!t.trim())fout.push(f+' '+i+' leeg')}}
+ assert.deepEqual(fout,[]);console.log('talen van het rijk ok',fs.readdirSync(T).length)}
