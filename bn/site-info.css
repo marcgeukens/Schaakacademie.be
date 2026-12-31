@@ -4,7 +4,7 @@
   justify-content: center;
   gap: 8px 18px;
   padding: 18px 14px;
-  border-top: 1px solid #6c4063;
+  border-top: 1px solid #5b4356;
   font-size: .9rem;
 }
 
@@ -19,7 +19,7 @@
 
 .info-page {
   margin: 0;
-  background: #381631;
+  background: #2d1a29;
   color: #f2f0eb;
   font: 16px/1.6 system-ui, sans-serif;
   color-scheme: dark;
@@ -28,8 +28,8 @@
 
 .info-page header {
   padding: 16px max(16px, calc((100% - 720px) / 2));
-  border-bottom: 1px solid #6c4063;
-  background: #340f2d;
+  border-bottom: 1px solid #5b4356;
+  background: #291525;
 }
 
 .info-page header img {
