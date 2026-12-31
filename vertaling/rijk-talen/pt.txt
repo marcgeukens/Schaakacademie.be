@@ -856,3 +856,56 @@
 854|Jogar agora
 855|Vamos lá!
 856|Voltar
+857|Bobo da corte
+858|Sou o único que pode rir com o rei. Uma vez por dia. A de hoje já foi.
+859|Pequeno rei
+860|Um dia vou ser rei. Dou um passo por dia e o resto é férias.
+861|Estalajadeiro
+862|Sopa do dia: tomate. Amanhã também. Depois a gente vê.
+863|Moleiro
+864|Um saco de farinha é pesado. Um peão passado na sétima fileira é mais pesado ainda.
+865|Cabra
+866|Béé! (Ela acabou de comer um peão.)
+867|Ferreira
+868|Eu forjo escudos. Uma peça defendida não precisa de nenhum.
+869|Cachorro
+870|Au! (Ele vigia a coluna inteira, até um gato ficar no caminho.)
+871|Guarda-florestal
+872|Se perdeu? Dois passos em frente, um para o lado. Assim você chega a todo lugar, menos em casa.
+873|Coruja
+874|Uh, uh. (Ela olha para você como se já tivesse visto o seu melhor lance.)
+875|Raposa
+876|(A raposa não diz nada. Só sorri. Conte suas peças.)
+877|Cavalo
+878|Iiihi! (Tradução livre: tem uma cenoura em f3.)
+879|Traça de livros
+880|Este livro tem trezentas páginas sobre uma única diagonal. O final é surpreendentemente torto.
+881|Mestra do chá
+882|Primeiro o chá, depois o lance. Quem tem pressa derrama os dois.
+883|Alaudista
+884|Estou tocando uma canção para a dama. Tem sessenta e quatro compassos.
+885|Gato
+886|Miau. (O gato está deitado na melhor casa e não vai sair de lá.)
+887|Cozinheiro
+888|Um rei nunca come sozinho. Deixe sempre alguns peões na frente dele.
+889|Estudiosa de dragões
+890|A dragoa dorme com um olho aberto. Com o outro, sonha com sacrifícios.
+891|Bebê dragão
+892|Prrr. (Uma chaminha bem pequena. Ele mesmo se assusta.)
+893|Exploradora
+894|Segundo meu mapa, estamos em terra seca. Minhas botas discordam.
+895|Menina do xadrez
+896|Quer jogar? Já ganhei do meu irmão, do meu tio e de um pato.
+897|Menininha
+898|Este cavalo é de madeira. Só pula quando eu jogo.
+899|Dama de armadura
+900|Estou esperando o Cavaleiro Negro. Ele não tem coragem de sair.
+901|Livro de amigos
+902|Converse com todo mundo no reino. Quem você conhece ganha um lugar aqui. Os animais podem virar seus amigos: toque em um para escolher quem anda com você.
+903|N de M conhecidos
+904|Resolva o enigma e este animal vai andar com você.
+905|Resolver o enigma
+906|Um novo amigo está andando com você! De vez em quando ele ajuda em um exercício, e isso não conta como dica.
+907|Venha comigo
+908|Fique aqui
+909|Pergunte ao seu amigo animal

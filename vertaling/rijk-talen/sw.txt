@@ -856,3 +856,56 @@
 854|Cheza sasa
 855|Twende!
 856|Rudi
+857|Mchekeshaji
+858|Mimi pekee ndiye ninayeruhusiwa kucheka na mfalme. Mara moja kwa siku. Cha leo kimeshaisha.
+859|Mfalme mdogo
+860|Siku moja nitakuwa mfalme. Nitapiga hatua moja kwa siku, na zinazobaki ni likizo.
+861|Mwenye nyumba ya wageni
+862|Supu ya leo: nyanya. Na kesho pia. Baada ya hapo, tutaona.
+863|Msaga unga
+864|Gunia la unga ni zito. Kitunda huru kwenye mstari wa saba ni kizito zaidi.
+865|Mbuzi
+866|Meee! (Ametoka kula kitunda sasa hivi.)
+867|Mhunzi
+868|Mimi hufua ngao. Kete iliyolindwa haihitaji ngao.
+869|Mbwa
+870|Woof! (Analinda safu yote, mpaka paka akae njiani.)
+871|Mlinzi wa msitu
+872|Umepotea? Hatua mbili mbele, moja pembeni. Utafika kila mahali, isipokuwa nyumbani.
+873|Bundi
+874|Huu. (Anakutazama kana kwamba ameshaona hatua yako bora.)
+875|Mbweha
+876|(Mbweha hasemi kitu. Anatabasamu. Hesabu kete zako.)
+877|Farasi
+878|Hiihii! (Tafsiri huru: kuna karoti kwenye f3.)
+879|Mpenda vitabu
+880|Kitabu hiki kina kurasa mia tatu kuhusu mshazari mmoja tu. Mwisho wake umepinda ajabu.
+881|Bibi wa chai
+882|Chai kwanza, kisha hatua. Mwenye haraka humwaga vyote viwili.
+883|Mpiga kinanda
+884|Ninampigia malkia wimbo. Una mapigo sitini na manne.
+885|Paka
+886|Nyau. (Paka amelala kwenye mraba bora na haondoki.)
+887|Mpishi
+888|Mfalme hali peke yake kamwe. Mwachie vitunda vichache mbele yake.
+889|Mtaalamu wa joka
+890|Joka hulala jicho moja likiwa wazi. Kwa lile jingine huota kujitoa mhanga kwa kete.
+891|Joka mtoto
+892|Prrr. (Mwali mdogo sana. Ameshtuka mwenyewe.)
+893|Mvumbuzi
+894|Kwa mujibu wa ramani yangu tuko nchi kavu. Buti zangu hazikubali.
+895|Msichana wa sataranji
+896|Unataka kucheza? Nimeshawashinda kaka yangu, mjomba wangu na bata.
+897|Msichana mdogo
+898|Farasi huyu ni wa mbao. Anaruka tu nikimrusha.
+899|Bibi mwenye deraya
+900|Namsubiri Shujaa Mweusi. Hathubutu kutoka nje.
+901|Kitabu cha marafiki
+902|Zungumza na kila mtu katika ufalme. Kila unayekutana naye anapata nafasi hapa. Wanyama wanaweza kuwa marafiki zako: gusa mmoja uchague nani atembee nawe.
+903|Umekutana na N kati ya M
+904|Tegua kitendawili, na mnyama huyu atatembea nawe.
+905|Tegua kitendawili
+906|Rafiki mpya anatembea nawe! Mara kwa mara atakusaidia kwenye zoezi, na msaada huo hauhesabiwi kama dokezo.
+907|Tembea nami
+908|Baki hapa
+909|Muulize rafiki yako mnyama

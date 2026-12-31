@@ -856,3 +856,56 @@
 854|Play now
 855|Let’s go!
 856|Back
+857|Jester
+858|I’m the only one allowed to laugh with the king. Once a day. Today’s laugh is already used up.
+859|Little king
+860|One day I’ll be king. I’ll take one step a day, and the rest is holiday.
+861|Innkeeper
+862|Soup of the day: tomato. Tomorrow too. After that, we’ll see.
+863|Miller
+864|A sack of flour is heavy. A passed pawn on the seventh rank is heavier.
+865|Goat
+866|Baa! (She has just eaten a pawn.)
+867|Blacksmith
+868|I forge shields. A protected piece doesn’t need one.
+869|Dog
+870|Woof! (He guards the whole file, until a cat gets in the way.)
+871|Forest ranger
+872|Lost? Two steps straight on, one to the side. That gets you everywhere, except home.
+873|Owl
+874|Hoo. (She looks at you as if she has already seen your best move.)
+875|Fox
+876|(The fox says nothing. He smiles. Count your pieces.)
+877|Horse
+878|Neigh! (Loosely translated: there’s a carrot on f3.)
+879|Bookworm
+880|This book has three hundred pages about one diagonal. The ending is surprisingly slanted.
+881|Tea master
+882|Tea first, then a move. Hurry, and you’ll spill both.
+883|Lute player
+884|I’m playing a song for the queen. It has sixty-four bars.
+885|Cat
+886|Meow. (The cat is lying on the best square and isn’t going anywhere.)
+887|Cook
+888|A king never eats alone. Keep a few pawns in front of him.
+889|Dragon scholar
+890|The dragon sleeps with one eye open. With the other she dreams of sacrifices.
+891|Baby dragon
+892|Prrr. (A very small flame. He’s surprised himself.)
+893|Explorer
+894|According to my map we’re on dry land. My boots disagree.
+895|Chess girl
+896|Want to play? I’ve already beaten my brother, my uncle and a duck.
+897|Little girl
+898|This knight is made of wood. It only jumps when I throw it.
+899|Lady in armour
+900|I’m waiting for the Black Knight. He doesn’t dare come out.
+901|Book of friends
+902|Talk to everyone in the realm. Everyone you meet gets a place here. Animals can become your friends: tap one to choose who walks with you.
+903|N of M met
+904|Solve the riddle and this animal will walk with you.
+905|Solve the riddle
+906|A new friend is walking with you! Now and then your friend helps with a puzzle, and that doesn’t count as a hint.
+907|Walk with me
+908|Stay here
+909|Ask your animal friend

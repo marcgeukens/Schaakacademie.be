@@ -856,3 +856,56 @@
 854|Hemen oyna
 855|Maceraya!
 856|Geri
+857|Soytarı
+858|Kralla gülebilen tek kişi benim. Günde bir kez. Bugünkünü kullandım bile.
+859|Küçük kral
+860|Bir gün kral olacağım. Günde bir adım atacağım, gerisi tatil.
+861|Hancı
+862|Günün çorbası: domates. Yarın da öyle. Sonrasına bakarız.
+863|Değirmenci
+864|Bir çuval un ağırdır. Yedinci yataydaki geçer piyon daha ağırdır.
+865|Keçi
+866|Meee! (Az önce bir piyon yedi.)
+867|Demirci
+868|Ben kalkan döverim. Korunan taşın kalkana ihtiyacı yoktur.
+869|Köpek
+870|Hav! (Bütün dikeyi bekler, ta ki araya bir kedi girene kadar.)
+871|Orman bekçisi
+872|Kayboldun mu? İki adım düz, bir adım yana. Böyle her yere varırsın, evin hariç.
+873|Baykuş
+874|Huu. (Sana, en iyi hamleni çoktan görmüş gibi bakıyor.)
+875|Tilki
+876|(Tilki bir şey demiyor. Gülümsüyor. Taşlarını say.)
+877|At
+878|İhihi! (Serbest çeviri: f3’te bir havuç var.)
+879|Kitap kurdu
+880|Bu kitapta tek bir çapraz hakkında üç yüz sayfa var. Sonu şaşırtıcı derecede yamuk.
+881|Çay ustası
+882|Önce çay, sonra hamle. Acele eden ikisini de döker.
+883|Lavta çalan kız
+884|Vezir için bir şarkı çalıyorum. Tam altmış dört ölçü.
+885|Kedi
+886|Miyav. (Kedi en iyi karede yatıyor ve oradan kalkmaya niyeti yok.)
+887|Aşçı
+888|Kral asla yalnız yemek yemez. Önünde hep birkaç piyon bırak.
+889|Ejderha uzmanı
+890|Ejderha bir gözü açık uyur. Öbür gözüyle fedaların rüyasını görür.
+891|Yavru ejderha
+892|Pırrr. (Minicik bir alev. Kendisi de şaşırdı.)
+893|Kâşif
+894|Haritama göre kuru topraktayız. Çizmelerim aynı fikirde değil.
+895|Satranççı kız
+896|Oynayalım mı? Ağabeyimi, dayımı ve bir ördeği yendim bile.
+897|Küçük kız
+898|Bu at tahtadan. Ancak ben fırlatınca sıçrıyor.
+899|Zırhlı hanım
+900|Kara Şövalye’yi bekliyorum. Dışarı çıkmaya cesareti yok.
+901|Dostlar kitabı
+902|Diyardaki herkesle konuş. Tanıştığın herkes burada yerini alır. Hayvanlar dostun olabilir: yanında kimin yürüyeceğini seçmek için birine dokun.
+903|Tanışılan: N / M
+904|Bilmeceyi çöz, bu hayvan seninle yürüsün.
+905|Bilmeceyi çöz
+906|Yeni bir dost seninle yürüyor! Arada bir bir soruda yardım eder ve bu ipucu sayılmaz.
+907|Benimle gel
+908|Burada kal
+909|Hayvan dostuna sor

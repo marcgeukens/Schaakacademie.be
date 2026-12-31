@@ -856,3 +856,56 @@
 854|Jugar ahora
 855|¡A la aventura!
 856|Volver
+857|Bufón
+858|Soy el único que puede reírse con el rey. Una vez al día. La de hoy ya está gastada.
+859|Pequeño rey
+860|Algún día seré rey. Daré un paso al día y el resto serán vacaciones.
+861|Posadero
+862|Sopa del día: tomate. Mañana también. Después, ya veremos.
+863|Molinero
+864|Un saco de harina pesa. Un peón pasado en la séptima fila pesa más.
+865|Cabra
+866|¡Beee! (Acaba de comerse un peón.)
+867|Herrera
+868|Yo forjo escudos. Una pieza defendida no necesita ninguno.
+869|Perro
+870|¡Guau! (Vigila toda la columna, hasta que se cruza un gato.)
+871|Guardabosques
+872|¿Te has perdido? Dos pasos rectos y uno a un lado. Así llegas a todas partes, menos a casa.
+873|Lechuza
+874|Uh, uh. (Te mira como si ya hubiera visto tu mejor jugada.)
+875|Zorro
+876|(El zorro no dice nada. Sonríe. Cuenta tus piezas.)
+877|Caballo
+878|¡Hiii! (Traducción libre: hay una zanahoria en f3.)
+879|Ratona de biblioteca
+880|Este libro tiene trescientas páginas sobre una sola diagonal. El final es sorprendentemente torcido.
+881|Maestra del té
+882|Primero el té, después la jugada. Con prisas se derraman los dos.
+883|Tañedora de laúd
+884|Toco una canción para la dama. Tiene sesenta y cuatro compases.
+885|Gato
+886|Miau. (El gato está tumbado en la mejor casilla y no piensa moverse.)
+887|Cocinero
+888|Un rey nunca come solo. Déjale siempre unos peones delante.
+889|Experta en dragones
+890|La dragona duerme con un ojo abierto. Con el otro sueña con sacrificios.
+891|Cría de dragón
+892|Prrr. (Una llamita diminuta. Se asusta de sí misma.)
+893|Exploradora
+894|Según mi mapa estamos en tierra firme. Mis botas no están de acuerdo.
+895|Niña ajedrecista
+896|¿Jugamos? Ya he ganado a mi hermano, a mi tío y a un pato.
+897|Niña pequeña
+898|Este caballo es de madera. Solo salta cuando lo tiro.
+899|Dama con armadura
+900|Espero al Caballero Negro. No se atreve a salir.
+901|Libro de amigos
+902|Habla con todo el mundo en el reino. A quien conozcas le damos un sitio aquí. Los animales pueden hacerse amigos tuyos: toca uno para elegir quién te acompaña.
+903|N de M conocidos
+904|Resuelve el acertijo y este animal caminará contigo.
+905|Resolver el acertijo
+906|¡Un nuevo amigo te acompaña! De vez en cuando te ayudará con un ejercicio, y esa ayuda no cuenta como pista.
+907|Ven conmigo
+908|Quédate aquí
+909|Pregunta a tu amigo animal

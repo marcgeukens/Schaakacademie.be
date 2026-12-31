@@ -856,3 +856,56 @@
 854|Jetzt spielen
 855|Los geht’s!
 856|Zurück
+857|Hofnarr
+858|Ich bin der Einzige, der mit dem König lachen darf. Einmal am Tag. Heute war schon.
+859|Kleiner König
+860|Später werde ich König. Dann mache ich einen Schritt am Tag, und der Rest ist Urlaub.
+861|Wirt
+862|Suppe des Tages: Tomate. Morgen auch. Danach sehen wir weiter.
+863|Müller
+864|Ein Sack Mehl ist schwer. Ein Freibauer auf der siebten Reihe ist schwerer.
+865|Ziege
+866|Mäh! (Sie hat gerade einen Bauern gefressen.)
+867|Schmiedin
+868|Ich schmiede Schilde. Eine gedeckte Figur braucht keinen.
+869|Hund
+870|Wuff! (Er bewacht die ganze Linie, bis eine Katze im Weg sitzt.)
+871|Waldhüterin
+872|Verlaufen? Zwei Schritte geradeaus, einen zur Seite. So kommt man überallhin, nur nicht nach Hause.
+873|Eule
+874|Huhu. (Sie schaut dich an, als hätte sie deinen besten Zug schon gesehen.)
+875|Fuchs
+876|(Der Fuchs sagt nichts. Er lächelt. Zähl deine Figuren.)
+877|Pferd
+878|Wieher! (Frei übersetzt: Auf f3 liegt eine Möhre.)
+879|Bücherwurm
+880|Dieses Buch hat dreihundert Seiten über eine einzige Diagonale. Das Ende ist erstaunlich schräg.
+881|Teemeisterin
+882|Erst Tee, dann ein Zug. Wer hetzt, verschüttet beides.
+883|Lautenspielerin
+884|Ich spiele ein Lied für die Dame. Es hat vierundsechzig Takte.
+885|Katze
+886|Miau. (Die Katze liegt auf dem besten Feld und geht da nicht weg.)
+887|Koch
+888|Ein König isst nie allein. Lass immer ein paar Bauern vor ihm stehen.
+889|Drachenkennerin
+890|Die Drachin schläft mit einem offenen Auge. Mit dem anderen träumt sie von Opfern.
+891|Babydrache
+892|Prrr. (Ein winziges Flämmchen. Er erschrickt selbst davor.)
+893|Entdeckerin
+894|Laut meiner Karte stehen wir im Trockenen. Meine Stiefel sehen das anders.
+895|Schachmädchen
+896|Willst du spielen? Ich habe schon meinen Bruder, meinen Onkel und eine Ente besiegt.
+897|Kleines Mädchen
+898|Dieser Springer ist aus Holz. Er springt nur, wenn ich ihn werfe.
+899|Dame in Rüstung
+900|Ich warte auf den Schwarzen Ritter. Er traut sich nicht heraus.
+901|Freundebuch
+902|Sprich mit allen im Reich. Wen du triffst, der bekommt hier einen Platz. Tiere können deine Freunde werden: Tippe auf eines, um zu wählen, wer mit dir geht.
+903|N von M getroffen
+904|Löse das Rätsel, dann läuft dieses Tier mit dir mit.
+905|Rätsel lösen
+906|Ein neuer Freund läuft mit dir! Ab und zu hilft er dir bei einer Aufgabe, und das zählt nicht als Tipp.
+907|Komm mit mir
+908|Bleib hier
+909|Frag deinen Tierfreund

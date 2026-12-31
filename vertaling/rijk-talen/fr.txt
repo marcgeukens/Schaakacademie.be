@@ -856,3 +856,56 @@
 854|Jouer
 855|À l’aventure !
 856|Retour
+857|Bouffon
+858|Je suis le seul à pouvoir rire avec le roi. Une fois par jour. Aujourd’hui, c’est déjà fait.
+859|Petit roi
+860|Un jour, je serai roi. Je ferai un pas par jour, et le reste, ce sera les vacances.
+861|Aubergiste
+862|Soupe du jour : tomate. Demain aussi. Après, on verra.
+863|Meunier
+864|Un sac de farine, c’est lourd. Un pion passé sur la septième rangée, c’est plus lourd encore.
+865|Chèvre
+866|Bêêê ! (Elle vient de manger un pion.)
+867|Forgeronne
+868|Je forge des boucliers. Une pièce protégée n’en a pas besoin.
+869|Chien
+870|Ouaf ! (Il surveille toute la colonne, jusqu’à ce qu’un chat se mette au milieu.)
+871|Garde forestière
+872|Tu es perdu ? Deux pas tout droit, un de côté. On arrive partout, sauf chez soi.
+873|Chouette
+874|Hou. (Elle te regarde comme si elle avait déjà vu ton meilleur coup.)
+875|Renard
+876|(Le renard ne dit rien. Il sourit. Compte tes pièces.)
+877|Cheval
+878|Hiii ! (Traduction libre : il y a une carotte en f3.)
+879|Rat de bibliothèque
+880|Ce livre consacre trois cents pages à une seule diagonale. La fin est étonnamment de travers.
+881|Maîtresse de thé
+882|D’abord le thé, puis le coup. Quand on se presse, on renverse les deux.
+883|Joueuse de luth
+884|Je joue une chanson pour la dame. Elle compte soixante-quatre mesures.
+885|Chat
+886|Miaou. (Le chat est couché sur la meilleure case et n’a pas l’intention de bouger.)
+887|Cuisinier
+888|Un roi ne mange jamais seul. Garde toujours quelques pions devant lui.
+889|Spécialiste des dragons
+890|La dragonne dort avec un œil ouvert. De l’autre, elle rêve de sacrifices.
+891|Bébé dragon
+892|Prrr. (Une toute petite flamme. Il en est surpris lui-même.)
+893|Exploratrice
+894|D’après ma carte, nous sommes au sec. Mes bottes ne sont pas d’accord.
+895|Petite joueuse
+896|Tu veux jouer ? J’ai déjà battu mon frère, mon oncle et un canard.
+897|Petite fille
+898|Ce cavalier est en bois. Il ne saute que quand je le lance.
+899|Dame en armure
+900|J’attends le Chevalier noir. Il n’ose pas sortir.
+901|Livre des amis
+902|Parle à tout le monde dans le royaume. Chaque personne rencontrée trouve sa place ici. Les animaux peuvent devenir tes amis : touches-en un pour choisir qui t’accompagne.
+903|N sur M rencontrés
+904|Résous l’énigme et cet animal marchera avec toi.
+905|Résoudre l’énigme
+906|Un nouvel ami t’accompagne ! De temps en temps, il t’aide pour un exercice, et cela ne compte pas comme un indice.
+907|Viens avec moi
+908|Reste ici
+909|Demander à ton ami animal

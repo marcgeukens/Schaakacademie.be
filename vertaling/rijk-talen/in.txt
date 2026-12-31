@@ -20,3 +20,39 @@
 641|“Day 22. Asked for the exit in the palace. They pointed diagonally. I am now in the kitchen.”
 756|Someone walked right through my clay last night. Find out where he came from and you know who it was. Works with goats.
 805|Scholar. Speaks in riddles, writes in ink.
+55|Balwant bows so low that his hat falls into the fountain. You’ve earned the key fair and square.
+60|The rook is back where it belongs. According to Balwant, it was in the biscuit cupboard all along.
+96|Birju dances on the bridge. Carefully, because he built it himself.
+118|Asha snaps her book shut. Around here, that’s a standing ovation.
+128|For once, Virendra is right. Don’t tell him.
+149|Virendra is quiet for a moment. That has never happened here before.
+154|Ambar rarely speaks, but when he does, it takes all evening.
+182|Ambar opens one eye. “Aha,” he says. There is no higher praise.
+212|Leela nods approvingly. She has just discovered that she has an entire court.
+218|No. So we look first, and only then do we leap. Birju, back behind me.
+233|Virendra salutes. The dragon closes one eye. That’s her version of applause.
+234|The dragon lets you pass. She does ask whether Birju would like to stay. As her stable boy.
+238|That was stalemate fourteen times, dear Bablu. Fourteen draws.
+256|Bablu throws his scroll into the air. He learned more today than in a whole month.
+257|The marsh clears up. Bablu is now practising checkmate. Fourteen times a day.
+282|Ambar smiles. Somewhere a star falls, right on cue.
+356|Bablu’s Key
+357|Show Bablu the difference between stalemate and mate three times without help.
+367|Answer Ambar’s question about colours without help.
+391|Find Virendra’s fork without help.
+403|Capture all the pawns in Balwant’s treasure hunt without help.
+457|Win Birju’s pawn race.
+463|Checkmate Bablu, without stalemate.
+677|Balwant
+678|Birju
+679|Asha
+680|Virendra
+681|Ambar
+682|Leela
+683|Bablu
+760|The footprint in the ballroom is bone dry and square. Birju leaves clay everywhere, even on ceilings.
+768|At midnight the whole fort heard hammering. Asha was mending a bridge that wasn’t broken. It took until morning.
+773|Nobody heard the Whisperer come or go. Virendra has never arrived anywhere without announcing it.
+778|The words weren’t written but scratched into the paper, with something very hard. Ambar writes with a goose quill, and his hand trembles.
+783|Leela danced the last waltz at midnight. Yet a cook swore that at that very moment she was standing dead still in the corner. Two queens, then.
+795|Bablu was stuck in the mud that night, counting owls to stay awake. He once counted the ballroom, too: eight statues by day, seven at midnight.
