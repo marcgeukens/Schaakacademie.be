@@ -298,16 +298,18 @@ function bordKeuze(id,n){
 function bordspel(id,n,{intro=null,meter:mt=null,klaar}){
  const L=D.borden[id][n],B=LB.lees(L),sl=id+n,r=ronde;let s=LB.begin(B),oud=[],gez=0,tips=0,oog=(S.niveau??0)<2,bericht=intro?.i||'',bezig=false,einde=0,tip=null,fout=null,plat=!S.loop||S.plat;decor(geb(id).bg);
  const naamV=i=>'abcdefgh'[i%8]+(B.h-(i>>3)),doelen=()=>bezig||einde?[]:LB.zetten(B,s);
+ /* Poort open, maar nog bewaakt: dat moet je zien en lezen. */
+ const alles=(1<<B.juweel.length)-1,waak=(q=s)=>{if(einde||q.j!==alles)return null;const w=LB.bewaakt(B,q).get(B.uit);return w?{k:w.k,t:w.t,i:LB.waar(B,q,w.k),uit:B.uit}:null},waakTekst=w=>{let q=s,sla=false;for(const i of LB.losOp(B,s)||[]){const z=LB.zet(B,q,i);if(z.sla?.k===w.k)sla=true;q=z.s}return T.lb_waakt.replace(/\bN\b/,D.stuk[w.t.toUpperCase()]).replace(/\bM\b/,naamV(w.i))+' '+(sla?T.lb_waakt_s:B.wacht[w.k].pad.length>1?T.lb_waakt_w:'')};
  const chips=()=>'<p class="rk-chips"><span title="'+T.lb_juweel+'">💎 '+B.juweel.filter((_,k)=>s.j>>k&1).length+'/'+B.juweel.length+'</span><span>'+T.lb_zetten+' '+oud.length+' <small>('+T.lb_par+' '+L.par+')</small></span><span>'+D.stuk[s.t]+'</span></p>';
  const paneel=()=>(mt?meter(...mt):'')+'<h2 class="rk-spelnaam">♟ '+T.lb+' · '+(n+1)+'</h2>'+(einde?'<div class="rk-kader">'+sterren(einde)+'<p class="rk-vraag">'+T['lb_ster'+einde]+'</p><div class="rk-rij">'+KN('bO','↻ '+T.probeer)+KN('bV',T.volgende+' ›','hoofd')+'</div></div>':'<div class="rk-kader">'+chips()+'<p class="rk-uit'+(fout?' mis':'')+'" role="status" aria-live="polite">'+esc(bericht||T.lb_doel)+'</p><div class="rk-rij">'+KN('bG','👁 '+T.lb_oog,oog?'aan':'',' aria-pressed="'+oog+'"')+KN('bT','💡 '+T.tip)+KN('bZ','↶ '+T.terugzet,'',oud.length?'':' disabled')+KN('bP',plat?'🏰 3D':'▦ 2D','stil')+'</div></div>');
  const bind=w=>{const o=(i,f)=>{const b=w.querySelector('#'+i);if(b)b.onclick=f};o('bO',()=>{s=LB.begin(B);oud=[];gez=tips=einde=0;fout=tip=null;bericht='';teken(1)});o('bV',klaar);o('bG',()=>{oog=!oog;teken()});o('bZ',()=>{if(bezig||!oud.length)return;s=oud.pop();fout=tip=null;bericht='';teken(1)});
   o('bT',()=>{if(bezig)return;const w=LB.losOp(B,s);tips++;if(!w){bericht=T.lb_vast;tip=null}else{tip=w[0];bericht=T.lb_tip.replace('N',naamV(w[0]))}fout=null;teken()});o('bP',()=>{S.plat=plat?0:1;if(plat)S.loop=1;plat=!plat;bewaar();teken(1)})};
- const bijwerk=()=>{const g=oog&&!einde?[...LB.bewaakt(B,s).keys()].filter(i=>!B.muur.has(i)):[];return {doelen:doelen(),gevaar:g,tip,fout}};
+ const bijwerk=()=>{const g=oog&&!einde?[...LB.bewaakt(B,s).keys()].filter(i=>!B.muur.has(i)):[];return {doelen:doelen(),gevaar:g,tip,fout,waak:waak()}};
  const teken=(vers=0)=>{
   if(r!==ronde)return;const x=bijwerk();
   if(plat){WERELD?.slaap();$('#rkHud').hidden=true;document.body.dataset.scherm='verhaal';const b=Array(64).fill(null);for(const w of LB.wachters(B,s))b[w.i]=w.t;b[s.i]=s.t;
    el.innerHTML='<div class="rk-spel"><div class="rk-bord">'+bord({b,c:'w',rights:'-',ep:-1},{doel:x.doelen,tip:tip===null?[]:[tip],merk:B.juweel.filter((_,k)=>!(s.j>>k&1)),goed:s.j===(1<<B.juweel.length)-1?[B.uit]:[]})+'</div><div class="rk-zij">'+paneel()+'</div></div>';
-   el.querySelectorAll('.pz-bord [data-i]').forEach(b=>{const i=+b.dataset.i;b.classList.remove('s');if(B.muur.has(i))b.classList.add('muur');if(x.gevaar.includes(i))b.classList.add('gevaar');if(i===B.uit)b.classList.add('poort');if(B.zuil[i]&&i!==s.i)b.insertAdjacentHTML('beforeend','<em>'+stuk(B.zuil[i])+'</em>');if(fout&&(i===fout.i||i===fout.jij))b.classList.add('v');b.onclick=()=>doe(i)});bind(el);return}
+   el.querySelectorAll('.pz-bord [data-i]').forEach(b=>{const i=+b.dataset.i;b.classList.remove('s');if(B.muur.has(i))b.classList.add('muur');if(x.gevaar.includes(i))b.classList.add('gevaar');if(i===B.uit)b.classList.add('poort');if(B.zuil[i]&&i!==s.i)b.insertAdjacentHTML('beforeend','<em>'+stuk(B.zuil[i])+'</em>');if(fout&&(i===fout.i||i===fout.jij)||x.waak&&i===x.waak.i)b.classList.add('v');b.onclick=()=>doe(i)});bind(el);return}
   document.body.dataset.scherm='wereld';el.innerHTML='';const h=$('#rkHud');h.hidden=false;h.innerHTML='<div class="rk-gids bordgids">'+paneel()+'</div>';bind(h);toonW(vers,x);
  };
  const toonW=async(vers,x)=>{try{await laadWereld();if(r!==ronde)return;if(location.hostname==='localhost')window.rkTik=doe;WERELD.bord(B,s,{...x,vers,held:S.held,wachters:LB.wachters(B,s),tik:doe})}catch(e){console.warn(e);plat=true;S.plat=1;teken()}};
@@ -316,7 +318,7 @@ function bordspel(id,n,{intro=null,meter:mt=null,klaar}){
   if(!plat){try{await WERELD.bordZet(B,voor,q,i)}catch{}}if(r!==ronde)return;
   if(q.gezien){gez++;fout={...q.gezien,jij:i};bericht=T.lb_gezien.replace('N',D.stuk[q.gezien.t.toUpperCase()]).replace('M',naamV(q.gezien.i))+' '+T['lb_'+q.gezien.t];if(plat){teken();await new Promise(f=>setTimeout(f,1500));if(r!==ronde)return}s=oud.pop();bezig=false;teken(1);return}
   bezig=false;if(q.klaar){einde=oud.length<=L.par+2&&!gez&&!tips?3:oud.length<=L.par+8&&gez<3&&tips<4?2:1;S.ster[sl]=Math.max(S.ster[sl]||0,einde);opgelost('levend',sl,einde===3);feest()}
-  else if(q.s.t!==voor.t)bericht=T.lb_wordt.replace('N',D.stuk[q.s.t]);else if(q.sla)bericht=T.lb_sla;else if(q.s.j!==voor.j)bericht=q.s.j===(1<<B.juweel.length)-1?T.lb_open:T.lb_pak;teken(plat?0:0);
+  else if(q.s.t!==voor.t)bericht=T.lb_wordt.replace('N',D.stuk[q.s.t]);else if(q.sla)bericht=T.lb_sla;else if(q.s.j!==voor.j)bericht=q.s.j===(1<<B.juweel.length)-1?T.lb_open:T.lb_pak;if(!einde){const w=waak();if(w)bericht=waakTekst(w);else if(q.sla&&waak(voor))bericht=T.lb_vrij}teken(0);
  };
  teken(1);
 }
@@ -339,7 +341,7 @@ function spoor(x){const g=geb(x.r),i=D.mys.spoor.indexOf(x);gesprek(g.bg,[[g.gas
 let WERELD=null,Wbezig=null,hier='';
 const spreker=s=>s.k==='zeg'?s.r[0][0]:s.g||'ridder';
 function doelVan(id){const n=S.nu,L=D.level[id],g=geb(id);if(n?.r!==id||n.f==='loon')return null;const l=stappen(g);if(n.f==='stap'&&n.i<l.length){const w=spreker(l[n.i]);return {g:w,f:D.figuur[w],plek:L.post[n.i%L.post.length]}}return {g:g.gast,f:D.figuur[g.gast],plek:L.poort,duel:1}}
-const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=4258a9b0').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
+const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=df6db613').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
   kistOpen:i=>S.schat.includes(i),plek:(x,y)=>{S.plek={r:hier,x,y};if(!wereld.t)wereld.t=setTimeout(()=>{wereld.t=0;bewaar()},900)},dichtbij:q=>knopHUD(q),doe:q=>doe(q),waar:LB.waar}})))};
 async function wereld(id){
  id=geb(id)?.id||S.nu?.r||S.plek?.r;if(!id||!open(id))return ga('kaart');if(!S.loop&&S.nu?.r===id)return ga('verhaal');

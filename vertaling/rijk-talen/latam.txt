@@ -844,3 +844,7 @@
 842|Ahora no
 843|El jaque es un ataque al rey. El jaque mate es un jaque sin salida: no se puede mover, no se puede capturar tu pieza ni poner nada en medio. Entonces ganaste.
 844|Dos peones sueñan con una corona. Tú eliges el camino.
+845|La puerta está abierta, pero un guardia todavía la vigila: N (M). Si entras ahora, te captura.
+846|Captura primero a ese guardia.
+847|Está de ronda. Espera a que no vea la puerta.
+848|¡Capturado! La puerta ya está libre. Entra.

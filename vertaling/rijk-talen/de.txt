@@ -844,3 +844,7 @@
 842|Jetzt nicht
 843|Schach ist ein Angriff auf den König. Schachmatt ist Schach ohne Ausweg: Er kann nicht weg, deine Figur kann nicht geschlagen werden und nichts kann dazwischen. Dann hast du gewonnen.
 844|Zwei Bauern träumen von einer Krone. Du wählst den Weg.
+845|Das Tor ist offen, aber eine Wache bewacht es noch: N (M). Gehst du jetzt hinein, wirst du geschlagen.
+846|Schlag zuerst diese Wache.
+847|Sie macht ihre Runde. Warte, bis sie das Tor nicht mehr sieht.
+848|Geschlagen! Das Tor ist jetzt frei. Geh ruhig hinein.

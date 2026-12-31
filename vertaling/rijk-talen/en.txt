@@ -844,3 +844,7 @@
 842|Not now
 843|Check is an attack on the king. Checkmate is check with no way out: he can’t move away, your piece can’t be captured and nothing can step in between. Then you’ve won.
 844|Two pawns dream of a crown. You choose the way.
+845|The gate is open, but a guard is still watching it: N (M). Step in now and you’ll be captured.
+846|Capture that guard first.
+847|He’s on patrol. Wait until he can’t see the gate.
+848|Captured! The gate is clear now. Walk right in.

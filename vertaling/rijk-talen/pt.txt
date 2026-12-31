@@ -842,5 +842,9 @@
 840|Aqui dá para melhorar. Vamos treinar isto juntos?
 841|Você está indo bem. Que tal algo mais difícil?
 842|Agora não
-843|Xeque é um ataque ao rei. Xeque-mate é um xeque sem saída: ele não pode fugir, a tua peça não pode ser capturada e nada se pode pôr no meio. Então ganhaste.
-844|Dois peões sonham com uma coroa. Tu escolhes o caminho.
+843|Xeque é um ataque ao rei. Xeque-mate é um xeque sem saída: ele não pode fugir, sua peça não pode ser capturada e nada pode entrar no meio. Aí você venceu.
+844|Dois peões sonham com uma coroa. Você escolhe o caminho.
+845|O portão está aberto, mas um guarda ainda o vigia: N (M). Se entrar agora, você será capturado.
+846|Capture esse guarda primeiro.
+847|Ele está fazendo a ronda. Espere até ele não ver mais o portão.
+848|Capturado! O portão está livre. Pode entrar.

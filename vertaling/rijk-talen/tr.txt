@@ -844,3 +844,7 @@
 842|Şimdi değil
 843|Şah, şaha yapılan saldırıdır. Şah mat ise kurtuluşu olmayan şahtır: Kaçamaz, taşın alınamaz ve araya hiçbir şey giremez. O zaman kazandın demektir.
 844|İki piyon taç hayali kuruyor. Yolu sen seçiyorsun.
+845|Kapı açık ama bir muhafız onu hâlâ koruyor: N (M). Şimdi girersen alınırsın.
+846|Önce o muhafızı al.
+847|Devriye geziyor. Kapıyı göremediği anı bekle.
+848|Aldın! Kapı artık serbest. Gir içeri.
