@@ -1,0 +1,840 @@
+9999|Der Baron
+0|Königsburg
+1|Brett, Zugfolge, Bauer, König und Turm
+2|Das Königliche Schachbrett ist unvollständig. Der Turm ist weg, und niemand weiß, wohin.
+3|Ich hab ihn nicht! Ein Verwalter stiehlt nicht, er bewahrt auf. Schau: drei Kekse und eine Karte, mehr nicht.
+4|Die Karte kommt uns gelegen. Zuerst folgen wir der Spur.
+5|Die Karte ist in Felder geteilt, genau wie ein Schachbrett. Die Buchstaben laufen von links nach rechts, die Zahlen von unten nach oben.
+6|Tippe zuerst auf a1, dann auf h8.
+7|Such den Buchstaben unten und die Zahl links.
+8|Ich bewache diese Tür. Eine Farbe fängt immer an. Welche war das noch?
+9|Welche Farbe beginnt eine Schachpartie?
+10|Weiß
+11|Schwarz
+12|Weiß fängt immer an. Danach wird abgewechselt, immer ein Zug.
+13|Denk an die Farbe von Schnee.
+14|Dieser Bauer muss über die Brücke. Er steht noch auf seinem Startfeld, also darf er ein oder zwei Felder vor.
+15|Zieh den Bauern von e2 nach e4.
+16|Vom Startfeld aus darf ein Bauer zwei Felder vorziehen, wenn beide Felder frei sind.
+17|Tippe auf den Bauern und zähl zwei Felder nach vorn.
+18|Der König schreitet würdevoll: ein Feld auf einmal, in jede Richtung. Eile hält er für unschicklich.
+19|Bring den König nach b2.
+20|Der König zieht ein Feld, auch schräg. Er darf nie auf ein Feld, auf dem er geschlagen werden könnte.
+21|b2 liegt schräg neben dem König.
+22|Ein Turm reist geradeaus, so weit er will. Genau den Weg nahm auch unser verschwundener Turm.
+23|Zieh den Turm nach a7.
+24|Der Turm darf beliebig weit vor, zurück oder zur Seite, solange nichts im Weg steht.
+25|a7 liegt auf derselben Linie wie a1.
+26|Vor dem Tor steht ein schwarzer Bauer. Er geht nicht weg. Ich habe höflich gefragt.
+27|Schlag den schwarzen Bauern auf a5.
+28|Du schlägst, indem du auf das Feld der anderen Figur ziehst. Überspringen geht nicht.
+29|Stell deinen Turm auf das Feld des Bauern.
+30|Greifst du den König an, steht er im Schach. Darauf muss dein Gegner sofort reagieren.
+31|Gib Schach: Zieh den Turm nach h7.
+32|Der Turm greift den König an. Aber Vorsicht: Hier steht er ungedeckt, der König darf ihn schlagen. Schach ist nicht immer ein guter Zug.
+33|Schieb den Turm ganz nach rechts.
+34|Du kannst das ja schon richtig gut! Spielen wir was? Ich kenne drei Spiele. Zwei davon hab ich gewonnen. Gegen mich selbst.
+35|Feldersucher
+36|Unter den Feldern der Bibliothek liegen Schätze. Keine Eile.
+37|Finde c3, f6 und dann b7.
+38|Erst der Buchstabe, dann die Zahl.
+39|Der Garten hinter der Burg ist ein einziges großes Schachbrett. Die steinernen Türme schlafen nie, also bleib aus ihren Linien.
+40|Der Weg zum Tor
+41|Jede Laterne muss brennen. Der Turm fährt nur geradeaus.
+42|Führ den Turm über d4, h4 und h7.
+43|Erst nach vorn, dann nach rechts, dann wieder nach vorn.
+44|Schatzsuche
+45|Schlag alle schwarzen Bauern. Es macht ihnen nichts aus. Es sind Schauspieler.
+46|Schlag die drei Bauern mit deinem Turm.
+47|Fang mit dem Bauern direkt vor deinem Turm an.
+48|Du kannst schon spielen, also spare ich mir die Erklärungen. Zeig den Wachen, was in dir steckt.
+49|Schau, der schwarze König sitzt hinter seinen eigenen Bauern fest. Das hätte er lassen sollen.
+50|Setz mit dem Turm matt.
+51|Der König steht im Schach und kann nicht weg: Seine eigenen Bauern versperren den Weg. Das ist Schachmatt.
+52|Stell den Turm auf dieselbe Reihe wie den König.
+53|Ich hab den Schlüssel zum Tor! Er gehört dir, wenn du mich schlägst. Oder wenn du mir erklärst, wie ein Schlüssel funktioniert.
+54|Frag dich vor jedem Zug: Steht mein König sicher, und was droht mein Gegner?
+55|Balduin verbeugt sich so tief, dass sein Hut in den Brunnen fällt. Den Schlüssel hast du ehrlich verdient.
+56|Auch Ritter stolpern. Der Ausgang ist ganz nah.
+57|Zieh den Turm zum Ausgang auf d4.
+58|Geradeaus, und schon bist du wieder draußen.
+59|d4 liegt direkt vor dem Turm.
+60|Der Turm steht wieder an seinem Platz. Laut Balduin war er die ganze Zeit im Keksschrank.
+61|Bauernland
+62|Schlagen, umwandeln, en passant und Freibauern
+63|Die Brücke ist kaputt! Die Bauern kommen nicht ins Dorf, und die Suppe wird kalt!
+64|Kann ein Bauer nicht zurück, wenn er was vergessen hat?
+65|Nie. Deshalb denkt ein guter Bauer nach, bevor er losgeht.
+66|Ein Bauer geht geradeaus, schlägt aber schräg. Er findet das selbst merkwürdig.
+67|Schlag den schwarzen Bauern auf d5.
+68|Ein Bauer schlägt ein Feld schräg nach vorn.
+69|Ein Feld schräg nach vorn.
+70|Auf der Brücke stehen zwei Bauern Nase an Nase. Keiner sagt Hallo.
+71|Kann der weiße Bauer jetzt vorziehen?
+72|Nein, er ist blockiert
+73|Ja, er schlägt geradeaus
+74|Ja, er springt drüber
+75|Ein Bauer kann nicht geradeaus schlagen und nicht springen. Das nennt man Blockade.
+76|Wie schlägt ein Bauer noch mal?
+77|Slalom
+78|Slalom! Links und rechts schlagen, bis ans andere Ufer!
+79|Schlag die drei Bauern mit einem einzigen Bauern.
+80|Fang mit c3 an.
+81|Ein Bauer ist ein Freibauer, wenn ihn kein gegnerischer Bauer mehr aufhalten oder schlagen kann.
+82|Tippe auf den weißen Freibauern.
+83|Auf der a-Linie und der b-Linie steht kein schwarzer Bauer. Dieser Bauer hat freie Bahn.
+84|Schau, wo keine schwarzen Bauern stehen.
+85|Die Vogelscheuchen sind Bauern. Sie schlagen schräg; geradeaus sind sie harmlos.
+86|Noch ein Schritt! Drüben wartet eine Krone!
+87|Verwandle den Bauern in eine Dame.
+88|Auf der letzten Reihe wird ein Bauer zu Dame, Turm, Läufer oder Springer. Fast immer nimmt man die Dame.
+89|Zieh den Bauern nach a8 und wähl die Dame.
+90|Schwarz hat gerade d7-d5 gespielt, um an deinem Bauern vorbeizuschlüpfen. Du darfst ihn schlagen, als wäre er nur ein Feld gezogen.
+91|Schlag en passant.
+92|Dein Bauer landet auf d6, und der schwarze Bauer verschwindet von d5. Das geht nur sofort, gleich im nächsten Zug.
+93|Zieh deinen Bauern schräg nach d6.
+94|Wer zuerst drüben ist, bekommt Suppe!
+95|Zähl, wie viele Züge jeder Bauer noch braucht. Ein Freibauer läuft am schnellsten.
+96|Walter tanzt auf der Brücke. Vorsichtig, denn er hat sie selbst gebaut.
+97|Die Brücke hält wieder, und die Suppe ist noch lauwarm. Ein großer Tag für das Dorf.
+98|Turmfeste
+99|Offene Linien, Türme im Team und das Treppenmatt
+100|Zwei Wachtürme, und sie sehen sich nicht mal. Wer hat das gezeichnet?
+101|Türme lieben offene Linien. Nimm ihnen die Sicht, und sie sind teure Statuen.
+102|Eine offene Linie ist eine Linie ohne Bauern. Von dort sieht ein Turm übers ganze Brett.
+103|Stell deinen Turm auf eine offene Linie.
+104|Auf der d-Linie und der e-Linie stehen keine Bauern. Von dort droht dein Turm sogar Matt auf der Grundreihe.
+105|Such eine Linie ohne Bauern.
+106|Patrouille
+107|Der Rundgang der Wache. Vier Züge, kein Schritt zu viel.
+108|Schlag die vier Bauern in vier Zügen.
+109|Fang mit dem Bauern auf a5 an.
+110|Ein Turm bewacht die siebte Reihe. Der andere gibt den letzten Schlag. So geht das Treppenmatt.
+111|Vollende das Treppenmatt.
+112|Der Turm auf a7 hält den König am Rand, während der andere Turm mattsetzt.
+113|Gib Schach auf der achten Reihe.
+114|Die Waffenkammer prüft jeden Besucher. Jetzt bist du selbst ein Turm.
+115|Zwei Stellungen. Je ein Zug genügt, wenn es der richtige ist.
+116|Eine Dame wird nie laut. Sie stellt ihre Türme auf die richtige Linie.
+117|Lass deine Türme zusammenarbeiten: Einer sperrt eine Reihe, der andere gibt Schach.
+118|Adelheid klappt ihr Buch zu. Hier gilt das als stehender Applaus.
+119|An der Kerkerwand steht eine Lektion: Lass deinem König immer ein Fensterchen.
+120|Setz auf der Grundreihe matt.
+121|Die schwarzen Bauern sperren ihren eigenen König ein.
+122|Zieh den Turm auf die achte Reihe.
+123|Die zwei Türme sehen sich wieder. Sie winken, soweit ein Turm winken kann.
+124|Springerwald
+125|Der Rösselsprung, Vorposten und Doppelangriffe
+126|Durch diesen Wald führen viele Wege. Ich schlage vor, wir schreiben sie erst mal alle auf.
+127|Oder wir springen einfach!
+128|Ausnahmsweise hat Gawan recht. Sag es ihm nicht.
+129|Trittsteine
+130|Zwei Felder gerade, eins zur Seite. Und über alles drüber!
+131|Spring mit deinem Springer über c3, e4 und g5.
+132|Von b1 kommst du direkt nach c3.
+133|Pilze sammeln
+134|Sammle alle Pilze! Sie sehen aus wie Bauern, also nennen wir sie Bauern.
+135|Schlag die vier Bauern in vier Sprüngen.
+136|Jeder Sprung schlägt gleich einen Bauern.
+137|Ein Vorposten ist ein Feld, auf dem dein Springer sicher steht: von einem Bauern gedeckt, und kein gegnerischer Bauer kann ihn mehr vertreiben.
+138|Stell deinen Springer auf den Vorposten.
+139|Auf d5 deckt der Bauer von e4 deinen Springer. Schwarz hat keinen Bauern mehr, der ihn angreifen kann.
+140|Such ein Feld, das dein Bauer auf e4 deckt.
+141|Hier wirst du zum Springer! Das ist der beste Tag meines Lebens, und ich bin nicht mal dran!
+142|Zwei Ziele auf einmal! Ein Springer! Dafür stehe ich morgens auf!
+143|Greif König und Turm gleichzeitig an.
+144|Das heißt Gabel. Der König muss weg, dann schlägst du den Turm.
+145|Such ein Feld, von dem der Springer a8 und e8 trifft.
+146|Jetzt ohne Erklärung. Finde das Feld, von dem dein Springer zwei Figuren trifft.
+147|Ich greife immer an! Manchmal sogar die richtige Figur!
+148|Stell deine Springer ins Zentrum. Dort treffen sie die meisten Felder.
+149|Gawan ist einen Moment lang still. Das ist hier noch nie passiert.
+150|Der Bote ist gefunden. Er hatte sich nicht verlaufen, er konnte nur nicht geradeaus gehen.
+151|Läufertempel
+152|Diagonalen, Fesselungen und Abzugsangriffe
+153|In diesem Tempel geht jeder schräg. Wer unbedingt geradeaus will, läuft gegen eine Säule.
+154|Ambrosius spricht selten, aber wenn, dann dauert es den ganzen Abend.
+155|Dieser Läufer steht auf einem hellen Feld. Er träumt von einem dunklen.
+156|Kann er je dorthin?
+157|Nein, ein Läufer bleibt immer auf seiner Farbe
+158|Ja, nach zwei Zügen
+159|Ja, durch Schlagen
+160|Der schräge Nachbar eines hellen Feldes ist immer hell. Darum ergänzen sich zwei Läufer so gut.
+161|Welche Farbe hat das Feld schräg neben d5?
+162|Der schiefe Gang
+163|Drei Kerzen, drei Züge. Ruhe ist der kürzeste Weg.
+164|Schlag die drei Bauern mit deinem Läufer.
+165|Schau von c1 zuerst nach rechts oben.
+166|Der längste Gang des Tempels führt von a1 nach h8. Wer dort steht, sieht alles.
+167|Stell deinen Läufer auf die lange Diagonale.
+168|Von b2 schaut der Läufer übers ganze Brett, bis zum schwarzen König.
+169|Ein kleiner Schritt genügt.
+170|Steht eine Figur zwischen deinem Läufer und dem König, darf sie nicht ziehen. Sie klemmt fest, wie ein Mantel in der Tür.
+171|Fessle den schwarzen Springer.
+172|Der Springer kann nicht ziehen, sonst stünde sein König im Schach. Das heißt Fesselung.
+173|Finde die Diagonale, auf der Springer und König stehen.
+174|Im Allerheiligsten geht man schräg oder gar nicht.
+175|Manchmal ist die Figur, die geht, weniger gefährlich als die, die bleibt.
+176|Gewinn die Dame mit einem Abzugsschach.
+177|Der Läufer schlägt die Dame, und der Turm dahinter gibt Schach.
+178|Was passiert, wenn der Läufer die e-Linie verlässt?
+179|Drei Fragen. Keine Eile. Der Tempel steht seit neunhundert Jahren hier.
+180|Lass uns spielen. Ich schließe die Augen, so sehe ich besser.
+181|Stell deine Bauern nicht auf die Farbe deines Läufers. Er steht sich sonst selbst im Weg.
+182|Ambrosius öffnet ein Auge. „Aha“, sagt er. Ein höheres Lob gibt es nicht.
+183|Die Tempeltüren gehen auf. Schräg, versteht sich.
+184|Hof der Dame
+185|Entwickeln, rochieren und die Dame schützen
+186|Ich regle das selbst. Alles. Gleichzeitig.
+187|Zwei Züge gespielt, und Ihre Majestät steht mitten auf dem Brett und fragt sich, warum alle sie angreifen.
+188|Zuerst mein Platz bei Hofe. Die weiße Dame beginnt auf ihrer eigenen Farbe.
+189|Tippe auf das Feld, auf das die weiße Dame gehört.
+190|Die weiße Dame steht auf d1, einem hellen Feld. Die schwarze Dame steht auf d8, einem dunklen.
+191|Welches Feld ist noch leer?
+192|Hofbriefe sind kurz. „Sf3“ heißt: Der Springer zieht nach f3. Ohne Buchstabe ist es ein Bauer.
+193|Spiel Sf3.
+194|Ein Springer Richtung Zentrum ist ein ausgezeichneter erster Zug: Er spielt sofort mit.
+195|Welcher Springer kann nach f3?
+196|Da bin ich, nach zwei Zügen. Prachtvoll, nicht wahr?
+197|Warum ist das meist keine gute Idee?
+198|Schwarz greift die Dame an und entwickelt sich mit Zeitgewinn
+199|Die Dame darf noch nicht ziehen
+200|Weiß ist sofort matt
+201|Zum Beispiel Sc6 und Sf6: Schwarz bringt Figuren ins Spiel, während deine Dame weglaufen muss.
+202|Was passiert, wenn Schwarz einen Springer nach f6 stellt?
+203|Einmal pro Partie darf der König zwei Felder ziehen. Der Turm springt dann über ihn. Das ist die Rochade.
+204|Rochiere: Zieh den König nach g1.
+205|Dein König steht sicher hinter seinen Bauern, und dein Turm spielt mit.
+206|Zieh den König zwei Felder nach rechts.
+207|Meine steinerne Doppelgängerin bewacht den Ballsaal. Sie sieht alles. Fast.
+208|Jemand greift ein Mitglied meines Hofes an. Tu etwas. Höflich, aber schnell.
+209|Schau immer, was es umsonst gibt. Und ob es wirklich umsonst ist.
+210|Zehn Züge. Zeig mir, wie ein Hof zusammenarbeiten soll.
+211|Zentrum, Springer, Läufer, Rochade. Und lass die Dame noch ein Weilchen zu Hause.
+212|Eleonore nickt anerkennend. Sie hat soeben entdeckt, dass sie einen ganzen Hof hat.
+213|Von nun an lässt die Königin auch andere mitspielen. Der Hof atmet auf.
+214|Drachenberg
+215|Kombinationen: Spieß, Abtausch und Matt in zwei
+216|Der Drache sieht alles auf einmal. König, Dame, Turm. Und was du gefrühstückt hast.
+217|Es besteht also die Chance, dass er uns NICHT sieht?
+218|Nein. Darum schauen wir erst, und dann springen wir. Walter, hinter mich.
+219|Beim Spieß steht die wertvollste Figur vorn. Sie muss weg, und du schlägst, was dahinter steht.
+220|Gewinn die Dame mit einem Spieß.
+221|Der König steht im Schach und muss die e-Linie verlassen. Dann schlägt dein Turm die Dame auf e8.
+222|König und Dame stehen auf derselben Linie.
+223|Wenn du vorn liegst, ist Tauschen dein Freund. Je weniger Figuren, desto größer wird dein Vorsprung.
+224|Tausch die Damen.
+225|Nach dem Tausch hast du einen Turm und Schwarz nichts. Hier entscheidet es sogar sofort: Schwarz kann die Grundreihe nicht mehr decken.
+226|Deine Dame und die schwarze stehen sich gegenüber.
+227|Ich verrate dir nicht mehr, wonach du suchen sollst. Der Drache tut das auch nicht.
+228|Die Säulen auf diesem Pfad verwandeln dich. Frag nicht wie. Frag wann.
+229|Rechne einen Zug weiter. Schach, Schlagen, Drohungen: in dieser Reihenfolge.
+230|Jetzt der echte Drache. Such zuerst jedes Schach, dann alles, was du schlagen kannst.
+231|Ich kämpfe wie ein Drache. Mir fehlen nur die Flügel. Und das Feuer.
+232|Schau in jedem Zug zuerst nach Schachs, dann nach Schlagzügen, dann nach Drohungen.
+233|Gawan salutiert. Die Drachendame schließt ein Auge. Das ist ihre Art zu klatschen.
+234|Die Drachendame lässt dich durch. Sie fragt allerdings, ob Walter bleiben möchte. Als Stallbursche.
+235|Sumpf der Fehler
+236|Patt oder matt, und ein neuer Versuch für alles, was dir entgangen ist
+237|Mein Gegner konnte nicht mehr ziehen, also hab ich gewonnen! Schon vierzehnmal!
+238|Das war vierzehnmal Patt, lieber Till. Vierzehn Remis.
+239|… Oh.
+240|Schau! So hab ich das gemacht!
+241|Schwarz ist am Zug. Was ist das?
+242|Patt: unentschieden
+243|Schachmatt: Weiß gewinnt
+244|Der König steht nicht im Schach, kann aber nirgendwohin. Das ist Patt, also Remis.
+245|Wird der schwarze König gerade angegriffen?
+246|Und hier? Nur ein Feld ist anders.
+247|Jetzt steht der König im Schach und kann nicht weg. Die Dame ist von ihrem König gedeckt. Das ist Matt.
+248|Diese Wachen drehen Runden. Ich habe sie gezählt. Dreimal. Jedes Mal kam etwas anderes heraus.
+249|Diesmal richtig! Kein Patt! Ich halte die Luft an!
+250|Setz matt, nicht patt.
+251|Matt, mit Hilfe deines Königs. So kann sich dein Gegner nicht ins Patt retten.
+252|Stell die Dame direkt vor den König, gedeckt von deinem eigenen König.
+253|In diesem Sumpf treibt alles wieder hoch, was dir entgangen ist. Das ist keine Strafe. Das ist eine zweite Chance.
+254|Ich hab nur noch eine Figur. Aber ich bin ein Meister im Entwischen!
+255|Sperr den König ein, bring deinen eigenen näher, und lass ihm immer einen Zug, bis du mattsetzt.
+256|Till wirft seine Schriftrolle in die Luft. Heute hat er mehr gelernt als in einem ganzen Monat.
+257|Der Sumpf klart auf. Till übt jetzt Mattsetzen. Vierzehnmal am Tag.
+258|Tal der Könige
+259|Opposition, Durchbruch und Umwandlung im Endspiel
+260|Hier gehen Könige spazieren, wenn alle anderen nach Hause gegangen sind. Die Sterne schauen gern zu.
+261|Im Endspiel ist der König kein ängstlicher Herr mehr. Er ist ein Angreifer.
+262|Lass den König vorangehen, der Bauer folgt.
+263|Stell deinen König vor deinen Bauern, so weit wie möglich.
+264|Dein König macht den Weg frei. Der schwarze König kann den Bauern nicht mehr aufhalten.
+265|Lauf mit dem König vor, nicht mit dem Bauern.
+266|Zwei Könige, ein Feld dazwischen. Wer ziehen muss, muss weichen.
+267|Nimm die Opposition.
+268|Die Könige stehen sich gegenüber, und Schwarz muss ziehen. So kommst du vorbei.
+269|Stell dich direkt gegenüber dem schwarzen König auf.
+270|Manchmal ist Warten der stärkste Zug. Renn hier nicht gleich zum Bauern.
+271|Finde den einzigen Königszug, der gewinnt.
+272|Nach Kd4 spielst du Kf5, und Schwarz muss den Bauern loslassen. Gehst du sofort nach f5, spielt Schwarz Kd4, und du musst loslassen.
+273|Komm näher, aber nicht direkt neben deinen eigenen Bauern.
+274|Zwei Könige stehen nie nebeneinander. Halte Abstand, auch zu einem König aus Stein.
+275|Drei Bauern gegen drei. Keiner hat einen Freibauern. Noch nicht.
+276|Brich durch.
+277|Schlägt Schwarz mit dem c-Bauern, spielst du a6. Schlägt er mit dem a-Bauern, spielst du c6. Einer schlüpft immer durch.
+278|Opfere den mittleren Bauern.
+279|Drei Bauern, drei Wünsche. Wähl deine Felder mit Bedacht.
+280|Überquere den Fluss. Ich helfe dir nicht. Das würde die Sterne kränken.
+281|Erst der König, und nimm die Opposition. Danach erst zieht der Bauer.
+282|Ambrosius lächelt. Irgendwo fällt ein Stern, genau im richtigen Moment.
+283|Im Tal ist es wieder still. Am Horizont steht noch ein Turm. Drinnen brennt Licht.
+284|Schwarzer Turm
+285|Fünf Tore und eine ganze Partie
+286|Den letzten Schlüssel habe ich in Verwahrung genommen. Das Reich ist sicher, solange niemand unüberlegt zieht.
+287|Ein Reich, in dem niemand zieht, ist kein Reich. Es ist ein Gemälde.
+288|Beweis es. Vier Tore. Dann ich.
+289|Das erste Tor: Verteidigung. Wer nichts deckt, verliert alles.
+290|Das zweite Tor: Taktik. Ein einziger Zug gewinnt.
+291|Mein Innenhof. Niemand hat ihn je ungesehen überquert. Nicht einmal ich.
+292|Das dritte Tor: Rechnen. Ein Zug voraus genügt hier nicht.
+293|Das vierte Tor: Geduld. Halte diesen Bauern auf.
+294|Finde den einzigen Zug, der das Remis hält.
+295|Gerade zurück. So kannst du die Opposition nehmen, wohin der weiße König auch geht.
+296|Geh gerade zurück, nicht zur Seite.
+297|Kein Bauernrennen. Keine halben Sachen. Eine ganze Partie. Verbeug dich, und fang an.
+298|Entwickle dich, rochiere und frag dich bei jedem Zug, was er will. Er ist stark, aber er hat es eilig.
+299|„Ich dachte, Stärke sei das Wichtigste. Du hast mich an die Geduld erinnert. Das Reich ist dein, Schachritter.“
+300|Das Königliche Schachbrett ist wieder vollständig. Die Tore stehen offen, die Suppe ist warm, und der Schwarze Ritter lernt tanzen. Schlecht.
+301|Felder finden
+302|wer anfängt
+303|der Bauernzug
+304|Schlagen mit dem Bauern
+305|en passant
+306|die Umwandlung
+307|die Blockade
+308|der Freibauer
+309|der Bauernweg
+310|der Königszug
+311|der Turmzug
+312|Schlagen
+313|Schach geben
+314|die offene Linie
+315|der Turmweg
+316|das Treppenmatt
+317|der Springerweg
+318|der Springerzug
+319|der Vorposten
+320|der Doppelangriff
+321|der Läuferweg
+322|die Farbe des Läufers
+323|die lange Diagonale
+324|die Fesselung
+325|der Abzugsangriff
+326|die Grundstellung
+327|Züge lesen
+328|die Rochade
+329|die Eröffnungsregeln
+330|Verteidigen
+331|ungedeckte Figuren
+332|der Spieß
+333|der gute Abtausch
+334|Matt in eins
+335|Matt in zwei
+336|Gewinnkombinationen
+337|das Grundreihenmatt
+338|Detektivarbeit auf dem Brett
+339|das Lebende Schachbrett
+340|Patt und Matt
+341|die Opposition
+342|der Zugzwang
+343|der Durchbruch
+344|Endspiele
+345|der aktive König
+346|Silbernes Hufeisen
+347|Finde 3 Springergabeln ohne Hilfe.
+348|Unzerbrechlicher Schild
+349|Rette 5 angegriffene Figuren ohne Hilfe.
+350|Verlorene Krone
+351|Verwandle im Bauernland ohne Hilfe einen Bauern.
+352|Schräger Schlüssel
+353|Lauf den schiefen Gang im Läufertempel ohne Hilfe.
+354|Doppelpfeil
+355|Finde 8 Springergabeln ohne Hilfe.
+356|Tills Schlüssel
+357|Zeig Till dreimal ohne Hilfe den Unterschied zwischen Patt und Matt.
+358|Buch der Eröffnungen
+359|Besteh die Eröffnungsprüfung am Hof der Dame.
+360|Schwert des Schwarzen Ritters
+361|Gewinn die letzte Partie im Schwarzen Turm.
+362|Silberner Turm
+363|Führ den Turm ohne Hilfe an allen Laternen vorbei.
+364|Goldener Bauer
+365|Schaff den Slalom im Bauernland ohne Hilfe.
+366|Läufersiegel
+367|Beantworte die Farbenfrage von Ambrosius ohne Hilfe.
+368|Sanduhr
+369|Finde 2 Gewinnkombinationen ohne Hilfe.
+370|Kompass
+371|Schließ die Königsburg ab.
+372|Königliche Urkunde
+373|Reparier die Brücke im Bauernland.
+374|Pokal des Torwächters
+375|Gewinn das Duell in der Königsburg.
+376|Blauer Edelstein
+377|Setz 3-mal ohne Hilfe in einem Zug matt.
+378|Brett des Reiches
+379|Stell die Dame ohne Hilfe an ihren Platz.
+380|Friedensfahne
+381|Spiel ein Duell remis.
+382|Königsstatue
+383|Lass deinen König im Tal ohne Hilfe vorangehen.
+384|Verbundene Bauern
+385|Finde den Bauerndurchbruch im Tal ohne Hilfe.
+386|Brückenbolzen
+387|Erkenne den Freibauern ohne Hilfe.
+388|Schräger Pfeil
+389|Schlag ohne Hilfe mit einem Bauern.
+390|Achtzackiger Stern
+391|Finde Gawans Gabel ohne Hilfe.
+392|Silberner Springer
+393|Schaff beide Springerwege im Wald ohne Hilfe.
+394|Schwarzer Wachturm
+395|Stell deinen Turm ohne Hilfe auf eine offene Linie.
+396|Laterne
+397|Setz ohne Hilfe auf der Grundreihe matt.
+398|Goldene Feder
+399|Lies ohne Hilfe einen Zug aus einem Hofbrief.
+400|Hofhelm
+401|Rochiere am Hof der Dame ohne Hilfe.
+402|Eiserner Handschuh
+403|Schlag bei Balduins Schatzsuche alle Bauern ohne Hilfe.
+404|Doppelte Wache
+405|Sorg dafür, dass die Türme der Turmfeste sich wieder sehen.
+406|Palastdame
+407|Schließ den Hof der Dame ab.
+408|Goldener Läufer
+409|Gewinn das Duell im Läufertempel.
+410|Kristallkugel
+411|Finde 6-mal ohne Hilfe Matt in zwei.
+412|Silberkette
+413|Finde 3 Fesselungen ohne Hilfe.
+414|Alarmglocke
+415|Rette 2 angegriffene Figuren ohne Hilfe.
+416|Lupe
+417|Gewinn 2 ungedeckte Figuren ohne Hilfe.
+418|Zielscheibe
+419|Finde 5 Gewinnkombinationen ohne Hilfe.
+420|Zwei Schlüssel
+421|Finde das Abzugsschach im Tempel ohne Hilfe.
+422|Roter Edelstein
+423|Finde den Spieß auf dem Drachenberg ohne Hilfe.
+424|Springerbrille
+425|Gewinn 6 ungedeckte Figuren ohne Hilfe.
+426|Anker
+427|Stell deinen Springer ohne Hilfe auf einen Vorposten.
+428|Blaues Medaillon
+429|Rette 10 angegriffene Figuren ohne Hilfe.
+430|Karte des Reiches
+431|Stell fünf Gebiete wieder her.
+432|Silberne Feder
+433|Schlag ohne Hilfe en passant.
+434|Sonnenscheibe
+435|Gewinn ein Duell ohne Tipp und ohne einen Zug zurückzunehmen.
+436|Mondsichel
+437|Finde den stillen Königszug im Tal ohne Hilfe.
+438|Rotes Siegel
+439|Setz 10-mal ohne Hilfe in einem Zug matt.
+440|Rätselschlüssel
+441|Finde 2-mal ohne Hilfe Matt in zwei.
+442|Waage
+443|Finde den guten Abtausch auf dem Drachenberg ohne Hilfe.
+444|Silbernes Schloss
+445|Erkenne die Blockade auf der Brücke ohne Hilfe.
+446|Fackel
+447|Nimm ohne Hilfe die Opposition.
+448|Fernrohr
+449|Stell deinen Läufer ohne Hilfe auf die lange Diagonale.
+450|Königskrone
+451|Schließ das Tal der Könige ab.
+452|Bronzener Turm
+453|Gewinn das Duell in der Turmfeste.
+454|Würfel
+455|Gewinn ein Duell, das du vorher verloren oder remis gespielt hast.
+456|Blaue Sanduhr
+457|Gewinn Walters Bauernrennen.
+458|Sternenschild
+459|Finde 10 Gewinnkombinationen ohne Hilfe.
+460|Turmschlüssel
+461|Vollende das Treppenmatt ohne Hilfe.
+462|Lorbeerkranz
+463|Setz Till matt, ohne Patt.
+464|Banner des Tals
+465|Lös 6 Endspiele ohne Hilfe.
+466|Windrose
+467|Lös eine Aufgabe, die dir entgangen war, diesmal ohne Hilfe.
+468|Schriftrolle der Chronik
+469|Spiel ein Gebiet noch einmal, das du schon wiederhergestellt hast.
+470|Königlicher Pokal
+471|Stell alle zehn Gebiete wieder her.
+472|Goldener Schachspringer
+473|Finde alle 63 anderen Relikte.
+474|Das Reich von Chesselot
+475|Schachabenteuer: das Reich von Chesselot
+476|Ein kostenloses Schachabenteuer mit Weltkarte, zehn Gebieten, echten Partien und 64 Relikten. Kein Konto nötig.
+477|Betritt das Reich
+478|Setz dein Abenteuer fort
+479|Die Relikte des Königlichen Schachbretts sind verschwunden. Reise durch zehn Gebiete, lös Schachaufgaben und fordere den Schwarzen Ritter heraus.
+480|Karte
+481|Meine Burg
+482|Meine Chronik
+483|Relikte
+484|Ritterakte
+485|Zurück zu Chesselot
+486|Wähl deine nächste Aufgabe
+487|Abgeschlossen
+488|Läuft
+489|Bereit
+490|Noch geschlossen
+491|Schließ zuerst dieses Gebiet ab: 
+492|Noch mal spielen
+493|Los geht’s
+494|Weiter
+495|Gespräch überspringen
+496|Gib mir einen Tipp
+497|Lösung zeigen
+498|Noch mal versuchen
+499|Weiter
+500|Von vorn
+501|Richtig!
+502|Gut gesehen!
+503|Genau!
+504|Schön gemacht!
+505|Noch nicht. Schau noch mal in Ruhe hin.
+506|Knapp. Probier einen anderen Zug.
+507|Das ist es nicht. Lass dir Zeit.
+508|Ohne Hilfe gelöst
+509|Mit Hilfe gelöst
+510|Du bist dran
+511|denkt nach…
+512|Schach!
+513|Weiß am Zug
+514|Schwarz am Zug
+515|Wähl eine Figur
+516|Zug zurück
+517|Mit Hilfe beenden
+518|Zum Duell
+519|Revanche spielen
+520|Zurück zur Karte
+521|In diesem Duell hast du um Hilfe gebeten. Das ist erlaubt.
+522|N Züge gespielt
+523|Voriger Zug
+524|Nächster Zug
+525|Letzter Zug
+526|Aufgabe N von M
+527|Rätsel N von M
+528|Übungsvariante: Schwarz bleibt stehen.
+529|Neue Relikte
+530|Ein neuer Weg öffnet sich: 
+531|Wie verdient man das?
+532|Verdient am 
+533|Noch zu entdecken
+534|N von 64 gefunden
+535|Das üben
+536|Deine Burg wächst mit dem, was du wirklich lernst.
+537|Deine Chronik ist noch leer. Dein erstes Abenteuer schreibt die erste Seite.
+538|Alles, was hier steht, ist wirklich passiert.
+539|Hier wird gezählt, wie viele verschiedene Aufgaben du pro Fähigkeit gelöst hast. Das ist keine Note.
+540|Noch zu wenig gesehen
+541|Braucht Übung
+542|Im Aufbau
+543|Selbstständig
+544|Sitzt fest
+545|N ohne Hilfe, H mit Hilfe
+546|Auf diesem Gerät gespeichert
+547|Dieses Gerät kann nichts speichern. Du kannst spielen, aber dein Abenteuer ist weg, sobald du die Seite schließt.
+548|Als Datei speichern
+549|Datei öffnen
+550|Mein Abenteuer löschen
+551|Dein ganzes Abenteuer löschen? Das lässt sich nicht rückgängig machen.
+552|Ja, alles löschen
+553|Nein
+554|Diese Datei kann ich nicht lesen.
+555|Dein Abenteuer ist geladen.
+556|English
+557|Stufe
+558|Noch nie gespielt
+559|Ich kenne einige Figuren
+560|Ich kann eine Partie spielen
+561|Ich will eine Herausforderung
+562|Was ist hier der stärkste Zug?
+563|Was möchtest du üben?
+564|Gut geübt! N von M ohne Hilfe.
+565|Dir ist noch nichts entgangen, also such ich einfach neue aus.
+566|Schachmatt.
+567|Patt.
+568|Keine Seite kann noch mattsetzen.
+569|Dreimal dieselbe Stellung.
+570|Fünfzig Züge ohne Schlagen und ohne Bauernzug.
+571|Der erste Bauer ist drüben angekommen.
+572|Setz deinen Gegner matt.
+573|Übungsvariante: Wer zuerst einen Bauern umwandelt, gewinnt.
+574|Verwandle deinen Bauern, ohne ihn zu verlieren.
+575|Spiel zehn Züge: Bring drei Springer oder Läufer ins Spiel und verlier kein Material.
+576|Deine Figuren stehen bereit, und du hast nichts verloren.
+577|Du hast nichts verloren, aber zu wenige Figuren spielen mit.
+578|Du hast in der Eröffnung zu viel Material verloren.
+579|Das Reich gehört dir
+580|Bibliothek
+581|Wiederhergestellte Gebiete: N
+582|Trophäensaal
+583|Gewonnene Duelle: N
+584|Ställe
+585|Springergabeln und Sprünge: N
+586|Rätselgarten
+587|Ohne Hilfe gelöst: N
+588|Ausguck
+589|Gefundene Relikte: N
+590|Festsaal
+591|Getroffene Bewohner: N
+592|Noch leer
+593|Du hast den Flüsterer entlarvt.
+594|Gebiet wiederhergestellt: N.
+595|Gebiet mit Hilfe abgeschlossen: N.
+596|Duell gewonnen: N.
+597|Duell unentschieden: N. Der Torwächter nickte höflich.
+598|Duell verloren: N. Der Kerker hatte erstaunlich gute Kissen.
+599|Relikt gefunden: N.
+600|Zum ersten Mal ohne Hilfe gelöst: N.
+601|Schatztruhe geöffnet und eine Tagebuchseite gefunden: N.
+602|Du bist im Reich angekommen.
+603|Du hast den Schwarzen Ritter besiegt. Er verbeugte sich zuerst.
+604|Gemalte Karte des Reiches mit Burgen, einem Wald, einem Tempel, einem Feuerberg und einem dunklen Turm
+605|Betritt das Reich von Chesselot
+606|Neu: ein Schachabenteuer mit zehn Gebieten und 64 Relikten
+607|Bibliothekarin
+608|Ruhe in der Bibliothek! Die Springer lesen.
+609|Jedes Feld hat einen Namen: erst der Buchstabe, dann die Zahl. Wie Straße und Hausnummer.
+610|Bäckerin
+611|Frische Brötchen! Einen Bauern das Stück.
+612|Weiß fängt immer an. Genau wie Mehl.
+613|„Tag 1. Ich habe mir den Turm geliehen, für die bessere Aussicht. Morgen stelle ich ihn zurück.“ Die Handschrift ist schlampig und riecht nach Keksen.
+614|Landwirt
+615|Meine Bauern wachsen jedes Jahr ein Feld nach vorn. Nie zurück.
+616|Ein Bauer, der drüben ankommt, wird eine Dame. Meine Schwägerin sagt das auch von sich.
+617|Gärtner
+618|Stell deine Bauern nebeneinander, dann bewachen sie die Felder vor sich gegenseitig.
+619|Diese Blume heißt en passant. Man muss sie sofort pflücken oder gar nicht.
+620|„Tag 4. Die Brücke knarrte, als ich drüberging. Ich gehe nicht mehr über Brücken. Ich gehe jetzt dahinter.“
+621|Torwächterin
+622|Halt! Wer da? Geradeaus oder zur Seite?
+623|Ein Turm ist stark. Zwei Türme auf einer Linie sind ein Problem. Für die anderen.
+624|Maurer
+625|Ich baue nur gerade Mauern. Die schiefen sind für den Tempel.
+626|Lass deinem König ein Fensterchen. Ein Bauernzug, und er bekommt immer Luft.
+627|„Tag 9. Zwei Türme gesehen. Sie mich nicht, weil ein Bauer dazwischenstand. Bauern geben prima Mauern ab.“
+628|Stallknecht
+629|Mein Pferd geht nie geradeaus. Unseretwegen haben drei Briefträger gekündigt.
+630|Ein Springer am Rand sieht wenige Felder. Im Zentrum sieht er acht.
+631|Bote
+632|Ich habe eine dringende Nachricht! Ich weiß nur nicht mehr, für wen.
+633|Greif zwei Figuren zugleich an, und nur eine kann entkommen.
+634|„Tag 15. Ein weißes Pferd hat mich angesehen. Es sagte nichts. Aber es sagte es in L-Form.“
+635|Tempelwächter
+636|Seit vierzig Jahren gehe ich schräg. Meine Hüfte hat dazu eine Meinung.
+637|Ein Läufer sieht das halbe Brett. Zwei Läufer sehen alles.
+638|Lehrling
+639|Eine gefesselte Figur ist noch da, aber oft deckt sie nichts mehr.
+640|Ich muss den Boden wischen. Nur die dunklen Fliesen, sagt er.
+641|„Tag 22. Im Tempel nach dem Ausgang gefragt. Sie zeigten schräg. Ich bin jetzt in der Küche.“
+642|Alter Kammerherr
+643|Zu meiner Zeit blieb die Dame zehn Züge lang zu Hause. Und der Kaffee war besser.
+644|Rochiere früh. Dein König mag keine Zugluft.
+645|Hoflieferant
+646|Ich tausche dir einen Läufer gegen einen Turm! Nein? Schlau. Das ist ein schlechtes Geschäft.
+647|Dame neun, Turm fünf, Läufer und Springer drei, Bauer eins. Mehr muss man im Geschäftsleben nicht wissen.
+648|„Tag 30. Die Königin fragte, ob ich tanzen kann. Ich sagte: in alle Richtungen. Das war gelogen.“
+649|Andenkenverkäufer
+650|Drachenzähne! Echt! Die Drachendame hat sie selbst zurückverlangt.
+651|Du siehst einen guten Zug? Such einen besseren. Die Drachendame macht das auch.
+652|Drachenwächter
+653|Ich bewache die Drachendame. Oder sie bewacht mich. In meinem Vertrag steht das nicht.
+654|Erst die Schachs, dann das Schlagen, dann die Drohungen. In der Reihenfolge wirst du nicht gegrillt.
+655|„Tag 41. Die Drachendame kann gleichzeitig nach links und rechts schauen. Ich kann gleichzeitig stolpern und hinfallen. Remis.“
+656|Kräuterfrau
+657|Hier wächst Reue. Sehr gesund, wenn man daraus lernt.
+658|Kann dein Gegner nicht ziehen und steht NICHT im Schach, ist es Patt. Remis. Schade um die Dame.
+659|Verirrter Kurier
+660|Seit einer Woche suche ich den Ausgang. Das ist kein Fehler. Das ist Tradition.
+661|Zweimal derselbe Fehler ist Pech. Dreimal ist ein Hobby.
+662|„Tag 58. Im Sumpf einen Stiefel verloren. Den anderen hinterhergeworfen, dann sind sie wenigstens zusammen.“
+663|Alter Ratgeber
+664|Ich diente sieben Königen. Alle gingen immer nur ein Feld. Sehr ermüdend.
+665|Hast du die Opposition, muss der andere König ausweichen. Das nennt man Manieren.
+666|Fährmann
+667|Es gibt eine Brücke, aber mit einer Brücke plaudert keiner.
+668|Der König vor den Bauern. Nie dahinter. Sonst schiebst du bloß.
+669|„Tag 71. Ein König grüßte mich. Ich grüßte zurück. Dann musste er ziehen. Zugzwang, sagte er und sah sehr traurig aus.“
+670|Turmwache
+671|Jeden Abend übt er sein drohendes Lachen. Es klingt wie eine Tür.
+672|Er verliert nicht gern. Aber er verliert anständig.
+673|Kerzenmacher
+674|Hundertzwölf Kerzen am Tag. „Stimmung“ nennt er das.
+675|Du liegst vorn? Tausch Figuren. Du liegst zurück? Behalt sie.
+676|„Tag 80. Dieses Tagebuch gehört niemandem. Schon gar nicht einem Verwalter mit einer Feder am Hut. Ende.“
+677|Balduin
+678|Walter
+679|Adelheid
+680|Gawan
+681|Ambrosius
+682|Eleonore
+683|Till
+684|Der Schwarze Ritter
+685|Das Lebende Schachbrett
+686|Lebendes Brett
+687|Du bist die Figur. Hol dir die Juwelen, bleib den steinernen Wachen aus den Augen und erreich das Tor. Dreißig Bretter, je drei Sterne.
+688|Juwelen
+689|Züge:
+690|möglich in
+691|Nimm alle Juwelen und geh zum Tor. Steh nie auf einem Feld, auf dem dich eine Wache schlagen kann.
+692|Bewachte Felder
+693|Von hier aus klappt es nicht mehr. Nimm einen Zug zurück oder fang neu an.
+694|Probier N.
+695|Gesehen! N auf M hätte dich schlagen können.
+696|Ein Turm bewacht seine ganze Linie und Reihe, bis etwas im Weg steht.
+697|Ein Läufer bewacht seine Diagonalen, bis etwas im Weg steht.
+698|Eine Dame schaut gerade und schräg, so weit sie kann.
+699|Ein Springer springt im L und schaut über alles hinweg.
+700|Ein König bewacht die acht Felder um sich herum.
+701|Ein Bauer schlägt schräg nach vorn, also auf dich zu.
+702|Zauberei! Du ziehst jetzt wie diese Figur: N.
+703|Geschlagen! Eine Wache, die niemand deckt, darfst du nehmen.
+704|Ein Juwel! Weiter.
+705|Alle Juwelen! Das Tor geht auf.
+706|Geschafft! Ohne Hilfe oder ohne gesehen zu werden gibt es mehr Sterne.
+707|Stark! Noch etwas kürzer und ungesehen, und du hast drei Sterne.
+708|Perfekt! Niemand hat dich gesehen.
+709|Zurück ins Reich
+710|Nächste Aufgabe
+711|Sprich mit: 
+712|Fordere heraus: 
+713|Hinlaufen
+714|Schatztruhe öffnen
+715|Seite noch mal lesen
+716|Das Schloss ist ein Schachrätsel. Lös es, und die Truhe geht auf.
+717|Klick! Die Truhe geht auf. Drin liegt eine Seite aus einem Tagebuch.
+718|Tagebuchseiten
+719|Jedes Gebiet versteckt eine Seite in einer Schatztruhe.
+720|Zurück zur Karte
+721|Tippe oder klick zum Laufen, oder nimm die Pfeiltasten. Reden: Leertaste oder der Knopf.
+722|Ohne Herumlaufen spielen
+723|Im Reich herumlaufen
+724|Die begehbare Welt startet hier nicht. Du kannst einfach ohne sie weiterspielen.
+725|Erkunden
+726|Wer bist du?
+727|Knappe mit kurzen Haaren
+728|Knappin mit Pferdeschwanz
+729|Dieses Gebiet ist wiederhergestellt. Schau dich ruhig um.
+730|Das Reich erwacht…
+731|Die steinerne Königin? Aber der erzähle ich doch alles! Ich dachte, sie hört so gut zu!
+732|Sie steht tatsächlich ein Feld zu weit links. Ich fand das gleich so dreist.
+733|Endlich. Ich habe mich gefragt, ob ihr je jemanden verdächtigt, der nichts sagt.
+734|Du hast sieben Unschuldige nicht beschuldigt. Das ist schwerer, als einen Schuldigen zu finden. Wir stellen sie in den Garten. Dort kann man höchstens den Amseln etwas verraten.
+735|Rätsel
+736|Das Rätsel des Flüsterers
+737|Jemand bei Hofe flüstert dem Schwarzen Ritter jedes Geheimnis zu. In jedem Gebiet, das du abschließt, liegt eine Spur. Lös sie, lies den Beweis und streich, wer es nicht gewesen sein kann.
+738|Spuren
+739|Untersuchen
+740|Schließ zuerst ab: N.
+741|Verdächtige
+742|Tippe auf Verdächtige, um sie zu streichen.
+743|Noch N zu finden, bevor du jemanden beschuldigen kannst.
+744|Streich alle außer dem Schuldigen.
+745|Ich klage an: N!
+746|die steinerne Königin
+747|Das kann nicht sein. Lies das noch mal:
+748|Gelöst: Es war die steinerne Königin.
+749|Es gibt eine neue Spur
+750|Beweis
+751|Ein Zettel, unter meinem Thron! Alles, was ich gestern Abend im Ballsaal gesagt habe, steht drauf. Und darunter: „Für meinen Herrn im Turm. Der Flüsterer.“
+752|Auf der Rückseite ist ein Brett. Der weiße König steht im Schach. Welche schwarze Figur gibt es?
+753|Schau bei jeder schwarzen Figur, ob etwas im Weg steht. Einer Figur ist das egal.
+754|Der Springer auf e2. Die Dame stößt auf f2, der Turm auf f1.
+755|Der Zettel kam um Mitternacht. Da spielte der König gerade Schach mit zwei Wachen. Er verlor gegen beide, vor Zeugen.
+756|Jemand ist letzte Nacht quer durch meinen Lehm gelaufen. Finde heraus, woher er kam, dann weißt du, wer es war. Bei Kühen klappt das.
+757|Der Bauer auf c3 hat unterwegs etwas geschlagen. Auf welchem Feld ist er gestartet?
+758|Jeder Bauer beginnt auf der zweiten Reihe. Welcher Platz ist dort leer?
+759|Auf b2. Alle anderen Bauern stehen noch zu Hause, und ein Bauer wechselt die Linie nur durch Schlagen.
+760|Der Fußabdruck im Ballsaal ist knochentrocken und viereckig. Walter hinterlässt überall Lehm, sogar an Decken.
+761|Drei Wachen, drei Geschichten. Eine lügt. Ich würde alle drei kopfüber halten, aber du hast bestimmt eine bessere Methode.
+762|„Der Turm auf h8 greift die Dame auf h2 an.“
+763|„Der Turm auf a1 hat freie Sicht bis a8.“
+764|„Der Turm auf e1 gibt Schach.“
+765|Wer lügt?
+766|Folge der Linie jedes Turms mit dem Finger, bis etwas kommt.
+767|Der Erste. Der Bauer auf h5 steht dazwischen.
+768|Um Mitternacht hörte die ganze Feste Hammerschläge. Adelheid reparierte eine Brücke, die nicht kaputt war. Das dauerte bis zum Morgen.
+769|Ich bin den Spuren eines Springers gefolgt! Drei Sprünge ab g1! Dann hab ich mich verzählt! Oder das Pferd! Einer von uns!
+770|Der Springer sprang genau dreimal. Auf welchem Feld kann er jetzt NICHT stehen?
+771|Ein Springer wechselt mit jedem Sprung die Farbe. Auf welcher Farbe steht er nach drei Sprüngen?
+772|d4. Er startete auf einem dunklen Feld, steht nach drei Sprüngen also auf einem hellen. d4 ist dunkel.
+773|Niemand hörte den Flüsterer kommen oder gehen. Gawan ist noch nie irgendwo angekommen, ohne es anzukündigen.
+774|Einer dieser Läufer lügt mit dem ganzen Körper. Er steht, wo er nie hingekommen sein kann.
+775|Welcher Läufer kann hier unmöglich stehen?
+776|Ein Läufer muss erst aus dem Haus. Steht seine Tür überhaupt offen?
+777|Der auf g5. Er kam von c1, aber die Bauern auf b2 und d2 haben noch nicht gezogen. Er konnte nie hinaus.
+778|Die Worte sind nicht geschrieben, sondern mit etwas sehr Hartem ins Papier gekratzt. Ambrosius schreibt mit Gänsekiel, und seine Hand zittert.
+779|Zwei Figuren geben gleichzeitig Schach. Das passiert nie einfach so. Sag mir, was gerade geschehen ist, und sag es ordentlich.
+780|Die Dame und der Springer auf f6 geben beide Schach. Von welchem Feld kam der Springer?
+781|Vor diesem Zug stand der König noch nicht im Schach. Der Springer war also im Weg.
+782|Von e4. Dort stand er zwischen Dame und König. Er sprang weg, und dann gaben beide Schach.
+783|Um Mitternacht tanzte Eleonore den letzten Walzer. Doch ein Koch schwört, dass sie im selben Moment stocksteif in der Ecke stand. Zwei Königinnen also.
+784|Drei Dragoner der Drachendame! Einer hat gelogen! Ich fragte, welcher, und alle zeigten auf mich!
+785|„Der Läufer auf c8 kann den Läufer auf g5 schlagen.“
+786|„Der Springer auf c6 darf nicht ziehen.“
+787|„Geht der Springer von f6 weg, fällt die Dame.“
+788|Zwei Springer sind gefesselt. Und ein Läufer bleibt immer auf seiner Farbe.
+789|Der Erste. Der Läufer auf c8 läuft über helle Felder, und g5 ist dunkel.
+790|Im Boden des Ballsaals sind tiefe Kratzer, gerade und schräg. Etwas unglaublich Schweres hat sich dort bewegt.
+791|Im Nebel sieht man Dinge, die es nicht geben kann. Eine Figur auf diesem Brett existiert nicht. Ich habe sie gegrüßt, zur Sicherheit.
+792|Welche Figur kann hier niemals stehen?
+793|Alle Bauern laufen vorwärts. Gibt es einen, der nirgendwo hergekommen sein kann?
+794|Der weiße Bauer auf b1. Weiße Bauern beginnen auf der zweiten Reihe und gehen nie zurück. Der schwarze Bauer auf d2 ist echt, und gefährlich.
+795|Till steckte in jener Nacht im Schlamm fest und zählte Eulen, um wach zu bleiben. Den Ballsaal hat er auch mal gezählt: tagsüber acht Statuen, um Mitternacht sieben.
+796|Der Schuldige sitzt fast in der Falle. Eine Tür steht noch offen. Wer sie findet, findet auch den Rest.
+797|Der schwarze König steht im Schach. Auf welches Feld kann er noch fliehen?
+798|Streich, was die Dame bewacht, was der Turm bewacht und wo sein eigener Bauer steht.
+799|Nach f8. Der Turm bewacht d7 und d8, die Dame e7, und auf f7 steht sein eigener Bauer.
+800|Auf dem Zettel liegt eine dünne graue Schicht. Keine Asche, kein Mehl. Steinstaub.
+801|König. Hätte sich selbst verraten müssen. Schläft schlecht.
+802|Bauer. Überall bekannt, vor allem wegen seiner Stiefel.
+803|Schmiedin. Kann alles, nur nicht leise.
+804|Ritter. Hat noch nie ein Geheimnis länger als einen Satz behalten.
+805|Abt. Spricht in Rätseln, schreibt mit Tinte.
+806|Königin. Weiß alles. Sagt das auch.
+807|Landstreicher. Fast jeden Tag fast aller Dinge verdächtigt.
+808|Die steinerne Königin. Steht seit hundert Jahren im Ballsaal. Sagt nichts.
+809|Ah, da bist du ja endlich. Man sagte mir, du kommst uns helfen. Kannst du eigentlich Schach spielen?
+810|Ich kenne einige Figuren
+811|Ich kann eine Partie spielen
+812|Ich will eine Herausforderung
+813|Ausgezeichnet. Dann gibt es wenigstens keine schlechten Gewohnheiten abzulegen.
+814|Gut. Die übrigen Figuren stelle ich dir unterwegs vor.
+815|Dann überspringe ich den Vortrag über Bauern. Sie werden erleichtert sein.
+816|So höre ich das gern. Der Schwarze Ritter leider auch.
+817|Heute gewinnt keiner. Noch eine Übung, dann versuchen wir es wieder.
+818|Auch Ritter stolpern. Das hier ist der Kerker. Der Ausgang ist nah: Wir üben eine Sache und gehen zurück.
+819|Schau in Ruhe hin. Zwei Stellungen, und du bist wieder draußen.
+820|Zurück am Tor. Willst du eine Revanche, oder bringen wir das gemeinsam zu Ende? Die Geschichte geht so oder so weiter.
+821|Fang mit dieser Figur an.
+822|Lass dir Zeit. Hier läuft keine Uhr.
+823|Schau zuerst, was dein Gegner droht.
+824|Erst schauen, dann ziehen.
+825|Du siehst es gleich. Ganz sicher.
+826|Autsch.
+827|Die Figur hätte ich noch gebraucht!
+828|Das läuft nicht nach Plan.
+829|Hm. Gut gesehen.
+830|Ha! Hab dich!
+831|Das läuft gut. Für mich, meine ich.
+832|Hast du das kommen sehen?
+833|Vorsicht, ich bin in Fahrt!
+834|Interessant…
+835|Spannend, nicht?
+836|Darüber muss ich nachdenken.
+837|Du bist dran. Ich warte.
+838|Schöne Stellung.

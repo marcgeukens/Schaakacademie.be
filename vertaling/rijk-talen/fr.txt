@@ -1,0 +1,840 @@
+9999|Cyrano
+0|Château royal
+1|Échiquier, tours de jeu, pion, roi et tour
+2|L’Échiquier royal est incomplet. La tour a disparu, et personne ne sait où elle est.
+3|Ce n’est pas moi ! Un intendant ne vole pas, il range. Regarde : trois biscuits et une carte, c’est tout.
+4|Cette carte nous sera utile. D’abord, suivons la piste.
+5|La carte est divisée en cases, comme un échiquier. Les lettres vont de gauche à droite, les chiffres de bas en haut.
+6|Touche d’abord a1, puis h8.
+7|Cherche la lettre en bas et le chiffre à gauche.
+8|Je garde cette porte. Il y a une couleur qui commence toujours. Laquelle, déjà ?
+9|Quelle couleur commence une partie d’échecs ?
+10|Les Blancs
+11|Les Noirs
+12|Les Blancs commencent toujours. Ensuite, chacun joue à son tour, un coup à la fois.
+13|Pense à la couleur de la neige.
+14|Ce pion doit traverser le pont. Il est encore sur sa case de départ : il peut donc avancer d’une ou deux cases.
+15|Avance le pion de e2 en e4.
+16|Depuis sa case de départ, un pion peut avancer de deux cases si les deux sont libres.
+17|Touche le pion et compte deux cases devant lui.
+18|Le roi marche avec dignité : une case à la fois, dans toutes les directions. Se presser, il trouve cela inconvenant.
+19|Amène le roi en b2.
+20|Le roi avance d’une case, en diagonale aussi. Il ne va jamais sur une case où il pourrait être pris.
+21|b2 touche la case du roi en diagonale.
+22|La tour voyage en ligne droite, aussi loin qu’elle veut. C’est exactement la route qu’a prise notre tour disparue.
+23|Déplace la tour en a7.
+24|La tour avance, recule ou va de côté autant qu’elle veut, tant que rien ne bloque la route.
+25|a7 est sur la même colonne que a1.
+26|Il y a un pion noir devant la porte. Il ne bouge pas. J’ai pourtant demandé gentiment.
+27|Prends le pion noir en a5.
+28|On prend une pièce en allant sur sa case. On ne peut pas sauter par-dessus.
+29|Pose ta tour sur la case du pion.
+30|Quand tu attaques le roi, il est en échec. L’adversaire doit réagir tout de suite.
+31|Fais échec : déplace la tour en h7.
+32|La tour attaque le roi. Mais attention : ici elle n’est pas protégée, le roi peut la prendre. Un échec n’est pas toujours un bon coup.
+33|Fais glisser la tour tout à droite.
+34|Tu te débrouilles déjà bien ! On joue ? Je connais trois jeux. J’en ai gagné deux. Contre moi-même.
+35|Chercheur de cases
+36|Des trésors sont cachés sous les cases de la bibliothèque. Rien ne presse.
+37|Trouve c3, f6, puis b7.
+38|D’abord la lettre, ensuite le chiffre.
+39|Le jardin derrière le château est un immense échiquier. Les tours de pierre ne dorment jamais, alors reste hors de leurs lignes.
+40|La route de la porte
+41|Toutes les lanternes doivent s’allumer. La tour ne voyage qu’en ligne droite.
+42|Fais passer la tour par d4, h4 et h7.
+43|D’abord tout droit, puis à droite, puis encore tout droit.
+44|Chasse au trésor
+45|Prends tous les pions noirs. Ils ne sont pas fâchés. Ce sont des comédiens.
+46|Prends les trois pions avec ta tour.
+47|Commence par le pion juste devant ta tour.
+48|Tu sais déjà jouer, alors je saute les explications. Montre aux gardes ce que tu vaux.
+49|Regarde, le roi noir est enfermé derrière ses propres pions. Il n’aurait pas dû.
+50|Fais échec et mat avec la tour.
+51|Le roi est en échec et ne peut pas s’enfuir : ses propres pions le bloquent. C’est échec et mat.
+52|Place la tour sur la même rangée que le roi.
+53|J’ai la clé de la porte ! Elle est à toi si tu me bats. Ou si tu m’expliques comment marche une clé.
+54|Avant chaque coup, demande-toi : mon roi est-il en sécurité, et que menace l’adversaire ?
+55|Baudouin s’incline si bas que son chapeau tombe dans la fontaine. Tu as gagné la clé à la loyale.
+56|Même les chevaliers trébuchent. La sortie est toute proche.
+57|Amène la tour à la sortie, en d4.
+58|Tout droit, et te revoilà dehors.
+59|d4 est juste devant la tour.
+60|La tour a retrouvé sa place. D’après Baudouin, elle était dans le placard à biscuits depuis le début.
+61|Pays des Pions
+62|Prendre, promouvoir, en passant et pions passés
+63|Le pont est cassé ! Les paysans ne peuvent plus aller au village et la soupe refroidit !
+64|Un pion ne peut pas revenir s’il a oublié quelque chose ?
+65|Jamais. C’est pourquoi un bon pion réfléchit avant de partir.
+66|Le pion marche tout droit mais prend en diagonale. Lui aussi trouve ça bizarre.
+67|Prends le pion noir en d5.
+68|Un pion prend une case en diagonale vers l’avant.
+69|Une case en diagonale vers l’avant.
+70|Deux pions se retrouvent nez à nez sur le pont. Aucun ne dit bonjour.
+71|Le pion blanc peut-il avancer maintenant ?
+72|Non, il est bloqué
+73|Oui, il prend tout droit
+74|Oui, il saute par-dessus
+75|Un pion ne prend pas tout droit et ne saute pas. Cela s’appelle un blocage.
+76|Comment prend un pion, déjà ?
+77|Slalom
+78|Slalom ! Prends à gauche et à droite jusqu’à l’autre côté !
+79|Prends les trois pions avec un seul pion.
+80|Commence par c3.
+81|Un pion est passé quand aucun pion adverse ne peut plus l’arrêter ni le prendre.
+82|Touche le pion passé des Blancs.
+83|Il n’y a pas de pion noir sur les colonnes a et b. Ce pion a la voie libre.
+84|Regarde où il n’y a pas de pions noirs.
+85|Les épouvantails sont des pions. Ils frappent en diagonale ; tout droit, ils sont inoffensifs.
+86|Encore un pas ! Une couronne t’attend de l’autre côté !
+87|Transforme le pion en dame.
+88|Sur la dernière rangée, un pion devient dame, tour, fou ou cavalier. On choisit presque toujours la dame.
+89|Avance le pion en a8 et choisis la dame.
+90|Les Noirs viennent de jouer d7-d5 pour filer devant ton pion. Tu peux le prendre comme s’il n’avait avancé que d’une case.
+91|Prends en passant.
+92|Ton pion arrive en d6 et le pion noir disparaît de d5. C’est permis tout de suite seulement, au coup suivant.
+93|Avance ton pion en diagonale en d6.
+94|Le premier arrivé aura de la soupe !
+95|Compte combien de coups il reste à chaque pion. Un pion passé court le plus vite.
+96|Gauthier danse sur le pont. Prudemment, car c’est lui qui l’a construit.
+97|Le pont est réparé et la soupe est encore tiède. Un grand jour pour le village.
+98|Fort des Tours
+99|Colonnes ouvertes, tours en équipe et mat de l’escalier
+100|Deux tours de guet, et elles ne se voient même pas. Qui a dessiné ça ?
+101|Les tours adorent les colonnes ouvertes. Bouche-leur la vue et elles deviennent des statues hors de prix.
+102|Une colonne ouverte est une colonne sans pions. De là, la tour voit tout l’échiquier.
+103|Place ta tour sur une colonne ouverte.
+104|Il n’y a aucun pion sur les colonnes d et e. De là, ta tour menace même mat sur la dernière rangée.
+105|Cherche une colonne sans pions.
+106|La ronde
+107|La ronde de la garde. Quatre coups, pas un pas de plus.
+108|Prends les quatre pions en quatre coups.
+109|Commence par le pion a5.
+110|Une tour garde la septième rangée. L’autre porte le coup final. C’est le mat de l’escalier.
+111|Termine le mat de l’escalier.
+112|La tour a7 retient le roi au bord pendant que l’autre tour fait mat.
+113|Fais échec sur la huitième rangée.
+114|L’armurerie met chaque visiteur à l’épreuve. Maintenant, la tour, c’est toi.
+115|Deux positions. Un coup suffit à chaque fois, si c’est le bon.
+116|Une dame n’élève jamais la voix. Elle place ses tours sur la bonne colonne.
+117|Fais travailler tes tours ensemble : l’une ferme une rangée, l’autre fait échec.
+118|Alix referme son livre d’un coup sec. Ici, c’est une ovation debout.
+119|Une leçon est gravée au mur du cachot : laisse toujours une petite fenêtre à ton roi.
+120|Fais mat sur la dernière rangée.
+121|Les pions noirs enferment leur propre roi.
+122|Joue la tour sur la huitième rangée.
+123|Les deux tours se voient de nouveau. Elles se font signe, autant qu’une tour peut faire signe.
+124|Bois du Cavalier
+125|Le saut du cavalier, les avant-postes et l’attaque double
+126|Bien des chemins traversent cette forêt. Je propose d’abord de tous les noter.
+127|Ou alors, on saute !
+128|Pour une fois, Gauvain a raison. Ne le lui dis pas.
+129|De pierre en pierre
+130|Deux cases tout droit, une sur le côté. Et par-dessus tout le monde !
+131|Fais sauter ton cavalier par c3, e4 et g5.
+132|Depuis b1, tu peux aller directement en c3.
+133|Cueillette de champignons
+134|Cueille tous les champignons ! Ils ressemblent à des pions, alors on les appelle des pions.
+135|Prends les quatre pions en quatre sauts.
+136|Chaque saut prend un pion.
+137|Un avant-poste est une case où ton cavalier est à l’abri : un pion le protège et aucun pion adverse ne peut plus le chasser.
+138|Place ton cavalier sur l’avant-poste.
+139|En d5, ton cavalier est protégé par le pion e4. Les Noirs n’ont plus de pion pour l’attaquer.
+140|Cherche une case protégée par ton pion e4.
+141|Ici, tu deviens un cavalier ! C’est le plus beau jour de ma vie, et ce n’est même pas mon tour !
+142|Deux cibles à la fois ! Un seul cavalier ! C’est pour ça que je me lève le matin !
+143|Attaque le roi et la tour en même temps.
+144|Cela s’appelle une fourchette. Le roi doit bouger, puis tu prends la tour.
+145|Cherche une case d’où le cavalier touche a8 et e8.
+146|Maintenant, sans explication. Trouve la case d’où ton cavalier touche deux pièces.
+147|Moi, j’attaque toujours ! Parfois même la bonne pièce !
+148|Place tes cavaliers au centre. C’est là qu’ils touchent le plus de cases.
+149|Gauvain se tait un instant. C’est la première fois que cela arrive ici.
+150|Le messager est retrouvé. Il n’était pas perdu, il n’arrivait juste pas à aller tout droit.
+151|Temple du Fou
+152|Diagonales, clouages et attaques à la découverte
+153|Dans ce temple, tout le monde marche en diagonale. Celui qui s’entête à aller tout droit finit dans une colonne.
+154|Ambroise parle rarement, mais quand il parle, la soirée y passe.
+155|Ce fou est sur une case claire. Il rêve d’une case foncée.
+156|Pourra-t-il un jour y aller ?
+157|Non, un fou reste toujours sur sa couleur
+158|Oui, en deux coups
+159|Oui, en prenant une pièce
+160|La voisine en diagonale d’une case claire est toujours claire. C’est pourquoi deux fous se complètent si bien.
+161|De quelle couleur est la case qui touche d5 en diagonale ?
+162|Le couloir penché
+163|Trois bougies, trois coups. Le calme est le chemin le plus court.
+164|Prends les trois pions avec ton fou.
+165|Depuis c1, regarde d’abord en haut à droite.
+166|Le plus long couloir du temple va de a1 à h8. De là, on voit tout.
+167|Place ton fou sur la grande diagonale.
+168|Depuis b2, le fou voit tout l’échiquier, jusqu’au roi noir.
+169|Un petit pas suffit.
+170|Si une pièce se trouve entre ton fou et le roi, elle n’a pas le droit de bouger. Coincée, comme un manteau dans une porte.
+171|Cloue le cavalier noir.
+172|Le cavalier ne peut pas bouger, sinon son roi serait en échec. Cela s’appelle un clouage.
+173|Cherche la diagonale où se trouvent le cavalier et le roi.
+174|Dans la salle la plus secrète, on marche en diagonale ou pas du tout.
+175|Parfois, la pièce qui part est moins dangereuse que celle qui reste.
+176|Gagne la dame par un échec à la découverte.
+177|Le fou prend la dame, et la tour derrière lui fait échec.
+178|Que se passe-t-il quand le fou quitte la colonne e ?
+179|Trois questions. Rien ne presse. Le temple est là depuis neuf cents ans.
+180|Jouons. Je ferme les yeux, je vois mieux ainsi.
+181|Ne mets pas tes pions sur la couleur de ton fou. Il se gênerait lui-même.
+182|Ambroise ouvre un œil. « Ah », dit-il. Il n’existe pas de plus grand compliment.
+183|Les portes du temple s’ouvrent. En diagonale, bien sûr.
+184|Cour de la Dame
+185|Développement, roque et sécurité de la dame
+186|Je vais régler ça moi-même. Tout. En même temps.
+187|Au bout de deux coups, Sa Majesté est au milieu de l’échiquier et se demande pourquoi tout le monde l’attaque.
+188|D’abord, ma place à la cour. La dame blanche commence sur sa propre couleur.
+189|Touche la case de départ de la dame blanche.
+190|La dame blanche est en d1, une case claire. La dame noire est en d8, une case foncée.
+191|Quelle case est encore vide ?
+192|Les lettres de la cour sont courtes. « Cf3 » veut dire : le cavalier va en f3. Sans lettre, c’est un pion.
+193|Joue Cf3.
+194|Un cavalier vers le centre, c’est un excellent premier coup : il participe tout de suite.
+195|Quel cavalier peut aller en f3 ?
+196|Me voici, après deux coups. Magnifique, n’est-ce pas ?
+197|Pourquoi est-ce souvent une mauvaise idée ?
+198|Les Noirs attaquent la dame et se développent en gagnant du temps
+199|La dame n’a pas encore le droit de bouger
+200|Les Blancs sont mat tout de suite
+201|Par exemple Cc6 et Cf6 : les Noirs sortent leurs pièces pendant que ta dame doit fuir.
+202|Que se passe-t-il si les Noirs jouent un cavalier en f6 ?
+203|Une fois par partie, le roi peut avancer de deux cases. La tour saute alors par-dessus lui. C’est le roque.
+204|Roque : déplace le roi en g1.
+205|Ton roi est à l’abri derrière ses pions et ta tour est entrée dans le jeu.
+206|Déplace le roi de deux cases vers la droite.
+207|Mon double de pierre garde la salle de bal. Elle voit tout. Presque.
+208|Quelqu’un attaque un membre de ma cour. Fais quelque chose. Poliment, mais vite.
+209|Regarde toujours ce qui est gratuit. Et si c’est vraiment gratuit.
+210|Dix coups. Montre-moi comment une cour doit travailler ensemble.
+211|Centre, cavaliers, fous, roque. Et laisse la dame un moment à la maison.
+212|Aliénor hoche la tête. Elle vient de découvrir qu’elle a toute une cour.
+213|Désormais, la reine laisse aussi jouer les autres. La cour respire.
+214|Mont du Dragon
+215|Combinaisons : l’enfilade, l’échange et le mat en deux
+216|Le dragon voit tout à la fois. Roi, dame, tour. Et ce que tu as mangé ce matin.
+217|Donc il y a une chance qu’il ne nous voie PAS ?
+218|Non. Alors d’abord on regarde, ensuite on saute. Gauthier, derrière moi.
+219|Dans une enfilade, la pièce la plus précieuse est devant. Elle doit partir, et tu prends ce qui est derrière.
+220|Gagne la dame par une enfilade.
+221|Le roi est en échec et doit quitter la colonne e. Ta tour prend alors la dame en e8.
+222|Le roi et la dame sont sur la même colonne.
+223|Quand tu as l’avantage, les échanges sont tes amis. Moins il y a de pièces, plus ton avance pèse.
+224|Échange les dames.
+225|Après l’échange, tu as une tour et les Noirs n’ont rien. Ici, c’est même décisif tout de suite : ils ne peuvent plus défendre la dernière rangée.
+226|Ta dame et celle des Noirs sont face à face.
+227|Je ne te dis plus quoi chercher. Le dragon non plus.
+228|Les colonnes de ce chemin te transforment. Ne demande pas comment. Demande quand.
+229|Calcule un coup plus loin. Échecs, prises, menaces : dans cet ordre.
+230|Et maintenant, le vrai dragon. Cherche d’abord tous les échecs, puis tout ce que tu peux prendre.
+231|Je combats comme un dragon. Il me manque juste les ailes. Et le feu.
+232|À chaque tour, regarde d’abord les échecs, puis les prises, puis les menaces.
+233|Gauvain salue. La dragonne ferme un œil. C’est sa façon d’applaudir.
+234|La dragonne te laisse passer. Elle demande quand même si Gauthier veut rester. Comme palefrenier.
+235|Marais des Erreurs
+236|Pat ou mat, et une nouvelle chance pour ce que tu as manqué
+237|Mon adversaire ne pouvait plus bouger, donc j’ai gagné ! Quatorze fois déjà !
+238|C’était quatorze fois pat, mon cher Timothée. Quatorze nulles.
+239|… Ah.
+240|Regarde ! Je l’ai fait comme ça !
+241|Aux Noirs de jouer. Qu’est-ce que c’est ?
+242|Pat : partie nulle
+243|Échec et mat : les Blancs gagnent
+244|Le roi n’est pas en échec mais ne peut aller nulle part. C’est pat, donc partie nulle.
+245|Le roi noir est-il attaqué en ce moment ?
+246|Et celle-ci ? Une seule case a changé.
+247|Cette fois, le roi est en échec et ne peut pas s’enfuir. La dame est protégée par son roi. C’est mat.
+248|Ces gardes tournent en rond. Je les ai comptés. Trois fois. À chaque fois, un autre nombre.
+249|Cette fois, pour de bon ! Pas de pat ! Je retiens mon souffle !
+250|Fais mat, pas pat.
+251|Mat, avec l’appui de ton roi. Ainsi, l’adversaire ne peut pas se sauver par un pat.
+252|Pose la dame juste devant le roi, protégée par ton propre roi.
+253|Dans ce marais, tout ce que tu as manqué remonte à la surface. Ce n’est pas une punition. C’est une deuxième chance.
+254|Il ne me reste qu’une pièce. Mais je suis un as de l’évasion !
+255|Enferme le roi, rapproche le tien, et laisse-lui toujours un coup jusqu’au mat.
+256|Timothée lance son parchemin en l’air. Il a plus appris aujourd’hui qu’en un mois.
+257|Le marais s’éclaircit. Timothée s’entraîne maintenant à mater. Quatorze fois par jour.
+258|Vallée des Rois
+259|Opposition, percée et promotion en finale
+260|C’est ici que les rois viennent se promener quand tous les autres sont rentrés. Les étoiles aiment regarder.
+261|En finale, le roi n’est plus un monsieur craintif. C’est un attaquant.
+262|Laisse le roi ouvrir la marche, le pion suivra.
+263|Place ton roi devant ton pion, le plus loin possible.
+264|Ton roi dégage la route. Le roi noir ne peut plus arrêter le pion.
+265|Avance avec le roi, pas avec le pion.
+266|Deux rois, une case entre eux. Celui qui doit jouer cède le passage.
+267|Prends l’opposition.
+268|Les rois sont face à face et c’est aux Noirs de jouer. Voilà comment on passe.
+269|Place-toi juste en face du roi noir.
+270|Parfois, attendre est le coup le plus fort. Ici, ne fonce pas vers le pion.
+271|Trouve le seul coup de roi gagnant.
+272|Après Rd4, tu joues Rf5 et les Noirs doivent lâcher le pion. Si tu vas tout de suite en f5, les Noirs jouent Rd4 et c’est toi qui dois lâcher.
+273|Approche-toi, mais pas juste à côté de ton propre pion.
+274|Deux rois ne sont jamais côte à côte. Garde tes distances, même avec un roi de pierre.
+275|Trois pions contre trois. Personne n’a de pion passé. Pas encore.
+276|Fais la percée.
+277|Si les Noirs prennent avec le pion c, tu joues a6. S’ils prennent avec le pion a, tu joues c6. Il y en a toujours un qui passe.
+278|Sacrifie le pion du milieu.
+279|Trois pions, trois vœux. Choisis bien tes cases.
+280|Traverse la rivière. Je ne t’aiderai pas. Les étoiles seraient vexées.
+281|D’abord le roi, et prends l’opposition. Le pion n’avance qu’après.
+282|Ambroise sourit. Quelque part, une étoile tombe, juste au bon moment.
+283|La vallée est redevenue silencieuse. À l’horizon, il reste une tour. Une lumière brûle à l’intérieur.
+284|Tour noire
+285|Cinq portes et une partie complète
+286|J’ai mis la dernière clé en lieu sûr. Le royaume est en sécurité tant que personne ne joue de coups irréfléchis.
+287|Un royaume où personne ne bouge n’est pas un royaume. C’est un tableau.
+288|Prouve-le. Quatre portes. Ensuite, moi.
+289|La première porte : la défense. Qui ne protège rien perd tout.
+290|La deuxième porte : la tactique. Un seul coup gagne.
+291|Ma cour intérieure. Personne ne l’a jamais traversée sans être vu. Même pas moi.
+292|La troisième porte : le calcul. Ici, un coup d’avance ne suffit pas.
+293|La quatrième porte : la patience. Arrête ce pion.
+294|Trouve le seul coup qui tient la nulle.
+295|Tout droit en arrière. Ainsi, tu pourras prendre l’opposition où que le roi blanc aille.
+296|Recule tout droit, pas de côté.
+297|Pas de course de pions. Pas de demi-mesures. Une partie entière. Incline-toi, et commence.
+298|Développe-toi, roque, et demande-toi à chaque coup ce qu’il veut. Il est fort, mais il est pressé.
+299|« Je croyais que la force comptait plus que tout. Tu m’as rappelé la patience. Le royaume est à toi, chevalier des échecs. »
+300|L’Échiquier royal est de nouveau complet. Les portes sont ouvertes, la soupe est chaude, et le Chevalier noir apprend à danser. Mal.
+301|trouver les cases
+302|qui commence
+303|le coup de pion
+304|prendre avec un pion
+305|la prise en passant
+306|la promotion
+307|le blocage
+308|le pion passé
+309|la route du pion
+310|le coup de roi
+311|le coup de tour
+312|prendre
+313|faire échec
+314|la colonne ouverte
+315|la route de la tour
+316|le mat de l’escalier
+317|la route du cavalier
+318|le saut du cavalier
+319|l’avant-poste
+320|l’attaque double
+321|la route du fou
+322|la couleur du fou
+323|la grande diagonale
+324|le clouage
+325|l’attaque à la découverte
+326|la position de départ
+327|lire les coups
+328|le roque
+329|les principes d’ouverture
+330|défendre
+331|les pièces non protégées
+332|l’enfilade
+333|le bon échange
+334|mat en un
+335|mat en deux
+336|les combinaisons gagnantes
+337|le mat du couloir
+338|l’enquête sur l’échiquier
+339|l’Échiquier vivant
+340|pat et mat
+341|l’opposition
+342|le zugzwang
+343|la percée
+344|les finales
+345|le roi actif
+346|Fer à cheval d’argent
+347|Trouve 3 fourchettes de cavalier sans aide.
+348|Bouclier incassable
+349|Sauve 5 pièces attaquées sans aide.
+350|Couronne perdue
+351|Fais une promotion sans aide au Pays des Pions.
+352|Clé diagonale
+353|Parcours sans aide le couloir penché du Temple du Fou.
+354|Double flèche
+355|Trouve 8 fourchettes de cavalier sans aide.
+356|Clé de Timothée
+357|Montre trois fois à Timothée, sans aide, la différence entre pat et mat.
+358|Livre des ouvertures
+359|Réussis l’épreuve d’ouverture à la Cour de la Dame.
+360|Épée du Chevalier noir
+361|Gagne la dernière partie dans la Tour noire.
+362|Tour d’argent
+363|Fais passer la tour par toutes les lanternes sans aide.
+364|Pion d’or
+365|Réussis sans aide le slalom du Pays des Pions.
+366|Sceau du fou
+367|Réponds sans aide à la question d’Ambroise sur les couleurs.
+368|Sablier
+369|Trouve 2 combinaisons gagnantes sans aide.
+370|Boussole
+371|Termine le Château royal.
+372|Charte royale
+373|Répare le pont du Pays des Pions.
+374|Coupe du portier
+375|Gagne le duel du Château royal.
+376|Gemme bleue
+377|Fais 3 fois mat en un sans aide.
+378|Échiquier du royaume
+379|Mets la dame à sa place sans aide.
+380|Drapeau de trêve
+381|Fais partie nulle dans un duel.
+382|Statue du roi
+383|Laisse ton roi ouvrir la marche dans la Vallée, sans aide.
+384|Pions liés
+385|Trouve sans aide la percée de pions dans la Vallée.
+386|Cheville du pont
+387|Reconnais le pion passé sans aide.
+388|Flèche diagonale
+389|Prends avec un pion sans aide.
+390|Étoile à huit branches
+391|Trouve sans aide la fourchette de Gauvain.
+392|Cavalier d’argent
+393|Réussis sans aide les deux parcours de cavalier de la forêt.
+394|Tour de guet noire
+395|Place ta tour sur une colonne ouverte sans aide.
+396|Lanterne
+397|Fais mat sur la dernière rangée sans aide.
+398|Plume d’or
+399|Lis sans aide un coup dans une lettre de la cour.
+400|Heaume de la cour
+401|Roque sans aide à la Cour de la Dame.
+402|Gantelet de fer
+403|Prends sans aide tous les pions de la chasse au trésor de Baudouin.
+404|Double garde
+405|Fais en sorte que les tours du Fort se voient à nouveau.
+406|Dame du palais
+407|Termine la Cour de la Dame.
+408|Fou d’or
+409|Gagne le duel du Temple du Fou.
+410|Boule de cristal
+411|Trouve 6 fois mat en deux sans aide.
+412|Chaîne d’argent
+413|Trouve 3 clouages sans aide.
+414|Cloche d’alarme
+415|Sauve 2 pièces attaquées sans aide.
+416|Loupe
+417|Gagne 2 pièces non protégées sans aide.
+418|Cible
+419|Trouve 5 combinaisons gagnantes sans aide.
+420|Deux clés
+421|Trouve sans aide l’échec à la découverte du temple.
+422|Gemme rouge
+423|Trouve sans aide l’enfilade du Mont du Dragon.
+424|Lunettes du cavalier
+425|Gagne 6 pièces non protégées sans aide.
+426|Ancre
+427|Place ton cavalier sur un avant-poste sans aide.
+428|Médaillon bleu
+429|Sauve 10 pièces attaquées sans aide.
+430|Carte du royaume
+431|Restaure cinq régions.
+432|Plume d’argent
+433|Prends en passant sans aide.
+434|Disque solaire
+435|Gagne un duel sans indice et sans reprendre un coup.
+436|Croissant de lune
+437|Trouve sans aide le coup tranquille du roi dans la Vallée.
+438|Sceau rouge
+439|Fais 10 fois mat en un sans aide.
+440|Clé des énigmes
+441|Trouve 2 fois mat en deux sans aide.
+442|Balance
+443|Trouve sans aide le bon échange au Mont du Dragon.
+444|Serrure d’argent
+445|Reconnais sans aide le blocage sur le pont.
+446|Torche
+447|Prends l’opposition sans aide.
+448|Longue-vue
+449|Place ton fou sur la grande diagonale sans aide.
+450|Couronne du roi
+451|Termine la Vallée des Rois.
+452|Tour de bronze
+453|Gagne le duel du Fort des Tours.
+454|Dés
+455|Gagne un duel que tu avais perdu ou annulé.
+456|Sablier bleu
+457|Gagne la course de pions de Gauthier.
+458|Bouclier étoilé
+459|Trouve 10 combinaisons gagnantes sans aide.
+460|Clé de la tour
+461|Termine le mat de l’escalier sans aide.
+462|Couronne de laurier
+463|Mate Timothée, sans pat.
+464|Bannière de la vallée
+465|Résous 6 finales sans aide.
+466|Rose des vents
+467|Résous un problème que tu avais manqué, cette fois sans aide.
+468|Rouleau de la chronique
+469|Rejoue une région que tu avais déjà restaurée.
+470|Coupe royale
+471|Restaure les dix régions.
+472|Cavalier d’or
+473|Trouve les 63 autres reliques.
+474|Le royaume de Chesselot
+475|Aventure d’échecs : le royaume de Chesselot
+476|Une aventure d’échecs gratuite avec une carte du monde, dix régions, de vraies parties et 64 reliques. Sans inscription.
+477|Entrer dans le royaume
+478|Continue ton aventure
+479|Les reliques de l’Échiquier royal ont disparu. Traverse dix régions, résous des problèmes d’échecs et défie le Chevalier noir.
+480|Carte
+481|Mon château
+482|Ma chronique
+483|Reliques
+484|Livret de chevalier
+485|Retour à Chesselot
+486|Choisis ta prochaine quête
+487|Terminée
+488|En cours
+489|Prête
+490|Encore fermée
+491|Termine d’abord cette région : 
+492|Rejouer
+493|En route
+494|Continuer
+495|Passer la conversation
+496|Donne-moi un indice
+497|Montrer la solution
+498|Réessayer
+499|Suivant
+500|Recommencer
+501|Correct !
+502|Bien vu !
+503|Exactement !
+504|Bien joué !
+505|Pas encore. Regarde encore une fois, calmement.
+506|Presque. Essaie un autre coup.
+507|Ce n’est pas ça. Prends ton temps.
+508|Résolu sans aide
+509|Résolu avec aide
+510|À toi de jouer
+511|réfléchit…
+512|Échec !
+513|Aux Blancs de jouer
+514|Aux Noirs de jouer
+515|Choisis une pièce
+516|Annuler
+517|Finir avec de l’aide
+518|Au duel
+519|Jouer la revanche
+520|Retour à la carte
+521|Tu as demandé de l’aide dans ce duel. C’est permis.
+522|N coups joués
+523|Coup précédent
+524|Coup suivant
+525|Dernier coup
+526|Mission N sur M
+527|Problème N sur M
+528|Variante d’entraînement : les Noirs ne bougent pas.
+529|Nouvelles reliques
+530|Une nouvelle route s’ouvre : 
+531|Comment l’obtenir ?
+532|Obtenue le 
+533|Encore à découvrir
+534|N trouvées sur 64
+535|S’entraîner
+536|Ton château grandit avec ce que tu apprends vraiment.
+537|Ta chronique est encore vide. Ta première aventure écrira la première page.
+538|Tout ce qui est écrit ici est vraiment arrivé.
+539|On compte ici combien de missions différentes tu as résolues par compétence. Ce n’est pas une note.
+540|Pas encore assez d’éléments
+541|À travailler
+542|En progrès
+543|Autonome
+544|Bien maîtrisé
+545|N sans aide, H avec aide
+546|Enregistré sur cet appareil
+547|Cet appareil ne peut rien enregistrer. Tu peux jouer, mais ton aventure disparaîtra quand tu fermeras la page.
+548|Enregistrer dans un fichier
+549|Ouvrir un fichier
+550|Effacer mon aventure
+551|Effacer toute ton aventure ? C’est définitif.
+552|Oui, tout effacer
+553|Non
+554|Je n’arrive pas à lire ce fichier.
+555|Ton aventure est chargée.
+556|English
+557|Niveau
+558|Jamais joué
+559|Je connais quelques pièces
+560|Je sais jouer une partie
+561|Je veux un défi
+562|Quel est le coup le plus fort ici ?
+563|Que veux-tu travailler ?
+564|Bon entraînement ! N sur M sans aide.
+565|Tu n’as encore rien manqué, alors j’en choisis de nouveaux.
+566|Échec et mat.
+567|Pat.
+568|Plus personne ne peut faire mat.
+569|Trois fois la même position.
+570|Cinquante coups sans prise ni coup de pion.
+571|Le premier pion est arrivé de l’autre côté.
+572|Fais échec et mat à ton adversaire.
+573|Variante d’entraînement : le premier qui obtient une promotion gagne.
+574|Fais la promotion de ton pion sans le perdre.
+575|Joue dix coups : sors trois cavaliers ou fous et ne perds pas de matériel.
+576|Tes pièces sont prêtes et tu n’as rien perdu.
+577|Tu n’as rien perdu, mais trop peu de pièces sont entrées en jeu.
+578|Tu as perdu trop de matériel dans l’ouverture.
+579|Le royaume est à toi
+580|Bibliothèque
+581|Régions restaurées : N
+582|Salle des trophées
+583|Duels gagnés : N
+584|Écuries
+585|Fourchettes et sauts de cavalier : N
+586|Jardin des problèmes
+587|Résolus sans aide : N
+588|Belvédère
+589|Reliques trouvées : N
+590|Salle des banquets
+591|Habitants rencontrés : N
+592|Encore vide
+593|Tu as démasqué le Chuchoteur.
+594|Région restaurée : N.
+595|Région terminée avec aide : N.
+596|Duel gagné : N.
+597|Duel nul : N. Le gardien a hoché la tête poliment.
+598|Duel perdu : N. Le cachot avait des coussins étonnamment confortables.
+599|Relique trouvée : N.
+600|Résolu sans aide pour la première fois : N.
+601|Coffre ouvert, avec une page de journal dedans : N.
+602|Tu es arrivé dans le royaume.
+603|Tu as vaincu le Chevalier noir. Il s’est incliné le premier.
+604|Carte peinte du royaume avec des châteaux, une forêt, un temple, une montagne de feu et une tour sombre
+605|Entre dans le royaume de Chesselot
+606|Nouveau : une aventure d’échecs avec dix régions et 64 reliques
+607|Bibliothécaire
+608|Silence dans la bibliothèque ! Les cavaliers lisent.
+609|Chaque case a un nom : d’abord la lettre, puis le chiffre. Comme une rue et un numéro.
+610|Boulangère
+611|Petits pains tout frais ! Un pion pièce.
+612|Les Blancs commencent toujours. Comme la farine.
+613|« Jour 1. J’ai emprunté la tour pour avoir une meilleure vue. Je la remets demain. » L’écriture est brouillonne et sent le biscuit.
+614|Paysan
+615|Mes pions poussent d’une case par an, vers l’avant. Jamais en arrière.
+616|Un pion qui arrive de l’autre côté devient une dame. Ma belle-sœur dit la même chose d’elle.
+617|Jardinier
+618|Mets tes pions côte à côte et ils garderont les cases devant eux.
+619|Cette fleur s’appelle « en passant ». Il faut la cueillir tout de suite, ou jamais.
+620|« Jour 4. Le pont a grincé quand je l’ai traversé. Je ne marche plus sur les ponts. Je marche derrière. »
+621|Gardienne
+622|Halte ! Qui va là ? Tout droit ou de côté ?
+623|Une tour, c’est fort. Deux tours sur une colonne, c’est un problème. Pour l’autre.
+624|Maçon
+625|Je ne construis que des murs droits. Les penchés, c’est pour le temple.
+626|Laisse une petite fenêtre à ton roi. Un coup de pion, et il pourra toujours respirer.
+627|« Jour 9. J’ai vu deux tours. Elles ne m’ont pas vu, il y avait un pion au milieu. Les pions font de très beaux murs. »
+628|Palefrenier
+629|Mon cheval ne va jamais tout droit. Trois facteurs ont démissionné à cause de nous.
+630|Un cavalier au bord voit peu de cases. Au centre, il en voit huit.
+631|Messager
+632|J’ai un message urgent ! Je ne sais plus pour qui.
+633|Attaque deux pièces à la fois : une seule pourra s’enfuir.
+634|« Jour 15. Un cheval blanc m’a regardé. Il n’a rien dit. Mais il l’a dit en forme de L. »
+635|Gardien du temple
+636|Quarante ans que je marche en diagonale. Ma hanche a son avis là-dessus.
+637|Un fou voit la moitié de l’échiquier. Deux fous voient tout.
+638|Apprenti
+639|Une pièce clouée est toujours là, mais souvent elle ne protège plus rien.
+640|Je dois laver le sol. Seulement les dalles foncées, qu’il a dit.
+641|« Jour 22. Au temple, j’ai demandé la sortie. On m’a montré la diagonale. Je suis maintenant dans la cuisine. »
+642|Vieux chambellan
+643|De mon temps, la dame restait dix coups à la maison. Et le café était meilleur.
+644|Roque tôt. Ton roi n’aime pas les courants d’air.
+645|Fournisseur de la cour
+646|Je t’échange un fou contre une tour ! Non ? Malin. C’était une mauvaise affaire.
+647|Dame neuf, tour cinq, fou et cavalier trois, pion un. En affaires, il ne faut rien savoir de plus.
+648|« Jour 30. La reine m’a demandé si je savais danser. J’ai dit : dans toutes les directions. C’était un mensonge. »
+649|Marchand de souvenirs
+650|Des dents de dragon ! Authentiques ! La dragonne les a réclamées elle-même.
+651|Tu vois un bon coup ? Cherches-en un meilleur. La dragonne le fait.
+652|Gardien de dragon
+653|Je garde la dragonne. Ou la dragonne me garde. Mon contrat ne le précise pas.
+654|D’abord les échecs, puis les prises, puis les menaces. Dans cet ordre, tu ne finiras pas grillé.
+655|« Jour 41. La dragonne regarde à gauche et à droite en même temps. Moi, je trébuche et je tombe en même temps. Match nul. »
+656|Herboriste
+657|Ici pousse le regret. Très sain, si on en tire quelque chose.
+658|Si l’adversaire ne peut pas bouger et n’est PAS en échec, c’est pat. Partie nulle. Quel gâchis de dame.
+659|Coursier égaré
+660|Je cherche la sortie depuis une semaine. Ce n’est pas une erreur. C’est une tradition.
+661|Faire deux fois la même erreur, c’est de la malchance. Trois fois, c’est un passe-temps.
+662|« Jour 58. Perdu une botte dans le marais. J’ai jeté l’autre avec, au moins elles sont ensemble. »
+663|Vieux conseiller
+664|J’ai servi sept rois. Tous marchaient d’une case à la fois. Très fatigant.
+665|Si tu as l’opposition, l’autre roi doit s’écarter. Cela s’appelle les bonnes manières.
+666|Passeur
+667|Il y a un pont, mais personne ne bavarde avec un pont.
+668|Le roi devant le pion. Jamais derrière. Sinon, tu ne fais que pousser.
+669|« Jour 71. Un roi m’a salué. Je l’ai salué. Puis il a dû jouer. Zugzwang, a-t-il dit, l’air très triste. »
+670|Garde de la tour
+671|Chaque soir, il travaille son rire menaçant. On dirait une porte.
+672|Il n’aime pas perdre. Mais il perd avec élégance.
+673|Fabricant de bougies
+674|Cent douze bougies par jour. Il appelle ça « l’ambiance ».
+675|Tu as l’avantage ? Échange des pièces. Tu es en retard ? Garde-les.
+676|« Jour 80. Ce journal n’appartient à personne. Surtout pas à un intendant avec une plume au chapeau. Fin. »
+677|Baudouin
+678|Gauthier
+679|Alix
+680|Gauvain
+681|Ambroise
+682|Aliénor
+683|Timothée
+684|Le Chevalier noir
+685|L’Échiquier vivant
+686|Échiquier vivant
+687|La pièce, c’est toi. Ramasse les gemmes, évite le regard des gardes de pierre et rejoins la porte. Trente échiquiers, trois étoiles chacun.
+688|Gemmes
+689|Coups :
+690|possible en
+691|Ramasse toutes les gemmes et va à la porte. Ne reste jamais sur une case où un garde peut te prendre.
+692|Cases gardées
+693|D’ici, ce n’est plus possible. Reprends un coup ou recommence.
+694|Essaie N.
+695|Repéré ! Pièce qui pouvait te prendre : N, en M.
+696|La tour garde toute sa colonne et toute sa rangée, jusqu’au premier obstacle.
+697|Le fou garde ses diagonales, jusqu’au premier obstacle.
+698|La dame regarde tout droit et en diagonale, aussi loin qu’elle peut.
+699|Le cavalier saute en L et regarde par-dessus tout.
+700|Le roi garde les huit cases autour de lui.
+701|Le pion prend en diagonale vers l’avant, donc vers toi.
+702|Magie ! Tu te déplaces maintenant ainsi : N.
+703|Pris ! Tu peux capturer un garde que personne ne protège.
+704|Une gemme ! Continue.
+705|Toutes les gemmes ! La porte s’ouvre.
+706|Réussi ! Sans aide ou sans te faire repérer, tu gagneras plus d’étoiles.
+707|Bien joué ! Un peu plus court, sans être vu, et tu auras trois étoiles.
+708|Parfait ! Personne ne t’a vu.
+709|Retour au royaume
+710|Prochaine mission
+711|Parle à 
+712|Défie : 
+713|Y aller
+714|Ouvrir le coffre
+715|Relire la page
+716|La serrure est un problème d’échecs. Résous-le et le coffre s’ouvrira.
+717|Clic ! Le coffre s’ouvre. Dedans, une page de journal intime.
+718|Pages du journal
+719|Chaque région cache une page dans un coffre.
+720|Retour à la carte
+721|Touche ou clique pour marcher, ou utilise les flèches. Parler : barre d’espace ou le bouton.
+722|Jouer sans se promener
+723|Se promener dans le royaume
+724|Le monde à parcourir ne démarre pas ici. Tu peux continuer à jouer sans lui.
+725|Explorer
+726|Qui es-tu ?
+727|Écuyer aux cheveux courts
+728|Écuyère à la queue de cheval
+729|Cette région est restaurée. Promène-toi à ton aise.
+730|Le royaume se réveille…
+731|La reine de pierre ? Mais je lui raconte tout ! Je trouvais qu’elle écoutait si bien !
+732|En effet, elle est une case trop à gauche. Je trouvais déjà cela bien effronté.
+733|Enfin. Je me demandais si vous soupçonneriez un jour quelqu’un qui ne dit rien.
+734|Tu n’as pas accusé sept innocents. C’est plus difficile que de trouver un coupable. Nous la mettrons au jardin. Là, il n’y a que les merles à qui raconter des secrets.
+735|Mystère
+736|Le mystère du Chuchoteur
+737|Quelqu’un à la cour chuchote chaque secret au Chevalier noir. Chaque région que tu termines cache un indice. Résous-le, lis la preuve et barre ceux qui ne peuvent pas être coupables.
+738|Indices
+739|Enquêter
+740|À terminer d’abord : N.
+741|Suspects
+742|Touche un suspect pour le barrer.
+743|Encore N à trouver avant de pouvoir accuser quelqu’un.
+744|Barre tout le monde, sauf le coupable.
+745|J’accuse ! Coupable : N
+746|la reine de pierre
+747|Impossible. Relis ceci :
+748|Résolu : c’était la reine de pierre.
+749|Il y a un nouvel indice
+750|Preuve
+751|Un billet, sous mon trône ! Tout ce que j’ai dit hier soir dans la salle de bal est écrit dessus. Et en bas : « Pour mon seigneur de la tour. Le Chuchoteur. »
+752|Au dos, il y a un échiquier. Le roi blanc est en échec. Quelle pièce noire fait échec ?
+753|Pour chaque pièce noire, regarde s’il y a un obstacle. Une pièce s’en moque complètement.
+754|Le cavalier e2. La dame bute sur f2, la tour sur f1.
+755|Le billet a été déposé à minuit. À cette heure-là, le roi jouait aux échecs avec deux gardes. Il a perdu contre les deux, devant témoins.
+756|Cette nuit, quelqu’un a traversé mon argile. Trouve d’où il venait et tu sauras qui c’était. Avec les vaches, ça marche.
+757|Le pion c3 a pris quelque chose en chemin. De quelle case est-il parti ?
+758|Chaque pion commence sur la deuxième rangée. Quelle place y est vide ?
+759|De b2. Tous les autres pions sont encore chez eux, et un pion ne change de colonne qu’en prenant.
+760|L’empreinte dans la salle de bal est sèche et carrée. Gauthier laisse de l’argile partout, même au plafond.
+761|Trois gardes, trois histoires. L’un ment. Moi, je les suspendrais tous les trois la tête en bas, mais tu as sûrement une meilleure méthode.
+762|« La tour h8 attaque la dame h2. »
+763|« La tour a1 voit sans obstacle jusqu’en a8. »
+764|« La tour e1 fait échec. »
+765|Qui ment ?
+766|Suis du doigt la ligne de chaque tour jusqu’au premier obstacle.
+767|Le premier. Le pion h5 est entre les deux.
+768|À minuit, tout le fort a entendu des coups de marteau. Alix réparait un pont qui n’était pas cassé. Cela a duré jusqu’au matin.
+769|J’ai suivi les traces d’un cavalier ! Trois sauts depuis g1 ! Puis j’ai perdu le compte ! Ou le cheval ! L’un des deux !
+770|Le cavalier a sauté exactement trois fois. Sur quelle case ne peut-il PAS être ?
+771|Un cavalier change de couleur à chaque saut. Sur quelle couleur est-il après trois sauts ?
+772|d4. Il est parti d’une case foncée, donc après trois sauts il est sur une case claire. d4 est foncée.
+773|Personne n’a entendu le Chuchoteur venir ni partir. Gauvain n’est jamais arrivé nulle part sans l’annoncer.
+774|Un de ces fous ment de tout son corps. Il se tient là où il n’a jamais pu arriver.
+775|Quel fou ne peut pas être ici ?
+776|Un fou doit d’abord sortir de chez lui. Sa porte est-elle ouverte ?
+777|Celui de g5. Il venait de c1, mais les pions b2 et d2 n’ont pas bougé. Il n’a jamais pu sortir.
+778|Les mots ne sont pas écrits, mais gravés dans le papier avec quelque chose de très dur. Ambroise écrit à la plume d’oie, et sa main tremble.
+779|Deux pièces font échec en même temps. Cela n’arrive jamais par hasard. Dis-moi ce qui vient de se passer, et dis-le bien.
+780|La dame et le cavalier f6 font échec tous les deux. De quelle case venait le cavalier ?
+781|Avant ce coup, le roi n’était pas encore en échec. Le cavalier était donc dans le passage.
+782|De e4. Là, il était entre la dame et le roi. Il a sauté, et les deux ont fait échec.
+783|À minuit, Aliénor dansait la dernière valse. Pourtant, un cuisinier jure qu’au même moment elle se tenait immobile dans un coin. Deux reines, donc.
+784|Trois dragons de la dragonne ! L’un d’eux a menti ! J’ai demandé lequel, et ils m’ont tous montré du doigt !
+785|« Le fou c8 peut prendre le fou g5. »
+786|« Le cavalier c6 n’a pas le droit de bouger. »
+787|« Si le cavalier f6 s’en va, la dame tombe. »
+788|Deux cavaliers sont cloués. Et un fou reste toujours sur sa couleur.
+789|Le premier. Le fou c8 marche sur les cases claires, et g5 est foncée.
+790|Le sol de la salle de bal porte de profondes rayures, droites et en diagonale. Quelque chose de terriblement lourd s’y est déplacé.
+791|Dans le brouillard, on voit des choses impossibles. Une pièce de cet échiquier n’existe pas. Je l’ai saluée, au cas où.
+792|Quelle pièce ne peut jamais être ici ?
+793|Tous les pions avancent. Y en a-t-il un qui ne peut venir de nulle part ?
+794|Le pion blanc b1. Les pions blancs commencent sur la deuxième rangée et ne reculent jamais. Le pion noir d2, lui, est bien réel, et dangereux.
+795|Cette nuit-là, Timothée était coincé dans la boue et comptait les hiboux pour rester éveillé. Un jour, il a aussi compté la salle de bal : huit statues le jour, sept à minuit.
+796|Le coupable est presque coincé. Une porte reste ouverte. Qui la trouvera trouvera le reste.
+797|Le roi noir est en échec. Sur quelle case peut-il encore fuir ?
+798|Barre ce que garde la dame, ce que garde la tour et la case de son propre pion.
+799|En f8. La tour garde d7 et d8, la dame e7, et son propre pion est en f7.
+800|Le billet est couvert d’une fine couche grise. Ni cendre, ni farine. De la poussière de pierre.
+801|Roi. Il aurait dû se trahir lui-même. Dort mal.
+802|Pion. Connu partout, surtout pour ses bottes.
+803|Forgeronne. Sait tout faire, sauf en silence.
+804|Chevalier. N’a jamais gardé un secret plus d’une phrase.
+805|Abbé. Parle par énigmes, écrit à l’encre.
+806|Reine. Sait tout. Et le dit.
+807|Vagabond. Soupçonné de presque tout, presque tous les jours.
+808|La reine de pierre. Dans la salle de bal depuis cent ans. Ne dit rien.
+809|Ah, te voilà enfin. On m’a dit que tu venais nous aider. Au fait, tu sais jouer aux échecs ?
+810|Je connais quelques pièces
+811|Je sais jouer une partie
+812|Je veux un défi
+813|Parfait. Au moins, il n’y a pas de mauvaises habitudes à perdre.
+814|Bien. Je te présenterai les autres pièces en chemin.
+815|Alors je saute le discours sur les pions. Ils en seront ravis.
+816|Voilà qui me plaît. Au Chevalier noir aussi, je le crains.
+817|Pas de vainqueur aujourd’hui. Un exercice de plus, et on réessaie.
+818|Même les chevaliers trébuchent. Voici le cachot. La sortie est proche : on travaille une chose et on y retourne.
+819|Regarde calmement. Deux positions et te revoilà dehors.
+820|De retour à la porte. Tu veux ta revanche, ou on termine ensemble ? L’histoire continue de toute façon.
+821|Commence par cette pièce.
+822|Prends ton temps. Il n’y a pas de pendule.
+823|Regarde d’abord ce que menace l’adversaire.
+824|Regarde d’abord, joue ensuite.
+825|Tu vas le voir. J’en suis sûr.
+826|Aïe.
+827|J’avais encore besoin de cette pièce !
+828|Ce n’était pas prévu.
+829|Hum. Bien vu.
+830|Ha ! Je t’ai eu !
+831|Ça se passe bien. Pour moi, s’entend.
+832|Tu l’avais vu venir ?
+833|Attention, je suis lancé !
+834|Intéressant…
+835|Palpitant, non ?
+836|Il faut que j’y réfléchisse.
+837|À toi. J’attends.
+838|Jolie position.

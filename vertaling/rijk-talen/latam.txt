@@ -1,0 +1,840 @@
+9999|Pedro Urdemales
+0|Castillo Real
+1|Tablero, turnos, peón, rey y torre
+2|El Tablero Real está incompleto. Falta la torre, y nadie sabe dónde está.
+3|¡Yo no la tengo! Un mayordomo no roba, guarda. Mira: tres galletas y un mapa, nada más.
+4|Ese mapa nos vendrá bien. Primero seguiremos el rastro.
+5|El mapa está dividido en casillas, igual que un tablero. Las letras van de izquierda a derecha; los números, de abajo arriba.
+6|Toca primero a1 y luego h8.
+7|Busca la letra abajo y el número a la izquierda.
+8|Yo vigilo esta puerta. Hay un color que siempre empieza. ¿Cuál era?
+9|¿Qué color empieza la partida?
+10|Blancas
+11|Negras
+12|Siempre empiezan las blancas. Después se juega por turnos, una jugada cada vez.
+13|Piensa en el color de la nieve.
+14|Este peón tiene que cruzar el puente. Sigue en su casilla inicial, así que puede avanzar una o dos casillas.
+15|Mueve el peón de e2 a e4.
+16|Desde su casilla inicial, un peón puede avanzar dos casillas si las dos están libres.
+17|Toca el peón y cuenta dos casillas hacia delante.
+18|El rey camina con dignidad: una casilla cada vez, en cualquier dirección. Las prisas le parecen de mala educación.
+19|Lleva el rey a b2.
+20|El rey mueve una casilla, también en diagonal. Nunca puede pisar una casilla donde lo puedan capturar.
+21|b2 está justo en diagonal al lado del rey.
+22|La torre viaja en línea recta, tan lejos como quiera. Justo el camino que tomó nuestra torre perdida.
+23|Lleva la torre a a7.
+24|La torre puede avanzar, retroceder o ir de lado cuanto quiera, mientras no haya nada en medio.
+25|a7 está en la misma columna que a1.
+26|Hay un peón negro delante de la puerta. No se aparta. Se lo pedí por favor.
+27|Captura el peón negro de a5.
+28|Se captura ocupando la casilla de la otra pieza. No puedes saltar por encima.
+29|Pon tu torre en la casilla del peón.
+30|Si atacas al rey, está en jaque. Tu rival tiene que resolverlo de inmediato.
+31|Da jaque: lleva la torre a h7.
+32|La torre ataca al rey. Pero cuidado: aquí está sin defender y el rey puede capturarla. Un jaque no siempre es buena jugada.
+33|Desliza la torre hasta el final por la derecha.
+34|¡Ya se te da muy bien! ¿Jugamos a algo? Conozco tres juegos. Gané dos. Contra mí mismo.
+35|Buscacasillas
+36|Hay tesoros escondidos bajo las casillas de la biblioteca. Sin prisa.
+37|Encuentra c3, f6 y después b7.
+38|Primero la letra, después el número.
+39|El jardín de detrás del castillo es un gran tablero. Las torres de piedra no duermen nunca, así que aléjate de sus líneas.
+40|La ruta de la puerta
+41|Hay que encender todos los faroles. La torre solo viaja en línea recta.
+42|Lleva la torre por d4, h4 y h7.
+43|Primero adelante, luego a la derecha y otra vez adelante.
+44|La búsqueda del tesoro
+45|Captura todos los peones negros. No les importa. Son actores.
+46|Captura los tres peones con tu torre.
+47|Empieza por el peón que está justo delante de tu torre.
+48|Ya sabes jugar, así que me salto las explicaciones. Enséñales a los guardias de qué eres capaz.
+49|Mira, el rey negro está encerrado detrás de sus propios peones. No debió hacerlo.
+50|Da jaque mate con la torre.
+51|El rey está en jaque y no puede escapar: sus propios peones le cierran el paso. Eso es jaque mate.
+52|Pon la torre en la misma fila que el rey.
+53|¡Tengo la llave de la puerta! Es tuya si me ganas. O si me explicas cómo funciona una llave.
+54|Antes de cada jugada, pregúntate: ¿está seguro mi rey y qué amenaza mi rival?
+55|Balduino hace una reverencia tan profunda que se le cae el sombrero a la fuente. Te has ganado la llave limpiamente.
+56|Hasta los caballeros tropiezan. La salida está cerca.
+57|Lleva la torre a la salida, en d4.
+58|Todo recto, y ya estás fuera otra vez.
+59|d4 está justo delante de la torre.
+60|La torre vuelve a estar en su sitio. Según Balduino, estuvo todo el tiempo en el armario de las galletas.
+61|Tierra de Peones
+62|Capturar, coronar, al paso y peones pasados
+63|¡El puente está roto! ¡Los campesinos no pueden llegar al pueblo y la sopa se enfría!
+64|¿Un peón no puede volver si se le olvidó algo?
+65|Nunca. Por eso un buen peón piensa antes de salir.
+66|El peón camina recto, pero captura en diagonal. A él también le parece raro.
+67|Captura el peón negro de d5.
+68|El peón captura una casilla en diagonal hacia delante.
+69|Una casilla en diagonal hacia delante.
+70|Dos peones están nariz con nariz en el puente. Ninguno saluda.
+71|¿Puede avanzar ahora el peón blanco?
+72|No, está bloqueado
+73|Sí, captura de frente
+74|Sí, salta por encima
+75|Un peón no puede capturar de frente ni saltar. Esto se llama bloqueo.
+76|¿Cómo capturaba un peón?
+77|Eslalon
+78|¡Eslalon! ¡Captura a izquierda y derecha hasta el otro lado!
+79|Captura los tres peones con un solo peón.
+80|Empieza por c3.
+81|Un peón es pasado cuando ningún peón rival puede ya frenarlo ni capturarlo.
+82|Toca el peón pasado de las blancas.
+83|En las columnas a y b no hay peones negros. Este peón tiene el camino libre.
+84|Mira dónde no hay peones negros.
+85|Los espantapájaros son peones. Atacan en diagonal; de frente no hacen nada.
+86|¡Un paso más! ¡Al otro lado espera una corona!
+87|Convierte el peón en dama.
+88|En la última fila, un peón se convierte en dama, torre, alfil o caballo. Casi siempre se elige la dama.
+89|Lleva el peón a a8 y elige la dama.
+90|Las negras acaban de jugar d7-d5 para escabullirse de tu peón. Puedes capturarlo como si solo hubiera avanzado una casilla.
+91|Captura al paso.
+92|Tu peón llega a d6 y el peón negro desaparece de d5. Solo se puede hacer enseguida, en la jugada siguiente.
+93|Mueve tu peón en diagonal a d6.
+94|¡El primero que cruce tiene sopa!
+95|Cuenta cuántas jugadas le faltan a cada peón. Un peón pasado corre más que nadie.
+96|Gualterio baila sobre el puente. Con cuidado, porque lo construyó él.
+97|El puente está arreglado y la sopa sigue tibia. Un gran día para el pueblo.
+98|Fuerte de las Torres
+99|Columnas abiertas, torres en equipo y el mate de la escalera
+100|Dos torres de vigilancia, y ni siquiera se ven entre ellas. ¿Quién dibujó esto?
+101|A las torres les encantan las columnas abiertas. Si les tapas la vista, se quedan en estatuas caras.
+102|Una columna abierta es una columna sin peones. Desde ahí la torre ve todo el tablero.
+103|Pon tu torre en una columna abierta.
+104|En las columnas d y e no hay peones. Desde ahí tu torre incluso amenaza mate en la última fila.
+105|Busca una columna sin peones.
+106|Patrulla
+107|La patrulla de la guardia. Cuatro jugadas, ni un paso de más.
+108|Captura los cuatro peones en cuatro jugadas.
+109|Empieza por el peón de a5.
+110|Una torre vigila la séptima fila. La otra da el golpe final. Así funciona el mate de la escalera.
+111|Completa el mate de la escalera.
+112|La torre de a7 mantiene al rey en el borde mientras la otra torre da mate.
+113|Da jaque en la octava fila.
+114|La armería pone a prueba a todas las visitas. Ahora la torre eres tú.
+115|Dos posiciones. Basta una jugada en cada una, si es la correcta.
+116|Una dama nunca levanta la voz. Pone sus torres en la columna correcta.
+117|Usa tus torres juntas: una cierra una fila y la otra da jaque.
+118|Alicia cierra el libro de golpe. Por aquí, eso es una ovación en pie.
+119|En la pared del calabozo hay una lección: déjale siempre una ventanita a tu rey.
+120|Da mate en la última fila.
+121|Los peones negros encierran a su propio rey.
+122|Lleva la torre a la octava fila.
+123|Las dos torres vuelven a verse. Se saludan, en la medida en que una torre puede saludar.
+124|Bosque del Caballo
+125|El salto del caballo, las avanzadas y el ataque doble
+126|Muchos caminos cruzan este bosque. Propongo que primero los anotemos todos.
+127|¡O saltamos y ya está!
+128|Por una vez, Galván tiene razón. No se lo digas.
+129|De piedra en piedra
+130|Dos casillas rectas y una al lado. ¡Y por encima de todo!
+131|Haz saltar tu caballo por c3, e4 y g5.
+132|Desde b1 puedes ir directamente a c3.
+133|A buscar hongos
+134|¡Junta todos los hongos! Parecen peones, así que los llamamos peones.
+135|Captura los cuatro peones en cuatro saltos.
+136|Cada salto captura un peón.
+137|Una avanzada es una casilla donde tu caballo está a salvo: la defiende un peón y ningún peón rival puede echarlo de ahí.
+138|Pon tu caballo en la avanzada.
+139|En d5 el peón de e4 defiende a tu caballo. A las negras no les queda ningún peón que pueda atacarlo.
+140|Busca una casilla que defienda tu peón de e4.
+141|¡Aquí te conviertes en caballo! ¡Es el mejor día de mi vida, y ni siquiera me toca a mí!
+142|¡Dos objetivos a la vez! ¡Un solo caballo! ¡Por esto me levanto por las mañanas!
+143|Ataca al rey y a la torre a la vez.
+144|Esto es un ataque doble, una horquilla. El rey tiene que moverse y entonces capturas la torre.
+145|Busca una casilla desde la que el caballo alcance a8 y e8.
+146|Ahora sin explicaciones. Busca la casilla desde la que tu caballo alcanza dos piezas.
+147|¡Yo siempre ataco! ¡A veces, incluso la pieza correcta!
+148|Pon tus caballos en el centro. Desde ahí alcanzan más casillas.
+149|Galván se queda callado un momento. Eso aquí no había pasado nunca.
+150|Han encontrado al mensajero. No se había perdido, es que no sabía ir recto.
+151|Templo del Alfil
+152|Diagonales, clavadas y ataques a la descubierta
+153|En este templo todo el mundo camina en diagonal. Quien insiste en ir recto choca con una columna.
+154|Ambrosio habla poco, pero cuando habla le lleva toda la tarde.
+155|Este alfil está en una casilla clara. Sueña con una oscura.
+156|¿Podrá llegar algún día?
+157|No, un alfil siempre sigue en su color
+158|Sí, en dos jugadas
+159|Sí, capturando
+160|La vecina diagonal de una casilla clara siempre es clara. Por eso dos alfiles se complementan tan bien.
+161|¿De qué color es la casilla que toca a d5 en diagonal?
+162|El pasillo torcido
+163|Tres velas, tres jugadas. La calma es el camino más corto.
+164|Captura los tres peones con tu alfil.
+165|Mira primero desde c1 hacia arriba a la derecha.
+166|El pasillo más largo del templo va de a1 a h8. Desde ahí se ve todo.
+167|Pon tu alfil en la gran diagonal.
+168|Desde b2 el alfil ve todo el tablero, hasta el rey negro.
+169|Con un pasito basta.
+170|Si una pieza está entre tu alfil y el rey, no puede moverse. Está atrapada, como un abrigo en una puerta.
+171|Clava el caballo negro.
+172|El caballo no puede moverse, porque su rey quedaría en jaque. Eso es una clavada.
+173|Busca la diagonal donde están el caballo y el rey.
+174|En la sala más profunda se camina en diagonal o no se camina.
+175|A veces la pieza que se va es menos peligrosa que la que se queda.
+176|Gana la dama con un jaque a la descubierta.
+177|El alfil captura la dama y la torre que tenía detrás da jaque.
+178|¿Qué pasa si el alfil deja la columna e?
+179|Tres preguntas. Sin prisa. El templo lleva aquí novecientos años.
+180|Juguemos. Cerraré los ojos, así veo mejor.
+181|No pongas tus peones en el color de tu alfil. Se estorbará a sí mismo.
+182|Ambrosio abre un ojo. «Ajá», dice. No hay elogio mayor.
+183|Las puertas del templo se abren. En diagonal, claro.
+184|Corte de la Dama
+185|Desarrollo, enroque y cómo cuidar tu dama
+186|Lo arreglo yo misma. Todo. A la vez.
+187|Van dos jugadas y Su Majestad ya está en medio del tablero, preguntándose por qué la ataca todo el mundo.
+188|Primero, mi sitio en la corte. La dama blanca empieza en su propio color.
+189|Toca la casilla que le corresponde a la dama blanca.
+190|La dama blanca va en d1, una casilla clara. La dama negra va en d8, una oscura.
+191|¿Qué casilla sigue vacía?
+192|Las cartas de la corte son breves. «Cf3» significa: el caballo va a f3. Si no hay letra, es un peón.
+193|Juega Cf3.
+194|Un caballo hacia el centro es una primera jugada excelente: entra enseguida en juego.
+195|¿Qué caballo puede llegar a f3?
+196|Aquí estoy, después de dos jugadas. Magnífica, ¿verdad?
+197|¿Por qué suele ser mala idea?
+198|Las negras atacan la dama y así desarrollan ganando tiempo
+199|La dama todavía no puede moverse
+200|Las blancas reciben mate enseguida
+201|Por ejemplo, Cc6 y Cf6: las negras sacan piezas mientras tu dama tiene que huir.
+202|¿Qué pasa si las negras llevan un caballo a f6?
+203|Una vez por partida, el rey puede mover dos casillas. La torre salta entonces por encima de él. Eso es el enroque.
+204|Enrócate: lleva el rey a g1.
+205|Tu rey está a salvo detrás de sus peones y tu torre ha entrado en juego.
+206|Mueve el rey dos casillas a la derecha.
+207|Mi doble de piedra vigila el salón de baile. Lo ve todo. Casi.
+208|Alguien ataca a un miembro de mi corte. Haz algo. Con educación, pero rápido.
+209|Mira siempre qué se puede llevar gratis. Y si de verdad es gratis.
+210|Diez jugadas. Enséñame cómo debe colaborar una corte.
+211|Centro, caballos, alfiles, enroque. Y la dama, un rato más en casa.
+212|Leonor asiente satisfecha. Acaba de descubrir que tiene una corte entera.
+213|Desde ahora la reina también deja jugar a los demás. La corte respira.
+214|Monte del Dragón
+215|Combinaciones: el pincho, el cambio y el mate en dos
+216|El dragón lo ve todo a la vez. Rey, dama, torre. Y lo que has desayunado.
+217|Entonces, ¿puede que a nosotros NO nos vea?
+218|No. Por eso primero miramos y luego saltamos. Gualterio, detrás de mí.
+219|En un pincho, la pieza más valiosa está delante. Tiene que apartarse y tú capturas la de detrás.
+220|Gana la dama con un pincho.
+221|El rey está en jaque y tiene que dejar la columna e. Entonces tu torre captura la dama de e8.
+222|El rey y la dama están en la misma columna.
+223|Cuando vas ganando, los cambios son tus amigos. Cuantas menos piezas, más pesa tu ventaja.
+224|Cambia las damas.
+225|Tras el cambio tú tienes una torre y las negras nada. Aquí incluso decide enseguida: ya no pueden defender la última fila.
+226|Tu dama y la de las negras están frente a frente.
+227|Ya no te digo qué buscar. El dragón tampoco lo hace.
+228|Las columnas de este camino te transforman. No preguntes cómo. Pregunta cuándo.
+229|Calcula una jugada más. Jaques, capturas, amenazas: en ese orden.
+230|Ahora, el dragón de verdad. Busca primero todos los jaques y después todo lo que puedas capturar.
+231|Lucho como un dragón. Solo me faltan las alas. Y el fuego.
+232|En cada turno mira primero los jaques, luego las capturas y luego las amenazas.
+233|Galván saluda. La dragona cierra un ojo. Es su forma de aplaudir.
+234|La dragona te deja pasar. Pregunta, eso sí, si Gualterio quiere quedarse. De mozo de cuadra.
+235|Pantano de los Errores
+236|Ahogado o mate, y otra oportunidad para lo que se te escapó
+237|¡Mi rival ya no podía mover, así que gané! ¡Y van catorce veces!
+238|Eso fueron catorce ahogados, querido Tobías. Catorce tablas.
+239|…Ah.
+240|¡Mira! ¡Lo hice así!
+241|Juegan las negras. ¿Qué es esto?
+242|Ahogado: tablas
+243|Jaque mate: ganan las blancas
+244|El rey no está en jaque, pero no puede ir a ningún sitio. Es ahogado, o sea, tablas.
+245|¿Están atacando ahora mismo al rey negro?
+246|¿Y esta? Solo cambia una casilla.
+247|Ahora el rey está en jaque y no puede escapar. A la dama la defiende su rey. Eso es mate.
+248|Estos guardias dan vueltas. Los conté. Tres veces. Cada vez me salió otro número.
+249|¡Esta vez bien! ¡Sin ahogado! ¡Estoy conteniendo la respiración!
+250|Da mate, no ahogado.
+251|Mate, con el apoyo de tu rey. Así tu rival no puede refugiarse en el ahogado.
+252|Pon la dama justo delante del rey, defendida por tu propio rey.
+253|En este pantano sale a flote todo lo que se te escapó antes. No es un castigo. Es una segunda oportunidad.
+254|Solo me queda una pieza. ¡Pero soy un maestro de la fuga!
+255|Encierra al rey, acerca el tuyo y déjale siempre una jugada hasta que des mate.
+256|Tobías lanza su pergamino al aire. Hoy ha aprendido más que en un mes entero.
+257|El pantano se aclara. Tobías practica ahora el jaque mate. Catorce veces al día.
+258|Valle de los Reyes
+259|Oposición, ruptura y coronación en el final
+260|Aquí vienen a pasear los reyes cuando todos los demás se han ido a casa. A las estrellas les gusta mirar.
+261|En el final, el rey ya no es un señor asustado. Es un atacante.
+262|Deja que el rey vaya delante y el peón lo seguirá.
+263|Pon tu rey delante de tu peón, lo más lejos posible.
+264|Tu rey despeja el camino. El rey negro ya no puede parar el peón.
+265|Avanza con el rey, no con el peón.
+266|Dos reyes, una casilla entre ellos. El que tenga que mover, cede.
+267|Toma la oposición.
+268|Los reyes están frente a frente y les toca a las negras. Así es como pasas.
+269|Colócate justo enfrente del rey negro.
+270|A veces esperar es la jugada más fuerte. Aquí no corras directo al peón.
+271|Encuentra la única jugada de rey que gana.
+272|Tras Rd4 juegas Rf5 y las negras tienen que soltar el peón. Si vas enseguida a f5, las negras juegan Rd4 y eres tú quien lo suelta.
+273|Acércate, pero no justo al lado de tu propio peón.
+274|Dos reyes nunca están uno al lado del otro. Guarda distancia, también con un rey de piedra.
+275|Tres peones contra tres. Nadie tiene un peón pasado. Todavía.
+276|Rompe la muralla.
+277|Si las negras capturan con el peón c, juegas a6. Si capturan con el peón a, juegas c6. Siempre se cuela uno.
+278|Sacrifica el peón del medio.
+279|Tres peones, tres deseos. Elige bien tus casillas.
+280|Cruza el río. No te ayudaré. Las estrellas se ofenderían.
+281|Primero el rey, y toma la oposición. Solo después se mueve el peón.
+282|Ambrosio sonríe. En algún lugar cae una estrella, justo a tiempo.
+283|El valle vuelve a estar en silencio. Solo queda una torre en el horizonte. Dentro hay una luz encendida.
+284|Torre Negra
+285|Cinco puertas y una partida completa
+286|He puesto la última llave a buen recaudo. El reino está a salvo mientras nadie haga jugadas imprudentes.
+287|Un reino donde nadie se mueve no es un reino. Es un cuadro.
+288|Demuéstralo. Cuatro puertas. Después, yo.
+289|La primera puerta: defensa. Quien no defiende nada, lo pierde todo.
+290|La segunda puerta: táctica. Hay una jugada que gana.
+291|Mi patio. Nadie lo ha cruzado jamás sin ser visto. Ni siquiera yo.
+292|La tercera puerta: cálculo. Aquí no basta con mirar una jugada.
+293|La cuarta puerta: paciencia. Detén este peón.
+294|Encuentra la única jugada que salva las tablas.
+295|Recto hacia atrás. Así podrás tomar la oposición vaya donde vaya el rey blanco.
+296|Retrocede recto, no de lado.
+297|Nada de carreras de peones. Nada de medias tintas. Una partida entera. Una reverencia, y empieza.
+298|Desarrolla, enrócate y pregúntate qué quiere con cada jugada. Es fuerte, pero tiene prisa.
+299|«Creía que lo más importante era la fuerza. Me has recordado la paciencia. El reino es tuyo, caballero del ajedrez.»
+300|El Tablero Real vuelve a estar completo. Las puertas están abiertas, la sopa está caliente y el Caballero Negro aprende a bailar. Mal.
+301|encontrar casillas
+302|quién empieza
+303|la jugada del peón
+304|capturar con el peón
+305|al paso
+306|la coronación
+307|el bloqueo
+308|el peón pasado
+309|la ruta del peón
+310|la jugada del rey
+311|la jugada de la torre
+312|capturar
+313|dar jaque
+314|la columna abierta
+315|la ruta de la torre
+316|el mate de la escalera
+317|la ruta del caballo
+318|el salto del caballo
+319|la avanzada
+320|el ataque doble
+321|la ruta del alfil
+322|el color del alfil
+323|la gran diagonal
+324|la clavada
+325|el ataque a la descubierta
+326|la posición inicial
+327|leer jugadas
+328|el enroque
+329|los principios de la apertura
+330|defender
+331|piezas sin defender
+332|el pincho
+333|el buen cambio
+334|mate en una
+335|mate en dos
+336|combinaciones ganadoras
+337|el mate en la última fila
+338|investigar en el tablero
+339|el Tablero Viviente
+340|ahogado y mate
+341|la oposición
+342|el zugzwang
+343|la ruptura
+344|finales
+345|el rey activo
+346|Herradura de plata
+347|Encuentra 3 horquillas de caballo sin ayuda.
+348|Escudo irrompible
+349|Salva 5 piezas atacadas sin ayuda.
+350|Corona perdida
+351|Corona un peón sin ayuda en la Tierra de Peones.
+352|Llave diagonal
+353|Recorre sin ayuda el pasillo torcido del Templo del Alfil.
+354|Flecha doble
+355|Encuentra 8 horquillas de caballo sin ayuda.
+356|Llave de Tobías
+357|Enséñale a Tobías tres veces sin ayuda la diferencia entre ahogado y mate.
+358|Libro de aperturas
+359|Supera la prueba de apertura en la Corte de la Dama.
+360|Espada del Caballero Negro
+361|Gana la partida final en la Torre Negra.
+362|Torre de plata
+363|Lleva la torre por todos los faroles sin ayuda.
+364|Peón de oro
+365|Completa sin ayuda el eslalon de la Tierra de Peones.
+366|Sello del alfil
+367|Responde sin ayuda a la pregunta de Ambrosio sobre los colores.
+368|Reloj de arena
+369|Encuentra 2 combinaciones ganadoras sin ayuda.
+370|Brújula
+371|Completa el Castillo Real.
+372|Carta real
+373|Arregla el puente de la Tierra de Peones.
+374|Copa del portero
+375|Gana el duelo del Castillo Real.
+376|Gema azul
+377|Da mate en una 3 veces sin ayuda.
+378|Tablero del reino
+379|Pon la dama en su sitio sin ayuda.
+380|Bandera de tregua
+381|Haz tablas en un duelo.
+382|Estatua del rey
+383|Haz que tu rey vaya delante en el Valle, sin ayuda.
+384|Peones unidos
+385|Encuentra sin ayuda la ruptura de peones del Valle.
+386|Clavija del puente
+387|Reconoce el peón pasado sin ayuda.
+388|Flecha diagonal
+389|Captura con un peón sin ayuda.
+390|Estrella de ocho puntas
+391|Encuentra sin ayuda la horquilla de Galván.
+392|Caballo de plata
+393|Completa sin ayuda las dos rutas de caballo del bosque.
+394|Atalaya negra
+395|Pon tu torre en una columna abierta sin ayuda.
+396|Farol
+397|Da mate en la última fila sin ayuda.
+398|Pluma de oro
+399|Lee sin ayuda una jugada de una carta de la corte.
+400|Yelmo de la corte
+401|Enrócate sin ayuda en la Corte de la Dama.
+402|Guantelete de hierro
+403|Captura sin ayuda todos los peones de la búsqueda del tesoro de Balduino.
+404|Doble guardia
+405|Haz que las torres del Fuerte vuelvan a verse.
+406|Dama de palacio
+407|Completa la Corte de la Dama.
+408|Alfil de oro
+409|Gana el duelo del Templo del Alfil.
+410|Bola de cristal
+411|Encuentra 6 veces mate en dos sin ayuda.
+412|Cadena de plata
+413|Encuentra 3 clavadas sin ayuda.
+414|Campana de alarma
+415|Salva 2 piezas atacadas sin ayuda.
+416|Lupa
+417|Gana 2 piezas sin defender sin ayuda.
+418|Diana
+419|Encuentra 5 combinaciones ganadoras sin ayuda.
+420|Dos llaves
+421|Encuentra sin ayuda el jaque a la descubierta del templo.
+422|Gema roja
+423|Encuentra sin ayuda el pincho del Monte del Dragón.
+424|Gafas del caballo
+425|Gana 6 piezas sin defender sin ayuda.
+426|Ancla
+427|Pon tu caballo en una avanzada sin ayuda.
+428|Medallón azul
+429|Salva 10 piezas atacadas sin ayuda.
+430|Mapa del reino
+431|Restaura cinco regiones.
+432|Pluma de plata
+433|Captura al paso sin ayuda.
+434|Disco solar
+435|Gana un duelo sin pistas y sin retirar jugadas.
+436|Luna creciente
+437|Encuentra sin ayuda la jugada tranquila del rey en el Valle.
+438|Sello rojo
+439|Da mate en una 10 veces sin ayuda.
+440|Llave de los acertijos
+441|Encuentra 2 veces mate en dos sin ayuda.
+442|Balanza
+443|Encuentra sin ayuda el buen cambio en el Monte del Dragón.
+444|Candado de plata
+445|Reconoce sin ayuda el bloqueo del puente.
+446|Antorcha
+447|Toma la oposición sin ayuda.
+448|Telescopio
+449|Pon tu alfil en la gran diagonal sin ayuda.
+450|Corona del rey
+451|Completa el Valle de los Reyes.
+452|Torre de bronce
+453|Gana el duelo del Fuerte de las Torres.
+454|Dados
+455|Gana un duelo que antes perdiste o empataste.
+456|Reloj de arena azul
+457|Gana la carrera de peones de Gualterio.
+458|Escudo estrellado
+459|Encuentra 10 combinaciones ganadoras sin ayuda.
+460|Llave de la torre
+461|Completa el mate de la escalera sin ayuda.
+462|Corona de laurel
+463|Dale jaque mate a Tobías, sin ahogado.
+464|Estandarte del valle
+465|Resuelve 6 finales sin ayuda.
+466|Rosa de los vientos
+467|Resuelve un problema que antes fallaste, esta vez sin ayuda.
+468|Pergamino de la crónica
+469|Vuelve a jugar una región que ya habías restaurado.
+470|Copa real
+471|Restaura las diez regiones.
+472|Caballo de oro
+473|Encuentra las otras 63 reliquias.
+474|El reino de Chesselot
+475|Aventura de ajedrez: el reino de Chesselot
+476|Una aventura de ajedrez gratuita con mapa del mundo, diez regiones, partidas de verdad y 64 reliquias. Sin registro.
+477|Entra en el reino
+478|Continúa tu aventura
+479|Las reliquias del Tablero Real han desaparecido. Viaja por diez regiones, resuelve problemas de ajedrez y desafía al Caballero Negro.
+480|Mapa
+481|Mi castillo
+482|Mi crónica
+483|Reliquias
+484|Ficha de caballero
+485|Volver a Chesselot
+486|Elige tu próxima misión
+487|Completada
+488|En curso
+489|Lista para empezar
+490|Aún cerrada
+491|Completa antes esta región: 
+492|Jugar otra vez
+493|En marcha
+494|Continuar
+495|Saltar la conversación
+496|Dame una pista
+497|Mostrar la solución
+498|Intentar otra vez
+499|Siguiente
+500|Empezar de nuevo
+501|¡Correcto!
+502|¡Bien visto!
+503|¡Exacto!
+504|¡Muy bien!
+505|Todavía no. Míralo otra vez con calma.
+506|Cerca. Prueba otra jugada.
+507|No es esa. Tómate tu tiempo.
+508|Resuelto sin ayuda
+509|Resuelto con ayuda
+510|Te toca
+511|está pensando…
+512|¡Jaque!
+513|Juegan las blancas
+514|Juegan las negras
+515|Elige una pieza
+516|Deshacer
+517|Terminar con ayuda
+518|Al duelo
+519|Jugar la revancha
+520|Volver al mapa
+521|Has pedido ayuda en este duelo. Está permitido.
+522|N jugadas
+523|Jugada anterior
+524|Jugada siguiente
+525|Última jugada
+526|Tarea N de M
+527|Problema N de M
+528|Variante de práctica: las negras no se mueven.
+529|Nuevas reliquias
+530|Se abre un nuevo camino: 
+531|¿Cómo se consigue?
+532|Conseguida el 
+533|Aún por descubrir
+534|N de 64 encontradas
+535|Practicar esto
+536|Tu castillo crece con lo que aprendes de verdad.
+537|Tu crónica está vacía. Tu primera aventura escribirá la primera página.
+538|Todo lo que lees aquí ha pasado de verdad.
+539|Aquí se cuenta cuántas tareas distintas has resuelto por habilidad. No es una nota.
+540|Faltan datos
+541|Hay que practicar
+542|En progreso
+543|Por tu cuenta
+544|Dominado
+545|N sin ayuda, H con ayuda
+546|Guardado en este dispositivo
+547|Este dispositivo no puede guardar nada. Puedes jugar, pero tu aventura se perderá al cerrar la página.
+548|Guardar como archivo
+549|Abrir un archivo
+550|Borrar mi aventura
+551|¿Borrar toda tu aventura? No se puede deshacer.
+552|Sí, borrar todo
+553|No
+554|No puedo leer este archivo.
+555|Tu aventura está cargada.
+556|English
+557|Nivel
+558|Nunca he jugado
+559|Conozco algunas piezas
+560|Sé jugar una partida
+561|Quiero un reto
+562|¿Cuál es la jugada más fuerte aquí?
+563|¿Qué quieres practicar?
+564|¡Buen entrenamiento! N de M sin ayuda.
+565|Todavía no se te ha escapado nada, así que elijo unos nuevos.
+566|Jaque mate.
+567|Ahogado.
+568|Ninguno de los dos puede ya dar mate.
+569|La misma posición tres veces.
+570|Cincuenta jugadas sin capturas ni jugadas de peón.
+571|El primer peón ha llegado al otro lado.
+572|Dale jaque mate a tu rival.
+573|Variante de práctica: gana quien corone primero un peón.
+574|Corona tu peón sin perderlo.
+575|Juega diez jugadas: saca tres caballos o alfiles y no pierdas material.
+576|Tus piezas están listas y no has perdido nada.
+577|No has perdido nada, pero han entrado en juego pocas piezas.
+578|Has perdido demasiado material en la apertura.
+579|El reino es tuyo
+580|Biblioteca
+581|Regiones restauradas: N
+582|Sala de trofeos
+583|Duelos ganados: N
+584|Establos
+585|Horquillas y saltos de caballo: N
+586|Jardín de los problemas
+587|Resueltos sin ayuda: N
+588|Mirador
+589|Reliquias encontradas: N
+590|Salón de banquetes
+591|Habitantes conocidos: N
+592|Aún vacío
+593|Desenmascaraste al Susurrador.
+594|Región restaurada: N.
+595|Región completada con ayuda: N.
+596|Duelo ganado: N.
+597|Duelo en tablas: N. El guardián inclinó la cabeza con cortesía.
+598|Duelo perdido: N. El calabozo tenía unos cojines sorprendentemente buenos.
+599|Encontraste una reliquia: N.
+600|Resuelto sin ayuda por primera vez: N.
+601|Abriste el cofre y encontraste una página del diario: N.
+602|Llegaste al reino.
+603|Venciste al Caballero Negro. Él se inclinó primero.
+604|Mapa pintado del reino, con castillos, un bosque, un templo, una montaña de fuego y una torre oscura
+605|Entra en el reino de Chesselot
+606|Nuevo: una aventura de ajedrez con diez regiones y 64 reliquias
+607|Bibliotecaria
+608|¡Silencio en la biblioteca! Los caballos están leyendo.
+609|Cada casilla tiene nombre: primero la letra, luego el número. Como una calle y un número de portal.
+610|Panadera
+611|¡Panecillos recién hechos! Un peón cada uno.
+612|Siempre empiezan las blancas. Como la harina.
+613|«Día 1. He tomado prestada la torre para tener mejores vistas. Mañana la devuelvo.» La letra es un desastre y huele a galletas.
+614|Campesino
+615|Mis peones crecen una casilla al año, hacia delante. Nunca hacia atrás.
+616|El peón que llega al otro lado se convierte en dama. Mi cuñada dice lo mismo de ella.
+617|Jardinero
+618|Pon tus peones uno al lado del otro y vigilarán las casillas que tienen delante.
+619|Esta flor se llama «al paso». Hay que cortarla enseguida o nunca.
+620|«Día 4. El puente crujió cuando lo crucé. Ya no paso por encima de los puentes. Ahora paso por detrás.»
+621|Portera
+622|¡Alto! ¿Quién va? ¿Recto o de lado?
+623|Una torre es fuerte. Dos torres en una columna son un problema. Para el rival.
+624|Albañil
+625|Solo construyo muros rectos. Los torcidos son para el templo.
+626|Déjale una ventanita a tu rey. Una jugada de peón y siempre podrá respirar.
+627|«Día 9. He visto dos torres. Ellas a mí no, porque había un peón en medio. Los peones son unas paredes estupendas.»
+628|Mozo de cuadra
+629|Mi caballo nunca va recto. Por nuestra culpa han dimitido tres carteros.
+630|Un caballo en el borde ve pocas casillas. En el centro ve ocho.
+631|Mensajero
+632|¡Traigo un mensaje urgente! Es que ya no sé para quién.
+633|Ataca dos piezas a la vez y solo una podrá escapar.
+634|«Día 15. Me ha mirado un caballo blanco. No dijo nada. Pero lo dijo en forma de L.»
+635|Guardián del templo
+636|Llevo cuarenta años andando en diagonal. Mi cadera tiene algo que decir al respecto.
+637|Un alfil ve medio tablero. Dos alfiles lo ven todo.
+638|Aprendiz
+639|Una pieza clavada sigue ahí, pero muchas veces ya no defiende nada.
+640|Tengo que fregar el suelo. Solo las baldosas oscuras, dice.
+641|«Día 22. En el templo pregunté por la salida. Señalaron en diagonal. Ahora estoy en la cocina.»
+642|Viejo chambelán
+643|En mis tiempos la dama se quedaba diez jugadas en casa. Y el café era mejor.
+644|Enrócate pronto. A tu rey no le gustan las corrientes de aire.
+645|Proveedor de la corte
+646|¡Te cambio un alfil por una torre! ¿No? Qué listo. Era un mal trato.
+647|Dama nueve, torre cinco, alfil y caballo tres, peón uno. No hace falta saber más de negocios.
+648|«Día 30. La reina me preguntó si sabía bailar. Dije: en todas las direcciones. Era mentira.»
+649|Vendedor de recuerdos
+650|¡Dientes de dragón! ¡Auténticos! La propia dragona los ha reclamado.
+651|¿Ves una buena jugada? Busca otra mejor. La dragona lo hace.
+652|Guardián del dragón
+653|Yo vigilo a la dragona. O la dragona a mí. Mi contrato no lo aclara.
+654|Primero mira los jaques, luego las capturas, luego las amenazas. En ese orden no te asan.
+655|«Día 41. La dragona puede mirar a izquierda y derecha a la vez. Yo puedo tropezar y caerme a la vez. Tablas.»
+656|Herborista
+657|Aquí crece el arrepentimiento. Muy sano, si aprendes de él.
+658|Si tu rival no puede mover y NO está en jaque, es ahogado. Tablas. Qué lástima de dama.
+659|Correo perdido
+660|Llevo una semana buscando la salida. No es un error. Es una tradición.
+661|Cometer dos veces el mismo error es mala suerte. Tres veces es una afición.
+662|«Día 58. Perdí una bota en el pantano. Tiré la otra detrás, al menos así están juntas.»
+663|Viejo consejero
+664|Serví a siete reyes. Todos caminaban una casilla cada vez. Agotador.
+665|Si tienes la oposición, el otro rey tiene que apartarse. Se llama buenos modales.
+666|Barquero
+667|Hay un puente, pero nadie charla con un puente.
+668|El rey, delante del peón. Nunca detrás. Si no, solo estás empujando.
+669|«Día 71. Me saludó un rey. Lo saludé yo. Entonces tuvo que mover. Zugzwang, dijo, y puso una cara muy triste.»
+670|Guardia de la torre
+671|Todas las noches ensaya su risa amenazadora. Suena como una puerta.
+672|No le gusta perder. Pero sabe perder con honor.
+673|Fabricante de velas
+674|Ciento doce velas al día. Él lo llama «ambiente».
+675|¿Vas ganando? Cambia piezas. ¿Vas perdiendo? Guárdalas.
+676|«Día 80. Este diario no es de nadie. Desde luego, no de un mayordomo con una pluma en el sombrero. Fin.»
+677|Balduino
+678|Gualterio
+679|Alicia
+680|Galván
+681|Ambrosio
+682|Leonor
+683|Tobías
+684|El Caballero Negro
+685|El Tablero Viviente
+686|Tablero vivo
+687|La pieza eres tú. Recoge las gemas, esquiva la mirada de los guardias de piedra y llega a la puerta. Treinta tableros, tres estrellas cada uno.
+688|Gemas
+689|Jugadas:
+690|posible en
+691|Recoge todas las gemas y ve a la puerta. Nunca te quedes en una casilla donde un guardia pueda capturarte.
+692|Casillas vigiladas
+693|Desde aquí ya no se puede. Deshaz una jugada o empieza de nuevo.
+694|Prueba N.
+695|¡Te han visto! Pieza que podía capturarte: N, en M.
+696|La torre vigila toda su columna y su fila, hasta que algo se pone en medio.
+697|El alfil vigila sus diagonales, hasta que algo se pone en medio.
+698|La dama mira recto y en diagonal, tan lejos como puede.
+699|El caballo salta en forma de L y mira por encima de todo.
+700|El rey vigila las ocho casillas que lo rodean.
+701|El peón captura en diagonal hacia delante, o sea, hacia ti.
+702|¡Magia! Ahora te mueves así: N.
+703|¡Capturado! Puedes llevarte a un guardia al que nadie defiende.
+704|¡Una gema! Sigue.
+705|¡Todas las gemas! La puerta se abre.
+706|¡Conseguido! Sin ayuda o sin que te vean ganarás más estrellas.
+707|¡Muy bien! Un poco más corto y sin que te vean, y tendrás tres estrellas.
+708|¡Perfecto! Nadie te ha visto.
+709|Volver al reino
+710|Siguiente tarea
+711|Habla con 
+712|Desafía a 
+713|Ir hasta allí
+714|Abrir el cofre
+715|Leer otra vez la página
+716|La cerradura es un problema de ajedrez. Resuélvelo y el cofre se abrirá.
+717|¡Clic! El cofre se abre. Dentro hay una página de un diario.
+718|Páginas del diario
+719|Cada región esconde una página en un cofre.
+720|Volver al mapa
+721|Toca o haz clic para caminar, o usa las flechas. Hablar: barra espaciadora o el botón.
+722|Jugar sin caminar
+723|Caminar por el reino
+724|El mundo para pasear no arranca aquí. Puedes seguir jugando sin él.
+725|Explorar
+726|¿Quién eres?
+727|Escudero de pelo corto
+728|Escudera con coleta
+729|Esta región está restaurada. Pasea con calma.
+730|El reino despierta…
+731|¿La reina de piedra? ¡Pero si yo se lo cuento todo! ¡Creía que escuchaba tan bien!
+732|En efecto, está una casilla de más a la izquierda. Ya me parecía un atrevimiento.
+733|Por fin. Me preguntaba si algún día sospecharían de alguien que no dice nada.
+734|No has acusado a siete inocentes. Eso es más difícil que encontrar a un culpable. La pondremos en el jardín. Allí solo se les puede contar secretos a los mirlos.
+735|Misterio
+736|El misterio del Susurrador
+737|Alguien de la corte le susurra todos los secretos al Caballero Negro. En cada región que completas hay una pista. Resuélvela, lee la prueba y tacha a quien no pueda haber sido.
+738|Pistas
+739|Investigar
+740|Completa antes: N.
+741|Sospechosos
+742|Toca a un sospechoso para tacharlo.
+743|Faltan N por encontrar antes de poder acusar a alguien.
+744|Tacha a todos menos al culpable.
+745|¡Yo acuso! Culpable: N
+746|la reina de piedra
+747|Eso no puede ser. Vuelve a leer esto:
+748|Resuelto: fue la reina de piedra.
+749|Hay una pista nueva
+750|Prueba
+751|¡Una nota, debajo de mi trono! Está escrito todo lo que dije anoche en el salón de baile. Y abajo: «Para mi señor de la torre. El Susurrador.»
+752|En el reverso hay un tablero. El rey blanco está en jaque. ¿Qué pieza negra se lo da?
+753|Mira, para cada pieza negra, si hay algo en medio. A una pieza eso le da igual.
+754|El caballo de e2. La dama choca con f2 y la torre con f1.
+755|La nota se entregó a medianoche. El rey estaba jugando al ajedrez con dos guardias. Perdió contra los dos, y hubo testigos.
+756|Anoche alguien cruzó mi barro. Averigua de dónde venía y sabrás quién era. Con las vacas lo hacemos así.
+757|El peón de c3 capturó algo por el camino. ¿En qué casilla empezó?
+758|Todos los peones empiezan en la segunda fila. ¿Qué sitio está vacío?
+759|En b2. Los demás peones siguen en casa, y un peón solo cambia de columna capturando.
+760|La huella del salón de baile está seca y es cuadrada. Gualterio deja barro en todas partes, hasta en los techos.
+761|Tres guardias, tres historias. Uno miente. Yo los pondría a los tres boca abajo, pero seguro que tú tienes un método mejor.
+762|«La torre de h8 ataca la dama de h2.»
+763|«La torre de a1 ve sin obstáculos hasta a8.»
+764|«La torre de e1 da jaque.»
+765|¿Quién miente?
+766|Sigue con el dedo la línea de cada torre hasta que encuentres algo.
+767|El primero. En medio está el peón de h5.
+768|A medianoche todo el fuerte oyó martillazos. Alicia estaba reparando un puente que no estaba roto. Duró hasta la mañana.
+769|¡Seguí las huellas de un caballo! ¡Tres saltos desde g1! ¡Luego perdí la cuenta! ¡O el caballo! ¡Una de las dos cosas!
+770|El caballo saltó exactamente tres veces. ¿En qué casilla NO puede estar ahora?
+771|El caballo cambia de color en cada salto. ¿En qué color está después de tres?
+772|d4. Salió de una casilla oscura, así que tras tres saltos está en una clara. d4 es oscura.
+773|Nadie oyó llegar ni marcharse al Susurrador. Galván no ha llegado jamás a ningún sitio sin anunciarlo.
+774|Uno de estos alfiles miente con todo el cuerpo. Está donde nunca pudo llegar.
+775|¿Qué alfil es imposible que esté aquí?
+776|Un alfil primero tiene que salir de casa. ¿Tiene la puerta abierta?
+777|El de g5. Venía de c1, pero los peones de b2 y d2 no se han movido. Nunca pudo salir.
+778|Las palabras no están escritas, sino arañadas en el papel con algo durísimo. Ambrosio escribe con pluma de ganso, y le tiembla la mano.
+779|Dos piezas dan jaque a la vez. Eso nunca pasa porque sí. Cuéntame qué acaba de ocurrir, y cuéntalo bien.
+780|La dama y el caballo de f6 dan jaque. ¿De qué casilla venía el caballo?
+781|Antes de esta jugada el rey no estaba en jaque. Así que el caballo estaba en medio.
+782|De e4. Allí estaba entre la dama y el rey. Saltó, y entonces dieron jaque los dos.
+783|A medianoche Leonor bailaba el último vals. Pero un cocinero jura que en ese mismo instante estaba inmóvil en un rincón. Dos reinas, entonces.
+784|¡Tres dragones de la dragona! ¡Uno mintió! ¡Pregunté cuál, y todos me señalaron a mí!
+785|«El alfil de c8 puede capturar el alfil de g5.»
+786|«El caballo de c6 no puede moverse.»
+787|«Si el caballo de f6 se va, cae la dama.»
+788|Hay dos caballos clavados. Y un alfil siempre sigue en su color.
+789|El primero. El alfil de c8 anda por casillas claras, y g5 es oscura.
+790|En el suelo del salón de baile hay arañazos profundos, rectos y en diagonal. Algo pesadísimo se ha movido por ahí.
+791|En la niebla se ven cosas imposibles. Una pieza de este tablero no existe. Yo la saludé, por si acaso.
+792|¿Qué pieza no puede estar nunca ahí?
+793|Todos los peones caminan hacia delante. ¿Hay alguno que no pueda venir de ningún sitio?
+794|El peón blanco de b1. Los peones blancos empiezan en la segunda fila y nunca retroceden. El peón negro de d2 sí es real, y peligroso.
+795|Esa noche Tobías estaba atascado en el barro, contando búhos para no dormirse. Una vez contó también el salón de baile: ocho estatuas de día, siete a medianoche.
+796|El culpable está casi acorralado. Queda una puerta abierta. Quien la encuentre encontrará también lo demás.
+797|El rey negro está en jaque. ¿A qué casilla puede huir todavía?
+798|Tacha lo que vigila la dama, lo que vigila la torre y donde está su propio peón.
+799|A f8. La torre vigila d7 y d8, la dama e7, y en f7 está su propio peón.
+800|Sobre la nota hay una capa gris muy fina. No es ceniza ni harina. Es polvo de piedra.
+801|Rey. Tendría que haberse traicionado a sí mismo. Duerme mal.
+802|Peón. Conocido en todas partes, sobre todo por sus botas.
+803|Herrera. Lo sabe hacer todo, menos en silencio.
+804|Caballero. Nunca ha guardado un secreto más de una frase.
+805|Abad. Habla en acertijos, escribe con tinta.
+806|Reina. Lo sabe todo. Y lo dice.
+807|Vagabundo. Sospechoso de casi todo, casi todos los días.
+808|La reina de piedra. Lleva cien años en el salón de baile. No dice nada.
+809|Ah, por fin has llegado. Me dijeron que vendrías a ayudarnos. ¿Sabes jugar al ajedrez?
+810|Conozco algunas piezas
+811|Sé jugar una partida
+812|Quiero un reto
+813|Excelente. Así al menos no hay que quitar malas costumbres.
+814|Bien. Las demás piezas te las presento por el camino.
+815|Entonces me salto la charla sobre los peones. Se van a alegrar.
+816|Así me gusta. Y me temo que al Caballero Negro también.
+817|Hoy no gana nadie. Un ejercicio más y lo intentamos otra vez.
+818|Hasta los caballeros tropiezan. Esto es el calabozo. La salida está cerca: practicamos una cosa y volvemos.
+819|Míralo con calma. Dos posiciones y ya estás fuera.
+820|Otra vez ante la puerta. ¿Quieres la revancha o lo terminamos juntos? La historia sigue de las dos maneras.
+821|Empieza por esta pieza.
+822|Tómate tu tiempo. No hay reloj.
+823|Mira primero qué amenaza tu rival.
+824|Primero mira, luego mueve.
+825|Lo vas a ver. Estoy seguro.
+826|Ay.
+827|¡Esa pieza todavía me hacía falta!
+828|Esto no va según el plan.
+829|Mmm. Bien visto.
+830|¡Ja! ¡Te atrapé!
+831|Esto va bien. Para mí, digo.
+832|¿Te lo esperabas?
+833|¡Cuidado, estoy en racha!
+834|Interesante…
+835|Emocionante, ¿verdad?
+836|Tengo que pensarlo.
+837|Te toca. Yo espero.
+838|Bonita posición.
