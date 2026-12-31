@@ -49,7 +49,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
    this.kist=this.beeld('prop-chest-'+(op.kistOpen(id)?'open':'closed'),...L.kist,{dy:26});
    /* speler */
    const p=plek&&this.vrij(...plek)?plek:L.start;this.x=p[0];this.y=p[1];this.pad=[];this.bezig=false;this.kant='SE';this.sch=this.schaduw(...p,50);const [a,b]=iso(...p);this.ik=this.add.sprite(a,b+14,blad(speler),basis(speler)+'-SE-2').setOrigin(.5,1).setScale(1/1.35);this.groep.push(this.ik);this.ik.setDepth(b+1);
-   this.gast=[];const c=this.cameras.main;c.setBounds(...this.grens());this.zoom();c.startFollow(this.ik,true,.12,.12,0,40);c.centerOn(a,b);if(!stil())c.fadeIn(450,8,14,28);this.sfeer(id);this.wandelaars(speler);this.metgezel();
+   this.gast=[];const c=this.cameras.main;c.setBounds(...this.grens());this.zoom();c.startFollow(this.ik,true,.12,.12,0,40);c.centerOn(a,b);if(!stil())c.fadeIn(450,8,14,28);this.sfeer(id);this.metgezel();
   }
   /* Een bewoner is één geschilderd beeld dat pas geladen wordt als je zijn gebied binnenkomt. */
   async plaatje(f){const k='bew'+f;if(!this.textures.exists(k)){const i=new Image();i.src=app+'assets/rijk/bew/'+f+'.webp';await i.decode();if(!this.textures.exists(k))this.textures.addImage(k,i)}return k}
@@ -57,18 +57,6 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
   /* De dierenvriend huppelt één tegel achter je aan. */
   async metgezel(){const f=this.mee;this.dier=null;if(!f)return;const beurt=this.beurt;try{const k=await this.plaatje(f==='05-4'?'05-4v':f);if(beurt!==this.beurt)return;const p=DIAG.map(([i,j])=>[this.x+i,this.y+j]).find(([i,j])=>this.vrij(i,j))||[this.x,this.y],[a,b]=iso(...p),s=this.schaduw(...p,34),i=this.add.image(a,b+13,k).setOrigin(.5,1).setScale(.86/1.35).setDepth(b);this.groep.push(i);this.dier={i,s,a,b,p}}catch{}}
   volg(x,y){const d=this.dier;if(!d||d.p[0]===x&&d.p[1]===y)return;const [a,b]=iso(x,y),a0=d.a,b0=d.b;d.p=[x,y];if(Math.abs(a-a0)>4)d.i.setFlipX(a<a0);d.t?.remove();d.t=this.tweens.addCounter({from:0,to:1,duration:330,onUpdate:q=>{if(!d.i.scene)return;const v=q.getValue();d.a=a0+(a-a0)*v;d.b=b0+(b-b0)*v;d.i.setPosition(d.a,d.b+13-Math.sin(v*Math.PI)*15).setDepth(d.b);d.s.setPosition(d.a,d.b+12)}})}
-  /* Een paar voorbijgangers met echte wandelbeelden: ze kuieren, blijven even staan en lopen nooit iemand in de weg. */
-  async wandelaars(speler){
-   const beurt=this.beurt,L=this.L,kan=['player','player-alt'].flatMap(b=>[2,3,4,5,6].map(n=>b+'-'+n)).filter(h=>h!==speler),k=[];while(k.length<2){const h=kan.splice(Math.floor(Math.random()*kan.length),1)[0];if(!k.length||basis(h)!==basis(k[0])&&h.at(-1)!==k[0].at(-1))k.push(h)}
-   for(const h of k){try{await haalHeld(h)}catch{continue}if(beurt!==this.beurt)return;
-    const vrij=[];for(let y=0;y<L.h;y++)for(let x=0;x<L.b;x++)if(this.vrij(x,y)&&Math.max(Math.abs(x-this.x),Math.abs(y-this.y))>2)vrij.push([x,y]);if(!vrij.length)return;
-    const plek=()=>vrij[Math.floor(Math.random()*vrij.length)],[x,y]=plek(),[a,b]=iso(x,y),sch=this.schaduw(x,y,46),s=this.add.sprite(a,b+14,h,basis(h)+'-SW-2').setOrigin(.5,1).setScale(.95/1.35).setDepth(b+.5),m={x,y,kant:'SW'};this.groep.push(s);
-    const rust=()=>{s.stop();s.setFrame(basis(h)+'-'+m.kant+'-2');this.time.delayedCall(1800+Math.random()*4200,kies)},
-     kies=()=>{const d=plek(),w=(zoekPad((i,j)=>this.vrij(i,j),[m.x,m.y],d)||[]).slice(0,7);if(w.length)loop(w);else rust()},
-     loop=w=>{const n=w.shift();if(!n||!this.vrij(...n)||!this.bezig&&n[0]===this.x&&n[1]===this.y||this.naar?.join()===n.join())return rust();const sx=(n[0]-n[1])-(m.x-m.y),sy=(n[0]+n[1])-(m.x+m.y),[i,j]=iso(...n);m.kant=(sy<0?'N':sy>0?'S':m.kant[0])+(sx<0?'W':sx>0?'E':m.kant[1]);m.x=n[0];m.y=n[1];s.play({key:h+m.kant,frameRate:5},true);
-      this.tweens.add({targets:s,x:i,y:j+14,duration:Math.hypot(sx*64,sy*42)*6.2,onUpdate:()=>{s.setDepth(s.y-13.5);sch.setPosition(s.x,s.y-2)},onComplete:()=>loop(w)})};
-    if(!stil())this.time.delayedCall(400+Math.random()*2500,kies)}
-  }
   /* Buiten het speelveld loopt het landschap door: water en paden lopen verder, achteraan staan bomen, vooraan enkel laag groen, en alles verdwijnt in de nevel. */
   omgeving(id,L,v){
    const [thema,hoog,laag,dicht]={marsh:['q',['nature-willow','nature-willow','nature-reeds'],['nature-reeds','nature-fallen-log'],.2],'dragon-mountain':['D',['nature-boulder','nature-rock-cluster'],['nature-rock-cluster','nature-boulder'],.17],'black-tower':['D',['nature-boulder','nature-rock-cluster','nature-fallen-log'],['nature-rock-cluster'],.13],knightwood:['f',['nature-oak','nature-pine','nature-oak'],['nature-bush','nature-flowers'],.27],'kings-valley':['M',['nature-pine','nature-pine','nature-boulder'],['nature-flowers','nature-bush'],.15],pawnlands:['g',['nature-oak','nature-oak','nature-bush'],['nature-flowers','nature-bush'],.12]}[id]||['g',['nature-oak','nature-pine','nature-bush'],['nature-flowers','nature-bush'],.18];

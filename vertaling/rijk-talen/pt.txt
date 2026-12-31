@@ -909,3 +909,4 @@
 907|Venha comigo
 908|Fique aqui
 909|Pergunte ao seu amigo animal
+910|Som

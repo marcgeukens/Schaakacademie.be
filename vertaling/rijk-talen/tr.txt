@@ -909,3 +909,4 @@
 907|Benimle gel
 908|Burada kal
 909|Hayvan dostuna sor
+910|Ses
