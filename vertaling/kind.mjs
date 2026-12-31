@@ -1,4 +1,4 @@
-/* De kindversie tijdens een partij: heel korte zinnetjes. Volgorde: gevaar | kans | schaak | lof | wacht | feest | kies | nog eens | jouw beurt */
+/* De kindversie tijdens een partij: heel korte zinnetjes. Volgorde: gevaar | kans | schaak | lof | wacht | feest | kies | nog eens | jouw beurt | jouw kracht */
 export const KIND={
 "nl": [
 "Kijk uit: {stuk}!",
@@ -9,7 +9,8 @@ export const KIND={
 "Vijf sterren! Feest!",
 "Tik op iemand en speel!",
 "Nog eens!",
-"Jij bent!"
+"Jij bent!",
+"Jouw kracht"
 ],
 "en": [
 "Watch out: {stuk}!",
@@ -20,7 +21,8 @@ export const KIND={
 "Five stars! Party time!",
 "Tap someone and play!",
 "Again!",
-"Your turn!"
+"Your turn!",
+"Your power"
 ],
 "es": [
 "¡Cuidado: {stuk}!",
@@ -31,7 +33,8 @@ export const KIND={
 "¡Cinco estrellas! ¡Fiesta!",
 "¡Toca a alguien y juega!",
 "¡Otra vez!",
-"¡Te toca!"
+"¡Te toca!",
+"Tu fuerza"
 ],
 "fr": [
 "Attention : {stuk} !",
@@ -42,7 +45,8 @@ export const KIND={
 "Cinq étoiles ! La fête !",
 "Touche quelqu’un et joue !",
 "Encore !",
-"À toi !"
+"À toi !",
+"Ta force"
 ],
 "de": [
 "Achtung: {stuk}!",
@@ -53,7 +57,8 @@ export const KIND={
 "Fünf Sterne! Party!",
 "Tippe jemanden an und spiel!",
 "Noch mal!",
-"Du bist dran!"
+"Du bist dran!",
+"Deine Kraft"
 ],
 "pt": [
 "Cuidado: {stuk}!",
@@ -64,7 +69,8 @@ export const KIND={
 "Cinco estrelas! Festa!",
 "Toque em alguém e jogue!",
 "De novo!",
-"Sua vez!"
+"Sua vez!",
+"Sua força"
 ],
 "tr": [
 "Dikkat: {stuk}!",
@@ -75,7 +81,8 @@ export const KIND={
 "Beş yıldız! Parti zamanı!",
 "Birine dokun ve oyna!",
 "Bir daha!",
-"Sıra sende!"
+"Sıra sende!",
+"Gücün"
 ],
 "ar": [
 "انتبه: {stuk}!",
@@ -86,7 +93,8 @@ export const KIND={
 "خمس نجوم! حفلة!",
 "المس أحدهم والعب!",
 "مرة أخرى!",
-"دورك!"
+"دورك!",
+"قوتك"
 ],
 "sw": [
 "Angalia: {stuk}!",
@@ -97,7 +105,8 @@ export const KIND={
 "Nyota tano! Sherehe!",
 "Mguse mmoja ucheze!",
 "Tena!",
-"Zamu yako!"
+"Zamu yako!",
+"Nguvu yako"
 ],
 "zh": [
 "小心：{stuk}！",
@@ -108,7 +117,8 @@ export const KIND={
 "五颗星！庆祝！",
 "点一个对手，开始玩！",
 "再来一局！",
-"轮到你了！"
+"轮到你了！",
+"你的战力"
 ],
 "yue": [
 "小心：{stuk}！",
@@ -119,7 +129,8 @@ export const KIND={
 "五粒星！開派對！",
 "撳一個對手就玩得！",
 "再嚟一盤！",
-"到你喇！"
+"到你喇！",
+"你嘅戰力"
 ],
 "hi": [
 "ध्यान दो: {stuk}!",
@@ -130,7 +141,8 @@ export const KIND={
 "पाँच सितारे! जश्न!",
 "किसी को छुओ और खेलो!",
 "फिर से!",
-"तुम्हारी बारी!"
+"तुम्हारी बारी!",
+"तुम्हारी ताक़त"
 ],
 "mr": [
 "सांभाळ: {stuk}!",
@@ -141,7 +153,8 @@ export const KIND={
 "पाच तारे! धमाल!",
 "कुणालाही टच कर आणि खेळ!",
 "पुन्हा एकदा!",
-"तुझी पाळी!"
+"तुझी पाळी!",
+"तुझी ताकद"
 ],
 "bn": [
 "সাবধান: {stuk}!",
@@ -152,7 +165,8 @@ export const KIND={
 "পাঁচ তারা! উৎসব!",
 "কাউকে ছুঁয়ে খেলা শুরু করো!",
 "আবার!",
-"তোমার পালা!"
+"তোমার পালা!",
+"তোমার শক্তি"
 ],
 "ta": [
 "கவனம்: {stuk}!",
@@ -163,7 +177,8 @@ export const KIND={
 "ஐந்து நட்சத்திரம்! கொண்டாட்டம்!",
 "யாரையாவது தொட்டு விளையாடு!",
 "மறுபடியும்!",
-"உன் முறை!"
+"உன் முறை!",
+"உன் பலம்"
 ],
 "te": [
 "జాగ్రత్త: {stuk}!",
@@ -174,7 +189,8 @@ export const KIND={
 "ఐదు నక్షత్రాలు! పండగే!",
 "ఎవరినైనా తాకి ఆడు!",
 "మళ్లీ!",
-"నీ వంతు!"
+"నీ వంతు!",
+"నీ బలం"
 ]
 };
 KIND.in=KIND.en;KIND.latam=KIND.es;
