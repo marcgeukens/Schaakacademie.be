@@ -4,7 +4,8 @@ const R=new URL('../',import.meta.url).pathname,js=fs.readFileSync(R+'rijk.mjs',
 const K=new Function(a+"const fen4=s=>fen(s).split(' ').slice(0,4).join(' ');"+stuk('const WAARDE=','/* Uitslag')+stuk('export function uitslag','async function denk')+stuk('export function route','/* =====')+';return {parse,legal,code,play,idx,inCheck,route,uitslag,fen4,type}')();
 const plat=(o,p='')=>o&&typeof o==='object'?Object.entries(o).flatMap(([k,v])=>plat(v,p+'.'+k)):[[p,o]];
 for(const o of [GEBIED,RELIK,KUNDE,TEKST]){const nl=plat(kiesTaal(o,'nl')),en=plat(kiesTaal(o,'en'));assert.deepEqual(nl.map(x=>x[0]),en.map(x=>x[0]));for(const [p,v] of [...nl,...en])assert(v!==undefined&&(v!==''||/\.r\.\d+\.1$/.test(p)),p)}
-assert.equal(GEBIED.length,10);assert.equal(RELIK.length,64);const soorten=new Set(),ids=new Set(),telbaar={},B=JSON.parse(fs.readFileSync(R+'klas.json','utf8')).thema;let n=0;
+/* Enkel het geschilderde hof, nooit de vrolijke bende. */
+assert(!/blub|piep|kwak|bliep|vonk|oehoe|kosma|dino|saurus/i.test(JSON.stringify([GEBIED,RELIK,TEKST])));assert.equal(GEBIED.length,10);assert.equal(RELIK.length,64);const soorten=new Set(),ids=new Set(),telbaar={},B=JSON.parse(fs.readFileSync(R+'klas.json','utf8')).thema;let n=0;
 const BANK=['vision','defense','mate','fork','pin','endgame','mate2','tactic'];
 const vraag=(g,s)=>{assert(TEKST&&s.b,g.id);if(s.k==='zeg'){assert(s.r.length);return}if(s.k==='bank'){assert(B[s.th].l.length>=s.n*3);soorten.add(s.th);return}if(s.k==='herhaal')return;
  n++;assert(KUNDE[s.s],s.s);const id=g.id+':'+s.s+(s.id||'');assert(!ids.has(id),'dubbel '+id);ids.add(id);(telbaar[s.s]??=new Set()).add(id);soorten.add(s.s);
@@ -22,3 +23,13 @@ const speel=(f,...z)=>{const l=[f];for(const x of z){const p=K.parse(l.at(-1)),m
 assert.equal(K.uitslag(speel('7k/8/5K2/6Q1/8/8/8/8 w - -','g5g7'),'mat').u,'w');assert.equal(K.uitslag(speel('7k/5K2/8/8/8/6Q1/8/8 w - -','g3g6'),'mat').r,'r_pat');assert.equal(K.uitslag(speel('8/P6k/8/8/8/8/8/K7 w - -','a7a8q'),'promo').u,'w');assert.equal(K.uitslag(speel('7k/P7/8/8/8/8/8/K7 w - -','a7a8r'),'dame').u,'w');assert.equal(K.uitslag(speel('8/P1k5/8/8/8/8/8/K7 w - -','a7a8q'),'dame').u,'w');assert.equal(K.uitslag(speel('8/Pk6/8/8/8/8/8/K7 w - -','a7a8q'),'dame'),null);
 assert.equal(K.uitslag(speel('7k/8/8/8/8/8/7p/K7 b - -','h2h1q'),'promo').u,'v');const heen=['g1f3','g8f6','f3g1','f6g8'];assert.equal(K.uitslag(speel('rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -',...heen,...heen),'mat').r,'r_drie');
 console.log('rijk ok',n,'opdrachten');
+/* Loopwereld: elke opdracht, wandelaar, kist en poort is te bereiken, in elk gebied; beelden bestaan. */
+{const {LEVEL,VLOER,WT,FIGUUR}=await import('../vertaling/rijk-levels.mjs'),{zoekPad,rooster}=await import('../vertaling/rijk-wereld.mjs'),A=JSON.parse(fs.readFileSync(R+'assets/rijk/wereld.json','utf8')).frames;
+ for(const f of Object.values(VLOER))assert(A[f],f);const a=plat(kiesTaal({LEVEL,WT},'nl')),b=plat(kiesTaal({LEVEL,WT},'en'));assert.deepEqual(a.map(x=>x[0]),b.map(x=>x[0]));
+ for(const g of GEBIED){const L=LEVEL[g.id];assert(L,g.id);const {v,dicht}=rooster(L),vrij=(x,y)=>x>=0&&y>=0&&x<L.b&&y<L.h&&!dicht.has(x+','+y);assert(vrij(...L.start),g.id+' start');for(const r of v)for(const c of r)assert(VLOER[c],g.id+c);
+  for(const p of [...L.post,L.poort]){assert(vrij(...p),g.id+' post '+p);assert(zoekPad(vrij,L.start,p),g.id+' onbereikbaar '+p)}
+  for(const q of [L.kist,...L.w.map(w=>[w.x,w.y])])assert(zoekPad(vrij,L.start,q,true),g.id+' onbereikbaar '+q);
+  for(const [f,x,y] of L.o)assert((A[f]||f==='vuur')&&x<L.b&&y<L.h,g.id+f+x+','+y);for(const w of L.w)assert(A[w.f],w.f);const f=[...new Set([g.gast,...g.st.map(s=>s.r?s.r[0][0]:s.g)])].filter(x=>x&&x!=='ridder').map(x=>FIGUUR[x]);assert(f.every(x=>A[x])&&!L.w.some(w=>f.includes(w.f)),g.id+' dubbele figuur')}
+ console.log('loopwereld ok')}
+/* Nooit samenvoegtekens online zetten. */
+for(const f of ['vertaling/bron.html','index.html','en/index.html','ar/index.html','vertaling/klas.mjs','vertaling/build-uitleg.mjs'])assert(!/^(<{7} |>{7} )/m.test(fs.readFileSync(R+f,'utf8')),f);

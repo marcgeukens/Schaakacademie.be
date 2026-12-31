@@ -26,7 +26,7 @@ const esc=x=>String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const fen4=s=>fen(s).split(' ').slice(0,4).join(' '),geb=id=>G.find(g=>g.id===id),KN=(id,t,k='',x='')=>'<button type="button" id="'+id+'" class="rk-knop '+k+'"'+x+'>'+t+'</button>';
 /* ================= VOORTGANG ================= */
 const SLEUTEL='realm-progress-v1';let kanBewaren=true;
-const leeg=()=>({v:1,niveau:null,geb:{},nu:null,relik:{},kunde:{},log:[],mist:[],sinds:Date.now()});
+const leeg=()=>({v:1,niveau:null,geb:{},nu:null,relik:{},kunde:{},log:[],mist:[],schat:[],held:'player',loop:1,plek:null,sinds:Date.now()});
 /* Alles nakijken wat van buiten komt: een oud, kapot of vreemd bestand mag het spel nooit breken. */
 function lees(o){
  const s=leeg();if(!o||typeof o!=='object'||o.v!==1)return null;const g=x=>Number.isFinite(x)&&x>0&&x<1e14?x:0;
@@ -36,6 +36,7 @@ function lees(o){
  for(const k of Object.keys(D.kunde)){const x=o.kunde?.[k];if(x)s.kunde[k]={z:lijst(x.z),a:lijst(x.a),t:g(x.t)}}
  for(const l of (Array.isArray(o.log)?o.log:[]).slice(-120))if(l&&T.log[l.k]&&g(l.t))s.log.push({k:l.k,t:g(l.t),...(geb(l.r)?{r:l.r}:{}),...(D.kunde[l.s]?{s:l.s}:{}),...(l.i>=1&&l.i<=64?{i:l.i|0}:{}),...(geldig(l.f)?{f:l.f}:{}),...(l.z>0?{z:l.z|0}:{})});
  for(const m of (Array.isArray(o.mist)?o.mist:[]).slice(-40))if(m&&D.kunde[m.th]&&Number.isInteger(m.i)&&m.i>=0)s.mist.push({th:m.th,i:m.i});
+ s.schat=G.map(g=>g.id).filter(i=>Array.isArray(o.schat)&&o.schat.includes(i));if(o.held==='player-alt')s.held=o.held;if(o.loop===0)s.loop=0;if(o.plek&&geb(o.plek.r)&&[o.plek.x,o.plek.y].every(x=>Number.isInteger(x)&&x>=0&&x<40))s.plek={r:o.plek.r,x:o.plek.x,y:o.plek.y};
  const n=o.nu;if(n&&geb(n.r)&&Number.isInteger(n.i)&&n.i>=0)s.nu={r:n.r,i:n.i,f:FASEN.includes(n.f)?n.f:'stap',...(Array.isArray(n.k)&&n.k.every(x=>x&&typeof x.th==='string'&&Number.isInteger(x.i))?{k:n.k.slice(0,8),b:n.b|0}:{}),...(n.pot&&Array.isArray(n.pot.fens)&&n.pot.fens.length&&n.pot.fens.every(geldig)?{pot:{fens:n.pot.fens.slice(-400),h:n.pot.h|0}}:{}),...(n.hulp?{hulp:1}:{}),...(n.weer?{weer:1}:{}),...(n.g?{g:1}:{})};
  return s;
 }
@@ -49,7 +50,7 @@ function voegSamen(a,b){
  for(const [i,t] of Object.entries(b.relik))a.relik[i]=Math.min(a.relik[i]||t,t);
  for(const [k,x] of Object.entries(b.kunde)){const y=a.kunde[k]||{z:[],a:[],t:0};a.kunde[k]={z:[...new Set([...y.z,...x.z])],a:[...new Set([...y.a,...x.a])],t:Math.max(x.t,y.t)}}
  const id=l=>l.k+l.t+(l.r||l.s||l.i||''),ken=new Set(a.log.map(id));a.log=[...a.log,...b.log.filter(l=>!ken.has(id(l)))].sort((x,y)=>x.t-y.t).slice(-120);
- if(!a.nu)a.nu=b.nu;a.niveau??=b.niveau;a.sinds=Math.min(a.sinds,b.sinds);return a;
+ a.schat=[...new Set([...a.schat,...b.schat])];if(!a.nu)a.nu=b.nu;a.niveau??=b.niveau;a.sinds=Math.min(a.sinds,b.sinds);return a;
 }
 const klaar=id=>S.geb[id]?.st==='klaar',open=id=>{const i=G.findIndex(g=>g.id===id);return i<=0||klaar(G[i-1].id)||!!S.geb[id]};
 const melding=t=>{document.querySelector('.rk-meld')?.remove();const d=document.createElement('p');d.className='rk-meld';d.setAttribute('role','status');d.textContent=t;document.body.append(d);setTimeout(()=>d.remove(),5200)};
@@ -91,15 +92,16 @@ const wis=()=>{ronde++;document.querySelectorAll('.rk-venster').forEach(x=>x.rem
 function balk(nu){$('#rkMenu').innerHTML=[['kaart','🗺',T.kaart],['kasteel','🏰',T.kasteel],['kroniek','📖',T.kroniek],['relikwieen','💎',T.relikwieen],['dossier','🛡',T.dossier]].map(([h,i,t])=>'<a href="#'+h+'"'+(nu===h?' aria-current="page"':'')+'><span aria-hidden="true">'+i+'</span><b>'+t+'</b></a>').join('')}
 function toon(){
  wis();const h=location.hash.slice(1).split('/');document.body.dataset.scherm=h[0]||'kaart';
- if(S.niveau===null&&h[0]!=='dossier')return aankomst();
- ({verhaal,kasteel,kroniek,relikwieen,dossier,oefen}[h[0]]||kaart)(h[1]);balk(h[0]==='verhaal'||h[0]==='oefen'?'':h[0]||'kaart');
+ if(S.niveau===null&&h[0]!=='dossier'){WERELD?.slaap();$('#rkHud').hidden=true;return aankomst()}
+ if(h[0]!=='wereld')WERELD?.slaap();$('#rkHud').hidden=h[0]!=='wereld';
+ ({verhaal,wereld,kist,kasteel,kroniek,relikwieen,dossier,oefen}[h[0]]||kaart)(h[1]);balk(/^(verhaal|oefen|wereld|kist)$/.test(h[0])?'':h[0]||'kaart');
 }
 const ga=h=>{if(location.hash==='#'+h)toon();else location.hash=h};
 /* ---- aankomst ---- */
 function aankomst(){
  document.body.dataset.scherm='aankomst';decor('intro');$('#rkMenu').innerHTML='';
  el.innerHTML='<div class="rk-aankomst"><h1>'+D.titel+'</h1><p class="rk-lood">'+T.lood+'</p><div class="rk-kader"><strong>'+esc(D.ridder)+'</strong><p>'+esc(D.vraag)+'</p><div class="rk-rij kolom">'+D.antw.map((x,i)=>KN('n'+i,x,'')).join('')+'</div><p id="rkAntw" role="status"></p></div></div>';
- D.antw.forEach((_,i)=>$('#n'+i).onclick=()=>{S.niveau=i;schrijf('begin');bewaar();el.querySelector('.rk-rij').innerHTML='';$('#rkAntw').textContent=D.reactie[i];const b=document.createElement('div');b.className='rk-rij';b.innerHTML=KN('nStart',T.start,'hoofd');el.querySelector('.rk-kader').append(b);$('#nStart').onclick=()=>vertrek('castle');$('#nStart').focus()});
+ D.antw.forEach((_,i)=>$('#n'+i).onclick=()=>{S.niveau=i;schrijf('begin');bewaar();el.querySelector('.rk-rij').innerHTML='';$('#rkAntw').textContent=D.reactie[i];const b=document.createElement('div');b.className='rk-rij';b.innerHTML='<strong class="rk-wie">'+T.wie+'</strong>'+[['player',T.jongen],['player-alt',T.meisje]].map(([k,t])=>'<button type="button" class="rk-held" data-held="'+k+'" aria-label="'+t+'"><img src="'+D.app+'assets/rijk/held-'+k+'.webp" alt=""></button>').join('');el.querySelector('.rk-kader').append(b);b.querySelectorAll('[data-held]').forEach(x=>x.onclick=()=>{S.held=x.dataset.held;vertrek('castle')});b.querySelector('.rk-held').focus()});
 }
 /* ---- kaart ---- */
 let vorigePlek=null;
@@ -108,17 +110,17 @@ function kaart(){
  el.innerHTML='<div class="rk-kaart"><h1 class="rk-weg">'+T.kaart+'</h1><div class="rk-wereld"><img src="'+D.app+'assets/rijk/kaart.webp" width="1672" height="941" alt="'+T.kaartalt+'"><svg class="rk-pad" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+G.slice(1).map((x,i)=>'<path class="'+(klaar(G[i].id)?'af':'')+'" d="M'+G[i].x+' '+G[i].y+'Q'+((G[i].x+x.x)/2+(i%2?5:-5))+' '+((G[i].y+x.y)/2+4)+' '+x.x+' '+x.y+'"/>').join('')+'</svg><span class="rk-wolk a" aria-hidden="true"></span><span class="rk-wolk b" aria-hidden="true"></span>'
   +G.map(x=>'<button type="button" class="rk-plek '+st(x)+(x.id===nu?' nu':'')+'" data-g="'+x.id+'" style="left:'+x.x+'%;top:'+x.y+'%"><span class="rk-punt" aria-hidden="true">'+{klaar:'✓',bezig:'⚔',open:'!',dicht:'🔒'}[st(x)]+'</span><b>'+esc(x.n)+'</b><small class="rk-weg">'+T[st(x)]+'</small></button>').join('')+'<span class="rk-pion" id="rkPion" aria-hidden="true" style="left:'+g.x+'%;top:'+g.y+'%">'+kop('ridder','blij')+'</span></div><section class="rk-kader" id="rkInfo"></section></div>';
  const info=id=>{const x=geb(id),s=st(x),i=G.indexOf(x);el.querySelectorAll('.rk-plek').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.g===id)));
-  $('#rkInfo').innerHTML='<div class="rk-infokop">'+kop(x.gast)+'<div><small>'+(i+1)+' · '+T[s]+'</small><h2>'+esc(x.n)+'</h2><p>'+esc(x.les)+'</p></div></div><div class="rk-rij">'+(s==='dicht'?'<p class="rk-dicht">🔒 '+T.eerst+esc(G[i-1].n)+'</p>':KN('kGa',S.nu?.r===id?T.voort:s==='klaar'?T.opnieuwspelen:T.vertrek,'hoofd'))+'</div>'+(alles&&id===G.at(-1).id?'<p><strong>♛ '+T.einde+'</strong></p>':'');
-  const k=$('#kGa');if(k)k.onclick=()=>S.nu?.r===id?ga('verhaal'):vertrek(id)};
+  $('#rkInfo').innerHTML='<div class="rk-infokop">'+kop(x.gast)+'<div><small>'+(i+1)+' · '+T[s]+'</small><h2>'+esc(x.n)+'</h2><p>'+esc(x.les)+'</p></div></div><div class="rk-rij">'+(s==='dicht'?'<p class="rk-dicht">🔒 '+T.eerst+esc(G[i-1].n)+'</p>':KN('kGa',S.nu?.r===id?T.voort:s==='klaar'?T.opnieuwspelen:T.vertrek,'hoofd')+(s==='klaar'&&S.loop?KN('kV',T.verken):''))+'</div>'+(alles&&id===G.at(-1).id?'<p><strong>♛ '+T.einde+'</strong></p>':'');
+  const k=$('#kGa');if(k)k.onclick=()=>S.nu?.r===id?ga(S.loop?'wereld':'verhaal'):vertrek(id);const v=$('#kV');if(v)v.onclick=()=>ga('wereld/'+id)};
  el.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>info(b.dataset.g));info(nu);
  if(vorigePlek&&vorigePlek!==nu&&!stil()){const v=geb(vorigePlek),p=$('#rkPion');p.animate([{left:v.x+'%',top:v.y+'%'},{left:g.x+'%',top:g.y+'%'}],{duration:1500,easing:'ease-in-out'})}vorigePlek=nu;
 }
 function vertrek(id){
- if(!open(id))return;const weer=klaar(id);S.geb[id]??={st:'bezig',w:0,v:0,t:0};S.nu={r:id,i:0,f:'stap',...(weer?{weer:1}:{})};bewaar();ga('verhaal');
+ if(!open(id))return;const weer=klaar(id);S.geb[id]??={st:'bezig',w:0,v:0,t:0};S.nu={r:id,i:0,f:'stap',...(weer?{weer:1}:{})};S.plek=null;bewaar();ga(S.loop?'wereld':'verhaal');
 }
 /* ---- verhaal ---- */
 const stappen=g=>g.st.filter(s=>!s.v||s.v.includes(S.niveau)),taakId=(g,s)=>g.id+':'+s.s+(s.id||'');
-function verder(){const n=S.nu,g=geb(n.r);delete n.k;delete n.b;if(n.f==='stap'){n.i++;if(n.i>=stappen(g).length)n.f='ontmoeting'}else if(n.f==='herstel')n.f='opnieuw';bewaar();toon();scrollTo(0,0)}
+function verder(){const n=S.nu,g=geb(n.r),lopen=n.f==='stap'&&S.loop;delete n.k;delete n.b;if(n.f==='stap'){n.i++;if(n.i>=stappen(g).length)n.f='ontmoeting'}else if(n.f==='herstel')n.f='opnieuw';bewaar();if(lopen)ga('wereld');else toon();scrollTo(0,0)}
 const fase=f=>{S.nu.f=f;if(f!=='duel')delete S.nu.pot;delete S.nu.k;delete S.nu.b;bewaar();toon();scrollTo(0,0)};
 function verhaal(){
  const n=S.nu;if(!n)return ga('kaart');const g=geb(n.r),l=stappen(g);if(n.f==='stap'&&n.i>=l.length)n.f='ontmoeting';
@@ -242,6 +244,36 @@ function beloning(g){
  el.innerHTML='<div class="rk-toneel breed"><h1>'+esc(g.id==='black-tower'?T.einde:g.n)+' <span class="rk-vink">✓</span></h1>'+praat('ridder',S.nu.g?'win':'opgelucht',g.loon)+(S.nu.hulp?'<p class="rk-klein">'+T.hulpduel+'</p>':'')+(nieuw.length?'<h2>'+T.verdiend+'</h2><ul class="rk-buit">'+[...new Set(nieuw)].map(i=>'<li>'+relikBeeld(i)+'<b>'+esc(D.relik[i-1][0])+'</b></li>').join('')+'</ul>':'')+(v&&!S.nu.weer?'<p class="rk-extra">'+T.nieuwgebied+'<strong>'+esc(v.n)+'</strong></p>':'')+'<div class="rk-rij">'+KN('lK',T.naarkaart,'hoofd')+'</div></div>';
  $('#lK').onclick=()=>{vorigePlek=g.id;vers=[];S.nu=null;bewaar();ga('kaart')};if(feestje){feestje=false;feest()}
 }
+/* ================= RONDLOPEN ================= */
+/* De wereld toont enkel wie de volgende opdracht heeft; het verhaal hierboven beslist wat er gebeurt. */
+let WERELD=null,Wbezig=null,hier='';
+const spreker=s=>s.k==='zeg'?s.r[0][0]:s.g||'ridder';
+function doelVan(id){const n=S.nu,L=D.level[id],g=geb(id);if(n?.r!==id||n.f==='loon')return null;const l=stappen(g);if(n.f==='stap'&&n.i<l.length){const w=spreker(l[n.i]);return {g:w,f:D.figuur[w],plek:L.post[n.i%L.post.length]}}return {g:g.gast,f:D.figuur[g.gast],plek:L.poort,duel:1}}
+async function wereld(id){
+ id=geb(id)?.id||S.nu?.r||S.plek?.r;if(!id||!open(id))return ga('kaart');if(!S.loop&&S.nu?.r===id)return ga('verhaal');
+ const g=geb(id);decor(g.bg);el.innerHTML='';const r=ronde,hud=$('#rkHud');hud.innerHTML='<p class="rk-laden">'+T.laadt+'</p>';
+ try{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.app,level:D.level,vloer:D.vloer,stil,op:{
+  kistOpen:i=>S.schat.includes(i),plek:(x,y)=>{S.plek={r:hier,x,y};if(!wereld.t)wereld.t=setTimeout(()=>{wereld.t=0;bewaar()},900)},dichtbij:q=>knopHUD(q),doe:q=>doe(q)}})))}
+ catch(e){Wbezig=null;console.warn('wereld',e);if(r!==ronde)return;S.loop=0;bewaar();melding(T.nietgelukt);$('#rkHud').hidden=true;return S.nu?ga('verhaal'):ga('kaart')}
+ if(r!==ronde||!location.hash.startsWith('#wereld'))return;const d=doelVan(id);hier=id;nabij=null;
+ const n=S.nu?.r===id?S.nu:null,l=stappen(g),v=n?(n.f==='stap'?n.i:l.length)/(l.length+1):1;
+ hud.innerHTML='<div class="rk-gids"><strong>'+esc(g.n)+'</strong>'+(n?meter('',v):'')+'<p id="hudDoel" role="status">'+(d?'<span class="rk-hudkop">'+kop(d.g)+'</span>'+(d.duel?T.duel:T.praat)+'<b>'+esc(naam(d.g))+'</b>':T.klaargebied)+'</p><button type="button" class="rk-knop" id="hudLoop">'+(d?'👣 '+T.loop:'🗺 '+T.uit)+'</button></div><p class="rk-uitleg" id="hudUitleg">'+T.bediening+'</p><div id="hudOnder"></div>';
+ $('#hudLoop').onclick=()=>d?WERELD.naar():ga('kaart');WERELD.toon(id,{plek:S.plek?.r===id?[S.plek.x,S.plek.y]:null,speler:S.held,doel:d});if(S.log.length>3||S.plek?.r)setTimeout(()=>$('#hudUitleg')?.remove(),6000);
+ if(net){net=false;WERELD.kistOpen()}
+}
+let nabij=null,net=false,beurtW={};
+function knopHUD(q){nabij=q;const o=$('#hudOnder');if(!o||o.querySelector('.rk-praat')&&q)return;o.innerHTML=q?KN('hudDoe',{doel:()=>(doelVan(hier)?.duel?T.duel:T.praat)+naam(q.g),w:()=>T.praat+q.naam,kist:()=>S.schat.includes(hier)?T.kistaf:T.kist,poort:()=>T.uit}[q.soort](),'hoofd'):'';const k=$('#hudDoe');if(k)k.onclick=()=>doe(q)}
+function doe(q=nabij){
+ if(!q||$('#rkHud').hidden)return;const o=$('#hudOnder');if(o.querySelector('.rk-praat')){o.innerHTML='';knopHUD(nabij);return}
+ if(q.soort==='doel')return ga('verhaal');if(q.soort==='poort')return ga('kaart');if(q.soort==='kist')return S.schat.includes(hier)?zegHUD('ridder',D.level[hier].blad,T.bladen):ga('kist/'+hier);
+ const w=D.level[hier].w[q.i],k=hier+q.i,b=beurtW[k]=((beurtW[k]??-1)+1)%w.t.length;zegHUD(null,w.t[b],w.n);
+}
+function zegHUD(g,t,n){const o=$('#hudOnder');o.innerHTML='<div class="rk-praat">'+(g?'<div class="rk-kop">'+kop(g,'luister')+'</div>':'')+'<div class="rk-woord" role="status"><strong>'+esc(n)+'</strong><p>'+esc(t)+'</p></div></div><div class="rk-rij">'+KN('hudOk',T.volgende,'hoofd')+'</div>';$('#hudOk').onclick=()=>{o.innerHTML='';knopHUD(nabij)}}
+/* Een schatkist gaat pas open als je haar schaakraadsel oplost. */
+async function kist(id){
+ if(!geb(id)||!open(id))return ga('kaart');decor('trofeeen');const r=ronde;try{await laad()}catch{return ga('wereld/'+id)}if(r!==ronde)return;const th=['mate','fork','mate2','tactic'][S.niveau??0],x=kiesBank(th,1)[0],o=BOEK.thema[th].l[x.i];
+ opdracht({k:'zet',s:th,f:o.f,a:o.a,p:S.niveau>1?T.neutraal:o.p,w:o.e,g:'ridder',i:T.kist_i,puzzel:x,r:o.r},th+x.i,T.kist,.5,()=>{if(!S.schat.includes(id)){S.schat.push(id);net=true;schrijf('blad',{r:id})}bewaar();feest();gesprek('bibliotheek',[['ridder','blij',T.kist_g],['ridder','luister',D.level[id].blad]],[['kT',T.wereld,'hoofd',()=>ga('wereld/'+id)]])});
+}
 /* ================= KASTEEL, KRONIEK, RELIKWIEËN, DOSSIER ================= */
 const datum=t=>new Date(t).toLocaleDateString(document.documentElement.lang,{day:'numeric',month:'long'}),som=l=>l.reduce((n,k)=>n+(S.kunde[k]?.z.length||0),0),BANK=['vision','defense','mate','fork','pin','endgame','mate2','tactic'];
 function kasteel(){
@@ -270,7 +302,8 @@ const oordeel=k=>{const x=S.kunde[k],a=x?.a.length||0,z=x?.z.length||0;return a<
 function dossier(){
  decor('kaartkamer');const l=Object.keys(D.kunde).filter(k=>S.kunde[k]);
  el.innerHTML='<div class="rk-blad"><h1>'+T.dossier+'</h1><p class="rk-lood">'+T.dossier_d+'</p><p class="rk-niveau"><label for="dN">'+T.niveau+'</label> <select id="dN">'+T.niveaus.map((x,i)=>'<option value="'+i+'"'+(i===(S.niveau??0)?' selected':'')+'>'+x+'</option>').join('')+'</select></p>'+(l.length?'<ul class="rk-dossier">'+l.map(k=>{const o=oordeel(k),x=S.kunde[k];return '<li><strong>'+esc(D.kunde[k][0].toUpperCase()+D.kunde[k].slice(1))+'</strong><span class="s'+o+'">'+T.staat[o]+'</span><small>'+T.zelfst.replace(/\bN\b/,x.z.length).replace(/\bH\b/,x.a.length-x.z.length)+'</small></li>'}).join('')+'</ul>':'')
-  +'<p class="rk-klein">'+(kanBewaren?T.bewaard:T.nietbewaard)+'</p><div class="rk-rij">'+KN('dB',T.bestand)+KN('dL',T.laden)+KN('dW',T.wis,'stil')+'</div><input type="file" id="dF" accept="application/json,.json" hidden><div id="dZ"></div></div>';
+  +'<p><label class="rk-vink-rij"><input type="checkbox" id="dLoop"'+(S.loop?' checked':'')+'> '+T.met+'</label></p><div class="rk-rij">'+[['player',T.jongen],['player-alt',T.meisje]].map(([k,t])=>'<button type="button" class="rk-held" data-held="'+k+'" aria-pressed="'+(S.held===k)+'" aria-label="'+t+'"><img src="'+D.app+'assets/rijk/held-'+k+'.webp" alt=""></button>').join('')+'</div>'+(S.schat.length?'<h2>'+T.bladen+' '+S.schat.length+'/10</h2>'+G.filter(g=>S.schat.includes(g.id)).map(g=>'<blockquote class="rk-dagboek">'+esc(D.level[g.id].blad)+'</blockquote>').join(''):'')+'<p class="rk-klein">'+(kanBewaren?T.bewaard:T.nietbewaard)+'</p><div class="rk-rij">'+KN('dB',T.bestand)+KN('dL',T.laden)+KN('dW',T.wis,'stil')+'</div><input type="file" id="dF" accept="application/json,.json" hidden><div id="dZ"></div></div>';
+ $('#dLoop').onchange=e=>{S.loop=e.target.checked?1:0;bewaar()};el.querySelectorAll('[data-held]').forEach(b=>b.onclick=()=>{S.held=b.dataset.held;bewaar();el.querySelectorAll('[data-held]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))});
  $('#dN').onchange=e=>{S.niveau=+e.target.value;if(S.nu){delete S.nu.k;delete S.nu.pot;if(S.nu.f==='stap')S.nu.i=Math.min(S.nu.i,stappen(geb(S.nu.r)).length)}bewaar()};
  $('#dB').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='chesselot.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
  $('#dL').onclick=()=>$('#dF').click();$('#dF').onchange=async e=>{try{const x=lees(JSON.parse(await e.target.files[0].text()));if(!x)throw 0;S=voegSamen(S,x);bewaar();toon();melding(T.geladen)}catch{melding(T.foutbestand)}};
