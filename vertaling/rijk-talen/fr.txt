@@ -1024,3 +1024,8 @@
 1022|Chaque indice te donne une chance d’accuser. Chances : N
 1023|Trouve d’abord un indice, puis tu pourras accuser quelqu’un.
 1024|Ce n’est pas moi !
+1025|Bien vu ! La reine de pierre est la Chuchoteuse. Elle est toujours dans la salle de bal, elle entend tout, et personne ne se méfie d’une statue.
+1026|Voilà comment le Chevalier noir connaissait tous mes secrets ! Je les racontais juste à côté d’elle.
+1027|Démasquée. Chaque nuit, je glissais jusqu’à la tour pour tout raconter. D’où les rayures sur le sol.
+1028|Dommage. C’était ma meilleure espionne. Elle ne parlait jamais trop.
+1029|Désormais, elle restera au jardin. Elle ne pourra plus espionner que les merles. Mystère résolu !

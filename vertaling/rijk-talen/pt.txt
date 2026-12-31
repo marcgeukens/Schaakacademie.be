@@ -1024,3 +1024,8 @@
 1022|Cada pista dá uma chance de acusar. Chances: N
 1023|Encontre primeiro uma pista; depois você pode acusar alguém.
 1024|Não fui eu!
+1025|Muito bem! A rainha de pedra é a Sussurradora. Ela está sempre no salão de baile, ouve tudo, e ninguém repara numa estátua.
+1026|Então foi assim que o Cavaleiro Negro soube de todos os meus segredos! Eu contava tudo bem ao lado dela.
+1027|Fui descoberta. Toda noite eu deslizava até a torre para contar tudo. Daí os arranhões no chão.
+1028|Que pena. Era a minha melhor espiã. Nunca falava demais.
+1029|A partir de agora ela fica no jardim. Lá só pode espionar os melros. Mistério resolvido!

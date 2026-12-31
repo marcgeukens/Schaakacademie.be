@@ -1024,3 +1024,8 @@
 1022|Jeder Hinweis gibt dir eine Chance, jemanden zu beschuldigen. Chancen: N
 1023|Finde zuerst einen Hinweis, dann darfst du jemanden beschuldigen.
 1024|Ich war es nicht!
+1025|Gut erkannt! Die steinerne Königin ist die Flüsterin. Sie steht immer im Ballsaal, hört alles, und niemand achtet auf eine Statue.
+1026|Daher kannte der Schwarze Ritter all meine Geheimnisse! Ich habe sie direkt neben ihr erzählt.
+1027|Erwischt. Jede Nacht bin ich zum Turm gerutscht, um alles weiterzusagen. Daher die Kratzer im Boden.
+1028|Schade. Sie war meine beste Spionin. Sie hat nie zu viel geredet.
+1029|Ab jetzt steht sie im Garten. Dort kann sie nur noch die Amseln belauschen. Rätsel gelöst!

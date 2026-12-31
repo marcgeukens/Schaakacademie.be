@@ -1025,3 +1025,8 @@
 1022|Every clue gives you one chance to accuse. Chances: N
 1023|Find a clue first, then you may accuse someone.
 1024|It wasn’t me!
+1025|Well spotted! The stone queen is the Whisperer. She is always in the ballroom, she hears everything, and nobody pays attention to a statue.
+1026|So that’s how the Black Knight knew all my secrets! I told them standing right next to her.
+1027|Caught. Every night I slid to the tower to pass everything on. That’s where the scratches on the floor came from.
+1028|Pity. She was my best spy. She never talked too much.
+1029|From now on she stands in the garden. There she can only eavesdrop on the blackbirds. Mystery solved!

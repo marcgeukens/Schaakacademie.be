@@ -72,9 +72,9 @@ const foto={};const laadFoto=u=>foto[u]??=Object.assign(new Image(),{src:u});
 /* ---- doek ---- */
 function maakDoek(houder,o){
  const cv=document.createElement('canvas');cv.className='arc-doek';cv.tabIndex=0;houder.append(cv);const c=cv.getContext('2d');let W=800,schaal=1;
- const pas=()=>{const b=houder.clientWidth,h=klem(innerHeight-(document.documentElement.classList.contains('inrijk')?b<600?170:150:b<600?210:220),300,620),b2=Math.min(b,h*1.75);W=Math.max(330,Math.round(b2/h*600));const d=Math.min(2,devicePixelRatio||1);cv.style.width=b2+'px';cv.style.height=h+'px';cv.width=Math.round(b2*d);cv.height=Math.round(h*d);schaal=cv.height/600;o.maat?.(W)};
- const ro=new ResizeObserver(pas);ro.observe(houder);pas();
- return {cv,c,get W(){return W},wis:()=>c.setTransform(schaal,0,0,schaal,0,0),x:e=>{const r=cv.getBoundingClientRect();return (e.clientX-r.left)/r.width*W},weg:()=>ro.disconnect()};
+ const pas=()=>{const b=houder.clientWidth,inrijk=document.documentElement.classList.contains('inrijk'),onder=houder.nextElementSibling,h=inrijk?klem(innerHeight-houder.getBoundingClientRect().top-scrollY-(onder?.offsetHeight||0)-16,220,760):klem(innerHeight-(b<600?210:220),300,620),b2=Math.min(b,h*1.75);W=Math.max(330,Math.round(b2/h*600));const d=Math.min(2,devicePixelRatio||1);cv.style.width=b2+'px';cv.style.height=h+'px';cv.width=Math.round(b2*d);cv.height=Math.round(h*d);schaal=cv.height/600;o.maat?.(W)};
+ const ro=new ResizeObserver(pas);ro.observe(houder);addEventListener('resize',pas);pas();
+ return {cv,c,get W(){return W},wis:()=>c.setTransform(schaal,0,0,schaal,0,0),x:e=>{const r=cv.getBoundingClientRect();return (e.clientX-r.left)/r.width*W},weg:()=>{ro.disconnect();removeEventListener('resize',pas)}};
 }
 /* ---- decor: lucht, bergen, kasteel en schaakvloer, met diepte ---- */
 const KLEUR={kind:[['#6fc7ff','#c9f0ff','#7cc48a','#4d9d6b'],['#ffb36b','#ffe3b0','#c98aa0','#8a5a86'],['#3b3f8f','#8d7bd1','#4a4d92','#2f3270']],hof:[['#101d33','#2c4468','#1b2e49','#132238'],['#2a1a3c','#7a4560','#3a2444','#251831'],['#0b1220','#1d3550','#14263b','#0d1a2a']]};

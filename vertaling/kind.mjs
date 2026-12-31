@@ -1,4 +1,4 @@
-/* De kindversie tijdens een partij: heel korte zinnetjes. Volgorde: gevaar | kans | schaak | lof | wacht | feest | kies | nog eens | jouw beurt | jouw kracht | meer uitleg */
+/* De kindversie tijdens een partij: heel korte zinnetjes. Volgorde: gevaar | kans | schaak | lof | wacht | feest | kies | nog eens | jouw beurt | jouw kracht | meer uitleg | ster voor: sterke zet, slag, redding, rokade, schaak */
 export const KIND={
 "nl": [
 "Kijk uit: {stuk}!",
@@ -11,7 +11,12 @@ export const KIND={
 "Nog eens!",
 "Jij bent!",
 "Jouw kracht",
-"Meer uitleg"
+"Meer uitleg",
+"Sterke zet!",
+"Lekker geslagen!",
+"Goed gered!",
+"Je koning zit veilig!",
+"Schaak! Goed zo!"
 ],
 "en": [
 "Watch out: {stuk}!",
@@ -24,7 +29,12 @@ export const KIND={
 "Again!",
 "Your turn!",
 "Your power",
-"More coaching"
+"More coaching",
+"Strong move!",
+"Nice capture!",
+"Good save!",
+"Your king is safe!",
+"Check! Well done!"
 ],
 "es": [
 "¡Cuidado: {stuk}!",
@@ -37,7 +47,12 @@ export const KIND={
 "¡Otra vez!",
 "¡Te toca!",
 "Tu fuerza",
-"Más ayuda del maestro"
+"Más ayuda del maestro",
+"¡Jugada fuerte!",
+"¡Buena captura!",
+"¡Bien salvado!",
+"¡Tu rey está a salvo!",
+"¡Jaque! ¡Muy bien!"
 ],
 "fr": [
 "Attention : {stuk} !",
@@ -50,7 +65,12 @@ export const KIND={
 "Encore !",
 "À toi !",
 "Ta force",
-"Plus d’explications"
+"Plus d’explications",
+"Coup fort !",
+"Belle prise !",
+"Bien sauvé !",
+"Ton roi est à l’abri !",
+"Échec ! Bravo !"
 ],
 "de": [
 "Achtung: {stuk}!",
@@ -63,7 +83,12 @@ export const KIND={
 "Noch mal!",
 "Du bist dran!",
 "Deine Kraft",
-"Mehr Erklärung"
+"Mehr Erklärung",
+"Starker Zug!",
+"Gut geschlagen!",
+"Gut gerettet!",
+"Dein König ist sicher!",
+"Schach! Gut gemacht!"
 ],
 "pt": [
 "Cuidado: {stuk}!",
@@ -76,7 +101,12 @@ export const KIND={
 "De novo!",
 "Sua vez!",
 "Sua força",
-"Mais explicações"
+"Mais explicações",
+"Lance forte!",
+"Bela captura!",
+"Boa defesa!",
+"Seu rei está seguro!",
+"Xeque! Muito bem!"
 ],
 "tr": [
 "Dikkat: {stuk}!",
@@ -89,7 +119,12 @@ export const KIND={
 "Bir daha!",
 "Sıra sende!",
 "Gücün",
-"Daha çok açıklama"
+"Daha çok açıklama",
+"Güçlü hamle!",
+"Güzel aldın!",
+"İyi kurtardın!",
+"Şahın güvende!",
+"Şah! Aferin!"
 ],
 "ar": [
 "انتبه: {stuk}!",
@@ -102,7 +137,12 @@ export const KIND={
 "مرة أخرى!",
 "دورك!",
 "قوتك",
-"شرح أكثر"
+"شرح أكثر",
+"نقلة قوية!",
+"أخذة رائعة!",
+"إنقاذ جيد!",
+"ملكك في أمان!",
+"كش! أحسنت!"
 ],
 "sw": [
 "Angalia: {stuk}!",
@@ -115,7 +155,12 @@ export const KIND={
 "Tena!",
 "Zamu yako!",
 "Nguvu yako",
-"Maelezo zaidi"
+"Maelezo zaidi",
+"Mwendo mzuri!",
+"Umekula vizuri!",
+"Umeokoa vizuri!",
+"Mfalme wako yuko salama!",
+"Shaha! Safi sana!"
 ],
 "zh": [
 "小心：{stuk}！",
@@ -128,7 +173,12 @@ export const KIND={
 "再来一局！",
 "轮到你了！",
 "你的战力",
-"更多讲解"
+"更多讲解",
+"好棋！",
+"吃得漂亮！",
+"救得好！",
+"你的王安全了！",
+"将军！真棒！"
 ],
 "yue": [
 "小心：{stuk}！",
@@ -141,7 +191,12 @@ export const KIND={
 "再嚟一盤！",
 "到你喇！",
 "你嘅戰力",
-"多啲講解"
+"多啲講解",
+"好棋！",
+"食得靚！",
+"救得好！",
+"你個王安全晒！",
+"將軍！叻呀！"
 ],
 "hi": [
 "ध्यान दो: {stuk}!",
@@ -154,7 +209,12 @@ export const KIND={
 "फिर से!",
 "तुम्हारी बारी!",
 "तुम्हारी ताक़त",
-"ज़्यादा समझाओ"
+"ज़्यादा समझाओ",
+"ज़बरदस्त चाल!",
+"बढ़िया मारा!",
+"अच्छा बचाया!",
+"तुम्हारा राजा सुरक्षित है!",
+"शह! शाबाश!"
 ],
 "mr": [
 "सांभाळ: {stuk}!",
@@ -167,7 +227,12 @@ export const KIND={
 "पुन्हा एकदा!",
 "तुझी पाळी!",
 "तुझी ताकद",
-"जास्त समजावून सांग"
+"जास्त समजावून सांग",
+"जबरदस्त चाल!",
+"छान मारलं!",
+"छान वाचवलं!",
+"तुझा राजा सुरक्षित आहे!",
+"शह! शाब्बास!"
 ],
 "bn": [
 "সাবধান: {stuk}!",
@@ -180,7 +245,12 @@ export const KIND={
 "আবার!",
 "তোমার পালা!",
 "তোমার শক্তি",
-"আরও ব্যাখ্যা"
+"আরও ব্যাখ্যা",
+"দারুণ চাল!",
+"চমৎকার খেয়েছ!",
+"ভালো বাঁচিয়েছ!",
+"তোমার রাজা নিরাপদ!",
+"কিস্তি! শাবাশ!"
 ],
 "ta": [
 "கவனம்: {stuk}!",
@@ -193,7 +263,12 @@ export const KIND={
 "மறுபடியும்!",
 "உன் முறை!",
 "உன் பலம்",
-"கூடுதல் விளக்கம்"
+"கூடுதல் விளக்கம்",
+"வலுவான நகர்வு!",
+"அருமையா வெட்டின!",
+"நல்லா காப்பாத்தின!",
+"உன் ராஜா பத்திரம்!",
+"செக்! சபாஷ்!"
 ],
 "te": [
 "జాగ్రత్త: {stuk}!",
@@ -206,7 +281,12 @@ export const KIND={
 "మళ్లీ!",
 "నీ వంతు!",
 "నీ బలం",
-"మరింత వివరణ"
+"మరింత వివరణ",
+"బలమైన ఎత్తు!",
+"బాగా తీశావు!",
+"బాగా కాపాడావు!",
+"నీ రాజు క్షేమం!",
+"చెక్! శభాష్!"
 ]
 };
 KIND.in=KIND.en;KIND.latam=KIND.es;

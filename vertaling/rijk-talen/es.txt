@@ -1024,3 +1024,8 @@
 1022|Cada pista te da una oportunidad de acusar. Oportunidades: N
 1023|Primero busca una pista; después podrás acusar a alguien.
 1024|¡Yo no fui!
+1025|¡Bien visto! La reina de piedra es la Susurradora. Siempre está en el salón de baile, lo oye todo y nadie se fija en una estatua.
+1026|¡Por eso el Caballero Negro conocía todos mis secretos! Los contaba justo a su lado.
+1027|Me has pillado. Cada noche me deslizaba hasta la torre para contarlo todo. De ahí los arañazos del suelo.
+1028|Lástima. Era mi mejor espía. Nunca hablaba de más.
+1029|Desde ahora estará en el jardín. Allí solo podrá espiar a los mirlos. ¡Misterio resuelto!

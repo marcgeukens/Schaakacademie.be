@@ -1024,3 +1024,8 @@
 1022|Her ipucu sana bir suçlama hakkı verir. Hakkın: N
 1023|Önce bir ipucu bul, sonra birini suçlayabilirsin.
 1024|Ben yapmadım!
+1025|İyi buldun! Fısıldayan, taş kraliçeymiş. Hep balo salonunda durur, her şeyi duyar ve kimse bir heykele dikkat etmez.
+1026|Demek Kara Şövalye bütün sırlarımı böyle öğrenmiş! Hepsini tam onun yanında anlatıyordum.
+1027|Yakalandım. Her gece kuleye kayıp her şeyi anlatıyordum. Yerdeki çizikler oradan.
+1028|Yazık. En iyi casusumdu. Hiç fazla konuşmazdı.
+1029|Artık bahçede duracak. Orada yalnızca karatavukları dinleyebilir. Gizem çözüldü!
