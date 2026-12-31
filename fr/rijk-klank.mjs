@@ -42,8 +42,10 @@ export function maakKlank({indisch=false}={}){
   if(F.b){const klep=()=>{toon(196,0,3.2,.05,'sine',g);toon(541,0,1.6,.016,'sine',g);later(klep,11000+Math.random()*9000)};later(klep,2500)}
   if(F.m){let n=2;const lijn=()=>{const aantal=3+Math.floor(Math.random()*4),rust=indisch?.46:.38;let w=0;for(let i=0;i<aantal;i++){n=Math.max(0,Math.min(5,n+[-2,-1,-1,1,1,2][Math.floor(Math.random()*6)]));if(i===aantal-1)n=Math.random()<.6?0:3;snaar(D*(F.d?1:2)*R[n],w,.085*F.m,g);if(!i||i===aantal-1)snaar(D*(F.d?.5:1),w,.06*F.m,g);w+=rust*(Math.random()<.3?2:1)}later(lijn,w*1000+3800+Math.random()*4500)};later(lijn,1600)}
  }
+ /* Achtergrondmuziek: zacht, in een lus, met een vloeiende overgang. */
+ let lied=null,bron='';const muziek=src=>{if(src===bron)return;bron=src;const oud=lied;lied=null;if(oud){const v=oud.volume;let i=0;const t=setInterval(()=>{oud.volume=Math.max(0,v*(1-++i/12));if(i>=12){clearInterval(t);oud.pause()}},60)}if(!src||!aan())return;const m=lied=new Audio(src);m.loop=true;m.volume=0;const op=()=>{let i=0;const t=setInterval(()=>{if(lied!==m)return clearInterval(t);m.volume=Math.min(.32,.32*++i/25);if(i>=25)clearInterval(t)},80)};m.play().then(op).catch(()=>{const f=()=>{if(lied===m)m.play().then(op).catch(()=>{})};addEventListener('pointerdown',f,{once:true})})};
  const eerste=()=>{if(open()&&plaats&&!bed){const p=plaats;plaats='';C.resume().then(()=>sfeer(p)).catch(()=>{})}};
  addEventListener('pointerdown',eerste,{passive:true});addEventListener('keydown',eerste,{passive:true});
- document.addEventListener('visibilitychange',()=>{if(C)document.hidden?C.suspend().catch(()=>{}):aan()&&C.resume().catch(()=>{})});
- return {aan,speel,sfeer,wissel(){const v=!aan();try{localStorage.setItem(SL,v?'on':'off')}catch{}if(v){open();C?.resume().then(()=>speel('praat')).catch(()=>{});const p=plaats;plaats='';if(p)sfeer(p)}else{stop();C?.suspend().catch(()=>{})}return v}};
+ document.addEventListener('visibilitychange',()=>{if(lied)document.hidden?lied.pause():aan()&&lied.play().catch(()=>{});if(C)document.hidden?C.suspend().catch(()=>{}):aan()&&C.resume().catch(()=>{})});
+ return {aan,speel,sfeer,muziek,wissel(){const v=!aan();try{localStorage.setItem(SL,v?'on':'off')}catch{}if(v){open();C?.resume().then(()=>speel('praat')).catch(()=>{});const p=plaats;plaats='';if(p)sfeer(p);const b=bron;bron='';if(b)muziek(b)}else{lied?.pause();lied=null;stop();C?.suspend().catch(()=>{})}return v}};
 }

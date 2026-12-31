@@ -736,10 +736,10 @@
 734|Du hast sieben Unschuldige nicht beschuldigt. Das ist schwerer, als einen Schuldigen zu finden. Wir stellen sie in den Garten. Dort kann man höchstens den Amseln etwas verraten.
 735|Rätsel
 736|Das Rätsel des Flüsterers
-737|Jemand bei Hofe flüstert dem Schwarzen Ritter jedes Geheimnis zu. In jedem Gebiet, das du abschließt, liegt eine Spur. Lös sie, lies den Beweis und streich, wer es nicht gewesen sein kann.
+737|Jemand am Hof flüstert dem Schwarzen Ritter jedes Geheimnis zu. In neun Gebieten liegt eine Spur versteckt. Achte auf ein goldenes Glitzern, heb sie auf und streich weg, wer es nicht gewesen sein kann.
 738|Spuren
 739|Untersuchen
-740|Schließ zuerst ab: N.
+740|Noch versteckt in: N.
 741|Verdächtige
 742|Tippe auf Verdächtige, um sie zu streichen.
 743|Noch N zu finden, bevor du jemanden beschuldigen kannst.
@@ -973,3 +973,11 @@
 971|Zähl, was du gibst und was du bekommst.
 972|Dieses Gebiet ist kniffliger. Wenn du zuerst N machst, geht es leichter.
 973|Überspringen
+974|ein Schritt in jede Richtung
+975|gerade und schräg, beliebig weit
+976|nur gerade
+977|nur schräg
+978|springt im L
+979|Wer scheidet dadurch aus?
+980|Spur aufheben
+981|Spur gefunden!

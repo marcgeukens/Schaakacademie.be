@@ -736,10 +736,10 @@
 734|Tu n’as pas accusé sept innocents. C’est plus difficile que de trouver un coupable. Nous la mettrons au jardin. Là, il n’y a que les merles à qui raconter des secrets.
 735|Mystère
 736|Le mystère du Chuchoteur
-737|Quelqu’un à la cour chuchote chaque secret au Chevalier noir. Chaque région que tu termines cache un indice. Résous-le, lis la preuve et barre ceux qui ne peuvent pas être coupables.
+737|Quelqu’un à la cour souffle tous les secrets au Chevalier noir. Un indice est caché dans neuf régions. Guette un éclat doré, ramasse-les et raye ceux qui n’ont pas pu le faire.
 738|Indices
 739|Enquêter
-740|À terminer d’abord : N.
+740|Encore caché ici : N.
 741|Suspects
 742|Touche un suspect pour le barrer.
 743|Encore N à trouver avant de pouvoir accuser quelqu’un.
@@ -973,3 +973,11 @@
 971|Compte ce que tu donnes et ce que tu reçois.
 972|Cette région est plus corsée. Ce sera plus facile si tu fais d’abord N.
 973|Passer
+974|un pas, dans tous les sens
+975|droit ou en diagonale, aussi loin que tu veux
+976|seulement tout droit
+977|seulement en diagonale
+978|saute en L
+979|Qui est écarté par cet indice ?
+980|Ramasser l’indice
+981|Indice trouvé !

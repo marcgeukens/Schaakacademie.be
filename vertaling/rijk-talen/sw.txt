@@ -736,10 +736,10 @@
 734|Hukuwashtaki watu saba wasio na hatia. Hilo ni gumu kuliko kumpata mmoja mwenye hatia. Tutamweka bustanini. Huko hakuna wa kuambiwa siri ila ndege tu.
 735|Fumbo kuu
 736|Fumbo la Mnong’onaji
-737|Mtu barazani humnong’oneza Shujaa Mweusi kila siri. Kila eneo unalomaliza lina dalili. Itatue, soma ushahidi, na umfute asiyeweza kuwa mhusika.
+737|Mtu fulani katika baraza humnong’oneza Shujaa Mweusi kila siri. Dalili imefichwa katika maeneo tisa. Tafuta mng’aro wa dhahabu, okota dalili na umfute asiyeweza kuwa mkosaji.
 738|Dalili
 739|Chunguza
-740|Maliza kwanza: N.
+740|Bado imefichwa: N.
 741|Washukiwa
 742|Gusa mshukiwa ili kumfuta.
 743|Bado dalili N kabla ya kumshtaki mtu.
@@ -973,3 +973,11 @@
 971|Hesabu unachotoa na unachopata.
 972|Eneo hili ni gumu zaidi. Itakuwa rahisi ukianza na N.
 973|Ruka
+974|hatua moja, upande wowote
+975|moja kwa moja au mshazari, umbali wowote
+976|moja kwa moja tu
+977|mshazari tu
+978|huruka kwa umbo la L
+979|Hii inamwondoa nani?
+980|Okota dalili
+981|Dalili imepatikana!

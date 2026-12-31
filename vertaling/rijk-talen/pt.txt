@@ -736,10 +736,10 @@
 734|Você não acusou sete inocentes. Isso é mais difícil do que achar um culpado. Vamos colocá-la no jardim. Lá, só dá para contar segredos aos sabiás.
 735|Mistério
 736|O mistério do Sussurrador
-737|Alguém na corte sussurra todos os segredos ao Cavaleiro Negro. Cada região que você completa guarda uma pista. Resolva, leia a prova e risque quem não pode ter sido.
+737|Alguém da corte sussurra todos os segredos ao Cavaleiro Negro. Há uma pista escondida em nove regiões. Procure um brilho dourado, recolha as pistas e risque quem não pode ter sido.
 738|Pistas
 739|Investigar
-740|Complete antes: N.
+740|Ainda escondida em N.
 741|Suspeitos
 742|Toque num suspeito para riscá-lo.
 743|Faltam N para você poder acusar alguém.
@@ -973,3 +973,11 @@
 971|Conte o que você dá e o que recebe.
 972|Esta região é mais difícil. Fica mais fácil se você fizer N primeiro.
 973|Pular
+974|um passo, em qualquer direção
+975|reto ou na diagonal, até onde quiser
+976|só em linha reta
+977|só na diagonal
+978|pula em L
+979|Quem fica de fora com isto?
+980|Pegar a pista
+981|Pista encontrada!

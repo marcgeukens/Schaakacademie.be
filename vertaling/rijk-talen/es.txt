@@ -736,10 +736,10 @@
 734|No has acusado a siete inocentes. Eso es más difícil que encontrar a un culpable. La pondremos en el jardín. Allí solo se les puede contar secretos a los mirlos.
 735|Misterio
 736|El misterio del Susurrador
-737|Alguien de la corte le susurra todos los secretos al Caballero Negro. En cada región que completas hay una pista. Resuélvela, lee la prueba y tacha a quien no pueda haber sido.
+737|Alguien de la corte le susurra todos los secretos al Caballero Negro. En nueve regiones hay una pista escondida. Busca un destello dorado, recógelas y tacha a quien no pueda haber sido.
 738|Pistas
 739|Investigar
-740|Completa antes: N.
+740|Aún escondida en N.
 741|Sospechosos
 742|Toca a un sospechoso para tacharlo.
 743|Faltan N por encontrar antes de poder acusar a alguien.
@@ -973,3 +973,11 @@
 971|Cuenta lo que das y lo que recibes.
 972|Esta región es más difícil. Si haces antes N, te resultará más fácil.
 973|Saltar
+974|un paso, en cualquier dirección
+975|recto o en diagonal, cuanto quieras
+976|solo en línea recta
+977|solo en diagonal
+978|salta en L
+979|¿A quién descarta esto?
+980|Recoger la pista
+981|¡Pista encontrada!

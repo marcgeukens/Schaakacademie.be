@@ -736,10 +736,10 @@
 734|You did not accuse seven innocent people. That’s harder than finding one guilty one. We’ll put her in the garden. There’s nobody to tell anything to there but the blackbirds.
 735|Mystery
 736|The Mystery of the Whisperer
-737|Someone at court whispers every secret to the Black Knight. Every region you complete holds a clue. Solve it, read the evidence and cross off whoever can’t have done it.
+737|Someone at court whispers every secret to the Black Knight. A clue lies hidden in nine regions. Watch for a golden glint, pick them up and cross off whoever can’t have done it.
 738|Clues
 739|Investigate
-740|Complete N first.
+740|Still hidden in N.
 741|Suspects
 742|Tap a suspect to cross them off.
 743|N more to find before you can accuse anyone.
@@ -973,3 +973,11 @@
 971|Count what you give and what you get.
 972|This region is tougher. It’ll be easier if you do N first.
 973|Skip
+974|one step, any direction
+975|straight or diagonal, any distance
+976|straight lines only
+977|diagonals only
+978|jumps in an L
+979|Who does this rule out?
+980|Pick up the clue
+981|Clue found!

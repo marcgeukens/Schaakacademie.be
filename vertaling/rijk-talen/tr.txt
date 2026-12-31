@@ -736,10 +736,10 @@
 734|Yedi suçsuzu suçlamadın. Bu, bir suçluyu bulmaktan zordur. Onu bahçeye koyacağız. Orada sır verilecek kimse yok, bir tek karatavuklar var.
 735|Gizem
 736|Fısıldayan’ın gizemi
-737|Saraydan biri her sırrı Kara Şövalye’ye fısıldıyor. Bitirdiğin her bölgede bir ipucu var. Çöz, kanıtı oku ve yapmış olamayacakların üstünü çiz.
+737|Saraydan biri her sırrı Kara Şövalye’ye fısıldıyor. Dokuz bölgede birer ipucu saklı. Altın bir parıltı ara, ipuçlarını topla ve yapmış olamayacak kişilerin üstünü çiz.
 738|İpuçları
 739|Araştır
-740|Önce şunu bitir: N.
+740|Burada saklı: N.
 741|Şüpheliler
 742|Üstünü çizmek için bir şüpheliye dokun.
 743|Birini suçlamadan önce bulman gereken ipucu: N.
@@ -973,3 +973,11 @@
 971|Ne verdiğini ve ne aldığını say.
 972|Bu bölge daha zorlu. Önce şunu yaparsan daha kolay olur: N.
 973|Geç
+974|her yöne bir adım
+975|düz ya da çapraz, istediğin kadar
+976|yalnızca düz
+977|yalnızca çapraz
+978|L şeklinde sıçrar
+979|Bu kimi eler?
+980|İpucunu al
+981|İpucu bulundu!
