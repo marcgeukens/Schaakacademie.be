@@ -1,0 +1,844 @@
+9999|Abunuwasi
+0|Kasri la Kifalme
+1|Ubao, zamu, kitunda, mfalme na ngome
+2|Ubao wa Kifalme wa Sataranji haujakamilika. Ngome imetoweka, na hakuna ajuaye iko wapi.
+3|Sina mimi! Msimamizi haibi, anatunza. Tazama: biskuti tatu na ramani, basi.
+4|Ramani hiyo itatufaa. Kwanza tufuate nyayo.
+5|Ramani imegawanywa miraba, kama ubao wa sataranji. Herufi huenda kushoto kwenda kulia, namba kutoka chini kwenda juu.
+6|Gusa a1 kwanza, kisha h8.
+7|Tafuta herufi chini na namba upande wa kushoto.
+8|Mimi nalinda mlango huu. Rangi moja huanza kila mara. Ilikuwa ipi vile?
+9|Rangi gani huanza mchezo wa sataranji?
+10|Nyeupe
+11|Nyeusi
+12|Nyeupe huanza kila mara. Kisha mnacheza kwa zamu, hatua moja kila mara.
+13|Fikiria rangi ya maziwa.
+14|Kitunda hiki lazima kivuke daraja. Bado kiko kwenye mraba wake wa kuanzia, kwa hiyo kinaweza kwenda mbele mraba mmoja au miwili.
+15|Sogeza kitunda kutoka e2 hadi e4.
+16|Kutoka mraba wa kuanzia kitunda kinaweza kwenda miraba miwili, ikiwa yote miwili iko wazi.
+17|Gusa kitunda kisha uhesabu miraba miwili mbele.
+18|Mfalme hutembea kwa heshima: mraba mmoja kila mara, upande wowote. Haraka anaona haimfai.
+19|Mlete mfalme b2.
+20|Mfalme husogea mraba mmoja, hata kwa mshazari. Hawezi kamwe kuingia mraba ambamo anaweza kuliwa.
+21|b2 iko karibu kabisa na mfalme kwa mshazari.
+22|Ngome husafiri moja kwa moja, mbali itakavyo. Hiyo ndiyo njia iliyopitia ngome yetu iliyopotea.
+23|Sogeza ngome hadi a7.
+24|Ngome inaweza kwenda mbele, nyuma au pembeni umbali wowote, mradi hakuna kitu njiani.
+25|a7 iko kwenye safu moja na a1.
+26|Kuna kitunda cheusi mbele ya lango. Hakisogei. Nilikiomba kwa upole.
+27|Kula kitunda cheusi kilicho a5.
+28|Unakula kwa kuingia mraba wa kete nyingine. Huwezi kuruka juu yake.
+29|Weka ngome yako kwenye mraba wa kitunda.
+30|Ukimshambulia mfalme, ni shaha. Mpinzani wako lazima ashughulikie hilo mara moja.
+31|Toa shaha: sogeza ngome hadi h7.
+32|Ngome inamshambulia mfalme. Lakini kuwa makini: hapa hailindwi, na mfalme anaweza kuila. Shaha si hatua nzuri kila mara.
+33|Telezesha ngome hadi mwisho wa kulia.
+34|Tayari unajua sana! Tucheze kitu? Najua michezo mitatu. Nilishinda miwili. Dhidi yangu mwenyewe.
+35|Msako wa miraba
+36|Kuna hazina chini ya miraba ya maktaba. Hakuna haraka.
+37|Tafuta c3, f6, kisha b7.
+38|Kwanza herufi, kisha namba.
+39|Bustani iliyo nyuma ya kasri ni ubao mmoja mkubwa. Ngome za mawe hazilali kamwe, kwa hiyo kaa mbali na mistari yao.
+40|Njia ya lango
+41|Kila taa lazima iwake. Ngome husafiri moja kwa moja tu.
+42|Pitisha ngome d4, h4 na h7.
+43|Kwanza mbele, kisha kulia, kisha mbele tena.
+44|Kusaka hazina
+45|Kula vitunda vyote vyeusi. Havichukii. Ni waigizaji.
+46|Kula vitunda vitatu kwa ngome yako.
+47|Anza na kitunda kilicho mbele kabisa ya ngome yako.
+48|Tayari unajua kucheza, kwa hiyo naruka maelezo. Waonyeshe walinzi uwezo wako.
+49|Tazama, mfalme mweusi amefungiwa nyuma ya vitunda vyake mwenyewe. Hakupaswa kufanya hivyo.
+50|Toa shahamati kwa ngome.
+51|Mfalme yuko kwenye shaha na hawezi kukimbia: vitunda vyake vimeziba njia. Hiyo ni shahamati.
+52|Weka ngome kwenye mstari mmoja na mfalme.
+53|Ufunguo wa lango ninao! Ni wako ukinishinda. Au ukiweza kunieleza ufunguo hufanyaje kazi.
+54|Kabla ya kila hatua jiulize: mfalme wangu yuko salama, na mpinzani wangu anatishia nini?
+55|Baldwin anainama hadi kofia yake inaanguka kwenye chemchemi. Ufunguo umeupata kwa haki.
+56|Hata mashujaa hujikwaa. Njia ya kutoka iko karibu.
+57|Sogeza ngome hadi mlango wa kutokea ulio d4.
+58|Moja kwa moja mbele, na umetoka tena.
+59|d4 iko mbele kabisa ya ngome.
+60|Ngome imerudi mahali pake. Kwa mujibu wa Baldwin, ilikuwa kwenye kabati la biskuti muda wote.
+61|Nchi ya Vitunda
+62|Kula, kupandishwa cheo, en passant na vitunda huru
+63|Daraja limevunjika! Wakulima hawawezi kufika kijijini na mchuzi unapoa!
+64|Kitunda hakiwezi kurudi kikisahau kitu?
+65|Kamwe. Ndiyo maana kitunda kizuri hufikiri kabla ya kuondoka.
+66|Kitunda hutembea moja kwa moja lakini hula kwa mshazari. Chenyewe pia kinaona ni ajabu.
+67|Kula kitunda cheusi kilicho d5.
+68|Kitunda hula mraba mmoja kwa mshazari kwenda mbele.
+69|Mraba mmoja kwa mshazari mbele.
+70|Vitunda viwili vimesimama pua kwa pua darajani. Hakuna anayesalimia.
+71|Kitunda cheupe kinaweza kwenda mbele sasa?
+72|Hapana, kimezibwa
+73|Ndiyo, kinakula moja kwa moja
+74|Ndiyo, kinaruka juu
+75|Kitunda hakiwezi kula moja kwa moja wala kuruka. Hii inaitwa kizuizi.
+76|Kitunda hula vipi vile?
+77|Mbio za nyoka
+78|Mbio za nyoka! Kula kushoto na kulia hadi ng’ambo!
+79|Kula vitunda vitatu kwa kitunda kimoja.
+80|Anza na c3.
+81|Kitunda ni huru pale ambapo hakuna kitunda cha mpinzani kinachoweza kukizuia au kukila.
+82|Gusa kitunda huru cha Nyeupe.
+83|Hakuna vitunda vyeusi kwenye safu a na b. Njia ya kitunda hiki iko wazi.
+84|Tazama mahali ambapo hakuna vitunda vyeusi.
+85|Vinyago vya shambani ni vitunda. Hupiga kwa mshazari; mbele moja kwa moja havina madhara.
+86|Hatua moja tu! Taji linasubiri ng’ambo!
+87|Pandisha kitunda kiwe malkia.
+88|Kwenye mstari wa mwisho kitunda huwa malkia, ngome, askofu au farasi. Karibu kila mara huchaguliwa malkia.
+89|Sogeza kitunda hadi a8 na uchague malkia.
+90|Nyeusi amecheza d7-d5 sasa hivi, akijaribu kukipita kitunda chako. Unaweza kukila kana kwamba kilisogea mraba mmoja tu.
+91|Kula kwa en passant.
+92|Kitunda chako kinaingia d6 na kitunda cheusi kinaondoka d5. Inaruhusiwa mara moja tu, kwenye hatua inayofuata.
+93|Sogeza kitunda chako kwa mshazari hadi d6.
+94|Wa kwanza kuvuka anapata mchuzi!
+95|Hesabu kila kitunda kinahitaji hatua ngapi. Kitunda huru hukimbia haraka kuliko vyote.
+96|Walter anacheza ngoma juu ya daraja. Kwa uangalifu, maana amelijenga yeye mwenyewe.
+97|Daraja limetengenezwa na mchuzi bado una uvuguvugu. Siku kuu kwa kijiji.
+98|Boma la Ngome
+99|Safu zilizo wazi, ushirikiano wa ngome na mati ya ngazi
+100|Minara miwili ya ulinzi, na haionani hata kidogo. Nani alichora hii?
+101|Ngome hupenda safu zilizo wazi. Zibe macho yao, nazo huwa sanamu za bei ghali.
+102|Safu iliyo wazi ni safu isiyo na vitunda. Kutoka hapo ngome huona ubao mzima.
+103|Weka ngome yako kwenye safu iliyo wazi.
+104|Hakuna vitunda kwenye safu d na e. Kutoka hapo ngome yako hata inatishia mati kwenye mstari wa mwisho.
+105|Tafuta safu isiyo na vitunda.
+106|Doria
+107|Doria ya walinzi. Hatua nne, hakuna hata moja ya ziada.
+108|Kula vitunda vinne kwa hatua nne.
+109|Anza na kitunda kilicho a5.
+110|Ngome moja hulinda mstari wa saba. Nyingine hutoa pigo la mwisho. Hivyo ndivyo mati ya ngazi inavyofanya kazi.
+111|Maliza mati ya ngazi.
+112|Ngome iliyo a7 inamzuia mfalme ukingoni huku ngome nyingine ikitoa mati.
+113|Toa shaha kwenye mstari wa nane.
+114|Ghala la silaha hujaribu kila mgeni. Sasa wewe mwenyewe ni ngome.
+115|Hali mbili. Hatua moja kwa kila moja inatosha, mradi iwe sahihi.
+116|Mwenye busara hapazi sauti. Huweka ngome zake kwenye safu sahihi.
+117|Tumia ngome zako pamoja: moja hufunga mstari, nyingine hutoa shaha.
+118|Alice anafunga kitabu chake kwa kishindo. Hapa kwetu, hiyo ni sawa na kupigiwa makofi watu wakiwa wamesimama.
+119|Kuna somo kwenye ukuta wa chini ya ardhi: mwachie mfalme wako dirisha dogo kila mara.
+120|Toa mati kwenye mstari wa mwisho.
+121|Vitunda vya Nyeusi vimemfungia mfalme wao wenyewe.
+122|Peleka ngome mstari wa nane.
+123|Minara miwili inaonana tena. Inapungiana mkono, kadiri mnara unavyoweza kupunga.
+124|Msitu wa Farasi
+125|Mruko wa farasi, vituo vya mbele na mashambulio ya mara mbili
+126|Njia nyingi hupita msituni humu. Napendekeza tuziandike zote kwanza.
+127|Au turuke tu!
+128|Leo Gawain amesema kweli. Usimwambie.
+129|Mawe ya kukanyagia
+130|Miraba miwili moja kwa moja, mmoja pembeni. Na ruka juu ya kila kitu!
+131|Rusha farasi wako kupitia c3, e4 na g5.
+132|Kutoka b1 unaweza kwenda moja kwa moja c3.
+133|Kuchuma uyoga
+134|Chuma uyoga wote! Unafanana na vitunda, kwa hiyo tunauita vitunda.
+135|Kula vitunda vinne kwa miruko minne.
+136|Kila mruko unakula kitunda.
+137|Kituo cha mbele ni mraba ambamo farasi wako yuko salama: kitunda kinamlinda, na hakuna kitunda cha mpinzani kinachoweza kumfukuza.
+138|Weka farasi wako kwenye kituo cha mbele.
+139|Akiwa d5 farasi wako analindwa na kitunda cha e4. Nyeusi hana tena kitunda kinachoweza kumshambulia.
+140|Tafuta mraba unaolindwa na kitunda chako cha e4.
+141|Hapa unageuka kuwa farasi! Hii ndiyo siku bora ya maisha yangu, na hata si zamu yangu!
+142|Shabaha mbili kwa mkupuo! Farasi mmoja! Ndiyo maana naamka asubuhi!
+143|Mshambulie mfalme na ngome kwa wakati mmoja.
+144|Hii inaitwa uma. Mfalme lazima aondoke, kisha unaila ngome.
+145|Tafuta mraba ambapo farasi anafikia a8 na e8.
+146|Sasa bila maelezo. Tafuta mraba ambapo farasi wako anapiga kete mbili.
+147|Mimi hushambulia kila mara! Wakati mwingine hata kete sahihi!
+148|Weka farasi wako katikati. Hapo ndipo hufikia miraba mingi zaidi.
+149|Gawain amenyamaza kidogo. Jambo hilo halijawahi kutokea hapa.
+150|Mjumbe amepatikana. Hakuwa amepotea, ila hakuweza kutembea moja kwa moja.
+151|Kasri la Askofu
+152|Mishazari, vifungo na mashambulio ya kufichuliwa
+153|Katika kasri hili kila mtu hutembea kwa mshazari. Anayeng’ang’ania kwenda moja kwa moja hugonga nguzo.
+154|Ambrose huongea mara chache, lakini akianza, jioni nzima huisha.
+155|Askofu huyu yuko kwenye mraba mweupe. Anaota mraba mweusi.
+156|Je, ataweza kufika huko siku moja?
+157|Hapana, askofu hubaki kwenye rangi yake daima
+158|Ndiyo, baada ya hatua mbili
+159|Ndiyo, kwa kula
+160|Jirani wa mshazari wa mraba mweupe ni mweupe daima. Ndiyo maana maaskofu wawili hukamilishana vizuri.
+161|Mraba ulio karibu na d5 kwa mshazari ni wa rangi gani?
+162|Ukumbi wa mshazari
+163|Mishumaa mitatu, hatua tatu. Utulivu ndiyo njia fupi zaidi.
+164|Kula vitunda vitatu kwa askofu wako.
+165|Kutoka c1 tazama kwanza juu kulia.
+166|Ukumbi mrefu zaidi wa kasri huanzia a1 hadi h8. Ukisimama hapo unaona kila kitu.
+167|Weka askofu wako kwenye mshazari mrefu.
+168|Kutoka b2 askofu anaona ubao mzima, hadi kwa mfalme mweusi.
+169|Hatua moja ndogo inatosha.
+170|Kete iliyo kati ya askofu wako na mfalme hairuhusiwi kuondoka. Imenaswa, kama koti kwenye mlango.
+171|Mfunge farasi mweusi.
+172|Farasi hawezi kusogea, maana mfalme wake angekuwa kwenye shaha. Hiyo inaitwa kifungo.
+173|Tafuta mshazari wenye farasi na mfalme wote wawili.
+174|Katika chumba cha ndani kabisa unatembea kwa mshazari au hutembei kabisa.
+175|Wakati mwingine kete inayoondoka si hatari kama inayobaki.
+176|Mshinde malkia kwa shaha ya kufichuliwa.
+177|Askofu anamla malkia, na ngome iliyo nyuma yake inatoa shaha.
+178|Nini hutokea askofu akiondoka safu e?
+179|Maswali matatu. Hakuna haraka. Kasri limekuwa hapa kwa miaka mia tisa.
+180|Tucheze. Nitafumba macho, hivyo ndivyo naona vizuri zaidi.
+181|Usiweke vitunda vyako kwenye rangi ya askofu wako. Atajizibia njia mwenyewe.
+182|Ambrose anafungua jicho moja. “Aha,” anasema. Hakuna sifa kubwa kuliko hiyo.
+183|Milango ya kasri inafunguka. Kwa mshazari, bila shaka.
+184|Baraza la Malkia
+185|Kutoa kete, rokadi na kumlinda malkia wako
+186|Nitashughulikia mwenyewe. Kila kitu. Kwa mkupuo mmoja.
+187|Hatua mbili tu, na Mtukufu Malkia yuko katikati ya ubao, akishangaa kwa nini kila mtu anamshambulia.
+188|Kwanza, nafasi yangu barazani. Malkia mweupe huanza kwenye rangi yake mwenyewe.
+189|Gusa mraba wa malkia mweupe.
+190|Malkia mweupe husimama d1, mraba mweupe. Malkia mweusi husimama d8, mraba mweusi.
+191|Ni mraba upi bado uko wazi?
+192|Barua za baraza ni fupi. “Nf3” maana yake: farasi anakwenda f3. N ni farasi kwa Kiingereza. Pasipo herufi, ni kitunda.
+193|Cheza Nf3.
+194|Farasi kuelekea katikati ni hatua nzuri sana ya kwanza: anaingia mchezoni mara moja.
+195|Ni farasi yupi anaweza kufika f3?
+196|Niko hapa baada ya hatua mbili. Ninapendeza, sivyo?
+197|Kwa nini kwa kawaida hili ni wazo baya?
+198|Nyeusi anamshambulia malkia huku akitoa kete zake na kupata muda
+199|Malkia bado haruhusiwi kusogea
+200|Nyeupe anapata shahamati mara moja
+201|Kwa mfano Nc6 na Nf6: Nyeusi anatoa kete huku malkia wako akikimbia.
+202|Nini hutokea Nyeusi akiweka farasi f6?
+203|Mara moja kwa kila mchezo mfalme anaweza kusogea miraba miwili. Ngome kisha huruka juu yake. Hiyo ni rokadi.
+204|Fanya rokadi: sogeza mfalme hadi g1.
+205|Mfalme wako yuko salama nyuma ya vitunda vyake, na ngome yako imeingia mchezoni.
+206|Sogeza mfalme miraba miwili kulia.
+207|Pacha wangu wa jiwe analinda ukumbi wa ngoma. Anaona kila kitu. Karibu.
+208|Mtu anamshambulia mmoja wa watu wa baraza langu. Fanya kitu. Kwa adabu, lakini haraka.
+209|Angalia kila mara kilicho cha bure. Na kama ni cha bure kweli.
+210|Hatua kumi. Nionyeshe jinsi baraza linavyopaswa kushirikiana.
+211|Katikati, farasi, maaskofu, rokadi. Na mwache malkia nyumbani kwa muda.
+212|Eleanor anatikisa kichwa kukubali. Amegundua sasa hivi kwamba ana baraza zima.
+213|Kuanzia sasa malkia anawaacha wengine wacheze pia. Baraza limepumua.
+214|Mlima wa Joka
+215|Mchanganyiko: mshikaki, mabadilishano na mati kwa hatua mbili
+216|Joka huona kila kitu kwa mkupuo. Mfalme, malkia, ngome. Na ulichokula asubuhi.
+217|Kwa hiyo kuna uwezekano HALITUONI sisi?
+218|Hapana. Ndiyo maana kwanza tunatazama, kisha tunaruka. Walter, njoo nyuma yangu.
+219|Kwenye mshikaki kete yenye thamani zaidi iko mbele. Lazima iondoke, nawe unakula iliyo nyuma.
+220|Mshinde malkia kwa mshikaki.
+221|Mfalme yuko kwenye shaha na lazima aondoke safu e. Kisha ngome yako inamla malkia aliye e8.
+222|Mfalme na malkia wako safu moja.
+223|Ukiwa mbele, kubadilishana ni rafiki yako. Kete zikipungua, uongozi wako unakuwa mkubwa.
+224|Badilishaneni malkia.
+225|Baada ya mabadilishano una ngome, na Nyeusi hana kitu. Hapa hata inaamua mara moja: Nyeusi hawezi tena kulinda mstari wa mwisho.
+226|Malkia wako na wa Nyeusi wanatazamana.
+227|Sitakuambia tena utafute nini. Joka pia halisemi.
+228|Nguzo za njia hii hukubadilisha. Usiulize vipi. Uliza lini.
+229|Hesabu hatua moja zaidi. Shaha, kula, vitisho: kwa mpangilio huo.
+230|Sasa joka lenyewe. Tafuta kwanza kila shaha, kisha kila unachoweza kula.
+231|Napigana kama joka. Ila sina mabawa. Wala moto.
+232|Kila zamu tazama kwanza shaha, kisha kula, kisha vitisho.
+233|Gawain anapiga saluti. Joka linafumba jicho moja. Hayo ndiyo makofi yake.
+234|Joka linakuruhusu upite. Ila linauliza kama Walter angependa kubaki. Kama mtunza zizi.
+235|Kinamasi cha Makosa
+236|Pati au mati, na nafasi nyingine kwa uliyokosa
+237|Mpinzani wangu hakuweza kusogea tena, kwa hiyo nimeshinda! Tayari mara kumi na nne!
+238|Hizo zilikuwa pati kumi na nne, mpendwa Toby. Sare kumi na nne.
+239|…Oh.
+240|Tazama! Nilifanya hivi!
+241|Zamu ya Nyeusi. Hii ni nini?
+242|Pati: sare
+243|Shahamati: Nyeupe ameshinda
+244|Mfalme hayuko kwenye shaha lakini hana pa kwenda. Hiyo ni pati, kwa hiyo ni sare.
+245|Je, mfalme mweusi anashambuliwa sasa hivi?
+246|Na hii? Tofauti ni mraba mmoja tu.
+247|Sasa mfalme yuko kwenye shaha na hawezi kukimbia. Malkia analindwa na mfalme wake. Hiyo ni mati.
+248|Walinzi hawa wanazunguka. Niliwahesabu. Mara tatu. Kila mara nilipata namba tofauti.
+249|Safari hii sawasawa! Hakuna pati! Nimeshika pumzi!
+250|Toa mati, si pati.
+251|Mati, kwa msaada wa mfalme wako. Hivyo mpinzani hawezi kukimbilia pati.
+252|Weka malkia mbele kabisa ya mfalme, akilindwa na mfalme wako mwenyewe.
+253|Katika kinamasi hiki, kila ulichokosa hapo awali huelea tena. Si adhabu. Ni nafasi ya pili.
+254|Nimebakiwa na kete moja tu. Lakini mimi ni bingwa wa kuponyoka!
+255|Mzingire mfalme, mlete mfalme wako karibu, na mwachie hatua moja kila mara hadi utoe mati.
+256|Toby anarusha karatasi yake hewani. Leo amejifunza zaidi ya mwezi mzima.
+257|Kinamasi kinatakata. Toby sasa anafanya mazoezi ya shahamati. Mara kumi na nne kwa siku.
+258|Bonde la Wafalme
+259|Kukabiliana, kupenya na kupandishwa cheo mwishoni mwa mchezo
+260|Hapa ndipo wafalme huja kutembea wengine wote wakienda nyumbani. Nyota hupenda kutazama.
+261|Mwishoni mwa mchezo mfalme si mwoga tena. Ni mshambuliaji.
+262|Mwache mfalme atangulie, na kitunda kitafuata.
+263|Weka mfalme wako mbele ya kitunda chako, mbali iwezekanavyo.
+264|Mfalme wako anafungua njia. Mfalme mweusi hawezi tena kukizuia kitunda.
+265|Nenda mbele na mfalme, si kitunda.
+266|Wafalme wawili, mraba mmoja kati yao. Anayelazimika kusogea lazima apishe.
+267|Chukua nafasi ya kukabiliana.
+268|Wafalme wanatazamana na ni zamu ya Nyeusi. Hivyo ndivyo unavyopita.
+269|Simama mkabala kabisa na mfalme mweusi.
+270|Wakati mwingine kusubiri ndiyo hatua yenye nguvu zaidi. Hapa usikimbilie kitunda moja kwa moja.
+271|Tafuta hatua pekee ya mfalme inayoshinda.
+272|Baada ya Kd4 unacheza Kf5 na Nyeusi lazima akiache kitunda. (K ni mfalme.) Ukienda f5 mara moja, Nyeusi anacheza Kd4 na wewe ndiye unayeacha.
+273|Sogea karibu, lakini si kando kabisa ya kitunda chako.
+274|Wafalme wawili hawasimami kando kwa kando kamwe. Weka umbali, hata kwa mfalme wa jiwe.
+275|Vitunda vitatu dhidi ya vitatu. Hakuna mwenye kitunda huru. Bado.
+276|Penya.
+277|Nyeusi akila kwa kitunda cha c, unacheza a6. Akila kwa kitunda cha a, unacheza c6. Kimoja hupenya kila mara.
+278|Toa sadaka kitunda cha katikati.
+279|Vitunda vitatu, matakwa matatu. Chagua miraba yako kwa uangalifu.
+280|Vuka mto. Sitakusaidia. Nyota zitakasirika.
+281|Mfalme kwanza, na uchukue nafasi ya kukabiliana. Baada ya hapo tu kitunda kinasogea.
+282|Ambrose anatabasamu. Mahali fulani nyota inaanguka, kwa wakati unaofaa kabisa.
+283|Bonde limetulia tena. Mnara mmoja umebaki kwenye upeo. Ndani kuna taa inayowaka.
+284|Mnara Mweusi
+285|Malango matano na mchezo mzima
+286|Ufunguo wa mwisho nimeuhifadhi. Ufalme uko salama mradi hakuna anayecheza bila kufikiri.
+287|Ufalme ambao hakuna anayesogea si ufalme. Ni picha ya ukutani.
+288|Thibitisha. Malango manne. Kisha mimi.
+289|Lango la kwanza: ulinzi. Asiyelinda chochote hupoteza vyote.
+290|Lango la pili: mbinu. Kuna hatua moja inayoshinda.
+291|Ua wangu. Hakuna aliyewahi kuuvuka bila kuonekana. Hata mimi.
+292|Lango la tatu: hesabu. Kutazama hatua moja mbele hakutoshi hapa.
+293|Lango la nne: subira. Kizuie kitunda hiki.
+294|Tafuta hatua pekee inayoshikilia sare.
+295|Moja kwa moja nyuma. Hivyo unaweza kumkabili mfalme mweupe popote aendapo.
+296|Rudi moja kwa moja nyuma, si pembeni.
+297|Hakuna mbio za vitunda. Hakuna nusu nusu. Mchezo mzima. Inama, kisha anza.
+298|Toa kete, fanya rokadi, na kila hatua jiulize anataka nini. Ana nguvu, lakini ana haraka.
+299|“Nilidhani nguvu ndiyo muhimu zaidi. Umenikumbusha subira. Ufalme ni wako, shujaa wa sataranji.”
+300|Ubao wa Kifalme umekamilika tena. Malango yako wazi, mchuzi una joto, na Shujaa Mweusi anajifunza kucheza ngoma. Vibaya.
+301|kutafuta miraba
+302|nani anaanza
+303|hatua ya kitunda
+304|kula kwa kitunda
+305|en passant
+306|kupandishwa cheo
+307|kizuizi
+308|kitunda huru
+309|njia ya kitunda
+310|hatua ya mfalme
+311|hatua ya ngome
+312|kula
+313|kutoa shaha
+314|safu iliyo wazi
+315|njia ya ngome
+316|mati ya ngazi
+317|njia ya farasi
+318|mruko wa farasi
+319|kituo cha mbele
+320|shambulio la mara mbili
+321|njia ya askofu
+322|rangi ya askofu
+323|mshazari mrefu
+324|kifungo
+325|shambulio la kufichuliwa
+326|mpangilio wa mwanzo
+327|kusoma hatua
+328|rokadi
+329|kanuni za ufunguzi
+330|kulinda
+331|kete zisizolindwa
+332|mshikaki
+333|mabadilishano mazuri
+334|mati kwa hatua moja
+335|mati kwa hatua mbili
+336|mchanganyiko wa ushindi
+337|mati ya mstari wa mwisho
+338|upelelezi ubaoni
+339|Ubao Hai
+340|pati na mati
+341|kukabiliana
+342|hatua ya lazima
+343|kupenya
+344|miisho ya mchezo
+345|mfalme mchangamfu
+346|Kwato la fedha
+347|Tafuta uma 3 za farasi bila msaada.
+348|Ngao isiyovunjika
+349|Okoa kete 5 zinazoshambuliwa bila msaada.
+350|Taji lililopotea
+351|Pandisha kitunda cheo bila msaada katika Nchi ya Vitunda.
+352|Ufunguo wa mshazari
+353|Pita ukumbi wa mshazari wa Kasri la Askofu bila msaada.
+354|Mshale wa mara mbili
+355|Tafuta uma 8 za farasi bila msaada.
+356|Ufunguo wa Toby
+357|Mwonyeshe Toby tofauti kati ya pati na mati mara tatu bila msaada.
+358|Kitabu cha ufunguzi
+359|Faulu mtihani wa ufunguzi katika Baraza la Malkia.
+360|Upanga wa Shujaa Mweusi
+361|Shinda mchezo wa mwisho katika Mnara Mweusi.
+362|Ngome ya fedha
+363|Pitisha ngome kwenye kila taa bila msaada.
+364|Kitunda cha dhahabu
+365|Maliza mbio za nyoka za Nchi ya Vitunda bila msaada.
+366|Muhuri wa askofu
+367|Jibu swali la Ambrose kuhusu rangi bila msaada.
+368|Saa ya mchanga
+369|Tafuta mchanganyiko 2 wa ushindi bila msaada.
+370|Dira
+371|Maliza Kasri la Kifalme.
+372|Hati ya kifalme
+373|Tengeneza daraja la Nchi ya Vitunda.
+374|Kikombe cha mlinzi wa lango
+375|Shinda pambano la Kasri la Kifalme.
+376|Kito cha bluu
+377|Toa mati kwa hatua moja mara 3 bila msaada.
+378|Ubao wa ufalme
+379|Weka malkia mahali pake bila msaada.
+380|Bendera ya amani
+381|Maliza pambano kwa sare.
+382|Sanamu ya mfalme
+383|Mwache mfalme wako atangulie bondeni bila msaada.
+384|Vitunda vilivyoungana
+385|Tafuta kupenya kwa vitunda bondeni bila msaada.
+386|Msumari wa daraja
+387|Tambua kitunda huru bila msaada.
+388|Mshale wa mshazari
+389|Kula kwa kitunda bila msaada.
+390|Nyota ya pembe nane
+391|Tafuta uma wa Gawain bila msaada.
+392|Farasi wa fedha
+393|Maliza njia zote mbili za farasi msituni bila msaada.
+394|Mnara mweusi wa ulinzi
+395|Weka ngome kwenye safu iliyo wazi bila msaada.
+396|Taa
+397|Toa mati kwenye mstari wa mwisho bila msaada.
+398|Kalamu ya dhahabu
+399|Soma hatua kwenye barua ya baraza bila msaada.
+400|Kofia ya baraza
+401|Fanya rokadi bila msaada katika Baraza la Malkia.
+402|Glavu ya chuma
+403|Kula vitunda vyote vya hazina ya Baldwin bila msaada.
+404|Ulinzi wa mara mbili
+405|Fanya minara ya Boma la Ngome ionane tena.
+406|Malkia wa kasri
+407|Maliza Baraza la Malkia.
+408|Askofu wa dhahabu
+409|Shinda pambano la Kasri la Askofu.
+410|Tufe la kioo
+411|Tafuta mati kwa hatua mbili mara 6 bila msaada.
+412|Mnyororo wa fedha
+413|Tafuta vifungo 3 bila msaada.
+414|Kengele ya hatari
+415|Okoa kete 2 zinazoshambuliwa bila msaada.
+416|Kioo cha kukuzia
+417|Shinda kete 2 zisizolindwa bila msaada.
+418|Shabaha
+419|Tafuta mchanganyiko 5 wa ushindi bila msaada.
+420|Funguo mbili
+421|Tafuta shaha ya kufichuliwa ya kasri bila msaada.
+422|Kito chekundu
+423|Tafuta mshikaki wa Mlima wa Joka bila msaada.
+424|Miwani ya farasi
+425|Shinda kete 6 zisizolindwa bila msaada.
+426|Nanga
+427|Weka farasi kwenye kituo cha mbele bila msaada.
+428|Medali ya bluu
+429|Okoa kete 10 zinazoshambuliwa bila msaada.
+430|Ramani ya ufalme
+431|Rejesha maeneo matano.
+432|Unyoya wa fedha
+433|Kula kwa en passant bila msaada.
+434|Kisahani cha jua
+435|Shinda pambano bila dokezo na bila kurudisha hatua.
+436|Mwezi mwandamo
+437|Tafuta hatua tulivu ya mfalme bondeni bila msaada.
+438|Muhuri mwekundu
+439|Toa mati kwa hatua moja mara 10 bila msaada.
+440|Ufunguo wa vitendawili
+441|Tafuta mati kwa hatua mbili mara 2 bila msaada.
+442|Mizani
+443|Tafuta mabadilishano mazuri ya Mlima wa Joka bila msaada.
+444|Kufuli la fedha
+445|Tambua kizuizi cha darajani bila msaada.
+446|Mwenge
+447|Chukua nafasi ya kukabiliana bila msaada.
+448|Darubini
+449|Weka askofu kwenye mshazari mrefu bila msaada.
+450|Taji la mfalme
+451|Maliza Bonde la Wafalme.
+452|Ngome ya shaba
+453|Shinda pambano la Boma la Ngome.
+454|Dadu
+455|Shinda pambano ulilowahi kushindwa au kutoka sare.
+456|Saa ya mchanga ya bluu
+457|Shinda mbio za vitunda za Walter.
+458|Ngao ya nyota
+459|Tafuta mchanganyiko 10 wa ushindi bila msaada.
+460|Ufunguo wa mnara
+461|Maliza mati ya ngazi bila msaada.
+462|Taji la ushindi
+463|Mpe Toby shahamati, bila pati.
+464|Bendera ya bonde
+465|Tatua miisho 6 ya mchezo bila msaada.
+466|Ua la dira
+467|Tatua fumbo ulilokosa hapo awali, safari hii bila msaada.
+468|Karatasi ya kumbukumbu
+469|Cheza tena eneo ulilokwisha kurejesha.
+470|Kikombe cha kifalme
+471|Rejesha maeneo yote kumi.
+472|Farasi wa dhahabu
+473|Tafuta kumbukumbu nyingine zote 63.
+474|Ufalme wa Chesselot
+475|Safari ya sataranji: Ufalme wa Chesselot
+476|Safari ya sataranji ya bure yenye ramani ya dunia, maeneo kumi, michezo halisi na kumbukumbu 64. Hakuna haja ya akaunti.
+477|Ingia ufalmeni
+478|Endelea na safari yako
+479|Kumbukumbu za Ubao wa Kifalme zimetoweka. Safiri maeneo kumi, tatua mafumbo ya sataranji na umpe changamoto Shujaa Mweusi.
+480|Ramani
+481|Kasri langu
+482|Historia yangu
+483|Kumbukumbu
+484|Faili la shujaa
+485|Rudi Chesselot
+486|Chagua kazi inayofuata
+487|Imekamilika
+488|Inaendelea
+489|Tayari
+490|Bado imefungwa
+491|Maliza eneo hili kwanza: 
+492|Cheza tena
+493|Twende
+494|Endelea
+495|Ruka mazungumzo
+496|Nipe dokezo
+497|Onyesha jibu
+498|Jaribu tena
+499|Endelea
+500|Anza upya
+501|Sahihi!
+502|Umeona vizuri!
+503|Kabisa!
+504|Safi sana!
+505|Bado. Tazama tena kwa utulivu.
+506|Karibu. Jaribu hatua nyingine.
+507|Siyo hiyo. Chukua muda wako.
+508|Umetatua bila msaada
+509|Umetatua kwa msaada
+510|Zamu yako
+511|anafikiri…
+512|Shaha!
+513|Zamu ya Nyeupe
+514|Zamu ya Nyeusi
+515|Chagua kete
+516|Rudisha
+517|Maliza kwa msaada
+518|Kwenye pambano
+519|Cheza marudiano
+520|Rudi kwenye ramani
+521|Uliomba msaada katika pambano hili. Inaruhusiwa.
+522|Hatua zilizochezwa: N
+523|Hatua iliyopita
+524|Hatua inayofuata
+525|Hatua ya mwisho
+526|Kazi N / M
+527|Fumbo N / M
+528|Mazoezi: Nyeusi hasogei.
+529|Kumbukumbu mpya
+530|Njia mpya inafunguka: 
+531|Unaipataje?
+532|Ulipata: 
+533|Bado haijagunduliwa
+534|Zimepatikana N kati ya 64
+535|Fanya mazoezi ya hili
+536|Kasri lako hukua kwa yale unayojifunza kweli.
+537|Historia yako bado ni tupu. Safari yako ya kwanza itaandika ukurasa wa kwanza.
+538|Kila kitu hapa kilitokea kweli.
+539|Hapa inahesabiwa ni kazi ngapi tofauti umetatua kwa kila ujuzi. Si alama za shule.
+540|Bado hakuna taarifa za kutosha
+541|Inahitaji mazoezi
+542|Inakua
+543|Unaweza mwenyewe
+544|Umeielewa kabisa
+545|N bila msaada, H kwa msaada
+546|Imehifadhiwa kwenye kifaa hiki
+547|Kifaa hiki hakiwezi kuhifadhi. Unaweza kucheza, lakini safari yako itapotea ukifunga ukurasa.
+548|Hifadhi kama faili
+549|Fungua faili
+550|Futa safari yangu
+551|Ufute safari yote? Haiwezi kurudishwa.
+552|Ndiyo, futa yote
+553|Hapana
+554|Siwezi kusoma faili hii.
+555|Safari yako imefunguliwa.
+556|English
+557|Kiwango
+558|Sijawahi kucheza
+559|Najua baadhi ya kete
+560|Naweza kucheza mchezo
+561|Nataka changamoto
+562|Hatua gani ina nguvu zaidi hapa?
+563|Unataka kufanya mazoezi ya nini?
+564|Mazoezi mazuri! N kati ya M bila msaada.
+565|Bado hujakosa chochote, kwa hiyo nachagua mapya.
+566|Shahamati.
+567|Pati.
+568|Hakuna upande unaoweza tena kutoa mati.
+569|Hali ileile mara tatu.
+570|Hatua hamsini bila kula wala hatua ya kitunda.
+571|Kitunda cha kwanza kimefika ng’ambo.
+572|Mpe mpinzani wako shahamati.
+573|Mazoezi: anayepandisha kitunda cheo kwanza ndiye mshindi.
+574|Pandisha kitunda chako bila kukipoteza.
+575|Cheza hatua kumi: toa farasi au maaskofu watatu na usipoteze kete.
+576|Kete zako ziko tayari na hukupoteza kitu.
+577|Hukupoteza kitu, lakini kete chache mno zimeingia mchezoni.
+578|Umepoteza kete nyingi mno kwenye ufunguzi.
+579|Ufalme ni wako
+580|Maktaba
+581|Maeneo yaliyorejeshwa: N
+582|Ukumbi wa vikombe
+583|Mapambano uliyoshinda: N
+584|Zizi la farasi
+585|Uma na miruko ya farasi: N
+586|Bustani ya mafumbo
+587|Yaliyotatuliwa bila msaada: N
+588|Roshani
+589|Kumbukumbu zilizopatikana: N
+590|Ukumbi wa karamu
+591|Wakazi uliokutana nao: N
+592|Bado tupu
+593|Umemfichua Mnong’onaji.
+594|Eneo limerejeshwa: N.
+595|Eneo limekamilika kwa msaada: N.
+596|Umeshinda pambano: N.
+597|Pambano la sare: N. Mlinzi alitikisa kichwa kwa adabu.
+598|Umeshindwa pambano: N. Mito ya chini ya ardhi ilikuwa laini ajabu.
+599|Umepata kumbukumbu: N.
+600|Umetatua bila msaada kwa mara ya kwanza: N.
+601|Umefungua sanduku la hazina na kupata ukurasa wa shajara: N.
+602|Umewasili ufalmeni.
+603|Umemshinda Shujaa Mweusi. Yeye ndiye aliyeinama kwanza.
+604|Ramani iliyochorwa ya ufalme yenye makasri, msitu, mlima wa moto na mnara mweusi
+605|Ingia Ufalme wa Chesselot
+606|Mpya: safari ya sataranji yenye maeneo kumi na kumbukumbu 64
+607|Mkutubi
+608|Kimya maktabani! Farasi wanasoma.
+609|Kila mraba una jina: kwanza herufi, kisha namba. Kama mtaa na namba ya nyumba.
+610|Mwoka mikate
+611|Maandazi moto! Kitunda kimoja kwa andazi.
+612|Nyeupe huanza kila mara. Kama unga.
+613|“Siku ya 1. Nimeazima ngome ili nione mandhari vizuri. Kesho nitairudisha.” Mwandiko ni mbaya na unanukia biskuti.
+614|Mkulima
+615|Vitunda vyangu hukua mraba mmoja mbele kila mwaka. Kamwe si nyuma.
+616|Kitunda kinachofika ng’ambo huwa malkia. Shemeji yangu husema hivyo kuhusu yeye mwenyewe.
+617|Mtunza bustani
+618|Weka vitunda vyako kando kwa kando, navyo hulinda miraba iliyo mbele ya kila mmoja.
+619|Ua hili linaitwa en passant. Lichume mara moja au usilichume kamwe.
+620|“Siku ya 4. Daraja lililia nilipovuka. Sitembei tena juu ya madaraja. Natembea nyuma yake.”
+621|Mlinzi wa lango
+622|Simama! Nani huyo? Moja kwa moja au pembeni?
+623|Ngome moja ina nguvu. Ngome mbili kwenye safu moja ni tatizo. Kwa upande wa pili.
+624|Mwashi
+625|Mimi hujenga kuta zilizonyooka tu. Za mshazari ni za kasri la kilimani.
+626|Mwachie mfalme wako dirisha dogo. Hatua moja ya kitunda, naye hupumua daima.
+627|“Siku ya 9. Nimeona ngome mbili. Hazikuniona, maana kitunda kilikuwa katikati. Vitunda ni kuta nzuri sana.”
+628|Mtunza farasi
+629|Farasi wangu haendi moja kwa moja kamwe. Watu watatu wa posta wameacha kazi kwa ajili yetu.
+630|Farasi aliye ukingoni huona miraba michache. Katikati huona minane.
+631|Mjumbe
+632|Nina ujumbe wa haraka! Sikumbuki tu ni wa nani.
+633|Shambulia kete mbili kwa pamoja, na moja tu itaponyoka.
+634|“Siku ya 15. Farasi mweupe alinitazama. Hakusema kitu. Lakini alikaa kimya kwa umbo la L.”
+635|Mlinzi wa kasri
+636|Nimetembea kwa mshazari miaka arobaini. Nyonga yangu ina maoni kuhusu hilo.
+637|Askofu mmoja huona nusu ya ubao. Maaskofu wawili huona kila kitu.
+638|Mwanafunzi
+639|Kete iliyofungwa bado ipo, lakini mara nyingi hailindi tena chochote.
+640|Lazima nipige deki sakafu. Vigae vyeusi tu, alisema.
+641|“Siku ya 22. Niliuliza njia ya kutoka kasrini. Walionyesha kwa mshazari. Sasa niko jikoni.”
+642|Mhudumu mzee
+643|Zamani zangu malkia alibaki nyumbani hatua kumi. Na chai ilikuwa tamu zaidi.
+644|Fanya rokadi mapema. Mfalme wako hapendi upepo wa baridi.
+645|Mfanyabiashara wa baraza
+646|Nikupe askofu, unipe ngome! Hapana? Una akili. Ingekuwa biashara mbaya.
+647|Malkia tisa, ngome tano, askofu na farasi tatu, kitunda moja. Hayo tu ndiyo ya kujua kuhusu biashara.
+648|“Siku ya 30. Malkia aliuliza kama najua kucheza ngoma. Nilisema: kila upande. Ulikuwa uongo.”
+649|Muuza kumbukumbu
+650|Meno ya joka! Halisi! Joka lenyewe lilikuja kuyadai.
+651|Umeona hatua nzuri? Tafuta nzuri zaidi. Joka hufanya hivyo.
+652|Mlinzi wa joka
+653|Mimi nalilinda joka. Au joka linanilinda mimi. Mkataba wangu hausemi.
+654|Tazama shaha kwanza, kisha kula, kisha vitisho. Kwa mpangilio huo hutachomwa.
+655|“Siku ya 41. Joka linaweza kutazama kushoto na kulia kwa pamoja. Mimi naweza kujikwaa na kuanguka kwa pamoja. Sare.”
+656|Mganga wa mitishamba
+657|Hapa huota majuto. Yana afya sana, ukijifunza kutokana nayo.
+658|Mpinzani akishindwa kusogea na HAYUKO kwenye shaha, ni pati. Sare. Malkia amepotea bure.
+659|Mtu wa posta aliyepotea
+660|Natafuta njia ya kutoka kwa wiki nzima. Si kosa. Ni desturi.
+661|Kosa moja mara mbili ni bahati mbaya. Mara tatu ni mchezo unaoupenda.
+662|“Siku ya 58. Nimepoteza kiatu kimoja kinamasini. Nikatupa na cha pili, angalau viko pamoja.”
+663|Mshauri mzee
+664|Niliwatumikia wafalme saba. Wote walitembea mraba mmoja kila mara. Kuchosha sana.
+665|Ukiwa na nafasi ya kukabiliana, mfalme mwingine lazima apishe. Hiyo inaitwa adabu.
+666|Mvushaji
+667|Kuna daraja, lakini hakuna anayepiga soga na daraja.
+668|Mfalme mbele ya kitunda. Kamwe si nyuma. La sivyo unasukuma tu.
+669|“Siku ya 71. Mfalme alinisalimu. Nami nikamsalimu. Kisha ikabidi asogee. Sina budi, alisema, akaonekana mwenye huzuni sana.”
+670|Mlinzi wa mnara
+671|Kila usiku hufanya mazoezi ya kicheko cha kutisha. Kinasikika kama mlango.
+672|Hapendi kushindwa. Lakini hushindwa kwa heshima.
+673|Mtengeneza mishumaa
+674|Mishumaa mia moja na kumi na miwili kwa siku. Yeye huiita “mandhari”.
+675|Uko mbele? Badilisha kete. Uko nyuma? Zitunze.
+676|“Siku ya 80. Shajara hii si ya mtu yeyote. Hasa si ya msimamizi mwenye unyoya kofiani. Mwisho.”
+677|Baldwin
+678|Walter
+679|Alice
+680|Gawain
+681|Ambrose
+682|Eleanor
+683|Toby
+684|Shujaa Mweusi
+685|Ubao Hai
+686|Ubao hai
+687|Kete ni wewe. Chukua vito, epuka macho ya walinzi wa mawe na ufike langoni. Bao thelathini, nyota tatu kwa kila moja.
+688|Vito
+689|Hatua:
+690|inawezekana kwa
+691|Chukua vito vyote kisha uende langoni. Usisimame kamwe kwenye mraba ambao mlinzi anaweza kukula.
+692|Miraba inayolindwa
+693|Kutoka hapa haiwezekani tena. Rudisha hatua au anza upya.
+694|Jaribu N.
+695|Umeonekana! Iliyoweza kukula: N, ipo M.
+696|Ngome hulinda safu yake na mstari wake mzima, hadi kitu kizibe.
+697|Askofu hulinda mishazari yake, hadi kitu kizibe.
+698|Malkia hutazama moja kwa moja na kwa mshazari, mbali awezavyo.
+699|Farasi huruka kwa umbo la L na kutazama juu ya kila kitu.
+700|Mfalme hulinda miraba minane inayomzunguka.
+701|Kitunda hula kwa mshazari kwenda mbele, yaani kuelekea kwako.
+702|Ni uchawi! Sasa unasogea kama: N.
+703|Umekula! Mlinzi asiyelindwa na mtu, unaweza kumla.
+704|Kito kimoja! Endelea.
+705|Vito vyote! Lango linafunguka.
+706|Umefika! Utapata nyota zaidi bila msaada au bila kuonekana.
+707|Vizuri sana! Fupi kidogo zaidi na bila kuonekana, na utapata nyota tatu.
+708|Kamili! Hakuna aliyekuona.
+709|Rudi ufalmeni
+710|Kazi inayofuata
+711|Zungumza na 
+712|Mpe changamoto: 
+713|Nenda huko
+714|Fungua sanduku la hazina
+715|Soma ukurasa tena
+716|Kufuli ni fumbo la sataranji. Litatue na sanduku litafunguka.
+717|Klik! Sanduku linafunguka. Ndani kuna ukurasa wa shajara.
+718|Kurasa za shajara
+719|Kila eneo linaficha ukurasa mmoja kwenye sanduku la hazina.
+720|Rudi kwenye ramani
+721|Gusa au bofya ili utembee, au tumia vitufe vya mishale. Kuzungumza: kitufe cha nafasi au kitufe cha skrini.
+722|Cheza bila kutembea
+723|Tembea ufalmeni
+724|Ulimwengu wa kutembea hauanzi hapa. Unaweza kuendelea kucheza bila huo.
+725|Tembelea
+726|Wewe ni nani?
+727|Msaidizi mwenye nywele fupi
+728|Msaidizi mwenye nywele zilizofungwa
+729|Eneo hili limerejeshwa. Zunguka kwa raha zako.
+730|Ufalme unaamka…
+731|Malkia wa jiwe? Lakini yeye ndiye ninayemwambia kila kitu! Nilidhani anasikiliza vizuri sana!
+732|Kweli amesimama mraba mmoja zaidi kushoto. Tangu mwanzo niliona ni ujeuri.
+733|Hatimaye. Nilikuwa najiuliza kama mngewahi kumshuku mtu asiyesema chochote.
+734|Hukuwashtaki watu saba wasio na hatia. Hilo ni gumu kuliko kumpata mmoja mwenye hatia. Tutamweka bustanini. Huko hakuna wa kuambiwa siri ila ndege tu.
+735|Fumbo kuu
+736|Fumbo la Mnong’onaji
+737|Mtu barazani humnong’oneza Shujaa Mweusi kila siri. Kila eneo unalomaliza lina dalili. Itatue, soma ushahidi, na umfute asiyeweza kuwa mhusika.
+738|Dalili
+739|Chunguza
+740|Maliza kwanza: N.
+741|Washukiwa
+742|Gusa mshukiwa ili kumfuta.
+743|Bado dalili N kabla ya kumshtaki mtu.
+744|Wafute wote isipokuwa mhusika.
+745|Namshtaki: N!
+746|malkia wa jiwe
+747|Haiwezekani. Soma hili tena:
+748|Limetatuliwa: alikuwa malkia wa jiwe.
+749|Kuna dalili mpya
+750|Ushahidi
+751|Karatasi, chini ya kiti changu cha enzi! Kila nilichosema jana usiku kwenye ukumbi wa ngoma kimeandikwa. Na chini: “Kwa bwana wangu mnarani. Mnong’onaji.”
+752|Nyuma kuna ubao. Mfalme mweupe yuko kwenye shaha. Ni kete ipi nyeusi inayotoa shaha hiyo?
+753|Kwa kila kete nyeusi, tazama kama kuna kitu njiani. Kete moja haijali kabisa.
+754|Farasi aliye e2. Malkia anazuiwa f2, ngome inazuiwa f1.
+755|Karatasi ililetwa usiku wa manane. Mfalme alikuwa akicheza sataranji na walinzi wawili. Alishindwa na wote wawili, mbele ya mashahidi.
+756|Mtu alipita katikati ya udongo wangu jana usiku. Tafuta alikotoka, utajua ni nani. Kwa ng’ombe hufanya kazi.
+757|Kitunda kilicho c3 kilikula kitu njiani. Kilianzia mraba gani?
+758|Kila kitunda huanzia mstari wa pili. Nafasi ipi iko tupu hapo?
+759|Kutoka b2. Vitunda vingine vyote bado viko nyumbani, na kitunda hubadili safu kwa kula tu.
+760|Alama ya mguu kwenye ukumbi wa ngoma ni kavu kabisa na ya mraba. Walter huacha udongo kila mahali, hata kwenye dari.
+761|Walinzi watatu, hadithi tatu. Mmoja anadanganya. Mimi ningewaning’iniza wote watatu miguu juu, lakini hakika una njia bora.
+762|“Ngome iliyo h8 inamshambulia malkia aliye h2.”
+763|“Ngome iliyo a1 inaona wazi hadi a8.”
+764|“Ngome iliyo e1 inatoa shaha.”
+765|Nani anadanganya?
+766|Fuata mstari wa kila ngome kwa kidole hadi ukutane na kitu.
+767|Wa kwanza. Kitunda kilicho h5 kiko katikati.
+768|Usiku wa manane boma zima lilisikia nyundo. Alice alikuwa akitengeneza daraja ambalo halikuvunjika. Ilichukua hadi asubuhi.
+769|Nilifuata nyayo za farasi! Miruko mitatu kutoka g1! Kisha nikapoteza hesabu! Au farasi! Kimoja kati ya hivyo!
+770|Farasi aliruka mara tatu kamili. Ni mraba upi HAWEZI kuwepo sasa?
+771|Farasi hubadili rangi kila anaporuka. Baada ya miruko mitatu yuko kwenye rangi gani?
+772|d4. Alitoka mraba mweusi, kwa hiyo baada ya miruko mitatu yuko kwenye mweupe. d4 ni mweusi.
+773|Hakuna aliyemsikia Mnong’onaji akija au kuondoka. Gawain hajawahi kufika popote bila kutangaza.
+774|Mmoja wa maaskofu hawa anadanganya kwa mwili wake wote. Amesimama mahali ambapo asingeweza kufika.
+775|Ni askofu yupi hawezi kabisa kuwa hapa?
+776|Askofu lazima atoke nyumbani kwanza. Je, mlango wake uko wazi?
+777|Aliye g5. Alitoka c1, lakini vitunda vya b2 na d2 havijasogea. Asingeweza kutoka kamwe.
+778|Maneno hayakuandikwa bali yalikwaruzwa kwenye karatasi kwa kitu kigumu sana. Ambrose huandika kwa kalamu ya unyoya, na mkono wake hutetemeka.
+779|Kete mbili zinatoa shaha kwa pamoja. Hilo halitokei hivihivi. Niambie nini kimetokea sasa hivi, na uniambie vizuri.
+780|Malkia na farasi aliye f6 wote wanatoa shaha. Farasi alitoka mraba gani?
+781|Kabla ya hatua hii mfalme hakuwa kwenye shaha. Kwa hiyo farasi alikuwa njiani.
+782|Kutoka e4. Hapo alisimama kati ya malkia na mfalme. Aliruka, na wote wawili wakatoa shaha.
+783|Usiku wa manane Eleanor alikuwa akicheza ngoma ya mwisho. Lakini mpishi mmoja anaapa kwamba wakati huohuo alikuwa amesimama kimya kabisa pembeni. Malkia wawili, basi.
+784|Askari watatu wa joka! Mmoja alidanganya! Niliuliza yupi, na wote wakaninyooshea mimi kidole!
+785|“Askofu aliye c8 anaweza kumla askofu aliye g5.”
+786|“Farasi aliye c6 haruhusiwi kusogea.”
+787|“Farasi wa f6 akiondoka, malkia anaanguka.”
+788|Farasi wawili wamefungwa. Na askofu hubaki kwenye rangi yake daima.
+789|Wa kwanza. Askofu wa c8 hutembea miraba myeupe, na g5 ni mweusi.
+790|Kuna mikwaruzo mirefu kwenye sakafu ya ukumbi wa ngoma, iliyonyooka na ya mshazari. Kitu kizito mno kimesogea hapo.
+791|Kwenye ukungu unaona mambo yasiyowezekana. Kete moja ya ubao huu haipo kweli. Niliisalimu, kwa usalama tu.
+792|Ni kete ipi haiwezi kuwa hapa kamwe?
+793|Vitunda vyote hutembea mbele. Je, kuna kimoja kisichoweza kuwa kilitoka popote?
+794|Kitunda cheupe kilicho b1. Vitunda vyeupe huanzia mstari wa pili na havirudi nyuma kamwe. Kitunda cheusi cha d2 ni cha kweli, na ni hatari.
+795|Usiku huo Toby alikwama kwenye matope, akihesabu bundi ili asilale. Aliwahi kuhesabu ukumbi wa ngoma pia: sanamu nane mchana, saba usiku wa manane.
+796|Mhusika karibu amebanwa. Mlango mmoja bado uko wazi. Atakayeupata atapata na mengine.
+797|Mfalme mweusi yuko kwenye shaha. Bado anaweza kukimbilia mraba gani?
+798|Futa miraba anayolinda malkia, ile inayolindwa na ngome, na mahali kilipo kitunda chake mwenyewe.
+799|Hadi f8. Ngome inalinda d7 na d8, malkia analinda e7, na f7 kuna kitunda chake mwenyewe.
+800|Kuna tabaka jembamba la kijivu kwenye karatasi. Si majivu, si unga. Ni vumbi la mawe.
+801|Mfalme. Ingebidi ajisaliti mwenyewe. Halali vizuri.
+802|Kitunda. Anajulikana kila mahali, hasa kwa viatu vyake.
+803|Mhunzi. Anaweza kila kitu, ila kimya kimya hapana.
+804|Shujaa. Hajawahi kutunza siri zaidi ya sentensi moja.
+805|Msomi. Huongea kwa mafumbo, huandika kwa wino.
+806|Malkia. Anajua kila kitu. Na anasema hivyo.
+807|Mzururaji. Hushukiwa kwa karibu kila kitu, karibu kila siku.
+808|Malkia wa jiwe. Amesimama kwenye ukumbi wa ngoma miaka mia. Hasemi kitu.
+809|Aa, hatimaye umefika. Waliniambia unakuja kutusaidia. Hivi, unajua kucheza sataranji?
+810|Najua kete kadhaa
+811|Naweza kucheza mchezo mzima
+812|Ninataka changamoto
+813|Safi kabisa. Angalau hakuna tabia mbaya za kuacha.
+814|Vizuri. Kete nyingine nitakutambulisha njiani.
+815|Basi naruka somo la vitunda. Vitafurahi.
+816|Hivyo ndivyo napenda kusikia. Na Shujaa Mweusi pia, kwa bahati mbaya.
+817|Leo hakuna mshindi. Zoezi moja zaidi, kisha tujaribu tena.
+818|Hata mashujaa hujikwaa. Hapa ni chini ya ardhi. Njia ya kutoka iko karibu: tunafanya zoezi moja na kurudi.
+819|Tazama kwa utulivu. Hali mbili, na umetoka tena.
+820|Tumerudi langoni. Unataka marudiano, au tumalize hili pamoja? Hadithi inaendelea kwa njia zote mbili.
+821|Anza na kete hii.
+822|Chukua muda wako. Hakuna saa hapa.
+823|Angalia kwanza mpinzani wako anatishia nini.
+824|Tazama kwanza, kisha sogeza.
+825|Utaiona. Nina hakika.
+826|Aii.
+827|Bado niliihitaji kete hiyo!
+828|Hili halikuwa kwenye mpango.
+829|Hmm. Umeona vizuri.
+830|Haa! Nimekupata!
+831|Mambo yanaenda vizuri. Kwangu, yaani.
+832|Uliitarajia hiyo?
+833|Kuwa makini, nimepamba moto!
+834|Inavutia…
+835|Inasisimua, sivyo?
+836|Itabidi nifikirie hilo.
+837|Zamu yako. Nasubiri.
+838|Hali nzuri.
+839|Kioo
+840|Kuna kitu cha kupata hapa. Tufanye mazoezi pamoja?
+841|Hili unaliweza vizuri. Tujaribu gumu zaidi?
+842|Si sasa
