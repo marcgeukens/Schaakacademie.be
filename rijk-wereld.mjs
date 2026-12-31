@@ -35,13 +35,13 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
    const af=e=>{if(/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)||!this.actief)return;const k={ArrowLeft:'l',ArrowRight:'r',ArrowUp:'o',ArrowDown:'n',KeyA:'l',KeyD:'r',KeyW:'o',KeyS:'n'}[e.code];if(k){this.code.add(k);this.pad=[];this.straks=null;e.preventDefault()}else if((e.code==='Space'||e.code==='KeyE'||e.code==='Enter')&&e.target.tagName!=='BUTTON'&&e.target.tagName!=='A'){e.preventDefault();op.doe()}};
    const los=e=>{const k={ArrowLeft:'l',ArrowRight:'r',ArrowUp:'o',ArrowDown:'n',KeyA:'l',KeyD:'r',KeyW:'o',KeyS:'n'}[e.code];if(k)this.code.delete(k)};addEventListener('keydown',af);addEventListener('keyup',los);addEventListener('blur',()=>this.code.clear());
    this.input.on('pointerdown',p=>this.tik(p));this.input.on('pointermove',p=>{if(p.isDown&&this.tegelVan(p).join()!==this.laatsteTik)this.tik(p,true)});
-   scene=this;klaarF();if(wacht){const w=wacht;wacht=null;w()}
+   scene=this;this.events.on('update',()=>{if(this.los&&this.ik?.scene&&(this.pad?.length||this.code.size||this.bezig)){this.los=0;this.cameras.main.panEffect.reset();this.cameras.main.startFollow(this.ik,true,.12,.12,0,innerWidth<821?70:110)}});klaarF();if(wacht){const w=wacht;wacht=null;w()}
   }
   beeld(n,x,y,o={}){const [a,b]=iso(x,y),m=pivot[n]||{p:[.5,1],q:1},s=this.add.image(a+(o.dx||0),b+(o.dy??16),'w',n).setOrigin(m.p[0],m.p[1]).setScale((o.s||1)/m.q);s.setDepth(b+(o.d||0));this.groep.push(s);return s}
   /* Alles van het scherm: wereld en bord delen één podium. */
   leeg(){this.tweens.killAll();this.time.removeAllEvents();for(const x of [...this.children.list])x.destroy();this.groep=[];this.gast=[];this.lagen=[];this.gloed=this.pijl=null}
   bouw(id,plek,speler){
-   this.beurt=(this.beurt||0)+1;this.leeg();this.id=id;const L=level[id];this.L=L;const {v,dicht}=rooster(L);this.dicht=dicht;this.wie=speler;
+   this.beurt=(this.beurt||0)+1;this.leeg();this.los=0;this.keuze=null;this.id=id;const L=level[id];this.L=L;const {v,dicht}=rooster(L);this.dicht=dicht;this.wie=speler;
    this.omgeving(id,L,v);
    for(let y=0;y<L.h;y++)for(let x=0;x<L.b;x++){const t=this.beeld(vloer[v[y][x]],x,y,{dy:0});t.setDepth(-8000+x+y);if(/[~=]/.test(v[y][x])&&!stil())this.tweens.add({targets:t,alpha:.82,duration:1500+(x*7+y*13)%9*120,yoyo:true,repeat:-1})}
    /* Gras, zand en aarde lopen in elkaar over: waar twee soorten grenzen, vloeit elke tegel een beetje over de buur. */
@@ -54,7 +54,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
    this.kist=this.beeld('prop-chest-'+(op.kistOpen(id)?'open':'closed'),...L.kist,{dy:26});
    /* speler */
    const p=plek&&this.vrij(...plek)?plek:L.start;this.x=p[0];this.y=p[1];this.pad=[];this.bezig=false;this.kant='SE';this.sch=this.schaduw(...p,50);const [a,b]=iso(...p);this.ik=this.add.sprite(a,b+14,blad(speler),basis(speler)+'-SE-2').setOrigin(.5,1).setScale(1/1.35);this.groep.push(this.ik);this.ik.setDepth(b+1);
-   this.gast=[];const c=this.cameras.main;c.setBounds(...this.grens());this.zoom();c.startFollow(this.ik,true,.12,.12,0,40);if(!this.wiel){this.wiel=1;const dichter=f=>{if(this.id==='bord')return;this.loep=Math.max(.8,Math.min(1.7,(this.loep||1)*f));this.zoom()};this.input.on('wheel',(p,o,x,y)=>dichter(y>0?.92:1.087));let af=0;this.input.addPointer(1);this.input.on('pointermove',()=>{const [p,q]=[this.input.pointer1,this.input.pointer2];if(!p?.isDown||!q?.isDown){af=0;return}const d=Math.hypot(p.x-q.x,p.y-q.y);if(af)dichter(d/af);af=d})}c.centerOn(a,b);if(!stil())c.fadeIn(450,8,14,28);this.sfeer(id);this.metgezel();
+   this.gast=[];const c=this.cameras.main;c.setBounds(...this.grens());this.zoom();c.startFollow(this.ik,true,.12,.12,0,innerWidth<821?70:110);if(!this.wiel){this.wiel=1;const dichter=f=>{if(this.id==='bord')return;this.loep=Math.max(.8,Math.min(1.7,(this.loep||1)*f));this.zoom()};this.input.on('wheel',(p,o,x,y)=>dichter(y>0?.92:1.087));let af=0;this.input.addPointer(1);this.input.on('pointermove',()=>{const [p,q]=[this.input.pointer1,this.input.pointer2];if(!p?.isDown||!q?.isDown){af=0;return}const d=Math.hypot(p.x-q.x,p.y-q.y);if(af)dichter(d/af);af=d})}c.centerOn(a,b);/* Bij het binnenkomen zie je eerst het gebouw, dan glijdt de camera naar jou. */(this.gezien??=new Set());this.toonGebouw=stil()||this.gezien.has(id)?null:(x,y)=>{this.toonGebouw=null;if(this.gezien.has(id)||this.pad?.length||this.code.size||this.keuze)return;this.gezien.add(id);const bt=this.beurt;c.stopFollow();this.los=1;c.centerOn((x+a)/2,y);this.time.delayedCall(1100,()=>{if(bt!==this.beurt||!this.los||this.keuze)return;c.pan(this.ik.x,this.ik.y-(innerWidth<821?70:110),1300,'Sine.easeInOut',true,(k,p)=>{if(p===1&&bt===this.beurt&&this.los&&!this.keuze){this.los=0;c.startFollow(this.ik,true,.12,.12,0,innerWidth<821?70:110)}})})};if(!stil())c.fadeIn(450,8,14,28);this.sfeer(id);this.metgezel();
   }
   /* Een bewoner is één geschilderd beeld dat pas geladen wordt als je zijn gebied binnenkomt. */
   async plaatje(f){const k='bew'+f;if(!this.textures.exists(k)){const i=new Image();i.src=app+'assets/rijk/bew/'+f+'.webp';await i.decode();if(!this.textures.exists(k))this.textures.addImage(k,i)}return k}
@@ -115,12 +115,23 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
    const [gx,gy,gb,gh]=this.grens(),in_=(x,y)=>x>=0&&y>=0&&x<L.b&&y<L.h,T=this.land=new Map(),M=26;
    for(let y=-M;y<L.h+M;y++)for(let x=-M;x<L.b+M;x++){if(in_(x,y)){T.set(x+','+y,v[y][x]);continue}const [a,b]=iso(x,y);if(a<gx-140||a>gx+gb+140||b<gy-120||b>gy+gh+240)continue;
     const muurkant=L.muur&&(x<0||y<0),kx=Math.max(0,Math.min(L.b-1,x)),ky=Math.max(0,Math.min(L.h-1,y)),r=v[ky][kx],recht=x===kx||y===ky,ver=Math.max(-x,-y,x-L.b+1,y-L.h+1);let t=W.b;const q=zacht(x+40,y+40,4.2);for(const [k,g] of W.vlek)if(q>g)t=k;if(/[~=]/.test(t)&&ver<2)t=W.b;if(recht&&!muurkant&&/[~=bdw]/.test(r))t=r;T.set(x+','+y,t)}
+   /* Het gebouw waar het gebied naar heet, staat er echt: links achter het plein, dicht bij waar je binnenkomt. */
+   const sm=innerWidth<821,gx_=sm?-2.8:-3.1,gy_=sm?5.4:7.4,GB={castle:[gx_,gy_,1.2],pawnlands:[gx_-.5,gy_-.2,1.1],rookfort:[gx_,gy_-.2,1.1],knightwood:[gx_-.4,gy_+.4,1.1],'bishop-temple':[gx_,gy_,1.08],'queens-court':[gx_-.2,gy_,1.12],'dragon-mountain':[gx_-.6,gy_-1.2,1.4],marsh:[gx_-.6,gy_-.4,1.05],'black-tower':[gx_,gy_-.4,1.16]}[id],kaal=!GB||map.includes('mahal')?()=>false:(x,y)=>{const [a,b]=iso(x,y),[p,q]=iso(GB[0],GB[1]);return Math.abs(a-p)<285*GB[2]&&b>q-150&&b<q+46&&!(x>=0&&y>=0)};
+   if(GB&&!map.includes('mahal')){const beurt=this.beurt,k='gebouw-'+id,zet=()=>{if(beurt!==this.beurt)return;const [a,b]=iso(GB[0],GB[1]),i=this.add.image(a,b+34,k).setOrigin(.5,1).setScale(GB[2]).setDepth(-899+(GB[0]+GB[1])*.5);this.groep.push(i);this.toonGebouw?.(a,b-i.displayHeight*.42);if(!stil()){i.setAlpha(0);this.tweens.add({targets:i,alpha:1,duration:380})}};
+    if(this.textures.exists(k))zet();else{const i=new Image();i.src=map+'gebouw/'+id+'.webp';i.decode().then(()=>{if(!this.textures.exists(k))this.textures.addImage(k,i);zet()}).catch(()=>{})}}
    for(const [k,t] of T){const [x,y]=k.split(',').map(Number);if(in_(x,y))continue;const b=iso(x,y)[1],voor=x>=L.b||y>=L.h,ver=Math.max(-x,-y,x-L.b+1,y-L.h+1),i=this.beeld(vloer[t],x,y,{dy:0}).setDepth(-8600+(x+y)*.5);if(/[~=]/.test(t)){if(!stil()&&ver<7)this.tweens.add({targets:i,alpha:.84,duration:1500+punt(x,y)*900,yoyo:true,repeat:-1});continue}
-    if(/[bdwp]/.test(t)&&t!==W.b)continue;const bos=zacht(x+9,y-7,3.4),r=punt(x*3+1,y*5+2),dicht=voor&&ver<5?0:bos>.46?W.n*1.25:W.n*.18;let n;
+    if(/[bdwp]/.test(t)&&t!==W.b||kaal(x,y))continue;const bos=zacht(x+9,y-7,3.4),r=punt(x*3+1,y*5+2),dicht=voor&&ver<5?0:bos>.46?W.n*1.25:W.n*.18;let n;
     if(!voor&&ver===1&&L.muur)n=null;else if(r<dicht)n=W.bos[Math.floor(punt(y,x)*W.bos.length)];else if(r>.8)n=W.laag[Math.floor(punt(y+3,x)*W.laag.length)];if(!n)continue;
     const boom=/oak|pine|willow/.test(n),q=this.beeld(n,x,y,{dx:(punt(x,y+9)-.5)*44,dy:(boom?18:24)+(punt(x+9,y)-.5)*18,s:.86+punt(x+2,y+7)*.36}).setDepth(voor?b+1:-900+(x+y)*.5);if(punt(x+4,y)>.5)q.setFlipX(true);if(boom&&!stil()&&ver<7)this.tweens.add({targets:q,angle:{from:-.7,to:.7},duration:2700+r*2600,yoyo:true,repeat:-1,ease:'Sine.inOut'})}
   }
-  grens(){const L=this.L,m=260;return [-(L.h)*64-m,-220-m*.4,(L.b+L.h)*64+m*2,(L.b+L.h)*32+300+m*.9]}
+  /* Wie je linksboven kiest, krijgt de pijl boven zijn hoofd en komt in beeld. Zodra je loopt, volgt de camera jou weer. */
+  wijsAan(i){
+   this.keuze?.forEach(o=>o.destroy());this.keuze=null;const m=this.gast[0]?.alles.filter(o=>o.isMerk)||[];const c=this.cameras.main,b=i===undefined?null:this.bew[i];m.forEach(o=>o.setVisible(!b));
+   const naar=(x,y)=>{c.stopFollow();this.los=1;c.pan(x,y,stil()?1:420,'Sine.easeInOut',true)};if(!b){const g=this.gast[0];if(g){const [x,y]=iso(g.x,g.y);naar((x+this.ik.x)/2,(y+this.ik.y)/2-20)}return}
+   const f=b[0],x=hoofdX(f),y=f.y-f.displayHeight-30,u=this.add.container(x,y).setDepth(6001),g=this.add.graphics();g.fillStyle(0x231606,.35).fillTriangle(-19,-14,19,-14,0,17).fillStyle(0xffd25a).fillTriangle(-16,-15,16,-15,0,12).lineStyle(2.5,0x7a5410).strokeTriangle(-16,-15,16,-15,0,12);u.add(g);const e=this.add.ellipse(f.x,f.y-1,88,42).setStrokeStyle(4,0xffd25a,.95).setDepth(-55);this.keuze=[u,e];this.groep.push(u,e);
+   if(!stil()){this.tweens.add({targets:u,y:y-12,duration:480,yoyo:true,repeat:-1,ease:'Sine.inOut'});this.tweens.add({targets:e,alpha:.45,duration:600,yoyo:true,repeat:-1})}naar(f.x,f.y-60);
+  }
+  grens(){const L=this.L,m=260;return [-(L.h)*64-m-160,-420-m*.4,(L.b+L.h)*64+m*2+160,(L.b+L.h)*32+500+m*.9]}
   muur(n,x,y,dx,dy){const [a,b]=iso(x+dx*.5,y+dy*.5),m=pivot[n],s=this.add.image(a,b+44,'w',n).setOrigin(.5,1).setScale(1.06/m.q);s.setDepth(-40+(x+y)*.1);this.groep.push(s)}
   schaduw(x,y,b){const [a,c]=iso(x,y),s=this.add.ellipse(a,c+12,b,b*.42,0,.32).setDepth(-50);this.groep.push(s);return s}
   vuur(x,y,dy,s=.9){const [a,b]=iso(x,y),f=this.add.sprite(a,b+dy,'w','effect-fire-2').setOrigin(.5,1).setScale(s/1.35).setDepth(b+2);if(!stil())f.play({key:'fire',startFrame:(x+y)%4});const l=this.add.ellipse(a,b+14,190,90,0xffa640,.13).setDepth(-60).setBlendMode('ADD');this.groep.push(f,l)}
@@ -237,7 +248,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
     const q=this.add.graphics();q.fillStyle(0xd9a441).fillTriangle(-20,-44,20,-44,0,2).fillCircle(0,-82,56).fillStyle(0x14223c).fillCircle(0,-82,50);const i=this.add.image(0,-80,'coach',5).setScale(.262),m=this.make.graphics({add:false});f=this.add.container(a,b+10,[q,i])}
    else if(r)f=this.add.image(a,b+14,'ridderfiguur').setOrigin(.5,1).setScale(1.07/1.35);else{const m=pivot[d.f];f=this.add.image(a,b+14,'w',d.f).setOrigin(m.p[0],1).setScale(1.06/m.q)}
    f.setDepth(b+1);alles.push(f);if(!stil()&&!r)this.tweens.add({targets:f,scaleY:f.scaleY*1.018,duration:1300,yoyo:true,repeat:-1,ease:'Sine.inOut'});
-   const u=this.add.container(r&&coach?a:hoofdX(f),Math.min(b-(r&&coach?186:164),b+14-(f.displayHeight||0)-46)),ug=this.add.graphics();ug.fillStyle(0xffd25a).fillCircle(0,0,17).fillTriangle(-8,13,8,13,0,27).fillStyle(0x231606);d.duel?ug.fillRect(-2.5,-10,5,20).fillRect(-8,3,16,4):ug.fillRect(-2.5,-10,5,12).fillCircle(0,7,3.2);u.add(ug).setDepth(6000);alles.push(u);if(!stil())this.tweens.add({targets:u,y:u.y-9,duration:620,yoyo:true,repeat:-1,ease:'Sine.inOut'});
+   const u=this.add.container(r&&coach?a:hoofdX(f),Math.min(b-(r&&coach?186:164),b+14-(f.displayHeight||0)-46)),ug=this.add.graphics();ug.fillStyle(0xffd25a).fillCircle(0,0,17).fillTriangle(-8,13,8,13,0,27).fillStyle(0x231606);d.duel?ug.fillRect(-2.5,-10,5,20).fillRect(-8,3,16,4):ug.fillRect(-2.5,-10,5,12).fillCircle(0,7,3.2);u.add(ug).setDepth(6000);u.isMerk=1;alles.push(u);if(!stil())this.tweens.add({targets:u,y:u.y-9,duration:620,yoyo:true,repeat:-1,ease:'Sine.inOut'});
    this.gast=[{x,y,q:{soort:'doel',g:d.g},alles}];
    this.pijl=this.add.container(0,0,[this.add.triangle(0,0,-14,-15,-14,15,16,0,0xffd25a).setStrokeStyle(3,0x231606)]).setDepth(7000).setVisible(false);alles.push(this.pijl);
    /* De Ridder loopt zelf naar de volgende plek als hij hier al stond. */
@@ -258,7 +269,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
   toon(id,q){const {plek,speler,doel,vers,mee='',uitd=0,spoor=0}=q,n=++vraag;if(blad(speler)!=='w'&&!scene.textures.exists(speler)){haalHeld(speler).catch(()=>{q={...q,speler:basis(speler)}}).then(()=>{if(n===vraag)this.toon(id,q)});return}houder.hidden=false;spel.loop.wake();pas();const nieuw=scene.id!==id||scene.wie!==speler||scene.mee!==mee||scene.uitd!==uitd||vers;scene.mee=mee;scene.blad=q.blad||0;scene.uitd=uitd;scene.spoor=spoor;if(nieuw)scene.bouw(id,plek,speler);scene.actief=true;scene.dichtbij='?';scene.code.clear();scene.zetDoel(doel)},
   slaap(){vraag++;if(!scene)return;scene.actief=false;scene.pad=[];scene.straks=null;scene.code.clear();houder.hidden=true;setTimeout(()=>{if(houder.hidden)spel.loop.sleep()},60)},
   pauze(p){if(scene){scene.actief=!p;scene.pad=[];scene.straks=null;scene.code.clear();scene.stilstaan?.()}},
-  raap(){scene.raap()},
+  raap(){scene.raap()},wijs(i){if(scene?.actief)scene.wijsAan(i)},
   naar(i){const q=scene.plekken().find(p=>i!==undefined?p.soort==='w'&&p.i===i:p.soort==='doel'||p.soort==='poort');if(q)scene.naarPlek(q)},
   kistOpen(){const [x,y]=scene.L.kist;scene.kist.setFrame('prop-chest-open');const [a,b]=iso(x,y),s=scene.add.sprite(a,b+20,'w','effect-unlock-1').setOrigin(.5,1).setScale(1.2).setDepth(b+5);s.play('unlock').once('animationcomplete',()=>s.destroy())},
   waar:()=>[scene.x,scene.y],scene:()=>scene

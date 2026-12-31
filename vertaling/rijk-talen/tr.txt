@@ -1097,3 +1097,4 @@
 1097|On parçayı bul. Tahtayı onar. Hamle sırası sende.
 1098|Buraya git
 1099|İçeri gir
+1100|Altın bir daireye bas, o taşa dönüş.

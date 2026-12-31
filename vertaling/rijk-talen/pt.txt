@@ -1097,3 +1097,4 @@
 1097|Encontre os dez cacos. Refaça o tabuleiro. É a sua vez.
 1098|Viajar até aqui
 1099|Entrar
+1100|Pise num círculo dourado e você vira aquela peça.

@@ -1098,3 +1098,4 @@
 1097|Find the ten shards. Make the board whole. It’s your move.
 1098|Travel here
 1099|Go inside
+1100|Step on a golden circle and you become that piece.

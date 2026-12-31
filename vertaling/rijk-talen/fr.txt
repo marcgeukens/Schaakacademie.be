@@ -1097,3 +1097,4 @@
 1097|Trouve les dix éclats. Répare l’échiquier. À toi de jouer.
 1098|Voyager ici
 1099|Entrer
+1100|Marche sur un cercle doré et tu deviens cette pièce.

@@ -1097,3 +1097,4 @@
 1097|Encuentra los diez fragmentos. Recompón el tablero. Te toca.
 1098|Viajar aquí
 1099|Entrar
+1100|Pisa un círculo dorado y te conviertes en esa pieza.
