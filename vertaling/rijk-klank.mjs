@@ -27,7 +27,7 @@ export function maakKlank({indisch=false}={}){
   poort:()=>{plof(0,.5,500,.9);[0,3,5].forEach((n,i)=>snaar(D*2*R[n],i*.09,.3))},gezien:()=>{toon(92,0,.7,.7,'sine',uit,38);plof(0,.6,240,.3);toon(233,.05,.5,.1,'sawtooth',uit,150)},
   kist:()=>{for(let i=0;i<7;i++)plof(i*.045,.2,420+i*60,.04);[1318,1760].forEach((f,i)=>bel(f,.42+i*.1,.12))},verlies:()=>[5,3,2,0].forEach((n,i)=>snaar(D*R[n],i*.24,.36)),
   bons:()=>{toon(105,0,.2,.5,'sine',uit,44);plof(0,.4,300,.13)},
-  sluip:()=>{plof(0,.13,520,.05);plof(.15,.11,470,.05)},gong:()=>{toon(98,0,1.6,.4,'sine',uit,92);toon(233,0,1.1,.12);plof(0,.2,900,.05)},tik:()=>{plof(0,.35,1500,.03);plof(.12,.3,1100,.03)},
+  sluip:()=>{plof(0,.13,520,.05);plof(.15,.11,470,.05)},brul:()=>{toon(70,0,1.1,.3,'sawtooth',uit,42);plof(.05,.4,260,.5);plof(.25,.45,420,.7);plof(.5,.3,900,.6)},gong:()=>{toon(98,0,1.6,.4,'sine',uit,92);toon(233,0,1.1,.12);plof(0,.2,900,.05)},tik:()=>{plof(0,.35,1500,.03);plof(.12,.3,1100,.03)},
   praat:()=>{snaar(D*2*R[Math.floor(Math.random()*5)],0,.17)},stap:()=>plof(0,.1,plaats==='marsh'?300:620+Math.random()*160,.05),dier:()=>[0,3,5,3,5].forEach((n,i)=>snaar(D*4*R[n],i*.09,.24))};
  const speel=n=>{const nu=performance.now();if(!aan()||!open()||C.state!=='running'||n==='stap'&&nu-laatst<150)return;if(n==='stap')laatst=nu;try{KLANK[n]?.()}catch{}};
  /* Sfeer: een zacht ruisbed, natuurgeluiden en nu en dan enkele snaren. Tijdens het schaken is het stil. */

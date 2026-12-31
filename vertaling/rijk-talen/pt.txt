@@ -981,3 +981,20 @@
 979|Quem fica de fora com isto?
 980|Pegar a pista
 981|Pista encontrada!
+982|Numa única noite, o Tabuleiro Real partiu-se em dois. Ninguém ouviu nada. O mordomo ouviu principalmente o próprio ronco.
+983|A ponte não aguentou. Duas margens, um rio e um carpinteiro que estende a mão.
+984|Duas torres passaram anos na mesma tempestade sem se ver. Esta noite, finalmente acendem suas fogueiras.
+985|Nesta floresta, ir reto é dar uma volta. Quem quer avançar precisa aprender a saltar.
+986|Um único raio de luz cruza o chão na diagonal. O velho mestre aponta e se cala. Isso já é metade da lição.
+987|À meia-noite, a rainha dança. Todos olham para ela. Quase todos.
+988|Achavam que era uma montanha. Então um olho se abriu.
+989|Neste pântano, todo mundo afunda um dia. Pelo menos o mensageiro consegue rir disso.
+990|Só restam dois reis. Quem se levantar primeiro perde. Então eles continuam sentados.
+991|No alto da torre, o Cavaleiro Negro tira a luva. Ele estende a mão para você. Começa a última partida.
+992|O Dragão da Montanha
+993|Você passou pelo cavaleiro. Agora é o próprio dragão que observa. Pegue as joias e chegue ao portão enquanto ele incendeia fileira após fileira.
+994|O dragão respira fundo. As fileiras em brasa pegam fogo assim que você jogar. Então termine o lance em outro lugar.
+995|Quente demais! Você parou numa fileira que pegou fogo. Tente outra casa.
+996|Desafiar o dragão
+997|Agora não
+998|O dragão abaixa a cabeça. Não fazia isso há trezentos anos. Da última vez, estava procurando os óculos.

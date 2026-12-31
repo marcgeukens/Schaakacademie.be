@@ -981,3 +981,20 @@
 979|Wer scheidet dadurch aus?
 980|Spur aufheben
 981|Spur gefunden!
+982|In einer einzigen Nacht zerbrach das Königliche Schachbrett in zwei Teile. Niemand hörte etwas. Der Hofmeister hörte vor allem sich selbst schnarchen.
+983|Die Brücke hat nicht gehalten. Zwei Ufer, ein Fluss und ein Zimmermann, der die Hand ausstreckt.
+984|Zwei Türme standen jahrelang im selben Sturm, ohne einander zu sehen. Heute Nacht entzünden sie endlich ihre Feuer.
+985|Geradeaus ist in diesem Wald ein Umweg. Wer vorankommen will, muss springen lernen.
+986|Ein einziger Lichtstrahl fällt schräg über den Boden. Der alte Meister zeigt darauf und schweigt. Das ist schon die halbe Lektion.
+987|Um Mitternacht tanzt die Königin. Alle schauen ihr zu. Fast alle.
+988|Sie hielten es für einen Berg. Dann öffnete sich ein Auge.
+989|In diesem Sumpf bleibt jeder einmal stecken. Der Bote kann wenigstens darüber lachen.
+990|Nur zwei Könige sind noch übrig. Wer zuerst aufsteht, verliert. Also bleiben sie sitzen.
+991|Oben im Turm zieht der Schwarze Ritter seinen Handschuh aus. Er reicht dir die Hand. Die letzte Partie beginnt.
+992|Der Drache vom Berg
+993|Am Ritter bist du vorbei. Jetzt schaut der Drache selbst zu. Hol die Juwelen und erreiche das Tor, während Reihe um Reihe in Flammen aufgeht.
+994|Der Drache holt Luft. Die glühenden Reihen brennen, sobald du gezogen hast. Beende deinen Zug also woanders.
+995|Zu heiß! Du bist auf einer Reihe gelandet, die Feuer fing. Versuch ein anderes Feld.
+996|Den Drachen herausfordern
+997|Jetzt nicht
+998|Der Drache senkt den Kopf. Das hat er seit dreihundert Jahren nicht mehr getan. Beim letzten Mal suchte er seine Brille.

@@ -981,3 +981,21 @@
 979|Who does this rule out?
 980|Pick up the clue
 981|Clue found!
+
+982|In a single night, the Royal Chessboard broke in two. Nobody heard a thing. The steward mostly heard himself snore.
+983|The bridge gave way. Two banks, one river, and a carpenter reaching out his hand.
+984|Two towers stood in the same storm for years without seeing each other. Tonight they finally light their fires.
+985|In this forest, straight ahead is a detour. If you want to get anywhere, learn to jump.
+986|A single ray of light falls diagonally across the floor. The old master points and says nothing. That is already half the lesson.
+987|At midnight, the queen dances. Everyone is watching her. Almost everyone.
+988|They thought it was a mountain. Then one eye opened.
+989|Everyone gets stuck in this marsh sooner or later. At least the messenger can laugh about it.
+990|Only two kings are left. Whoever stands up first loses. So they stay seated.
+991|At the top of the tower, the Black Knight takes off his glove. He holds out his hand to you. The last game begins.
+992|The Mountain Dragon
+993|You got past the knight. Now the dragon herself is watching. Grab the gems and reach the gate while she sets row after row on fire.
+994|The dragon breathes in. The glowing rows burst into flames as soon as you have moved. So end your move somewhere else.
+995|Too hot! You ended up on a row that caught fire. Try another square.
+996|Challenge the dragon
+997|Not now
+998|The dragon bows her head. She hasn’t done that in three hundred years. Last time, she was looking for her glasses.

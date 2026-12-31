@@ -981,3 +981,20 @@
 979|Bu kimi eler?
 980|İpucunu al
 981|İpucu bulundu!
+982|Tek bir gecede Kraliyet Satranç Tahtası ikiye ayrıldı. Kimse bir şey duymadı. Kâhya en çok kendi horultusunu duydu.
+983|Köprü dayanamadı. İki kıyı, bir nehir ve elini uzatan bir marangoz.
+984|İki kule yıllarca aynı fırtınada birbirini görmeden durdu. Bu gece sonunda ateşlerini yakıyorlar.
+985|Bu ormanda dümdüz gitmek yolu uzatır. İlerlemek isteyen zıplamayı öğrenmeli.
+986|Tek bir ışık huzmesi zemine çapraz düşüyor. Yaşlı usta onu gösterip susuyor. Dersin yarısı bu zaten.
+987|Gece yarısı kraliçe dans ediyor. Herkes ona bakıyor. Neredeyse herkes.
+988|Onu bir dağ sanmışlardı. Sonra bir göz açıldı.
+989|Bu bataklıkta herkes bir gün saplanır. Haberci en azından buna gülebiliyor.
+990|Geriye yalnızca iki şah kaldı. İlk kalkan kaybeder. O yüzden oturmaya devam ediyorlar.
+991|Kulenin tepesinde Kara Şövalye eldivenini çıkarıyor. Sana elini uzatıyor. Son oyun başlıyor.
+992|Dağın Ejderhası
+993|Şövalyeyi geçtin. Şimdi ejderhanın kendisi izliyor. O sıra sıra her yeri ateşe verirken mücevherleri topla ve kapıya ulaş.
+994|Ejderha nefes alıyor. Parlayan sıralar sen hamleni yapar yapmaz alev alacak. Hamleni başka bir yerde bitir.
+995|Çok sıcak! Alev alan bir sırada durdun. Başka bir kare dene.
+996|Ejderhaya meydan oku
+997|Şimdi değil
+998|Ejderha başını eğiyor. Bunu üç yüz yıldır yapmamıştı. Geçen sefer gözlüğünü arıyordu.

@@ -981,3 +981,20 @@
 979|¿A quién descarta esto?
 980|Recoger la pista
 981|¡Pista encontrada!
+982|En una sola noche, el Tablero Real se partió en dos. Nadie oyó nada. El mayordomo se oyó sobre todo roncar a sí mismo.
+983|El puente no aguantó. Dos orillas, un río y un carpintero que tiende la mano.
+984|Dos torres pasaron años en la misma tormenta sin verse. Esta noche por fin encienden sus fuegos.
+985|En este bosque, ir recto es dar un rodeo. Quien quiera avanzar tiene que aprender a saltar.
+986|Un solo rayo de luz cruza el suelo en diagonal. El viejo maestro señala y calla. Eso ya es media lección.
+987|A medianoche, la reina baila. Todos la miran. Casi todos.
+988|Creían que era una montaña. Entonces se abrió un ojo.
+989|En este pantano todos se hunden alguna vez. Al menos el mensajero se lo toma con risa.
+990|Solo quedan dos reyes. El primero que se levante, pierde. Así que siguen sentados.
+991|En lo alto de la torre, el Caballero Negro se quita el guante. Te tiende la mano. Empieza la última partida.
+992|El Dragón de la Montaña
+993|Superaste al caballero. Ahora mira la propia dragona. Recoge las joyas y llega a la puerta mientras ella incendia fila tras fila.
+994|La dragona toma aire. Las filas que brillan arderán en cuanto muevas. Así que termina tu jugada en otro sitio.
+995|¡Demasiado calor! Terminaste en una fila que se incendió. Prueba otra casilla.
+996|Desafiar a la dragona
+997|Ahora no
+998|La dragona inclina la cabeza. No lo hacía desde hace trescientos años. La última vez buscaba sus gafas.

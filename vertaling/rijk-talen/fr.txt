@@ -981,3 +981,20 @@
 979|Qui est écarté par cet indice ?
 980|Ramasser l’indice
 981|Indice trouvé !
+982|En une seule nuit, l’Échiquier royal s’est brisé en deux. Personne n’a rien entendu. L’intendant s’est surtout entendu ronfler.
+983|Le pont n’a pas tenu. Deux rives, une rivière et un charpentier qui tend la main.
+984|Deux tours ont passé des années dans la même tempête sans se voir. Cette nuit, elles allument enfin leurs feux.
+985|Dans cette forêt, aller tout droit est un détour. Pour avancer, il faut apprendre à sauter.
+986|Un seul rayon de lumière traverse le sol en diagonale. Le vieux maître le montre et se tait. C’est déjà la moitié de la leçon.
+987|À minuit, la reine danse. Tout le monde la regarde. Presque tout le monde.
+988|Ils croyaient que c’était une montagne. Puis un œil s’est ouvert.
+989|Dans ce marais, tout le monde s’enfonce un jour ou l’autre. Le messager, au moins, en rit.
+990|Il ne reste que deux rois. Le premier qui se lève a perdu. Alors ils restent assis.
+991|Tout en haut de la tour, le Chevalier noir retire son gant. Il te tend la main. La dernière partie commence.
+992|Le Dragon de la montagne
+993|Tu as passé le chevalier. Maintenant, c’est la dragonne qui regarde. Prends les joyaux et atteins la porte pendant qu’elle embrase rangée après rangée.
+994|La dragonne inspire. Les rangées qui rougeoient s’embrasent dès que tu as joué. Termine donc ton coup ailleurs.
+995|Trop chaud ! Tu as fini sur une rangée qui a pris feu. Essaie une autre case.
+996|Défier la dragonne
+997|Pas maintenant
+998|La dragonne incline la tête. Elle ne l’avait plus fait depuis trois cents ans. La dernière fois, elle cherchait ses lunettes.
