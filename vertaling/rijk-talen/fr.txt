@@ -910,3 +910,50 @@
 908|Reste ici
 909|Demander à ton ami animal
 910|Son
+911|Il était une fois un royaume de soixante-quatre cases.
+912|Rois et paysans y vivaient côte à côte.
+913|Jusqu’à cette nuit où le feu jaillit des montagnes…
+914|…et où une lumière s’alluma dans la Tour Noire.
+915|Les reliques disparurent. L’Échiquier royal vola en éclats.
+916|Plus personne n’osait jouer un coup.
+917|Sauf toi.
+918|Commencer l’aventure
+919|Voir l’introduction
+920|Musique
+921|Ma grande salle
+922|Aide les habitants du royaume. Leurs cadeaux meubleront ta salle.
+923|N cadeaux sur M
+924|Je bloque sur deux problèmes d’échecs. Tu m’aides ? Tu recevras quelque chose pour ton château.
+925|Aider
+926|Merci ! Voici pour ta grande salle :
+927|Armure
+928|Tapis d’échecs
+929|Marmite à soupe
+930|Moulin miniature
+931|Télescope
+932|Globe terrestre
+933|Luth
+934|Cheminée du dragon
+935|Pommier
+936|Horloge à pendule
+937|Perchoir à chouette
+938|Table d’échecs
+939|Course d’échecs
+940|Qui résout trois problèmes en premier ? Du calme : un mauvais coup coûte plus de temps que la réflexion.
+941|Relever le défi
+942|Pas maintenant
+943|Tu gagnes la course !
+944|Perdu, cette fois. Maintenant, tu sais à quelle vitesse je joue.
+945|Championne itinérante
+946|Vieux gentilhomme
+947|Petite effrontée
+948|Silhouette masquée
+949|Capitaine de navire
+950|Étudiant nerveux
+951|Rivaux
+952|J’ai traversé neuf royaumes. Personne ne résolvait plus vite que moi.
+953|De mon temps, on résolvait des problèmes avant le petit déjeuner. Sans petit déjeuner.
+954|Ma dame tient en équilibre sur un doigt. Et la tienne ?
+955|Personne ne sait qui je suis. Même pas mon club d’échecs.
+956|Je flaire un mat à trois lieues.
+957|Je connais quatre cents ouvertures par cœur. Je ne sais juste plus où je les ai rangées.

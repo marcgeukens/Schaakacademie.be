@@ -910,3 +910,50 @@
 908|Quédate aquí
 909|Pregunta a tu amigo animal
 910|Sonido
+911|Había una vez un reino de sesenta y cuatro casillas.
+912|Reyes y campesinos vivían allí codo con codo.
+913|Hasta que una noche el fuego brotó de las montañas…
+914|…y se encendió una luz en la Torre Negra.
+915|Las reliquias desaparecieron. El Tablero Real se hizo pedazos.
+916|Nadie se atrevía a hacer otra jugada.
+917|Excepto tú.
+918|Comenzar la aventura
+919|Ver la introducción
+920|Música
+921|Mi gran salón
+922|Ayuda a la gente del reino. Sus regalos irán llenando tu salón.
+923|N de M regalos
+924|Estoy atascado con dos problemas de ajedrez. ¿Me ayudas? Te daré algo para tu castillo.
+925|Ayudar
+926|¡Gracias! Esto es para tu gran salón:
+927|Armadura
+928|Alfombra de ajedrez
+929|Olla de sopa
+930|Molino en miniatura
+931|Telescopio
+932|Globo terráqueo
+933|Laúd
+934|Chimenea del dragón
+935|Manzano
+936|Reloj de péndulo
+937|Percha para lechuza
+938|Mesa de ajedrez
+939|Carrera de ajedrez
+940|¿Quién resuelve antes tres problemas? Con calma: una jugada errónea cuesta más tiempo que pensar.
+941|Acepto el reto
+942|Ahora no
+943|¡Has ganado la carrera!
+944|Esta vez has perdido. Ya sabes lo rápido que soy.
+945|Gran viajera del ajedrez
+946|Viejo caballero
+947|Niña descarada
+948|Figura enmascarada
+949|Capitana de barco
+950|Estudiante nervioso
+951|Rivales
+952|He recorrido nueve reinos. Nadie resolvía más rápido que yo.
+953|En mis tiempos resolvíamos problemas antes del desayuno. Sin desayuno.
+954|Mi dama se sostiene sobre un dedo. ¿La tuya puede?
+955|Nadie sabe quién soy. Ni siquiera mi club de ajedrez.
+956|Huelo un jaque mate a tres leguas.
+957|Me sé de memoria cuatrocientas aperturas. Lo que no recuerdo es dónde las dejé.

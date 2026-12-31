@@ -910,3 +910,50 @@
 908|Bleib hier
 909|Frag deinen Tierfreund
 910|Ton
+911|Es war einmal ein Reich aus vierundsechzig Feldern.
+912|Könige und Bauern lebten dort Seite an Seite.
+913|Bis eines Nachts Feuer aus den Bergen stieg …
+914|… und im Schwarzen Turm ein Licht anging.
+915|Die Relikte verschwanden. Das Königliche Schachbrett zerbrach.
+916|Niemand wagte mehr einen Zug.
+917|Außer dir.
+918|Das Abenteuer beginnen
+919|Vorspann ansehen
+920|Musik
+921|Mein Rittersaal
+922|Hilf den Menschen im Reich. Ihre Geschenke schmücken deinen Saal.
+923|N von M Geschenken
+924|Ich komme bei zwei Schachrätseln nicht weiter. Hilfst du mir? Dafür bekommst du etwas für deine Burg.
+925|Mithelfen
+926|Danke! Das ist für deinen Rittersaal:
+927|Ritterrüstung
+928|Schachteppich
+929|Suppenkessel
+930|Modellmühle
+931|Fernrohr
+932|Globus
+933|Laute
+934|Drachenkamin
+935|Apfelbaum
+936|Standuhr
+937|Eulenstange
+938|Schachtisch
+939|Schachrennen
+940|Wer löst zuerst drei Rätsel? Bleib ruhig: Ein falscher Zug kostet mehr Zeit als Nachdenken.
+941|Herausforderung annehmen
+942|Jetzt nicht
+943|Du gewinnst das Rennen!
+944|Diesmal verloren. Jetzt weißt du, wie schnell ich bin.
+945|Reisende Meisterin
+946|Alter Herr
+947|Freches Mädchen
+948|Maskierte Gestalt
+949|Schiffskapitänin
+950|Nervöser Student
+951|Herausforderer
+952|Ich bin durch neun Königreiche gereist. Niemand löste schneller als ich.
+953|Zu meiner Zeit lösten wir Rätsel vor dem Frühstück. Ohne Frühstück.
+954|Meine Dame steht auf einem Finger. Kann deine das auch?
+955|Niemand weiß, wer ich bin. Nicht einmal mein Schachklub.
+956|Ich rieche ein Matt drei Meilen gegen den Wind.
+957|Ich kenne vierhundert Eröffnungen auswendig. Ich weiß nur nicht mehr, wo ich sie hingelegt habe.

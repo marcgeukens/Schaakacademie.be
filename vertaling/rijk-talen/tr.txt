@@ -910,3 +910,50 @@
 908|Burada kal
 909|Hayvan dostuna sor
 910|Ses
+911|Bir zamanlar altmış dört karelik bir diyar vardı.
+912|Krallar ve köylüler orada yan yana yaşardı.
+913|Ta ki bir gece dağlardan ateş yükselene dek…
+914|…ve Kara Kule’de bir ışık yanana dek.
+915|Yadigârlar kayboldu. Kraliyet Satranç Tahtası paramparça oldu.
+916|Kimse bir hamle daha yapmaya cesaret edemedi.
+917|Senden başka.
+918|Maceraya başla
+919|Giriş filmini izle
+920|Müzik
+921|Büyük salonum
+922|Diyarın insanlarına yardım et. Hediyeleri salonunu süsleyecek.
+923|Hediyeler: N / M
+924|İki satranç bulmacasında takıldım. Bana yardım eder misin? Kalen için bir şey vereceğim.
+925|Yardım et
+926|Teşekkürler! Bu, büyük salonun için:
+927|Zırh takımı
+928|Satranç halısı
+929|Çorba kazanı
+930|Maket yel değirmeni
+931|Teleskop
+932|Yer küre
+933|Lavta
+934|Ejderha şöminesi
+935|Elma ağacı
+936|Sarkaçlı saat
+937|Baykuş tüneği
+938|Satranç masası
+939|Satranç yarışı
+940|Üç bulmacayı önce kim çözecek? Sakin ol: yanlış hamle, düşünmekten daha çok zaman kaybettirir.
+941|Meydan okumayı kabul et
+942|Şimdi değil
+943|Yarışı kazandın!
+944|Bu kez kaybettin. Artık ne kadar hızlı olduğumu biliyorsun.
+945|Gezgin usta
+946|Yaşlı beyefendi
+947|Arsız kız
+948|Maskeli yabancı
+949|Gemi kaptanı
+950|Heyecanlı öğrenci
+951|Rakipler
+952|Dokuz krallık gezdim. Kimse benden hızlı çözemedi.
+953|Bizim zamanımızda bulmacalar kahvaltıdan önce çözülürdü. Kahvaltısız.
+954|Vezirim tek parmağımda duruyor. Seninki de durabilir mi?
+955|Kim olduğumu kimse bilmiyor. Satranç kulübüm bile.
+956|Matın kokusunu üç fersah öteden alırım.
+957|Dört yüz açılışı ezbere bilirim. Sadece nereye koyduğumu hatırlamıyorum.

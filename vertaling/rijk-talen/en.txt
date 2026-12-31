@@ -910,3 +910,50 @@
 908|Stay here
 909|Ask your animal friend
 910|Sound
+911|Once there was a realm of sixty-four squares.
+912|Kings and farmers lived there side by side.
+913|Until one night, fire rose from the mountains…
+914|…and a light came on in the Black Tower.
+915|The relics vanished. The Royal Chessboard fell apart.
+916|No one dared to make another move.
+917|Except you.
+918|Begin the adventure
+919|Watch the intro
+920|Music
+921|My great hall
+922|Help the people of the realm. Their gifts will furnish your hall.
+923|N of M gifts
+924|I’m stuck on two chess puzzles. Will you help me? You’ll get something for your castle.
+925|Help out
+926|Thank you! This is for your great hall:
+927|Suit of armour
+928|Chess rug
+929|Soup stove
+930|Model windmill
+931|Telescope
+932|Globe
+933|Lute
+934|Dragon fireplace
+935|Apple tree
+936|Grandfather clock
+937|Owl perch
+938|Chess table
+939|Chess race
+940|Who solves three puzzles first? Stay calm: a wrong move costs more time than thinking.
+941|Accept the challenge
+942|Not now
+943|You win the race!
+944|You lost this time. Now you know how fast I am.
+945|Travelling master
+946|Old gentleman
+947|Cheeky girl
+948|Masked stranger
+949|Ship’s captain
+950|Nervous student
+951|Challengers
+952|I’ve travelled through nine kingdoms. Nobody solved puzzles faster than me.
+953|In my day we solved puzzles before breakfast. Without breakfast.
+954|My queen balances on one finger. Can yours do that?
+955|Nobody knows who I am. Not even my chess club.
+956|I can smell a checkmate three miles away.
+957|I’ve memorised four hundred openings. I just can’t remember where I left them.

@@ -26,6 +26,7 @@ export function maakKlank({indisch=false}={}){
   juweel:()=>[1318,1760,2637].forEach((f,i)=>bel(f,i*.07,.13)),relik:()=>[880,1108,1318,1760].forEach((f,i)=>bel(f,i*.11,.11)),
   poort:()=>{plof(0,.5,500,.9);[0,3,5].forEach((n,i)=>snaar(D*2*R[n],i*.09,.3))},gezien:()=>{toon(92,0,.7,.7,'sine',uit,38);plof(0,.6,240,.3);toon(233,.05,.5,.1,'sawtooth',uit,150)},
   kist:()=>{for(let i=0;i<7;i++)plof(i*.045,.2,420+i*60,.04);[1318,1760].forEach((f,i)=>bel(f,.42+i*.1,.12))},verlies:()=>[5,3,2,0].forEach((n,i)=>snaar(D*R[n],i*.24,.36)),
+  bons:()=>{toon(105,0,.2,.5,'sine',uit,44);plof(0,.4,300,.13)},
   praat:()=>{snaar(D*2*R[Math.floor(Math.random()*5)],0,.17)},stap:()=>plof(0,.1,plaats==='marsh'?300:620+Math.random()*160,.05),dier:()=>[0,3,5,3,5].forEach((n,i)=>snaar(D*4*R[n],i*.09,.24))};
  const speel=n=>{const nu=performance.now();if(!open()||C.state!=='running'||n==='stap'&&nu-laatst<150)return;if(n==='stap')laatst=nu;try{KLANK[n]?.()}catch{}};
  /* Sfeer: een zacht ruisbed, natuurgeluiden en nu en dan enkele snaren. Tijdens het schaken is het stil. */

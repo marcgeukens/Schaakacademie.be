@@ -910,3 +910,50 @@
 908|Fique aqui
 909|Pergunte ao seu amigo animal
 910|Som
+911|Era uma vez um reino de sessenta e quatro casas.
+912|Reis e camponeses viviam ali lado a lado.
+913|Até que uma noite o fogo subiu das montanhas…
+914|…e uma luz se acendeu na Torre Negra.
+915|As relíquias sumiram. O Tabuleiro Real se despedaçou.
+916|Ninguém mais ousava fazer um lance.
+917|Menos você.
+918|Começar a aventura
+919|Ver a introdução
+920|Música
+921|Meu grande salão
+922|Ajude o povo do reino. Os presentes dele vão mobiliar o seu salão.
+923|N de M presentes
+924|Estou travado em dois problemas de xadrez. Você me ajuda? Vai ganhar algo para o seu castelo.
+925|Ajudar
+926|Obrigado! Isto é para o seu grande salão:
+927|Armadura
+928|Tapete de xadrez
+929|Caldeirão de sopa
+930|Moinho em miniatura
+931|Telescópio
+932|Globo terrestre
+933|Alaúde
+934|Lareira do dragão
+935|Macieira
+936|Relógio de pêndulo
+937|Poleiro de coruja
+938|Mesa de xadrez
+939|Corrida de xadrez
+940|Quem resolve três problemas primeiro? Calma: um lance errado custa mais tempo do que pensar.
+941|Aceitar o desafio
+942|Agora não
+943|Você venceu a corrida!
+944|Você perdeu desta vez. Agora já sabe como sou rápido.
+945|Mestra viajante
+946|Velho cavalheiro
+947|Menina atrevida
+948|Figura mascarada
+949|Capitã de navio
+950|Estudante nervoso
+951|Desafiantes
+952|Viajei por nove reinos. Ninguém resolvia mais rápido do que eu.
+953|No meu tempo a gente resolvia problemas antes do café da manhã. Sem café da manhã.
+954|Minha dama se equilibra em um dedo. A sua consegue?
+955|Ninguém sabe quem eu sou. Nem o meu clube de xadrez.
+956|Sinto cheiro de xeque-mate a três léguas.
+957|Sei quatrocentas aberturas de cor. Só não lembro onde as deixei.
