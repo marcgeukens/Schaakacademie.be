@@ -842,3 +842,4 @@
 840|Il y a quelque chose à gagner ici. On s’entraîne ensemble ?
 841|Tu te débrouilles bien. On passe à plus difficile ?
 842|Pas maintenant
+843|L’échec est une attaque contre le roi. L’échec et mat est un échec sans issue : il ne peut pas fuir, ta pièce ne peut pas être prise et rien ne peut s’interposer. Alors, tu as gagné.

@@ -842,3 +842,4 @@
 840|Hier ist noch etwas zu holen. Wollen wir das zusammen üben?
 841|Das kannst du gut. Zeit für etwas Schwierigeres?
 842|Jetzt nicht
+843|Schach ist ein Angriff auf den König. Schachmatt ist Schach ohne Ausweg: Er kann nicht weg, deine Figur kann nicht geschlagen werden und nichts kann dazwischen. Dann hast du gewonnen.

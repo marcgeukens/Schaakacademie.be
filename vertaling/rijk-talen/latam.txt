@@ -842,3 +842,4 @@
 840|Aquí puedes ganar algo. ¿Lo practicamos juntos?
 841|Esto se te da bien. ¿Probamos algo más difícil?
 842|Ahora no
+843|El jaque es un ataque al rey. El jaque mate es un jaque sin salida: no se puede mover, no se puede capturar tu pieza ni poner nada en medio. Entonces ganaste.

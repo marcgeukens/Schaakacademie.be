@@ -842,3 +842,4 @@
 840|There’s something to gain here. Shall we practise this together?
 841|You’re good at this. Time for something harder?
 842|Not now
+843|Check is an attack on the king. Checkmate is check with no way out: he can’t move away, your piece can’t be captured and nothing can step in between. Then you’ve won.

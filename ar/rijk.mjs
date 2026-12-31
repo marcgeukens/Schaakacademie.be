@@ -26,8 +26,9 @@ const esc=x=>String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const fen4=s=>fen(s).split(' ').slice(0,4).join(' '),geb=id=>G.find(g=>g.id===id),KN=(id,t,k='',x='')=>'<button type="button" id="'+id+'" class="rk-knop '+k+'"'+x+'>'+t+'</button>';
 /* ================= VOORTGANG ================= */
 const BANK=['vision','defense','mate','fork','pin','endgame','mate2','tactic'];const SLEUTEL='realm-progress-v1';let kanBewaren=true;
-const leeg=()=>({v:1,niveau:null,geb:{},nu:null,relik:{},kunde:{},log:[],mist:[],schat:[],ster:{},spoor:[],streep:[],opgelost:0,nee:{},held:'player',loop:1,plek:null,sinds:Date.now()});
+const leeg=()=>({v:1,niveau:null,geb:{},nu:null,relik:{},kunde:{},log:[],mist:[],schat:[],ster:{},spoor:[],streep:[],opgelost:0,nee:{},held:'player',loop:1,plek:null,wacht:{},sinds:Date.now()});
 /* Alles nakijken wat van buiten komt: een oud, kapot of vreemd bestand mag het spel nooit breken. */
+const leesNu=n=>!!n&&geb(n.r)&&Number.isInteger(n.i)&&n.i>=0?{r:n.r,i:n.i,f:FASEN.includes(n.f)?n.f:'stap',...(Array.isArray(n.k)&&n.k.every(x=>x&&typeof x.th==='string'&&Number.isInteger(x.i))?{k:n.k.slice(0,8),b:n.b|0}:{}),...(n.pot&&Array.isArray(n.pot.fens)&&n.pot.fens.length&&n.pot.fens.every(geldig)?{pot:{fens:n.pot.fens.slice(-400),h:n.pot.h|0}}:{}),...(n.hulp?{hulp:1}:{}),...(n.weer?{weer:1}:{}),...(n.g?{g:1}:{})}:null;
 function lees(o){
  const s=leeg();if(!o||typeof o!=='object'||o.v!==1)return null;const g=x=>Number.isFinite(x)&&x>0&&x<1e14?x:0;
  if([0,1,2,3].includes(o.niveau))s.niveau=o.niveau;s.sinds=g(o.sinds)||s.sinds;
@@ -37,7 +38,7 @@ function lees(o){
  for(const l of (Array.isArray(o.log)?o.log:[]).slice(-120))if(l&&T.log[l.k]&&g(l.t))s.log.push({k:l.k,t:g(l.t),...(geb(l.r)?{r:l.r}:{}),...(D.kunde[l.s]?{s:l.s}:{}),...(l.i>=1&&l.i<=64?{i:l.i|0}:{}),...(geldig(l.f)?{f:l.f}:{}),...(l.z>0?{z:l.z|0}:{})});
  for(const m of (Array.isArray(o.mist)?o.mist:[]).slice(-40))if(m&&D.kunde[m.th]&&Number.isInteger(m.i)&&m.i>=0)s.mist.push({th:m.th,i:m.i});
  for(const g of G)for(let i=0;i<3;i++){const k=g.id+i,n=o.ster?.[k];if([1,2,3].includes(n))s.ster[k]=n}s.schat=G.map(g=>g.id).filter(i=>Array.isArray(o.schat)&&o.schat.includes(i));for(const [k,l] of [['spoor',D.mys.spoor.map(x=>x.r)],['streep',Object.keys(D.mys.wie)]])s[k]=l.filter(i=>Array.isArray(o[k])&&o[k].includes(i));s.opgelost=o.opgelost?1:0;for(const k of BANK){const n=o.nee?.[k];if(Number.isInteger(n)&&n>0&&n<1e4)s.nee[k]=n}if(o.held==='player-alt')s.held=o.held;if(o.loop===0)s.loop=0;if(o.plek&&geb(o.plek.r)&&[o.plek.x,o.plek.y].every(x=>Number.isInteger(x)&&x>=0&&x<40))s.plek={r:o.plek.r,x:o.plek.x,y:o.plek.y};
- const n=o.nu;if(n&&geb(n.r)&&Number.isInteger(n.i)&&n.i>=0)s.nu={r:n.r,i:n.i,f:FASEN.includes(n.f)?n.f:'stap',...(Array.isArray(n.k)&&n.k.every(x=>x&&typeof x.th==='string'&&Number.isInteger(x.i))?{k:n.k.slice(0,8),b:n.b|0}:{}),...(n.pot&&Array.isArray(n.pot.fens)&&n.pot.fens.length&&n.pot.fens.every(geldig)?{pot:{fens:n.pot.fens.slice(-400),h:n.pot.h|0}}:{}),...(n.hulp?{hulp:1}:{}),...(n.weer?{weer:1}:{}),...(n.g?{g:1}:{})};
+ s.nu=leesNu(o.nu);for(const g of G){const n=leesNu(o.wacht?.[g.id]);if(n?.r===g.id&&s.nu?.r!==g.id)s.wacht[g.id]=n}
  return s;
 }
 const lijst=x=>(Array.isArray(x)?x:[]).filter(q=>typeof q==='string'&&q.length<30).slice(-80),geldig=f=>{try{return typeof f==='string'&&f.length<100&&parse(f).b.length===64&&/K/.test(f)&&/k/.test(f)}catch{return false}};
@@ -50,9 +51,9 @@ function voegSamen(a,b){
  for(const [i,t] of Object.entries(b.relik))a.relik[i]=Math.min(a.relik[i]||t,t);
  for(const [k,x] of Object.entries(b.kunde)){const y=a.kunde[k]||{z:[],a:[],t:0};a.kunde[k]={z:[...new Set([...y.z,...x.z])],a:[...new Set([...y.a,...x.a])],t:Math.max(x.t,y.t)}}
  const id=l=>l.k+l.t+(l.r||l.s||l.i||''),ken=new Set(a.log.map(id));a.log=[...a.log,...b.log.filter(l=>!ken.has(id(l)))].sort((x,y)=>x.t-y.t).slice(-120);
- for(const [k,n] of Object.entries(b.ster))a.ster[k]=Math.max(n,a.ster[k]||0);for(const k of ['schat','spoor','streep'])a[k]=[...new Set([...a[k],...b[k]])];a.opgelost||=b.opgelost;if(!a.nu)a.nu=b.nu;a.niveau??=b.niveau;a.sinds=Math.min(a.sinds,b.sinds);return a;
+ for(const [k,n] of Object.entries(b.ster))a.ster[k]=Math.max(n,a.ster[k]||0);for(const k of ['schat','spoor','streep'])a[k]=[...new Set([...a[k],...b[k]])];a.opgelost||=b.opgelost;if(!a.nu)a.nu=b.nu;a.niveau??=b.niveau;a.wacht={...b.wacht,...a.wacht};if(a.nu)delete a.wacht[a.nu.r];a.sinds=Math.min(a.sinds,b.sinds);return a;
 }
-const klaar=id=>S.geb[id]?.st==='klaar',open=id=>{const i=G.findIndex(g=>g.id===id);return i<=0||klaar(G[i-1].id)||!!S.geb[id]};
+const klaar=id=>S.geb[id]?.st==='klaar',/* De hele wereld is meteen open: je kiest zelf waar je heen gaat. */open=id=>G.some(g=>g.id===id);
 const melding=t=>{document.querySelector('.rk-meld')?.remove();const d=document.createElement('p');d.className='rk-meld';d.setAttribute('role','status');d.textContent=t;document.body.append(d);setTimeout(()=>d.remove(),5200)};
 const schrijf=(k,x={})=>{S.log.push({k,t:Date.now(),...x});S.log=S.log.slice(-120)};
 /* Eén opdracht afgerond. id = vaste naam van de stelling, dus twee keer dezelfde telt nooit dubbel. */
@@ -140,15 +141,15 @@ let vorigePlek=null;
 function kaart(){
  decor('kaart');const nu=S.nu?.r||G.find(g=>!klaar(g.id))?.id||G.at(-1).id,g=geb(nu),st=x=>klaar(x.id)?'klaar':S.nu?.r===x.id||S.geb[x.id]?'bezig':open(x.id)?'open':'dicht',alles=G.every(x=>klaar(x.id));
  el.innerHTML='<div class="rk-kaart"><h1 class="rk-weg">'+T.kaart+'</h1><div class="rk-wereld"><img src="'+D.deel+'assets/rijk/kaart.webp" width="1672" height="941" alt="'+T.kaartalt+'"><svg class="rk-pad" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+G.slice(1).map((x,i)=>'<path class="'+(klaar(G[i].id)?'af':'')+'" d="M'+G[i].x+' '+G[i].y+'Q'+((G[i].x+x.x)/2+(i%2?5:-5))+' '+((G[i].y+x.y)/2+4)+' '+x.x+' '+x.y+'"/>').join('')+'</svg><span class="rk-wolk a" aria-hidden="true"></span><span class="rk-wolk b" aria-hidden="true"></span>'
-  +G.map(x=>'<button type="button" class="rk-plek '+st(x)+(x.id===nu?' nu':'')+'" data-g="'+x.id+'" style="left:'+x.x+'%;top:'+x.y+'%"><span class="rk-punt" aria-hidden="true">'+{klaar:'✓',bezig:'⚔',open:'!',dicht:'🔒'}[st(x)]+'</span><b>'+esc(x.n)+'</b><small class="rk-weg">'+T[st(x)]+'</small></button>').join('')+'<span class="rk-pion'+(g.y<34?' zij':'')+'" id="rkPion" aria-hidden="true" style="left:'+g.x+'%;top:'+g.y+'%">'+kop('ridder','blij')+'</span></div><div><section class="rk-kader" id="rkInfo"></section><section class="rk-kader" id="rkSpiegel"></section></div></div>';spiegel();
+  +G.map(x=>'<button type="button" class="rk-plek '+st(x)+(x.id===nu?' nu':'')+'" data-g="'+x.id+'" style="left:'+x.x+'%;top:'+x.y+'%"><span class="rk-punt" aria-hidden="true">'+(st(x)==='open'?G.indexOf(x)+1:{klaar:'✓',bezig:'⚔'}[st(x)])+'</span><b>'+esc(x.n)+'</b><small class="rk-weg">'+T[st(x)]+'</small></button>').join('')+'<span class="rk-pion'+(g.y<34?' zij':'')+'" id="rkPion" aria-hidden="true" style="left:'+g.x+'%;top:'+g.y+'%">'+kop('ridder','blij')+'</span></div><div><section class="rk-kader" id="rkInfo"></section><section class="rk-kader" id="rkSpiegel"></section></div></div>';spiegel();
  const info=id=>{const x=geb(id),s=st(x),i=G.indexOf(x);el.querySelectorAll('.rk-plek').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.g===id)));
-  $('#rkInfo').innerHTML='<div class="rk-infokop">'+kop(x.gast)+'<div><small>'+(i+1)+' · '+T[s]+'</small><h2>'+esc(x.n)+'</h2><p>'+esc(x.les)+'</p></div></div><div class="rk-rij">'+(s==='dicht'?'<p class="rk-dicht">🔒 '+T.eerst+esc(G[i-1].n)+'</p>':KN('kGa',S.nu?.r===id?T.voort:s==='klaar'?T.opnieuwspelen:T.vertrek,'hoofd')+(s==='klaar'&&S.loop?KN('kV',T.verken):''))+'</div>'+(alles&&id===G.at(-1).id?'<p><strong>♛ '+T.einde+'</strong></p>':'');
+  $('#rkInfo').innerHTML='<div class="rk-infokop">'+kop(x.gast)+'<div><small>'+(i+1)+' · '+T[s]+'</small><h2>'+esc(x.n)+'</h2><p>'+esc(x.les)+'</p></div></div><div class="rk-rij">'+(s==='dicht'?'<p class="rk-dicht">🔒 '+T.eerst+esc(G[i-1].n)+'</p>':KN('kGa',S.nu?.r===id||S.wacht[id]?T.voort:s==='klaar'?T.opnieuwspelen:T.vertrek,'hoofd')+(s==='klaar'&&S.loop?KN('kV',T.verken):''))+'</div>'+(alles&&id===G.at(-1).id?'<p><strong>♛ '+T.einde+'</strong></p>':'');
   const k=$('#kGa');if(k)k.onclick=()=>S.nu?.r===id?ga(S.loop?'wereld':'verhaal'):vertrek(id);const v=$('#kV');if(v)v.onclick=()=>ga('wereld/'+id)};
  el.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>info(b.dataset.g));info(nu);
  if(vorigePlek&&vorigePlek!==nu&&!stil()){const v=geb(vorigePlek),p=$('#rkPion');p.animate([{left:v.x+'%',top:v.y+'%'},{left:g.x+'%',top:g.y+'%'}],{duration:1500,easing:'ease-in-out'})}vorigePlek=nu;
 }
 function vertrek(id){
- if(!open(id))return;const weer=klaar(id);S.geb[id]??={st:'bezig',w:0,v:0,t:0};S.nu={r:id,i:0,f:'stap',...(weer?{weer:1}:{})};S.plek=null;bewaar();ga(S.loop?'wereld':'verhaal');
+ if(!open(id))return;const weer=klaar(id);S.geb[id]??={st:'bezig',w:0,v:0,t:0};if(S.nu&&S.nu.r!==id)S.wacht[S.nu.r]=S.nu;const oud=S.wacht[id];delete S.wacht[id];S.nu=oud||{r:id,i:0,f:'stap',...(weer?{weer:1}:{})};S.plek=null;bewaar();ga(S.loop?'wereld':'verhaal');
 }
 /* ---- verhaal ---- */
 const stappen=g=>g.st.filter(s=>!s.v||s.v.includes(S.niveau)),taakId=(g,s)=>g.id+':'+s.s+(s.id||'');
@@ -179,13 +180,15 @@ const meter=(t,v)=>'<div class="rk-meter"><span>'+esc(t)+'</span><i><u style="wi
 /* ================= OPDRACHTEN ================= */
 let BOEK=null;const laad=async()=>BOEK??=await fetch(D.app+'klas.json').then(r=>{if(!r.ok)throw Error('klas');return r.json()});
 /* Puzzels passend bij het niveau, eerst wat je nog niet probeerde. */
+/* In het verhaal loopt de moeilijkheid op met het gebied, en binnen een reeks van makkelijk naar moeilijk. Het kasteel leerde enkel de toren: daar zet je ook mat met de toren. */
+function kiesVerhaal(th,n){const gi=G.findIndex(g=>g.id===S.nu.r),toren=o=>{const [z]=[].concat(o.a),r=o.f.split(' ')[0].split('/')[8-z[1]].replace(/\d/g,d=>'-'.repeat(d));return /r/i.test(r['abcdefgh'.indexOf(z[0])])},alle=BOEK.thema[th].l.map((o,i)=>i).filter(i=>gi>0||th!=='mate'||toren(BOEK.thema[th].l[i])),a=Math.floor(alle.length*[0,.12,.35,.6][S.niveau??0]*(.3+.7*gi/9)),ken=new Set(S.kunde[th]?.a||[]),p=alle.slice(a,a+Math.max(n*4,Math.floor(alle.length*.35))).sort(()=>Math.random()-.5);return [...p.filter(i=>!ken.has(th+i)),...p.filter(i=>ken.has(th+i))].slice(0,n).sort((x,y)=>x-y).map(i=>({th,i}))}
 function kiesBank(th,n){const l=BOEK.thema[th].l,a=Math.floor(l.length*[0,.12,.35,.6][S.niveau??0]),b=Math.min(l.length,a+Math.floor(l.length*.4)),ken=new Set(S.kunde[th]?.a||[]),p=[...Array(b-a).keys()].map(i=>i+a).sort(()=>Math.random()-.5);return [...p.filter(i=>!ken.has(th+i)),...p.filter(i=>ken.has(th+i))].slice(0,n).map(i=>({th,i}))}
 function kiesHerhaal(n){const m=[...S.mist].reverse().slice(0,n),zwak=['mate','defense','fork','pin','vision','endgame'].sort((a,b)=>(S.kunde[a]?.z.length||0)-(S.kunde[b]?.z.length||0));let i=0;while(m.length<n){const x=kiesBank(zwak[i%zwak.length],1)[0];i++;if(!m.some(y=>y.th===x.th&&y.i===x.i))m.push(x)}return m}
 async function stap(s,kopje,v){
  decor(s.b||achter||'hof');if(s.k==='bord'){const r=geb(S.nu.r).id;return bordspel(r,s.n,{intro:s,meter:[kopje,v],klaar:()=>verder()})}if(s.k==='zeg')return gesprek(s.b,s.r,null,'',v);
  if(s.k==='bank'||s.k==='herhaal'){
   el.innerHTML='<p class="rk-laden">…</p>';const r=ronde;try{await laad()}catch{if(r!==ronde)return;el.innerHTML='<div class="rk-toneel"><div class="rk-rij">'+KN('bWeer',T.probeer,'hoofd')+'</div></div>';$('#bWeer').onclick=toon;return}if(r!==ronde)return;
-  const n=S.nu;if(!n.k||n.k.some(x=>!BOEK.thema[x.th]?.l[x.i])){n.k=s.k==='herhaal'?kiesHerhaal(s.n):kiesBank(s.th,s.n);n.b=0;bewaar()}
+  const n=S.nu;if(!n.k||n.k.some(x=>!BOEK.thema[x.th]?.l[x.i])){n.k=s.k==='herhaal'?kiesHerhaal(s.n):kiesVerhaal(s.th,s.n);n.b=0;bewaar()}
   if(n.b>=n.k.length)return verder();const x=n.k[n.b],o=BOEK.thema[x.th].l[x.i],herkans=S.mist.some(y=>y.th===x.th&&y.i===x.i);
   return opdracht({k:'zet',s:x.th,f:o.f,a:o.a,p:s.nt?T.neutraal:o.p,w:o.e,g:s.g,i:n.b?'':s.i+(s.k==='herhaal'&&!S.mist.length?' '+T.herhaal_leeg:''),puzzel:x,r:o.r},x.th+x.i,kopje+(n.k.length>1?' · '+T.puzzel.replace(/\bN\b/,n.b+1).replace(/\bM\b/,n.k.length):''),v,zelf=>{if(zelf&&herkans){S.mist=S.mist.filter(y=>y.th!==x.th||y.i!==x.i);reliken('herkans')}n.b++;bewaar();if(n.b>=n.k.length)verder();else{toon();scrollTo(0,0)}});
  }
@@ -272,14 +275,14 @@ function duel(g){
 function loon(gewonnen){const n=S.nu,g=geb(n.r),x=S.geb[g.id];if(x.st==='klaar'){n.f='loon';reliken('terug')}else{x.st='klaar';x.t=Date.now();n.f='loon';schrijf(gewonnen?'gebied':'gebied2',{r:g.id});reliken()}n.g=gewonnen;delete n.pot;bewaar();feestje=true;toon();scrollTo(0,0)}
 let feestje=false;
 function beloning(g){
- decor(g.id==='black-tower'?'troon':g.bg);const i=G.indexOf(g),v=G[i+1],nieuw=vers.length?vers:S.log.filter(l=>l.k==='relik'&&l.t>=(S.geb[g.id].t||0)-3000&&!S.nu.weer).map(l=>l.i).slice(-6);
- el.innerHTML='<div class="rk-toneel breed"><h1>'+esc(g.id==='black-tower'?T.einde:g.n)+' <span class="rk-vink">✓</span></h1>'+praat('ridder',S.nu.g?'win':'opgelucht',g.loon)+(S.nu.hulp?'<p class="rk-klein">'+T.hulpduel+'</p>':'')+(nieuw.length?'<h2>'+T.verdiend+'</h2><ul class="rk-buit">'+[...new Set(nieuw)].map(i=>'<li>'+relikBeeld(i)+'<b>'+esc(D.relik[i-1][0])+'</b></li>').join('')+'</ul>':'')+(v&&!S.nu.weer?'<p class="rk-extra">'+T.nieuwgebied+'<strong>'+esc(v.n)+'</strong></p>':'')+'<div class="rk-rij">'+(D.mys.spoor.some(x=>x.r===g.id)&&!S.spoor.includes(g.id)?KN('lM','🔍 '+T.mys_nieuw):'')+KN('lK',T.naarkaart,'hoofd')+'</div></div>';
+ decor(g.id==='black-tower'?'troon':g.bg);const i=G.indexOf(g),nieuw=vers.length?vers:S.log.filter(l=>l.k==='relik'&&l.t>=(S.geb[g.id].t||0)-3000&&!S.nu.weer).map(l=>l.i).slice(-6);
+ el.innerHTML='<div class="rk-toneel breed"><h1>'+esc(g.id==='black-tower'?T.einde:g.n)+' <span class="rk-vink">✓</span></h1>'+praat('ridder',S.nu.g?'win':'opgelucht',g.loon)+(S.nu.hulp?'<p class="rk-klein">'+T.hulpduel+'</p>':'')+(nieuw.length?'<h2>'+T.verdiend+'</h2><ul class="rk-buit">'+[...new Set(nieuw)].map(i=>'<li>'+relikBeeld(i)+'<b>'+esc(D.relik[i-1][0])+'</b></li>').join('')+'</ul>':'')+'<div class="rk-rij">'+(D.mys.spoor.some(x=>x.r===g.id)&&!S.spoor.includes(g.id)?KN('lM','🔍 '+T.mys_nieuw):'')+KN('lK',T.naarkaart,'hoofd')+'</div></div>';
  const lm=$('#lM');if(lm)lm.onclick=()=>{vorigePlek=g.id;vers=[];S.nu=null;bewaar();ga('mysterie/'+g.id)};
  $('#lK').onclick=()=>{vorigePlek=g.id;vers=[];S.nu=null;bewaar();ga('kaart')};if(feestje){feestje=false;feest()}
 }
 /* ================= HET LEVENDE SCHAAKBORD ================= */
 /* Regels in rijk-bord.mjs. Hier: het scherm, de sterren en de uitleg als je gezien wordt. Op een breed scherm in de loopwereld, anders plat. */
-const sterren=n=>'<span class="rk-ster" aria-label="'+n+' / 3">'+[1,2,3].map(i=>'<i class="'+(i<=n?'aan':'')+'">★</i>').join('')+'</span>',bordOpen=(id,n)=>open(id)&&(n===0||!!S.ster[id+(n-1)]);
+const sterren=n=>'<span class="rk-ster" aria-label="'+n+' / 3">'+[1,2,3].map(i=>'<i class="'+(i<=n?'aan':'')+'">★</i>').join('')+'</span>',bordOpen=(id,n)=>open(id);
 function bordKeuze(id,n){
  n=Number(n);if(geb(id)&&D.borden[id][n]&&bordOpen(id,n))return bordspel(id,n,{klaar:()=>{const g=G.findIndex(g=>g.id===id),v=n<2?[id,n+1]:G[g+1]&&open(G[g+1].id)?[G[g+1].id,0]:null;ga(v?'bord/'+v.join('/'):'bord')}});
  decor('zwart');const som=Object.values(S.ster).reduce((a,b)=>a+b,0);
