@@ -1181,3 +1181,8 @@
 1181|Immer noch Schach! Such etwas anderes.
 1182|Angreifer: N. Verteidiger: M.
 1183|Das hat der Meister nicht gespielt. Schau noch einmal.
+1184|Löse hier die Aufgaben und fordere dann M um die Scherbe heraus.
+1185|Besiege M im Duell und die Scherbe gehört dir.
+1186|Die Scherbe ist zurück! Spiel jetzt mit allen, die hier wohnen.
+1187|Sprich mit den Leuten hier und spiel ihre Spiele.
+1188|Steig die Wendeltreppe hinauf oder spiel eine Partie der alten Meister.

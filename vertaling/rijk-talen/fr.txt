@@ -1181,3 +1181,8 @@
 1181|Toujours en échec ! Cherche autre chose.
 1182|Attaquants : N. Défenseurs : M.
 1183|Le maître n’a pas joué cela. Regarde encore.
+1184|Résous les missions ici, puis défie M pour gagner l’éclat.
+1185|Bats M en duel et l’éclat est à toi.
+1186|L’éclat est de retour ! Joue maintenant avec tous ceux qui vivent ici.
+1187|Parle aux gens d’ici et joue à leurs jeux.
+1188|Monte l’escalier en colimaçon ou joue une partie des vieux maîtres.

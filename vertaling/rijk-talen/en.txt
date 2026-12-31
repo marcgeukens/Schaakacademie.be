@@ -1182,3 +1182,8 @@
 1181|Still in check! Look for something else.
 1182|Attackers: N. Defenders: M.
 1183|The master did not play that. Look again.
+1184|Solve the tasks here, then challenge M for the shard.
+1185|Beat M in a duel and the shard is yours.
+1186|The shard is back! Now play with everyone who lives here.
+1187|Talk to the people here and play their games.
+1188|Climb the spiral stairs, or play a game by the old masters.

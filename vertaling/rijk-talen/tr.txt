@@ -1181,3 +1181,8 @@
 1181|Hâlâ şah! Başka bir şey ara.
 1182|Saldıranlar: N. Savunanlar: M.
 1183|Usta bunu oynamadı. Bir daha bak.
+1184|Buradaki görevleri çöz, sonra parça için meydan oku: M.
+1185|Düelloyu kazan (M), parça senin olsun.
+1186|Parça geri döndü! Şimdi burada yaşayan herkesle oyna.
+1187|Buradaki insanlarla konuş ve oyunlarını oyna.
+1188|Döner merdiveni çık ya da eski ustaların bir oyununu oyna.

@@ -1181,3 +1181,8 @@
 1181|Ainda em xeque! Procure outra coisa.
 1182|Atacantes: N. Defensores: M.
 1183|O mestre não jogou isso. Olhe de novo.
+1184|Resolva as tarefas daqui e depois desafie M pelo fragmento.
+1185|Vença M em um duelo e o fragmento é seu.
+1186|O fragmento voltou! Agora jogue com todos que moram aqui.
+1187|Fale com as pessoas daqui e jogue os jogos delas.
+1188|Suba a escada em caracol ou jogue uma partida dos velhos mestres.

@@ -514,7 +514,7 @@ let WERELD=null,Wbezig=null,hier='';
 const spreker=s=>s.k==='zeg'?s.r[0][0]:s.g||'ridder';
 function doelVan(id){const n=S.nu,L=D.level[id],g=geb(id);if(n?.r!==id||n.f==='loon')return null;const l=stappen(g);if(n.f==='stap'&&n.i<l.length){const w=spreker(l[n.i]),h=hoofdstuk(l).filter(i=>i<=n.i).length-1;return {g:w,f:D.figuur[w],plek:L.post[h%L.post.length]}}return {g:g.gast,f:D.figuur[g.gast],plek:L.poort,duel:1}}
 const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=019a46fb').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
-  kistOpen:i=>S.schat.includes(i),klank:n=>K.speel(n),plek:(x,y)=>{K.speel('stap');{const o=$('#hudOnder');if(o?.querySelector('.rk-praat')){o.innerHTML='';knopHUD(nabij)}}S.plek={r:hier,x,y};if(!wereld.t)wereld.t=setTimeout(()=>{wereld.t=0;bewaar()},900)},dichtbij:q=>knopHUD(q),doe:q=>doe(q),waar:LB.waar,deurNaam}})))};
+  kistOpen:i=>S.schat.includes(i),klank:n=>K.speel(n),plek:(x,y)=>{K.speel('stap');$('.rk-welkom')?.click();{const o=$('#hudOnder');if(o?.querySelector('.rk-praat')){o.innerHTML='';knopHUD(nabij)}}S.plek={r:hier,x,y};if(!wereld.t)wereld.t=setTimeout(()=>{wereld.t=0;bewaar()},900)},dichtbij:q=>knopHUD(q),doe:q=>doe(q),waar:LB.waar,deurNaam}})))};
 async function wereld(id){
  id=geb(id)?.id||S.nu?.r||S.plek?.r;if(!id||!open(id))return ga('kaart');if(!S.loop&&(S.nu?.r===id||geb(id).kamer))return ga(S.nu?'verhaal':'kaart');
  const g=geb(id);decor('veld/'+id);K.sfeer(g.kamer||g.id);el.innerHTML='';const r=ronde,hud=$('#rkHud');hud.innerHTML='<p class="rk-laden">'+T.laadt+'</p>';
@@ -523,9 +523,12 @@ async function wereld(id){
  if(r!==ronde||!location.hash.startsWith('#wereld'))return;const d=doelVan(id);hier=id;nabij=null;
  const n=S.nu?.r===id?S.nu:null,l=stappen(g),v=n?(n.f==='stap'?n.i:l.length)/(l.length+1):1;
  hud.innerHTML='<div class="rk-gids"><strong>'+esc(g.n)+'</strong>'+stappenrij(id)+'<p id="hudDoel" role="status"></p><div class="rk-wijzer"><button type="button" class="rk-knop" id="hudVorig" aria-label="'+T.vorigezet+'">‹</button><button type="button" class="rk-knop" id="hudLoop"></button><button type="button" class="rk-knop" id="hudVolg" aria-label="'+T.volgende+'">›</button></div><span class="rk-boeken">'+(D.mys.spoor.some(x=>x.r===id)?'<a href="#mysterie" aria-label="'+T.mys_sporen+'">🔍 <b id="hudSpoor">'+(S.spoor.includes(id)?'✓':'0/1')+'</b></a>':'')+'<a class="rk-boek" href="#vrienden" aria-label="'+T.vb+'">📗 <b>'+S.ken.filter(f=>D.level[id].w.some(w=>w.f===f)).length+'/'+D.level[id].w.length+'</b></a><button type="button" class="rk-boek" id="hudZak" aria-label="'+T.zk_t+'">🎒 <b>'+(S.zak.g+S.zak.s+S.zak.z)+'</b></button></span></div>'+(uitlegNodig()?'<p class="rk-uitleg" id="hudUitleg">'+T.bediening+'</p>':'')+'<div id="hudOnder"></div>';
- $('#hudZak').onclick=zakVenster;S.hier=g.kamer||id;wijzers(id,d);WERELD.toon(id,{plek:S.plek?.r===id?[S.plek.x,S.plek.y]:null,speler:S.held,doel:d,mee:S.mee,blad:D.blad[S.mee]||0,uitd:g.kamer?0:uitdager(id),spoor:D.mys.spoor.some(x=>x.r===id)&&!S.spoor.includes(id)?1:0});setTimeout(()=>$('#hudUitleg')?.remove(),9000);
+ $('#hudZak').onclick=zakVenster;S.hier=g.kamer||id;wijzers(id,d);WERELD.toon(id,{plek:S.plek?.r===id?[S.plek.x,S.plek.y]:null,speler:S.held,doel:d,mee:S.mee,blad:D.blad[S.mee]||0,uitd:g.kamer?0:uitdager(id),spoor:D.mys.spoor.some(x=>x.r===id)&&!S.spoor.includes(id)?1:0});setTimeout(()=>$('#hudUitleg')?.remove(),9000);welkom(id,g,d);
  if(net){net=false;WERELD.kistOpen();K.speel('kist')}
 }
+/* Bij elk binnenkomen: in één zin wat hier te doen is. Tikken of wandelen haalt het weg. */
+const watNu=(id,g,d)=>g.kamer?T[id==='castle-library'?'wm_boek':'wm_kamer']:!d?T.wm_klaar:n_(T[d.duel?'wm_duel':'wm_stap'],naam(d.g),naam(g.gast));
+function welkom(id,g,d){const o=document.createElement('button');o.type='button';o.className='rk-welkom';o.innerHTML='<strong>'+esc(g.n)+'</strong><span>'+esc(watNu(id,g,d))+'</span>';const weg=()=>{if(!o.isConnected||o.weg)return;o.weg=1;if(stil())return o.remove();o.animate([{opacity:1},{opacity:0}],{duration:350,fill:'both'}).onfinish=()=>o.remove()};o.onclick=weg;$('#rkHud').append(o);setTimeout(weg,6500)}
 /* Hoe je loopt, hoef je maar één keer te lezen. */
 const uitlegNodig=()=>{try{if(localStorage.getItem('rijk-loopuitleg'))return false;localStorage.setItem('rijk-loopuitleg','1');return true}catch{return false}};
 let nabij=null,net=false,beurtW={};

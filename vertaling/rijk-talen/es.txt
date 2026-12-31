@@ -1181,3 +1181,8 @@
 1181|¡Sigues en jaque! Busca otra cosa.
 1182|Atacantes: N. Defensores: M.
 1183|Eso no lo jugó el maestro. Mira otra vez.
+1184|Resuelve las tareas de aquí y luego reta a M por el fragmento.
+1185|Vence a M en un duelo y el fragmento es tuyo.
+1186|¡El fragmento ha vuelto! Ahora juega con todos los que viven aquí.
+1187|Habla con la gente de aquí y juega a sus juegos.
+1188|Sube la escalera de caracol o juega una partida de los viejos maestros.
