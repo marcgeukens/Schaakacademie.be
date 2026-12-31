@@ -1,0 +1,840 @@
+9999|Nasreddin Hoca
+0|Kraliyet Kalesi
+1|Tahta, sıra, piyon, şah ve kale
+2|Kraliyet Satranç Tahtası eksik. Kale kayıp ve nerede olduğunu kimse bilmiyor.
+3|Bende değil! Kâhya çalmaz, saklar. Bak: üç bisküvi ve bir harita, o kadar.
+4|Bu harita işimize yarar. Önce izleri takip edelim.
+5|Harita karelere bölünmüş, tıpkı satranç tahtası gibi. Harfler soldan sağa, sayılar aşağıdan yukarıya gider.
+6|Önce a1’e, sonra h8’e dokun.
+7|Harfi altta, sayıyı solda bul.
+8|Bu kapıyı ben beklerim. Hep aynı renk başlar. Hangisiydi o?
+9|Satranç oyununa hangi renk başlar?
+10|Beyaz
+11|Siyah
+12|Her zaman beyaz başlar. Sonra sırayla oynanır, her seferinde bir hamle.
+13|Karın rengini düşün.
+14|Bu piyonun köprüyü geçmesi gerek. Hâlâ başlangıç karesinde, o yüzden bir ya da iki kare ilerleyebilir.
+15|Piyonu e2’den e4’e götür.
+16|Başlangıç karesindeki piyon, iki kare de boşsa iki kare ilerleyebilir.
+17|Piyona dokun ve iki kare ileri say.
+18|Şah ağırbaşlı yürür: her seferinde bir kare, istediği yöne. Acele etmeyi kendine yakıştırmaz.
+19|Şahı b2’ye getir.
+20|Şah bir kare gider, çapraz da olur. Alınabileceği bir kareye asla basamaz.
+21|b2, şahın hemen çaprazında.
+22|Kale düz çizgide gider, istediği kadar uzağa. Kayıp kalemiz de işte bu yoldan gitmiş.
+23|Kaleyi a7’ye götür.
+24|Kale ileri, geri ya da yana istediği kadar gidebilir, yeter ki yolda bir şey olmasın.
+25|a7, a1 ile aynı sütunda.
+26|Kapının önünde siyah bir piyon var. Çekilmiyor. Oysa güzelce rica ettim.
+27|a5’teki siyah piyonu al.
+28|Bir taşı almak için onun karesine gidersin. Üstünden atlayamazsın.
+29|Kaleni piyonun karesine koy.
+30|Şaha saldırırsan buna şah çekmek denir. Rakibin hemen bir çare bulması gerekir.
+31|Şah çek: kaleyi h7’ye götür.
+32|Kale şaha saldırıyor. Ama dikkat: burada korunmuyor, şah onu alabilir. Şah çekmek her zaman iyi bir hamle değildir.
+33|Kaleyi en sağa kadar kaydır.
+34|Sen bu işi kapmışsın bile! Oyun oynayalım mı? Üç oyun bilirim. İkisini kazandım. Kendime karşı.
+35|Kare avcısı
+36|Kütüphanenin karelerinin altında hazineler gizli. Acele yok.
+37|c3’ü, f6’yı, sonra da b7’yi bul.
+38|Önce harf, sonra sayı.
+39|Kalenin arkasındaki bahçe kocaman bir satranç tahtası. Taş kaleler hiç uyumaz, o yüzden onların hatlarından uzak dur.
+40|Kapı yolu
+41|Bütün fenerler yanmalı. Kale yalnızca düz gider.
+42|Kaleyi d4, h4 ve h7’den geçir.
+43|Önce ileri, sonra sağa, sonra yine ileri.
+44|Hazine avı
+45|Bütün siyah piyonları al. Alınmazlar. Hepsi oyuncu.
+46|Kalenle üç piyonu al.
+47|Kalenin tam önündeki piyonla başla.
+48|Oynamayı biliyorsun, o yüzden açıklamaları geçiyorum. Muhafızlara neler yapabildiğini göster.
+49|Bak, siyah şah kendi piyonlarının arkasında kapalı kalmış. Bunu yapmayacaktı.
+50|Kaleyle mat et.
+51|Şah tehdit altında ve kaçamıyor: kendi piyonları yolu kapatmış. İşte mat budur.
+52|Kaleyi şahla aynı yatay sıraya koy.
+53|Kapının anahtarı bende! Beni yenersen senin. Ya da anahtarın nasıl çalıştığını anlatırsan.
+54|Her hamleden önce sor: şahım güvende mi, rakibim neyi tehdit ediyor?
+55|Baldvin öyle bir eğiliyor ki şapkası havuza düşüyor. Anahtarı hakkınla kazandın.
+56|Şövalyeler bile tökezler. Çıkış çok yakın.
+57|Kaleyi d4’teki çıkışa götür.
+58|Dosdoğru ileri, yine dışarıdasın.
+59|d4, kalenin tam karşısında.
+60|Kale yerine döndü. Baldvin’e bakılırsa baştan beri bisküvi dolabındaymış.
+61|Piyon Diyarı
+62|Alma, terfi, geçerken alma ve geçer piyonlar
+63|Köprü yıkıldı! Çiftçiler köye varamıyor, çorba da soğuyor!
+64|Bir piyon bir şey unuttuysa geri dönemez mi?
+65|Asla. İyi bir piyon bu yüzden yola çıkmadan önce düşünür.
+66|Piyon düz yürür ama çapraz alır. Bunu kendisi de tuhaf bulur.
+67|d5’teki siyah piyonu al.
+68|Piyon bir kare çapraz ileriye alır.
+69|Bir kare çapraz ileri.
+70|Köprüde iki piyon burun buruna. İkisi de selam vermiyor.
+71|Beyaz piyon şimdi ilerleyebilir mi?
+72|Hayır, önü kapalı
+73|Evet, düz alır
+74|Evet, üstünden atlar
+75|Piyon düz alamaz, atlayamaz da. Buna blokaj denir.
+76|Piyon nasıl alıyordu?
+77|Slalom
+78|Slalom! Sağa sola ala ala karşıya geç!
+79|Tek bir piyonla üç piyonu al.
+80|c3 ile başla.
+81|Hiçbir rakip piyon onu durduramıyor ve alamıyorsa, o piyon geçer piyondur.
+82|Beyazın geçer piyonuna dokun.
+83|a ve b sütunlarında siyah piyon yok. Bu piyonun yolu açık.
+84|Siyah piyonların olmadığı yere bak.
+85|Korkuluklar aslında piyon. Çapraz vururlar; düz karşılarında zararsızdırlar.
+86|Bir adım daha! Karşıda bir taç bekliyor!
+87|Piyonu vezir yap.
+88|Son yatay sırada piyon; vezir, kale, fil ya da at olur. Neredeyse her zaman vezir seçilir.
+89|Piyonu a8’e götür ve veziri seç.
+90|Siyah az önce d7-d5 oynadı, piyonunun yanından sıvışmak için. Onu tek kare gitmiş gibi alabilirsin.
+91|Geçerken al.
+92|Piyonun d6’ya gelir, siyah piyon d5’ten kalkar. Bunu yalnızca hemen, bir sonraki hamlede yapabilirsin.
+93|Piyonunu çapraz d6’ya götür.
+94|Karşıya ilk geçen çorbayı kapar!
+95|Her piyonun kaç hamlesi kaldığını say. En hızlı koşan geçer piyondur.
+96|Valter köprünün üstünde dans ediyor. Dikkatle, çünkü köprüyü kendisi yaptı.
+97|Köprü onarıldı, çorba da hâlâ ılık. Köy için büyük bir gün.
+98|Kaleler Hisarı
+99|Açık sütunlar, kalelerin iş birliği ve merdiven matı
+100|İki gözcü kulesi var, birbirlerini bile göremiyorlar. Bunu kim çizdi?
+101|Kaleler açık sütunları sever. Önlerini kapatırsan pahalı birer heykel olurlar.
+102|Açık sütun, üstünde piyon olmayan sütundur. Kale oradan bütün tahtayı görür.
+103|Kaleni açık bir sütuna koy.
+104|d ve e sütunlarında piyon yok. Kalen oradan son yatayda matla bile tehdit eder.
+105|Piyonu olmayan bir sütun ara.
+106|Devriye
+107|Muhafızların devriyesi. Dört hamle, bir adım fazlası yok.
+108|Dört hamlede dört piyonu al.
+109|a5’teki piyonla başla.
+110|Bir kale yedinci yatayı tutar. Öteki son darbeyi vurur. Merdiven matı işte böyle yapılır.
+111|Merdiven matını tamamla.
+112|a7’deki kale şahı kenarda tutar, öteki kale mat eder.
+113|Sekizinci yatayda şah çek.
+114|Silahhane her ziyaretçiyi sınar. Artık kale sensin.
+115|İki konum. Her birine bir hamle yeter, doğru hamle olsun da.
+116|Hanımefendi sesini yükseltmez. Kalelerini doğru sütuna koyar.
+117|Kalelerini birlikte kullan: biri bir yatayı kapatır, öteki şah çeker.
+118|Alis kitabını şap diye kapatıyor. Buralarda bu, ayakta alkış demek.
+119|Zindanın duvarında bir ders yazılı: şahına her zaman küçük bir pencere bırak.
+120|Son yatayda mat et.
+121|Siyahın piyonları kendi şahını içeri kapatmış.
+122|Kaleyi sekizinci yataya götür.
+123|İki kule yine birbirini görebiliyor. El sallıyorlar, bir kule ne kadar sallayabilirse.
+124|At Ormanı
+125|Atın sıçrayışı, ileri karakol ve çatal
+126|Bu ormandan çok yol geçer. Önce hepsini bir yere yazalım derim.
+127|Ya da atlayıveririz!
+128|Gavin bir kerecik haklı. Ona söyleme.
+129|Taştan taşa
+130|İki kare düz, bir kare yana. Hem de her şeyin üstünden!
+131|Atını c3, e4 ve g5’ten atlat.
+132|b1’den doğrudan c3’e gidebilirsin.
+133|Mantar toplama
+134|Bütün mantarları topla! Piyona benziyorlar, biz de onlara piyon diyoruz.
+135|Dört sıçrayışta dört piyonu al.
+136|Her sıçrayış bir piyon alır.
+137|İleri karakol, atının güvende olduğu karedir: bir piyon onu korur, hiçbir rakip piyon da onu oradan kovamaz.
+138|Atını ileri karakola yerleştir.
+139|d5’te atını e4’teki piyon koruyor. Siyahın ona saldırabilecek piyonu kalmadı.
+140|e4’teki piyonunun koruduğu bir kare ara.
+141|Burada ata dönüşüyorsun! Hayatımın en güzel günü, üstelik sıra bende bile değil!
+142|Aynı anda iki hedef! Tek bir at! Sabahları bunun için kalkıyorum!
+143|Şaha ve kaleye aynı anda saldır.
+144|Buna çatal denir. Şah kaçmak zorunda, sonra kaleyi alırsın.
+145|Atın hem a8’i hem e8’i vurduğu bir kare bul.
+146|Şimdi açıklama yok. Atının iki taşı birden vurduğu kareyi bul.
+147|Ben hep saldırırım! Bazen doğru taşa bile!
+148|Atlarını merkeze koy. En çok kareyi oradan vururlar.
+149|Gavin bir an susuyor. Burada böyle bir şey hiç olmamıştı.
+150|Ulak bulundu. Kaybolmamış, sadece düz gidemiyormuş.
+151|Fil Sarayı
+152|Çaprazlar, açmazlar ve açarak saldırı
+153|Bu sarayda herkes çapraz yürür. Düz gitmekte ısrar eden bir sütuna toslar.
+154|Ambros az konuşur, ama konuştu mu bütün akşam sürer.
+155|Bu fil açık renkli bir karede duruyor. Koyu bir karenin hayalini kuruyor.
+156|Oraya bir gün varabilir mi?
+157|Hayır, fil hep kendi renginde kalır
+158|Evet, iki hamlede
+159|Evet, taş alarak
+160|Açık renkli bir karenin çapraz komşusu hep açıktır. İki fil bu yüzden birbirini bu kadar iyi tamamlar.
+161|d5’in hemen çaprazındaki kare hangi renktir?
+162|Eğri koridor
+163|Üç mum, üç hamle. En kısa yol sakinliktir.
+164|Filinle üç piyonu al.
+165|c1’den önce sağ yukarıya bak.
+166|Sarayın en uzun koridoru a1’den h8’e uzanır. Orada duran her şeyi görür.
+167|Filini büyük çapraza koy.
+168|Fil b2’den bütün tahtayı görür, ta siyah şaha kadar.
+169|Küçük bir adım yeter.
+170|Filinle şahın arasında duran taş kımıldayamaz. Kapıya sıkışmış palto gibi kalır.
+171|Siyah atı açmaza al.
+172|At oynayamaz, çünkü o zaman kendi şahı tehdit altında kalır. Buna açmaz denir.
+173|Atla şahın birlikte durduğu çaprazı bul.
+174|En içteki salonda ya çapraz yürünür ya hiç yürünmez.
+175|Bazen giden taş, kalan taş kadar tehlikeli değildir.
+176|Açarak şah çek ve veziri kazan.
+177|Fil veziri alır, arkasındaki kale de şah çeker.
+178|Fil e sütunundan çekilince ne olur?
+179|Üç soru. Acele yok. Bu saray dokuz yüz yıldır burada.
+180|Haydi oynayalım. Gözlerimi kapatıyorum, öyle daha iyi görüyorum.
+181|Piyonlarını filinin rengine koyma. Kendi yolunu kendi keser.
+182|Ambros bir gözünü açıyor. “Ha,” diyor. Bundan büyük övgü yoktur.
+183|Sarayın kapıları açılıyor. Çapraz, tabii.
+184|Vezirin Sarayı
+185|Taş çıkarma, rok ve veziri koruma
+186|Ben kendim hallederim. Hepsini. Aynı anda.
+187|Daha iki hamle oldu, Hazretleri tahtanın ortasında dikilmiş, herkes bana niye saldırıyor diye düşünüyor.
+188|Önce saraydaki yerim. Beyaz vezir kendi renginde başlar.
+189|Beyaz vezirin yeri olan kareye dokun.
+190|Beyaz vezir d1’de durur, açık renkli karede. Siyah vezir d8’de durur, koyu karede.
+191|Hangi kare hâlâ boş?
+192|Saray mektupları kısadır. “Af3” şu demek: at f3’e gider. Harf yoksa piyondur.
+193|Af3 oyna.
+194|Atı merkeze doğru çıkarmak çok iyi bir ilk hamledir: hemen oyuna girer.
+195|Hangi at f3’e gidebilir?
+196|İki hamle sonra işte buradayım. Muhteşemim, değil mi?
+197|Bu neden çoğu zaman kötü bir fikirdir?
+198|Siyah vezire saldırırken taşlarını çıkarıp zaman kazanır
+199|Vezir daha oynayamaz
+200|Beyaz hemen mat olur
+201|Örneğin Ac6 ve Af6: vezirin kaçarken siyah taşlarını çıkarır.
+202|Siyah atını f6’ya koyarsa ne olur?
+203|Şah, oyunda bir kez iki kare gidebilir. O zaman kale onun üstünden atlar. Buna rok denir.
+204|Rok yap: şahı g1’e götür.
+205|Şahın piyonlarının arkasında güvende, kalen de oyuna katıldı.
+206|Şahı iki kare sağa götür.
+207|Taştan ikizim balo salonunu bekliyor. Her şeyi görür. Neredeyse.
+208|Biri sarayımdan birine saldırıyor. Bir şey yap. Kibarca, ama çabuk.
+209|Her zaman bedava ne var diye bak. Gerçekten bedava mı diye de.
+210|On hamle. Bir saray nasıl birlikte çalışır, göster bana.
+211|Merkez, atlar, filler, rok. Vezir de bir süre evde kalsın.
+212|Eleonor başıyla onaylıyor. Koca bir sarayı olduğunu yeni fark etti.
+213|Kraliçe bundan böyle başkalarının da oynamasına izin veriyor. Saray rahat bir nefes alıyor.
+214|Ejderha Dağı
+215|Kombinezonlar: şiş, değişim ve iki hamlede mat
+216|Ejderha her şeyi aynı anda görür. Şahı, veziri, kaleyi. Kahvaltıda ne yediğini de.
+217|Yani bizi GÖRMEME ihtimali var, öyle mi?
+218|Yok. O yüzden önce bakarız, sonra atlarız. Valter, arkama geç.
+219|Şişte en değerli taş öndedir. Çekilmek zorunda kalır, sen de arkasındakini alırsın.
+220|Şişle veziri kazan.
+221|Şah tehdit altında ve e sütunundan çıkmak zorunda. Sonra kalen e8’deki veziri alır.
+222|Şahla vezir aynı sütunda.
+223|Öndeysen değişim dostundur. Taş azaldıkça üstünlüğün büyür.
+224|Vezirleri değiş.
+225|Değişimden sonra senin bir kalen var, siyahın hiçbir şeyi yok. Burada iş hemen bitiyor bile: siyah son yatayı artık koruyamaz.
+226|Senin vezirinle siyahınki karşı karşıya.
+227|Neyi arayacağını artık söylemiyorum. Ejderha da söylemez.
+228|Bu yoldaki sütunlar seni başka bir taşa çevirir. Nasıl diye sorma. Ne zaman diye sor.
+229|Bir hamle daha ötesini hesapla. Şah çekmeler, almalar, tehditler: bu sırayla.
+230|Şimdi gerçek ejderha. Önce bütün şah çekmeleri ara, sonra alabileceğin her şeyi.
+231|Ejderha gibi dövüşürüm. Sadece kanatlarım yok. Ateşim de.
+232|Her sırada önce şah çekmelere, sonra almalara, sonra tehditlere bak.
+233|Gavin selam duruyor. Ejderha bir gözünü kapatıyor. Onun alkışı da böyle.
+234|Ejderha geçmene izin veriyor. Yalnız, Valter kalmak ister mi diye soruyor. Seyis olarak.
+235|Yanlışlar Bataklığı
+236|Pat mı mat mı, bir de kaçırdıkların için yeni bir şans
+237|Rakibimin hamlesi kalmamıştı, demek ki kazandım! Hem de on dördüncü kez!
+238|O on dört kere pattı, sevgili Tobi. On dört beraberlik.
+239|…Hı.
+240|Bak! Böyle yaptım!
+241|Hamle siyahta. Bu nedir?
+242|Pat: berabere
+243|Mat: beyaz kazanır
+244|Şah tehdit altında değil ama gidecek yeri yok. Bu pattır, yani berabere.
+245|Siyah şaha şu anda saldıran var mı?
+246|Peki bu? Yalnızca bir kare farklı.
+247|Şimdi şah tehdit altında ve kaçamıyor. Veziri kendi şahı koruyor. Bu mattır.
+248|Bu muhafızlar dönüp duruyor. Saydım. Üç kere. Her seferinde başka çıktı.
+249|Bu sefer doğru düzgün! Pat yok! Nefesimi tutuyorum!
+250|Mat et, pat yapma.
+251|Şahının desteğiyle mat. Böylece rakibin pata sığınamaz.
+252|Veziri şahın tam önüne koy, kendi şahın korusun.
+253|Bu bataklıkta daha önce kaçırdığın her şey yüzeye çıkar. Ceza değil bu. İkinci bir şans.
+254|Bir tek taşım kaldı. Ama kaçmakta üstüme yoktur!
+255|Şahı köşeye sıkıştır, kendi şahını yaklaştır ve mat edene kadar ona hep bir hamle bırak.
+256|Tobi kâğıdını havaya fırlatıyor. Bugün koca bir aydan fazla şey öğrendi.
+257|Bataklık açılıyor. Tobi artık mat çalışıyor. Günde on dört kere.
+258|Şahlar Vadisi
+259|Oyun sonunda karşıtlık, yarma ve terfi
+260|Herkes evine gidince şahlar buraya yürüyüşe gelir. Yıldızlar seyretmeyi sever.
+261|Oyun sonunda şah artık ürkek bir bey değildir. Saldırır.
+262|Bırak şah önden gitsin, piyon arkasından gelir.
+263|Şahını piyonunun önüne koy, olabildiğince ileriye.
+264|Şahın yolu açıyor. Siyah şah artık piyonu durduramaz.
+265|Piyonla değil, şahla ilerle.
+266|İki şah, aralarında bir kare. Oynamak zorunda olan yol verir.
+267|Karşıtlığı al.
+268|Şahlar karşı karşıya ve hamle siyahta. İşte böyle geçersin.
+269|Siyah şahın tam karşısına geç.
+270|Bazen en güçlü hamle beklemektir. Burada hemen piyona koşma.
+271|Kazandıran tek şah hamlesini bul.
+272|Şd4’ten sonra Şf5 oynarsın ve siyah piyonu bırakmak zorunda kalır. Hemen f5’e gidersen siyah Şd4 oynar, bırakan sen olursun.
+273|Yaklaş, ama kendi piyonunun hemen yanına değil.
+274|İki şah asla yan yana durmaz. Taştan bir şahla bile aranı koru.
+275|Üçe karşı üç piyon. Kimsenin geçer piyonu yok. Şimdilik.
+276|Yarmayı yap.
+277|Siyah c piyonuyla alırsa a6 oynarsın. a piyonuyla alırsa c6 oynarsın. Biri mutlaka geçer.
+278|Ortadaki piyonu feda et.
+279|Üç piyon, üç dilek. Karelerini özenle seç.
+280|Nehri geç. Yardım etmeyeceğim. Yıldızlar gücenir.
+281|Önce şah, sonra karşıtlık. Piyon ancak ondan sonra yürür.
+282|Ambros gülümsüyor. Bir yerlerde bir yıldız kayıyor, tam zamanında.
+283|Vadi yine sessiz. Ufukta tek bir kule kaldı. İçeride ışık yanıyor.
+284|Kara Kule
+285|Beş kapı ve tam bir oyun
+286|Son anahtarı güvenli bir yere kaldırdım. Kimse düşünmeden oynamadıkça ülke güvende.
+287|Kimsenin oynamadığı bir ülke, ülke değildir. Tablodur.
+288|Kanıtla o zaman. Dört kapı. Sonra ben.
+289|Birinci kapı: savunma. Hiçbir şeyi korumayan her şeyi kaybeder.
+290|İkinci kapı: taktik. Kazandıran tek bir hamle var.
+291|Benim avlum. Buradan kimse görünmeden geçemedi. Ben bile.
+292|Üçüncü kapı: hesap. Burada bir hamle ötesini görmek yetmez.
+293|Dördüncü kapı: sabır. Bu piyonu durdur.
+294|Beraberliği tutan tek hamleyi bul.
+295|Dosdoğru geri. Böylece beyaz şah nereye giderse gitsin karşıtlığı alabilirsin.
+296|Dümdüz geri git, yana değil.
+297|Piyon yarışı yok. Yarım iş yok. Tam bir oyun. Selam ver ve başla.
+298|Taşlarını çıkar, rok yap ve her hamlede ne istediğini sor kendine. Güçlüdür, ama acelesi var.
+299|“En önemli şey güç sanıyordum. Bana sabrı hatırlattın. Ülke senin, satranç şövalyesi.”
+300|Kraliyet Satranç Tahtası yeniden tamam. Kapılar açık, çorba sıcak, Kara Şövalye de dans etmeyi öğreniyor. Beceremiyor.
+301|kareleri bulma
+302|kimin başladığı
+303|piyon hamlesi
+304|piyonla alma
+305|geçerken alma
+306|terfi
+307|blokaj
+308|geçer piyon
+309|piyonun yolu
+310|şahın hamlesi
+311|kalenin hamlesi
+312|taş alma
+313|şah çekme
+314|açık sütun
+315|kalenin yolu
+316|merdiven matı
+317|atın yolu
+318|atın sıçrayışı
+319|ileri karakol
+320|çatal
+321|filin yolu
+322|filin rengi
+323|büyük çapraz
+324|açmaz
+325|açarak saldırı
+326|başlangıç konumu
+327|hamleleri okuma
+328|rok
+329|açılış ilkeleri
+330|savunma
+331|korunmayan taşlar
+332|şiş
+333|iyi değişim
+334|bir hamlede mat
+335|iki hamlede mat
+336|kazandıran kombinezonlar
+337|son yatay matı
+338|tahtada dedektiflik
+339|Yaşayan Satranç Tahtası
+340|pat ve mat
+341|karşıtlık
+342|zugzwang
+343|yarma
+344|oyun sonları
+345|etkin şah
+346|Gümüş nal
+347|Yardımsız 3 at çatalı bul.
+348|Kırılmaz kalkan
+349|Yardımsız, saldırı altındaki 5 taşı kurtar.
+350|Kayıp taç
+351|Piyon Diyarı’nda yardımsız bir piyonu terfi ettir.
+352|Çapraz anahtar
+353|Fil Sarayı’ndaki eğri koridoru yardımsız yürü.
+354|Çift ok
+355|Yardımsız 8 at çatalı bul.
+356|Tobi’nin anahtarı
+357|Tobi’ye patla mat arasındaki farkı üç kez yardımsız göster.
+358|Açılış kitabı
+359|Vezirin Sarayı’ndaki açılış sınavını geç.
+360|Kara Şövalye’nin kılıcı
+361|Kara Kule’deki son oyunu kazan.
+362|Gümüş kale
+363|Kaleyi yardımsız bütün fenerlerden geçir.
+364|Altın piyon
+365|Piyon Diyarı’ndaki slalomu yardımsız bitir.
+366|Filin mührü
+367|Ambros’un renk sorusunu yardımsız yanıtla.
+368|Kum saati
+369|Yardımsız 2 kazandıran kombinezon bul.
+370|Pusula
+371|Kraliyet Kalesi’ni bitir.
+372|Kraliyet fermanı
+373|Piyon Diyarı’ndaki köprüyü onar.
+374|Kapıcının kupası
+375|Kraliyet Kalesi’ndeki düelloyu kazan.
+376|Mavi taş
+377|Yardımsız 3 kez bir hamlede mat et.
+378|Ülkenin tahtası
+379|Veziri yardımsız yerine koy.
+380|Barış bayrağı
+381|Bir düelloyu berabere bitir.
+382|Şah heykeli
+383|Vadide yardımsız, şahın önden gitsin.
+384|Bağlı piyonlar
+385|Vadideki piyon yarmasını yardımsız bul.
+386|Köprü çivisi
+387|Geçer piyonu yardımsız tanı.
+388|Çapraz ok
+389|Yardımsız piyonla taş al.
+390|Sekiz köşeli yıldız
+391|Gavin’in çatalını yardımsız bul.
+392|Gümüş at
+393|Ormandaki iki at yolunu da yardımsız bitir.
+394|Kara gözcü kulesi
+395|Kaleni yardımsız açık bir sütuna koy.
+396|Fener
+397|Son yatayda yardımsız mat et.
+398|Altın tüy kalem
+399|Bir saray mektubundaki hamleyi yardımsız oku.
+400|Saray miğferi
+401|Vezirin Sarayı’nda yardımsız rok yap.
+402|Demir eldiven
+403|Baldvin’in hazine avında bütün piyonları yardımsız al.
+404|Çifte nöbet
+405|Hisardaki kuleler yine birbirini görsün.
+406|Saray veziri
+407|Vezirin Sarayı’nı bitir.
+408|Altın fil
+409|Fil Sarayı’ndaki düelloyu kazan.
+410|Kristal küre
+411|Yardımsız 6 kez iki hamlede mat bul.
+412|Gümüş zincir
+413|Yardımsız 3 açmaz bul.
+414|Alarm çanı
+415|Yardımsız, saldırı altındaki 2 taşı kurtar.
+416|Büyüteç
+417|Yardımsız, korunmayan 2 taş kazan.
+418|Hedef tahtası
+419|Yardımsız 5 kazandıran kombinezon bul.
+420|İki anahtar
+421|Saraydaki açarak şahı yardımsız bul.
+422|Kırmızı taş
+423|Ejderha Dağı’ndaki şişi yardımsız bul.
+424|Atın gözlüğü
+425|Yardımsız, korunmayan 6 taş kazan.
+426|Çapa
+427|Atını yardımsız bir ileri karakola yerleştir.
+428|Mavi madalyon
+429|Yardımsız, saldırı altındaki 10 taşı kurtar.
+430|Ülke haritası
+431|Beş bölgeyi eski hâline getir.
+432|Gümüş tüy
+433|Yardımsız geçerken al.
+434|Güneş kursu
+435|İpucu almadan ve hamle geri almadan bir düello kazan.
+436|Hilal
+437|Vadideki sessiz şah hamlesini yardımsız bul.
+438|Kırmızı mühür
+439|Yardımsız 10 kez bir hamlede mat et.
+440|Bilmece anahtarı
+441|Yardımsız 2 kez iki hamlede mat bul.
+442|Terazi
+443|Ejderha Dağı’ndaki iyi değişimi yardımsız bul.
+444|Gümüş kilit
+445|Köprüdeki blokajı yardımsız tanı.
+446|Meşale
+447|Yardımsız karşıtlığı al.
+448|Teleskop
+449|Filini yardımsız büyük çapraza koy.
+450|Şahın tacı
+451|Şahlar Vadisi’ni bitir.
+452|Bronz kale
+453|Kaleler Hisarı’ndaki düelloyu kazan.
+454|Zar
+455|Daha önce kaybettiğin ya da berabere bitirdiğin bir düelloyu kazan.
+456|Mavi kum saati
+457|Valter’in piyon yarışını kazan.
+458|Yıldızlı kalkan
+459|Yardımsız 10 kazandıran kombinezon bul.
+460|Kule anahtarı
+461|Merdiven matını yardımsız tamamla.
+462|Defne çelengi
+463|Tobi’yi mat et, pat yapmadan.
+464|Vadi sancağı
+465|Yardımsız 6 oyun sonu çöz.
+466|Rüzgâr gülü
+467|Daha önce kaçırdığın bir bulmacayı bu sefer yardımsız çöz.
+468|Günlük tomarı
+469|Daha önce onardığın bir bölgeyi yeniden oyna.
+470|Kraliyet kupası
+471|On bölgenin hepsini eski hâline getir.
+472|Altın at
+473|Öteki 63 yadigârın hepsini bul.
+474|Chesselot Diyarı
+475|Satranç macerası: Chesselot Diyarı
+476|Dünya haritası, on bölge, gerçek oyunlar ve 64 yadigârla ücretsiz bir satranç macerası. Üyelik gerekmez.
+477|Diyara gir
+478|Macerana devam et
+479|Kraliyet Satranç Tahtası’nın yadigârları kayboldu. On bölgeyi dolaş, satranç bulmacaları çöz ve Kara Şövalye’ye meydan oku.
+480|Harita
+481|Şatom
+482|Günlüğüm
+483|Yadigârlar
+484|Şövalye dosyası
+485|Chesselot’a dön
+486|Sıradaki görevini seç
+487|Tamamlandı
+488|Sürüyor
+489|Hazır
+490|Henüz kapalı
+491|Önce bu bölgeyi bitir: 
+492|Yeniden oyna
+493|Yola çık
+494|Devam et
+495|Konuşmayı geç
+496|İpucu ver
+497|Çözümü göster
+498|Yeniden dene
+499|Sonraki
+500|Baştan başla
+501|Doğru!
+502|İyi gördün!
+503|Aynen öyle!
+504|Aferin!
+505|Daha değil. Sakince bir kez daha bak.
+506|Yaklaştın. Başka bir hamle dene.
+507|Bu değil. Acele etme.
+508|Yardımsız çözüldü
+509|Yardımla çözüldü
+510|Sıra sende
+511|düşünüyor…
+512|Şah!
+513|Hamle beyazda
+514|Hamle siyahta
+515|Bir taş seç
+516|Geri al
+517|Yardımla bitir
+518|Düelloya
+519|Rövanş oyna
+520|Haritaya dön
+521|Bu düelloda yardım istedin. Serbest.
+522|N hamle oynandı
+523|Önceki hamle
+524|Sonraki hamle
+525|Son hamle
+526|Görev N / M
+527|Bulmaca N / M
+528|Alıştırma: siyah yerinde durur.
+529|Yeni yadigârlar
+530|Yeni bir yol açılıyor: 
+531|Bu nasıl kazanılır?
+532|Kazanıldı: 
+533|Keşfedilmeyi bekliyor
+534|64 yadigârdan N tanesi bulundu
+535|Bunu çalış
+536|Kalen, gerçekten öğrendiklerinle büyür.
+537|Günlüğün henüz boş. İlk sayfayı ilk maceran yazacak.
+538|Burada yazan her şey gerçekten oldu.
+539|Burada her beceride kaç farklı görev çözdüğün sayılır. Karne notu değildir.
+540|Henüz yeterli bilgi yok
+541|Çalışmak gerek
+542|Gelişiyor
+543|Kendi başına
+544|Tam oturmuş
+545|N yardımsız, H yardımlı
+546|Bu cihaza kaydedildi
+547|Bu cihaz kayıt yapamıyor. Oynayabilirsin, ama sayfayı kapatınca maceran silinir.
+548|Dosya olarak kaydet
+549|Dosya aç
+550|Maceramı sil
+551|Bütün maceran silinsin mi? Geri alınamaz.
+552|Evet, hepsini sil
+553|Hayır
+554|Bu dosyayı okuyamıyorum.
+555|Maceran yüklendi.
+556|English
+557|Seviye
+558|Hiç oynamadım
+559|Birkaç taşı tanıyorum
+560|Bir oyun oynayabilirim
+561|Zor olsun isterim
+562|Burada en güçlü hamle hangisi?
+563|Ne çalışmak istersin?
+564|İyi çalıştın! M bulmacadan N tanesi yardımsız.
+565|Henüz hiçbir şey kaçırmadın, o yüzden yenilerini seçiyorum.
+566|Mat.
+567|Pat.
+568|Artık iki taraf da mat edemez.
+569|Aynı konum üç kez.
+570|Taş alınmadan ve piyon oynanmadan elli hamle.
+571|İlk piyon karşıya ulaştı.
+572|Rakibini mat et.
+573|Alıştırma: ilk piyon terfi ettiren kazanır.
+574|Piyonunu kaybetmeden terfi ettir.
+575|On hamle oyna: üç at ya da fil çıkar ve taş kaybetme.
+576|Taşların hazır, hiçbir şey de kaybetmedin.
+577|Hiçbir şey kaybetmedin, ama oyuna çok az taş girdi.
+578|Açılışta çok fazla taş kaybettin.
+579|Diyar senin
+580|Kütüphane
+581|Onarılan bölge: N
+582|Kupa salonu
+583|Kazanılan düello: N
+584|Ahırlar
+585|At çatalları ve sıçrayışları: N
+586|Bulmaca bahçesi
+587|Yardımsız çözülen: N
+588|Gözetleme terası
+589|Bulunan yadigâr: N
+590|Ziyafet salonu
+591|Tanışılan kişi: N
+592|Henüz boş
+593|Fısıldayan’ın maskesini düşürdün.
+594|Bölge onarıldı: N.
+595|Bölge yardımla bitirildi: N.
+596|Düello kazanıldı: N.
+597|Düello berabere: N. Muhafız kibarca başını eğdi.
+598|Düello kaybedildi: N. Zindanın yastıkları şaşılacak kadar rahattı.
+599|Yadigâr bulundu: N.
+600|İlk kez yardımsız çözüldü: N.
+601|Hazine sandığı açıldı, içinden bir günlük sayfası çıktı: N.
+602|Diyara geldin.
+603|Kara Şövalye’yi yendin. Önce o eğildi.
+604|Diyarın boyalı haritası: kaleler, bir orman, bir saray, ateşli bir dağ ve karanlık bir kule
+605|Chesselot Diyarı’na gir
+606|Yeni: on bölgeli, 64 yadigârlı bir satranç macerası
+607|Kütüphaneci
+608|Kütüphanede sessizlik! Atlar kitap okuyor.
+609|Her karenin bir adı var: önce harf, sonra sayı. Sokak ve kapı numarası gibi.
+610|Fırıncı
+611|Taze ekmek! Tanesi bir piyon.
+612|Hep beyaz başlar. Un gibi.
+613|“1. gün. Manzara daha iyi olsun diye kaleyi ödünç aldım. Yarın geri koyarım.” Yazı karmakarışık ve bisküvi kokuyor.
+614|Çiftçi
+615|Piyonlarım her yıl bir kare ileri büyür. Geriye asla.
+616|Karşıya varan piyon vezir olur. Yengem de kendisi için aynısını söylüyor.
+617|Bahçıvan
+618|Piyonlarını yan yana koy, birbirlerinin önündeki kareleri beklerler.
+619|Bu çiçeğin adı geçerken alma. Ya hemen koparırsın ya hiç.
+620|“4. gün. Geçerken köprü gıcırdadı. Artık köprülerin üstünden yürümüyorum. Arkasından yürüyorum.”
+621|Kapıcı
+622|Dur! Kim o? Düz mü gideceksin, yana mı?
+623|Bir kale güçlüdür. Aynı sütunda iki kale derttir. Karşı taraf için.
+624|Duvarcı
+625|Ben yalnızca düz duvar örerim. Eğri olanlar tepedeki saray için.
+626|Şahına küçük bir pencere bırak. Tek piyon hamlesi, hep nefes alır.
+627|“9. gün. İki kale gördüm. Onlar beni görmedi, çünkü araya bir piyon girmişti. Piyondan çok güzel duvar oluyor.”
+628|Seyis
+629|Atım hiç düz gitmez. Bizim yüzümüzden üç postacı işi bıraktı.
+630|Kenardaki at az kare görür. Merkezde sekiz kare görür.
+631|Ulak
+632|Acil bir mesajım var! Kime olduğunu hatırlamıyorum, o kadar.
+633|Aynı anda iki taşa saldır, ancak biri kaçabilir.
+634|“15. gün. Beyaz bir at bana baktı. Hiçbir şey demedi. Ama bunu L şeklinde demedi.”
+635|Saray bekçisi
+636|Kırk yıldır çapraz yürürüm. Kalçamın bu konuda bir fikri var.
+637|Bir fil tahtanın yarısını görür. İki fil her şeyi.
+638|Çırak
+639|Açmazdaki taş hâlâ oradadır, ama çoğu zaman artık kimseyi koruyamaz.
+640|Yerleri silmem gerek. Yalnızca koyu karoları, dedi.
+641|“22. gün. Sarayda çıkışı sordum. Çapraz gösterdiler. Şimdi mutfaktayım.”
+642|Yaşlı mabeyinci
+643|Benim zamanımda vezir on hamle evden çıkmazdı. Kahve de daha iyiydi.
+644|Erken rok yap. Şahın cereyanı sevmez.
+645|Saray tüccarı
+646|Bir fil vereyim, bir kale ver! Olmaz mı? Akıllısın. Kötü bir alışverişti.
+647|Vezir dokuz, kale beş, fil ve at üç, piyon bir. Ticaret için bu kadarı yeter.
+648|“30. gün. Kraliçe dans edebilir misin diye sordu. Her yöne, dedim. Yalandı.”
+649|Hediyelikçi
+650|Ejderha dişi! Hakiki! Ejderha kendisi geri istedi.
+651|İyi bir hamle mi gördün? Daha iyisini ara. Ejderha öyle yapıyor.
+652|Ejderha bekçisi
+653|Ben ejderhayı bekliyorum. Ya da ejderha beni. Sözleşmemde yazmıyor.
+654|Önce şah çekmelere, sonra almalara, sonra tehditlere bak. Bu sırayla kızarmazsın.
+655|“41. gün. Ejderha aynı anda sağa ve sola bakabiliyor. Ben de aynı anda tökezleyip düşebiliyorum. Berabere.”
+656|Otacı kadın
+657|Burada pişmanlık yetişir. Ders alırsan çok sağlıklıdır.
+658|Rakibin oynayamıyorsa ve şahı tehdit altında DEĞİLSE bu pattır. Berabere. Yazık oldu vezire.
+659|Kayıp kurye
+660|Bir haftadır çıkışı arıyorum. Bu bir hata değil. Bir gelenek.
+661|Aynı yanlışı iki kez yapmak şanssızlıktır. Üç kez yapmak hobi.
+662|“58. gün. Bataklıkta bir çizmemi kaybettim. Ötekini de arkasından attım, bari birlikte olsunlar.”
+663|Yaşlı danışman
+664|Yedi şaha hizmet ettim. Hepsi birer kare yürürdü. Çok yorucuydu.
+665|Karşıtlık sendeyse öbür şah yol vermek zorundadır. Buna görgü denir.
+666|Kayıkçı
+667|Köprü de var, ama kimse köprüyle sohbet etmez.
+668|Şah piyonun önünde. Arkasında asla. Yoksa yalnızca itiyorsun demektir.
+669|“71. gün. Bir şah bana selam verdi. Ben de ona. Sonra oynamak zorunda kaldı. Zugzwang, dedi ve çok üzgün baktı.”
+670|Kule muhafızı
+671|Her gece korkutucu gülüşünü çalışır. Kapı gibi ses çıkarır.
+672|Kaybetmeyi sevmez. Ama mertçe kaybeder.
+673|Mumcu
+674|Günde yüz on iki mum. O buna “ortam” diyor.
+675|Önde misin? Taş değiş. Geride misin? Elinde tut.
+676|“80. gün. Bu günlük kimseye ait değil. Hele şapkasında tüy olan bir kâhyaya hiç değil. Son.”
+677|Baldvin
+678|Valter
+679|Alis
+680|Gavin
+681|Ambros
+682|Eleonor
+683|Tobi
+684|Kara Şövalye
+685|Yaşayan Satranç Tahtası
+686|Yaşayan tahta
+687|Taş sensin. Mücevherleri topla, taş muhafızlara görünme ve kapıya ulaş. Otuz tahta, her birinde üç yıldız.
+688|Mücevherler
+689|Hamle:
+690|en az
+691|Bütün mücevherleri al ve kapıya yürü. Bir muhafızın seni alabileceği karede asla durma.
+692|Gözetlenen kareler
+693|Buradan artık olmaz. Bir hamle geri al ya da baştan başla.
+694|Şunu dene: N.
+695|Görüldün! Seni alabilecek taş: N, yeri M.
+696|Kale, önüne bir şey çıkana kadar bütün sütununu ve yatayını gözetler.
+697|Fil, önüne bir şey çıkana kadar çaprazlarını gözetler.
+698|Vezir hem düz hem çapraz bakar, görebildiği kadar uzağa.
+699|At L çizerek sıçrar ve her şeyin üstünden bakar.
+700|Şah çevresindeki sekiz kareyi gözetler.
+701|Piyon çapraz ileriye alır, yani sana doğru.
+702|Sihir! Artık şu taş gibi gidiyorsun: N.
+703|Aldın! Kimsenin korumadığı bir muhafızı alabilirsin.
+704|Bir mücevher! Devam.
+705|Bütün mücevherler! Kapı açılıyor.
+706|Başardın! Yardım almadan ya da görünmeden geçersen daha çok yıldız kazanırsın.
+707|Çok iyi! Biraz daha kısa ve görünmeden, üç yıldız senin.
+708|Kusursuz! Seni kimse görmedi.
+709|Diyara dön
+710|Sıradaki görev
+711|Konuş: 
+712|Meydan oku: 
+713|Oraya yürü
+714|Hazine sandığını aç
+715|Sayfayı yeniden oku
+716|Kilit bir satranç bulmacası. Çözersen sandık açılır.
+717|Çıt! Sandık açılıyor. İçinde bir günlük sayfası var.
+718|Günlük sayfaları
+719|Her bölge, hazine sandığında bir sayfa saklar.
+720|Haritaya dön
+721|Yürümek için dokun ya da tıkla, istersen ok tuşlarını kullan. Konuşmak için: boşluk tuşu ya da düğme.
+722|Dolaşmadan oyna
+723|Diyarda dolaş
+724|Dolaşılan dünya burada açılmıyor. Onsuz da oynamaya devam edebilirsin.
+725|Keşfet
+726|Sen kimsin?
+727|Kısa saçlı çırak
+728|At kuyruklu çırak
+729|Bu bölge onarıldı. Gönlünce dolaş.
+730|Diyar uyanıyor…
+731|Taş kraliçe mi? Ama ben ona her şeyi anlatıyorum! Ne güzel dinliyor sanmıştım!
+732|Gerçekten de bir kare fazla solda duruyor. Zaten pek küstahça bulmuştum.
+733|Nihayet. Hiç konuşmayan birinden ne zaman şüphelenirsiniz diye merak ediyordum.
+734|Yedi suçsuzu suçlamadın. Bu, bir suçluyu bulmaktan zordur. Onu bahçeye koyacağız. Orada sır verilecek kimse yok, bir tek karatavuklar var.
+735|Gizem
+736|Fısıldayan’ın gizemi
+737|Saraydan biri her sırrı Kara Şövalye’ye fısıldıyor. Bitirdiğin her bölgede bir ipucu var. Çöz, kanıtı oku ve yapmış olamayacakların üstünü çiz.
+738|İpuçları
+739|Araştır
+740|Önce şunu bitir: N.
+741|Şüpheliler
+742|Üstünü çizmek için bir şüpheliye dokun.
+743|Birini suçlamadan önce bulman gereken ipucu: N.
+744|Suçlu dışında herkesin üstünü çiz.
+745|Suçluyorum: N!
+746|taş kraliçe
+747|Bu olamaz. Şunu yeniden oku:
+748|Çözüldü: taş kraliçeydi.
+749|Yeni bir ipucu var
+750|Kanıt
+751|Tahtımın altında bir not! Dün akşam balo salonunda söylediğim her şey yazılı. Altında da: “Kuledeki efendime. Fısıldayan.”
+752|Arkasında bir tahta var. Beyaz şah tehdit altında. Hangi siyah taş şah çekiyor?
+753|Her siyah taş için yolda bir şey var mı diye bak. Bir taş buna hiç aldırmaz.
+754|e2’deki at. Vezir f2’ye, kale f1’e takılıyor.
+755|Not gece yarısı bırakılmış. O sırada kral iki muhafızla satranç oynuyordu. İkisine de yenildi, tanıklar da var.
+756|Biri dün gece benim çamurun ortasından geçmiş. Nereden geldiğini bul, kim olduğunu anlarsın. İneklerde işe yarıyor.
+757|c3’teki piyon yolda bir taş aldı. Hangi kareden başladı?
+758|Her piyon ikinci yatayda başlar. Orada hangi yer boş?
+759|b2’den. Öteki piyonların hepsi hâlâ evinde, piyon da ancak taş alarak sütun değiştirir.
+760|Balo salonundaki ayak izi kupkuru ve kare biçiminde. Valter her yere çamur bırakır, tavana bile.
+761|Üç muhafız, üç hikâye. Biri yalan söylüyor. Ben üçünü de baş aşağı sallardım, ama senin daha iyi bir yolun vardır.
+762|“h8’deki kale h2’deki vezire saldırıyor.”
+763|“a1’deki kale a8’e kadar açıkça görüyor.”
+764|“e1’deki kale şah çekiyor.”
+765|Kim yalan söylüyor?
+766|Her kalenin hattını parmağınla izle, bir şeye çarpana kadar.
+767|Birincisi. Arada h5’teki piyon var.
+768|Gece yarısı bütün hisar çekiç sesi duydu. Alis kırık olmayan bir köprüyü onarıyordu. Sabaha kadar sürdü.
+769|Bir atın izini sürdüm! g1’den üç sıçrayış! Sonra sayıyı kaçırdım! Ya da atı! İkisinden birini!
+770|At tam üç kez sıçradı. Şimdi hangi karede OLAMAZ?
+771|At her sıçrayışta renk değiştirir. Üç sıçrayıştan sonra hangi renktedir?
+772|d4. Koyu bir kareden çıktı, demek ki üç sıçrayış sonra açık bir karededir. d4 koyudur.
+773|Fısıldayan’ın geldiğini de gittiğini de kimse duymadı. Gavin bugüne kadar hiçbir yere haber vermeden varmadı.
+774|Bu fillerden biri bütün bedeniyle yalan söylüyor. Asla varamayacağı bir yerde duruyor.
+775|Hangi fil burada olamaz?
+776|Bir fil önce evden çıkmalı. Kapısı açık mı peki?
+777|g5’teki. c1’den geldi, ama b2 ve d2’deki piyonlar daha oynamadı. Dışarı hiç çıkamazdı.
+778|Sözler yazılmamış, çok sert bir şeyle kâğıda kazınmış. Ambros kaz tüyüyle yazar, eli de titrer.
+779|İki taş aynı anda şah çekiyor. Bu asla durduk yere olmaz. Az önce ne olduğunu anlat, hem de düzgünce.
+780|Vezir de f6’daki at da şah çekiyor. At hangi kareden geldi?
+781|Bu hamleden önce şah tehdit altında değildi. Demek ki at arada duruyordu.
+782|e4’ten. Orada vezirle şahın arasındaydı. Sıçradı, ikisi birden şah çekti.
+783|Gece yarısı Eleonor son valsi yapıyordu. Yine de bir aşçı, tam o anda köşede kıpırdamadan durduğuna yemin ediyor. Demek iki kraliçe var.
+784|Ejderhanın üç süvarisi! Biri yalan söyledi! Hangisi diye sordum, hepsi beni gösterdi!
+785|“c8’deki fil g5’teki fili alabilir.”
+786|“c6’daki at oynayamaz.”
+787|“f6’daki at giderse vezir düşer.”
+788|İki at açmazda. Fil de hep kendi renginde kalır.
+789|Birincisi. c8’deki fil açık renkli karelerde yürür, g5 ise koyudur.
+790|Balo salonunun zemininde derin çizikler var, hem düz hem çapraz. Orada çok ağır bir şey dolaşmış.
+791|Siste olamayacak şeyler görürsün. Bu tahtadaki taşlardan biri aslında yok. Ne olur ne olmaz diye selam verdim.
+792|Hangi taş burada asla olamaz?
+793|Bütün piyonlar ileri yürür. Hiçbir yerden gelmiş olamayacak biri var mı?
+794|b1’deki beyaz piyon. Beyaz piyonlar ikinci yatayda başlar ve asla geri dönmez. d2’deki siyah piyon gerçektir, tehlikelidir de.
+795|Tobi o gece çamura saplanmış, uyumamak için baykuş sayıyordu. Balo salonunu da saymıştı bir ara: gündüz sekiz heykel, gece yarısı yedi.
+796|Suçlu neredeyse köşeye sıkıştı. Bir kapı hâlâ açık. Onu bulan gerisini de bulur.
+797|Siyah şah tehdit altında. Hangi kareye kaçabilir?
+798|Vezirin tuttuğu, kalenin tuttuğu ve kendi piyonunun durduğu kareleri ele.
+799|f8’e. Kale d7 ile d8’i, vezir e7’yi tutuyor, f7’de de kendi piyonu var.
+800|Notun üstünde ince, gri bir tabaka var. Kül değil, un değil. Taş tozu.
+801|Kral. Kendi kendine ihanet etmesi gerekirdi. İyi uyuyamıyor.
+802|Piyon. Her yerde tanınır, en çok da çizmelerinden.
+803|Demirci. Her işi yapar, sessizce yapmak dışında.
+804|Şövalye. Hiçbir sırrı bir cümleden uzun tutamadı.
+805|Bilgin. Bilmeceyle konuşur, mürekkeple yazar.
+806|Kraliçe. Her şeyi bilir. Bunu söyler de.
+807|Gezgin. Çoğu gün, neredeyse her şeyden şüphelenilir.
+808|Taş kraliçe. Yüz yıldır balo salonunda duruyor. Hiçbir şey demiyor.
+809|Hah, sonunda geldin. Bize yardıma geleceğini söylediler. Satranç oynamayı biliyor musun bari?
+810|Birkaç taşı tanıyorum
+811|Bir oyun oynayabilirim
+812|Zor olsun isterim
+813|Çok iyi. En azından bırakılacak kötü alışkanlık yok.
+814|Güzel. Öteki taşları yolda tanıştırırım.
+815|Öyleyse piyon dersini geçiyorum. Rahat bir nefes alacaklar.
+816|İşte bunu duymak isterdim. Ne yazık ki Kara Şövalye de isterdi.
+817|Bugün kazanan yok. Bir alıştırma daha, sonra yeniden deneriz.
+818|Şövalyeler bile tökezler. Burası zindan. Çıkış yakın: bir şey çalışıp geri döneceğiz.
+819|Sakince bak. İki konum, sonra yine dışarıdasın.
+820|Yine kapıdayız. Rövanş mı istersin, yoksa birlikte mi bitirelim? Hikâye her iki yoldan da sürer.
+821|Bu taşla başla.
+822|Acele etme. Burada saat yok.
+823|Önce rakibin neyi tehdit ettiğine bak.
+824|Önce bak, sonra oyna.
+825|Göreceksin. Bundan eminim.
+826|Ay.
+827|O taş bana daha lazımdı!
+828|Bu, planda yoktu.
+829|Hımm. İyi gördün.
+830|Ha! Yakaladım!
+831|İyi gidiyor. Benim için yani.
+832|Bunu bekliyor muydun?
+833|Dikkat, hızımı aldım!
+834|İlginç…
+835|Heyecanlı, değil mi?
+836|Bunu bir düşünmem gerek.
+837|Sıra sende. Beklerim.
+838|Güzel konum.
