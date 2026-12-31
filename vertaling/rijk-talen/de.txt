@@ -1109,3 +1109,15 @@
 1109|Gelöste Fälle: N
 1110|Nächster Fall
 1111|Nebenauftrag
+1112|Thronsaal
+1113|Königliche Bibliothek
+1114|Weberin
+1115|Dieser Teppich hat vierundsechzig Felder. Der König hat einmal Tee darauf verschüttet. Jetzt sind es dreiundsechzig.
+1116|An dem langen Tisch stand früher ein Stuhl mehr.
+1117|Hofdame
+1118|Auf dem großen Schachboden tanzt man über Schwarz und Weiß. Ein Läufer darf nur die Hälfte.
+1119|Leserin
+1120|Hier stehen alle Partien, die je gespielt wurden. Ein Buch ist leer. Das ist für deine.
+1121|Lies eine Partie laut vor, dann hörst du die Springer springen.
+1122|Kartenmacher
+1123|Die Welt ist rund. Nur das Schachbrett zum Glück nicht.

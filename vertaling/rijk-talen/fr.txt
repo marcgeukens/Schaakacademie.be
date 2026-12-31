@@ -1109,3 +1109,15 @@
 1109|Affaires résolues : N
 1110|Affaire suivante
 1111|Quête secondaire
+1112|Salle du trône
+1113|Bibliothèque royale
+1114|Tisserande
+1115|Ce tapis compte soixante-quatre cases. Le roi y a un jour renversé du thé. Maintenant, il y en a soixante-trois.
+1116|Il y avait autrefois une chaise de plus à cette longue table.
+1117|Dame de la cour
+1118|Sur le grand sol en échiquier, on danse sur le noir et le blanc. Un fou n’a droit qu’à la moitié.
+1119|Lectrice
+1120|Toutes les parties jamais jouées sont ici. Un livre est vide. Celui-là est pour la tienne.
+1121|Lis une partie à voix haute et tu entendras sauter les cavaliers.
+1122|Cartographe
+1123|Le monde est rond. Sauf l’échiquier, heureusement.

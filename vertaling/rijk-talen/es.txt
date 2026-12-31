@@ -1109,3 +1109,15 @@
 1109|Casos resueltos: N
 1110|Siguiente caso
 1111|Misión secundaria
+1112|Sala del trono
+1113|Biblioteca real
+1114|Tejedora
+1115|Esta alfombra tiene sesenta y cuatro cuadros. Una vez el rey derramó té encima. Ahora son sesenta y tres.
+1116|Antes había una silla más en esa larga mesa.
+1117|Dama de la corte
+1118|En el gran suelo de ajedrez bailamos sobre blanco y negro. Un alfil solo puede usar la mitad.
+1119|Lectora
+1120|Aquí se guardan todas las partidas jamás jugadas. Un libro está vacío. Ese es para la tuya.
+1121|Lee una partida en voz alta y oirás saltar a los caballos.
+1122|Cartógrafo
+1123|El mundo es redondo. Menos el tablero, por suerte.

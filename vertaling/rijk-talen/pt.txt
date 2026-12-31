@@ -1109,3 +1109,15 @@
 1109|Casos resolvidos: N
 1110|Próximo caso
 1111|Missão secundária
+1112|Sala do trono
+1113|Biblioteca real
+1114|Tecelã
+1115|Este tapete tem sessenta e quatro casas. Um dia o rei derramou chá nele. Agora são sessenta e três.
+1116|Antes havia mais uma cadeira naquela mesa comprida.
+1117|Dama da corte
+1118|No grande piso de xadrez dançamos sobre preto e branco. Um bispo só pode usar metade.
+1119|Leitora
+1120|Aqui estão todas as partidas já jogadas. Um livro está vazio. Esse é para a sua.
+1121|Leia uma partida em voz alta e você ouvirá os cavalos saltarem.
+1122|Cartógrafo
+1123|O mundo é redondo. Menos o tabuleiro, ainda bem.

@@ -1109,3 +1109,15 @@
 1109|Kesi zilizotatuliwa: N
 1110|Kesi inayofuata
 1111|Kazi ya ziada
+1112|Ukumbi wa Enzi
+1113|Maktaba ya Kifalme
+1114|Mfumaji
+1115|Zulia hili lina miraba sitini na minne. Mfalme aliwahi kumwaga chai juu yake. Sasa ni sitini na mitatu.
+1116|Zamani kulikuwa na kiti kimoja zaidi kwenye meza hiyo ndefu.
+1117|Bibi wa ikulu
+1118|Kwenye sakafu kubwa ya chesi tunacheza dansi juu ya nyeusi na nyeupe. Tembo anaruhusiwa nusu tu.
+1119|Msomaji
+1120|Michezo yote iliyowahi kuchezwa imehifadhiwa hapa. Kitabu kimoja ni kitupu. Hicho ni cha mchezo wako.
+1121|Soma mchezo kwa sauti na utasikia farasi wakiruka.
+1122|Mchora ramani
+1123|Dunia ni duara. Isipokuwa ubao wa chesi, kwa bahati nzuri.

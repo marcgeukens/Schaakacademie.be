@@ -1109,3 +1109,15 @@
 1109|Çözülen davalar: N
 1110|Sonraki dava
 1111|Yan görev
+1112|Taht Salonu
+1113|Kraliyet Kütüphanesi
+1114|Dokumacı
+1115|Bu halıda altmış dört kare var. Kral bir kez üstüne çay döktü. Artık altmış üç.
+1116|O uzun masada eskiden bir sandalye daha vardı.
+1117|Saray hanımı
+1118|Büyük satranç zemininde siyahla beyazın üstünde dans ederiz. Bir filin yalnızca yarısına izni var.
+1119|Okur
+1120|Oynanmış bütün oyunlar burada durur. Bir kitap boş. O, senin oyunun için.
+1121|Bir oyunu yüksek sesle oku, atların sıçradığını duyarsın.
+1122|Haritacı
+1123|Dünya yuvarlak. Neyse ki satranç tahtası değil.

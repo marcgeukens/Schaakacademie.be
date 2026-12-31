@@ -1110,3 +1110,15 @@
 1109|Cases solved: N
 1110|Next case
 1111|Side quest
+1112|Throne Hall
+1113|Royal Library
+1114|Weaver
+1115|This carpet has sixty-four squares. The king once spilled tea on it. Now it’s sixty-three.
+1116|There used to be one more chair at that long table.
+1117|Lady-in-waiting
+1118|On the great chess floor we dance across black and white. A bishop is allowed only half of it.
+1119|Reader
+1120|Every game ever played is kept here. One book is empty. That one is for yours.
+1121|Read a game out loud and you can hear the knights jump.
+1122|Mapmaker
+1123|The world is round. Except the chessboard, luckily.
