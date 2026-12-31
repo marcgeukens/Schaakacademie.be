@@ -199,14 +199,15 @@ const SPELEN={
  /* De kluis: vier stukken, acht beurten. */
  kluis(){
   stop();const S='KQRBNP',geheim=[...Array(4)].map(()=>een([...S])),rijen=[];let nuR=['','','',''];
-  const merk=r=>{let goed=0,bijna=0;const a=[],b=[];r.forEach((c,i)=>{if(c===geheim[i])goed++;else{a.push(c);b.push(geheim[i])}});for(const c of a){const j=b.indexOf(c);if(j>=0){bijna++;b.splice(j,1)}}return [goed,bijna]};
+  /* Elk vakje krijgt zelf zijn antwoord: r = juist, b = juist stuk op de verkeerde plaats, x = zit er niet in. */
+  const merk=r=>{const k=['x','x','x','x'],over=[...geheim];r.forEach((c,i)=>{if(c===geheim[i]){k[i]='r';over[i]=''}});r.forEach((c,i)=>{if(k[i]==='r')return;const j=over.indexOf(c);if(j>=0){k[i]='b';over[j]=''}});return {k,goed:k.filter(x=>x==='r').length}};
   const vakje=c=>'<span class="sp-vak">'+(c?stuk(c):'')+'</span>';
-  const teken=()=>{const klaar=rijen.length&&rijen.at(-1).m[0]===4||rijen.length===8;tel(rijen.length+' / 8');
-   $('#spVeld').innerHTML='<div class="sp-kluis"><ol>'+rijen.map(r=>'<li><div>'+r.r.map(vakje).join('')+'</div><span class="sp-pin" role="img" aria-label="'+r.m[0]+' '+T.raak+', '+r.m[1]+' '+T.bijna+'">'+'<i class="r"></i>'.repeat(r.m[0])+'<i></i>'.repeat(r.m[1])+'</span></li>').join('')+(klaar?'':'<li class="nu"><div>'+nuR.map((c,i)=>'<button type="button" class="sp-vak" data-v="'+i+'" aria-label="'+(i+1)+(c?' '+D.stuk[c]:'')+'">'+(c?stuk(c):'')+'</button>').join('')+'</div>'+KN('kOk',T.controleer,nuR.every(Boolean)?'hoofd':'')+'</li>')+'</ol>'
-    +(klaar?'':'<div class="sp-bank">'+[...S].map(c=>'<button type="button" data-c="'+c+'" aria-label="'+D.stuk[c]+'">'+stuk(c)+'</button>').join('')+'</div>')+'<p class="sp-uitleg"><i class="r"></i> '+T.raak+'<br><i></i> '+T.bijna+'</p></div>';
+  const teken=()=>{const klaar=rijen.length&&rijen.at(-1).goed===4||rijen.length===8;tel(rijen.length+' / 8');
+   $('#spVeld').innerHTML='<div class="sp-kluis"><ol>'+rijen.map(r=>'<li><div>'+r.r.map((c,i)=>'<span class="sp-kl '+r.k[i]+'" role="img" aria-label="'+D.stuk[c]+': '+(r.k[i]==='r'?T.raak:r.k[i]==='b'?T.bijna:'✕')+'">'+vakje(c)+(r.k[i]==='r'?'<b>✓</b>':r.k[i]==='b'?'<b>↔</b>':'')+'</span>').join('')+'</div></li>').join('')+(klaar?'':'<li class="nu"><div>'+nuR.map((c,i)=>'<button type="button" class="sp-vak" data-v="'+i+'" aria-label="'+(i+1)+(c?' '+D.stuk[c]:'')+'">'+(c?stuk(c):'')+'</button>').join('')+'</div>'+KN('kOk',T.controleer,nuR.every(Boolean)?'hoofd':'')+'</li>')+'</ol>'
+    +(klaar?'':'<div class="sp-bank">'+[...S].map(c=>'<button type="button" data-c="'+c+'" aria-label="'+D.stuk[c]+'">'+stuk(c)+'</button>').join('')+'</div>')+'<p class="sp-uitleg"><span class="sp-kl r"><b>✓</b></span> '+T.raak+' <span class="sp-kl b"><b>↔</b></span> '+T.bijna+'</p></div>';
    if(klaar)return;$('#kOk').disabled=!nuR.every(Boolean);
    el.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const i=nuR.indexOf('');if(i>=0){nuR[i]=b.dataset.c;teken()}});el.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{nuR[+b.dataset.v]='';teken()});
-   $('#kOk').onclick=()=>{const m=merk(nuR);rijen.push({r:nuR,m});nuR=['','','',''];teken();if(m[0]===4)einde(true,rijen.length);else if(rijen.length===8)einde(false,null,'<p>'+T.code+'</p><div class="sp-code">'+geheim.map(vakje).join('')+'</div>');else zeg(nog(8-rijen.length),m[0]>2?'schrik':'denk')}};
+   $('#kOk').onclick=()=>{const m=merk(nuR);rijen.push({r:nuR,...m});nuR=m.goed===4?['','','','']:nuR.map((c,i)=>m.k[i]==='r'?c:'');teken();if(m.goed===4)einde(true,rijen.length);else if(rijen.length===8)einde(false,null,'<p>'+T.code+'</p><div class="sp-code">'+geheim.map(vakje).join('')+'</div>');else zeg(nog(8-rijen.length),m.goed>2?'schrik':'denk')}};
   doek('kluis','');teken();
  },
  /* Feit of fabel: tien stellingen. */
