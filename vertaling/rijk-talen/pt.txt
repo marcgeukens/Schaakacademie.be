@@ -400,7 +400,7 @@
 398|Pena de ouro
 399|Leia sem ajuda um lance de uma carta da corte.
 400|Elmo da corte
-401|Faça o roque sem ajuda na Corte da Dama.
+401|Faça o roque sem ajuda.
 402|Manopla de ferro
 403|Capture sem ajuda todos os peões da caça ao tesouro de Balduíno.
 404|Guarda dupla
@@ -848,3 +848,7 @@
 846|Capture esse guarda primeiro.
 847|Ele está fazendo a ronda. Espere até ele não ver mais o portão.
 848|Capturado! O portão está livre. Pode entrar.
+849|a rota da dama
+850|Sou torre e bispo ao mesmo tempo. Reto ou na diagonal, tão longe quanto eu quiser. Daí a confiança.
+851|Capture os três peões com a dama.
+852|Comece na diagonal, com a4. Depois, em linha reta.

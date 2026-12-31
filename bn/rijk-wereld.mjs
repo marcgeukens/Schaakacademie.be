@@ -17,12 +17,13 @@ export function rooster(L){
  for(const [b,x,y,s] of L.o){if(s===0)continue;dicht.add(x+','+y);if(b==='prop-fountain')for(const [i,j] of [[1,0],[0,1],[1,1]])dicht.add((x+i)+','+(y+j))}
  for(const w of L.w)dicht.add(w.x+','+w.y);dicht.add(L.kist.join());return {v,dicht};
 }
+const basis=h=>h.replace(/-\d$/,''),blad=h=>/-\d$/.test(h)?h:'w';
 export async function maakWereld({houder,app,coach='',level,vloer,stil,op}){
  await haalPhaser(app);const P=window.Phaser;let scene=null,doel=null,nu=null,wacht=null,klaarF;const klaar=new Promise(f=>klaarF=f);
  const dpr=()=>Math.min(2,window.devicePixelRatio||1),maat=()=>[houder.clientWidth||innerWidth,houder.clientHeight||innerHeight];
  class Rijk extends P.Scene{
   constructor(){super('rijk')}
-  preload(){if(coach)this.load.spritesheet('coach',coach,{frameWidth:360,frameHeight:360});this.load.atlas('w',app+'assets/rijk/wereld.webp',app+'assets/rijk/wereld.json')}
+  preload(){if(coach)this.load.spritesheet('coach',coach,{frameWidth:360,frameHeight:360});this.load.image('ridderfiguur',app+'assets/rijk/ridder-figuur.webp');this.load.atlas('w',app+'assets/rijk/wereld.webp',app+'assets/rijk/wereld.json')}
   create(){
    const F=this.textures.get('w');this.meta={};for(const [n,f] of Object.entries(F.frames))this.meta[n]=f.customData||{};
    for(const p of ['player','player-alt','ridder'])for(const r of ['SE','SW','NW','NE'])this.anims.create({key:p+r,frames:[1,2,3,4].map(i=>({key:'w',frame:p+'-'+r+'-'+i})).filter(f=>F.has(f.frame)),frameRate:8,repeat:-1});
@@ -48,7 +49,7 @@ export async function maakWereld({houder,app,coach='',level,vloer,stil,op}){
    for(const w of L.w){this.schaduw(w.x,w.y,44);const i=this.beeld(w.f,w.x,w.y,{dy:12});if(!stil())this.tweens.add({targets:i,scaleY:i.scaleY*1.018,duration:1300+w.x*40,yoyo:true,repeat:-1,ease:'Sine.inOut'})}
    this.kist=this.beeld('prop-chest-'+(op.kistOpen(id)?'open':'closed'),...L.kist,{dy:26});
    /* speler */
-   const p=plek&&this.vrij(...plek)?plek:L.start;this.x=p[0];this.y=p[1];this.pad=[];this.bezig=false;this.kant='SE';this.sch=this.schaduw(...p,50);const [a,b]=iso(...p);this.ik=this.add.sprite(a,b+14,'w',speler+'-SE-2').setOrigin(.5,1).setScale(1/1.35);this.groep.push(this.ik);this.ik.setDepth(b+1);
+   const p=plek&&this.vrij(...plek)?plek:L.start;this.x=p[0];this.y=p[1];this.pad=[];this.bezig=false;this.kant='SE';this.sch=this.schaduw(...p,50);const [a,b]=iso(...p);this.ik=this.add.sprite(a,b+14,blad(speler),basis(speler)+'-SE-2').setOrigin(.5,1).setScale(1/1.35);this.groep.push(this.ik);this.ik.setDepth(b+1);
    this.gast=[];const c=this.cameras.main;c.setBounds(...this.grens());this.zoom();c.startFollow(this.ik,true,.12,.12,0,40);c.centerOn(a,b);if(!stil())c.fadeIn(450,8,14,28);this.sfeer(id);
   }
   grens(){const L=this.L,m=260;return [-(L.h)*64-m,-220-m*.4,(L.b+L.h)*64+m*2,(L.b+L.h)*32+300+m*.9]}
@@ -70,7 +71,7 @@ export async function maakWereld({houder,app,coach='',level,vloer,stil,op}){
   bij(q){return Math.max(Math.abs(q.x-this.x),Math.abs(q.y-this.y))<=1}
   plekken(){return [...this.gast.map(g=>({...g.q,x:g.x,y:g.y})),...this.L.w.map((w,i)=>({soort:'w',i,x:w.x,y:w.y,naam:w.n})),{soort:'kist',x:this.L.kist[0],y:this.L.kist[1]},...(this.poort?[{soort:'poort',x:this.L.poort[0],y:this.L.poort[1]}]:[])]}
   kijk(q){const s=(q.x-q.y)-(this.x-this.y),h=(q.x+q.y)-(this.x+this.y);this.kant=h<0&&Math.abs(h)>=Math.abs(s)?(s<0?'NW':'NE'):s<0?'SW':'SE';this.stilstaan()}
-  stilstaan(){this.ik.stop();this.ik.setFrame(this.wie+'-'+this.kant+'-2')}
+  stilstaan(){this.ik.stop();this.ik.setFrame(basis(this.wie)+'-'+this.kant+'-2')}
   stap(dx,dy){const nx=this.x+dx,ny=this.y+dy;if(!this.vrij(nx,ny)||dx&&dy&&!(this.vrij(nx,this.y)&&this.vrij(this.x,ny)))return false;const [a,b]=iso(nx,ny),sx=dx-dy,sy=dx+dy;this.kant=sy<0?(sx<0?'NW':sx>0?'NE':this.kant[1]==='W'?'NW':'NE'):sx<0?'SW':sx>0?'SE':this.kant[1]==='W'?'SW':'SE';
    this.bezig=true;this.naar=[nx,ny];const an=this.wie+this.kant;if(this.ik.anims.getName()!==an||!this.ik.anims.isPlaying)this.ik.play(an);const l=Math.hypot(sx*64,sy*42);
    this.tweens.add({targets:this.ik,x:a,y:b+14,duration:l*3.1,onUpdate:()=>{this.ik.setDepth(this.ik.y-13);this.sch.setPosition(this.ik.x,this.ik.y-2)},onComplete:()=>{this.x=nx;this.y=ny;this.bezig=false;op.plek(nx,ny);this.verder()}});return true}
@@ -96,9 +97,12 @@ export async function maakWereld({houder,app,coach='',level,vloer,stil,op}){
    this.juw=B.juweel.map((i,k)=>{const [a,b]=iso(i%8,i>>3),o=this.add.container(a,b-30).setDepth(b+2),q=this.add.graphics();q.fillStyle(0x1b5fd0).fillPoints([{x:-20,y:-8},{x:0,y:26},{x:20,y:-8}],true).fillStyle(0x63a8ff).fillPoints([{x:-20,y:-8},{x:-10,y:-22},{x:10,y:-22},{x:20,y:-8}],true).fillStyle(0xbfe0ff).fillPoints([{x:-8,y:-8},{x:0,y:-22},{x:8,y:-8},{x:0,y:20}],true).lineStyle(2,0xffd98d).strokePoints([{x:-20,y:-8},{x:-10,y:-22},{x:10,y:-22},{x:20,y:-8},{x:0,y:26}],true,true);o.add([this.add.ellipse(0,34,46,20,0x3a8dff,.35),q]);this.groep.push(o);if(!stil())this.tweens.add({targets:q,y:-8,duration:800+k*130,yoyo:true,repeat:-1,ease:'Sine.inOut'});return o});
    for(const [i,c] of Object.entries(B.zuil)){const [a,b]=iso(i%8,i>>3);this.groep.push(this.add.ellipse(a,b,104,50,0xffd25a,.32).setDepth(-65));const z=this.add.image(a,b-14,'stuk-w'+c.toLowerCase()).setOrigin(.5,1).setScale(.34).setAlpha(.82).setDepth(b-2);this.groep.push(z);rechtop.push(z);if(!stil())this.tweens.add({targets:z,y:b-26,alpha:.5,duration:900,yoyo:true,repeat:-1})}
    this.recht=[...this.juw,...rechtop];this.w={};for(const x of o.wachters){const p=await this.beeldje(x.t,x.i,false);if(beurt!==this.beurt){p.destroy();return}this.w[x.k]=p;this.recht.push(p)}
-   this.held_=o.held;await this.zetHeld(s);if(beurt!==this.beurt)return;this.bordStand(B,s,o);const c=this.cameras.main;c.stopFollow();c.removeBounds();this.zoom();if(o.vers===1&&!stil()&&!this.eerste){this.eerste=1;c.fadeIn(400,8,14,28)}
+   this.held_=o.held;await haalHeld(o.held).catch(()=>{this.held_=basis(o.held)});if(beurt!==this.beurt)return;await this.zetHeld(s);if(beurt!==this.beurt)return;this.bordStand(B,s,o);const c=this.cameras.main;c.stopFollow();c.removeBounds();this.zoom();if(o.vers===1&&!stil()&&!this.eerste){this.eerste=1;c.fadeIn(400,8,14,28)}
   }
-  async zetHeld(s){this.mij?.destroy();const [a,b]=iso(s.i%8,s.i>>3);if(s.t==='K'){const o=this.mij=this.add.container(a,b).setDepth(b+3);this.mijS=this.add.sprite(0,14,'w',this.held_+'-NE-2').setOrigin(.5,1).setScale(1/1.35);o.add([this.add.ellipse(0,6,70,34,0xffd25a,.6),this.mijS])}else{this.mij=await this.beeldje(s.t,s.i,true);this.mijS=null}this.mij.scaleY=1/(this.F||1);this.recht?.push(this.mij);this.groep.push(this.mij)}
+  /* Op het bord blijf je altijd jezelf. Beweeg je als een ander stuk, dan zweeft dat stuk boven je hoofd. */
+  async zetHeld(s){this.mij?.destroy();const [a,b]=iso(s.i%8,s.i>>3),k=s.t==='K'?'':await this.stukBeeld(s.t,true),o=this.mij=this.add.container(a,b).setDepth(b+3);this.mijS=this.add.sprite(0,14,blad(this.held_),basis(this.held_)+'-NE-2').setOrigin(.5,1).setScale(1/1.35);o.add([this.add.ellipse(0,6,70,34,0xffd25a,.6),this.mijS]);
+   if(k){const m=this.add.container(0,-150),c=this.add.graphics();c.fillStyle(0x14223c,.92).fillCircle(0,0,37).lineStyle(4,0xffd25a).strokeCircle(0,0,37);m.add([c,this.add.image(0,28,k).setOrigin(.5,1).setScale(.3)]);o.add(m);if(!stil())this.tweens.add({targets:m,y:-158,duration:900,yoyo:true,repeat:-1,ease:'Sine.inOut'})}
+   o.scaleY=1/(this.F||1);this.recht?.push(o);this.groep.push(o)}
   /* Goud = daar mag je heen, rood = bewaakt. */
   bordStand(B,s,o){this.lagen?.forEach(x=>x.destroy());this.lagen=[];this.bordTik=o.tik;this.kan=o.doelen;const v=(i,kl,al,d)=>{const [a,b]=iso(i%8,i>>3),p=this.add.polygon(a,b,[0,32,64,0,128,32,64,64],kl,al).setDepth(d);this.lagen.push(p);return p};for(const i of o.gevaar)v(i,0xe0261c,.42,-75);
    for(const i of o.doelen){const [a,b]=iso(i%8,i>>3),mis=o.gevaar.includes(i),r=this.add.ellipse(a,b,mis?30:62,mis?14:30,mis?0x8a1410:0xffd25a,mis?.5:.38).setStrokeStyle(mis?3:5,mis?0xff6a55:0xffd25a).setDepth(-70);this.lagen.push(r);if(i===o.tip&&!stil())this.tweens.add({targets:r,scale:1.5,duration:420,yoyo:true,repeat:-1})}
@@ -125,7 +129,7 @@ export async function maakWereld({houder,app,coach='',level,vloer,stil,op}){
    /* De Ridder heeft wandelbeelden, het hof staat er als figuur uit de atlas. */
    if(r&&coach){/* Elke taal heeft een eigen coach: diens portret in een gouden medaillon, als een baken in het landschap. */
     const q=this.add.graphics();q.fillStyle(0xd9a441).fillTriangle(-20,-44,20,-44,0,2).fillCircle(0,-82,56).fillStyle(0x14223c).fillCircle(0,-82,50);const i=this.add.image(0,-80,'coach',5).setScale(.262),m=this.make.graphics({add:false});f=this.add.container(a,b+10,[q,i])}
-   else if(r)f=this.add.sprite(a,b+14,'w','ridder-SW-2').setOrigin(.5,1).setScale(1/1.35);else{const m=pivot[d.f];f=this.add.image(a,b+14,'w',d.f).setOrigin(m.p[0],1).setScale(1.06/m.q)}
+   else if(r)f=this.add.image(a,b+14,'ridderfiguur').setOrigin(.5,1).setScale(1.07/1.35);else{const m=pivot[d.f];f=this.add.image(a,b+14,'w',d.f).setOrigin(m.p[0],1).setScale(1.06/m.q)}
    f.setDepth(b+1);alles.push(f);if(!stil()&&!r)this.tweens.add({targets:f,scaleY:f.scaleY*1.018,duration:1300,yoyo:true,repeat:-1,ease:'Sine.inOut'});
    const u=this.add.container(a,b-(r&&coach?172:150)),ug=this.add.graphics();ug.fillStyle(0xffd25a).fillCircle(0,0,17).fillTriangle(-8,13,8,13,0,27).fillStyle(0x231606);d.duel?ug.fillRect(-2.5,-10,5,20).fillRect(-8,3,16,4):ug.fillRect(-2.5,-10,5,12).fillCircle(0,7,3.2);u.add(ug).setDepth(6000);alles.push(u);if(!stil())this.tweens.add({targets:u,y:u.y-9,duration:620,yoyo:true,repeat:-1,ease:'Sine.inOut'});
    this.gast=[{x,y,q:{soort:'doel',g:d.g},alles}];
@@ -139,11 +143,14 @@ export async function maakWereld({houder,app,coach='',level,vloer,stil,op}){
  const pas=()=>{const [w,h]=maat();if(!w||!h||!scene)return;spel.scale.setZoom(1/dpr());spel.scale.resize(w*dpr(),h*dpr());scene.zoom()};new ResizeObserver(()=>{if(!houder.hidden)pas()}).observe(houder);
  await Promise.race([klaar,new Promise((_,n)=>setTimeout(()=>n(Error('traag')),20000))]);
  if(location.hostname==='localhost')window.rkXY=i=>{const [a,b]=iso(i%8,i>>3),c=scene.cameras.main,r=spel.canvas.getBoundingClientRect(),v=c.worldView,q=r.width/v.width,z=r.height/v.height;return [r.left+(a-v.x)*q,r.top+(b-v.y)*z]};
+ /* Extra speelfiguren: elk een eigen blad met dezelfde zestien looptekeningen, pas opgehaald als je het figuur kiest. */
+ let vraag=0,plekjes=null;
+ async function haalHeld(h){if(blad(h)==='w'||scene.textures.exists(h))return;plekjes??=await fetch(app+'assets/rijk/helden.json').then(r=>r.json());const i=new Image();i.src=app+'assets/rijk/loop-'+h+'.webp';await i.decode();if(scene.textures.exists(h))return;const t=scene.textures.addImage(h,i);for(const [n,[x,y,w,q]] of Object.entries(plekjes))if(n.startsWith(basis(h)+'-')&&!(basis(h)==='player'&&n.startsWith('player-alt')))t.add(n,0,x,y,w,q);for(const r of ['SE','SW','NW','NE'])scene.anims.create({key:h+r,frames:[1,2,3,4].map(i=>({key:h,frame:basis(h)+'-'+r+'-'+i})),frameRate:8,repeat:-1})}
  return {
-  async bord(B,s,o){houder.hidden=false;spel.loop.wake();pas();scene.actief=false;if(o.vers||scene.id!=='bord'||scene.B!==B)await scene.bouwBord(B,s,o);else scene.bordStand(B,s,o)},
+  async bord(B,s,o){vraag++;houder.hidden=false;spel.loop.wake();pas();scene.actief=false;if(o.vers||scene.id!=='bord'||scene.B!==B)await scene.bouwBord(B,s,o);else scene.bordStand(B,s,o)},
   bordZet:(B,s,q,i)=>scene.bordZet(B,s,q,i),
-  toon(id,{plek,speler,doel,vers}){houder.hidden=false;spel.loop.wake();pas();const nieuw=scene.id!==id||scene.wie!==speler||vers;if(nieuw)scene.bouw(id,plek,speler);scene.actief=true;scene.dichtbij='?';scene.code.clear();scene.zetDoel(doel)},
-  slaap(){if(!scene)return;scene.actief=false;scene.pad=[];scene.straks=null;scene.code.clear();houder.hidden=true;setTimeout(()=>{if(houder.hidden)spel.loop.sleep()},60)},
+  toon(id,q){const {plek,speler,doel,vers}=q,n=++vraag;if(blad(speler)!=='w'&&!scene.textures.exists(speler)){haalHeld(speler).catch(()=>{q={...q,speler:basis(speler)}}).then(()=>{if(n===vraag)this.toon(id,q)});return}houder.hidden=false;spel.loop.wake();pas();const nieuw=scene.id!==id||scene.wie!==speler||vers;if(nieuw)scene.bouw(id,plek,speler);scene.actief=true;scene.dichtbij='?';scene.code.clear();scene.zetDoel(doel)},
+  slaap(){vraag++;if(!scene)return;scene.actief=false;scene.pad=[];scene.straks=null;scene.code.clear();houder.hidden=true;setTimeout(()=>{if(houder.hidden)spel.loop.sleep()},60)},
   pauze(p){if(scene){scene.actief=!p;scene.pad=[];scene.straks=null;scene.code.clear();scene.stilstaan?.()}},
   naar(){const q=scene.plekken().find(p=>p.soort==='doel'||p.soort==='poort');if(q)scene.naarPlek(q)},
   kistOpen(){const [x,y]=scene.L.kist;scene.kist.setFrame('prop-chest-open');const [a,b]=iso(x,y),s=scene.add.sprite(a,b+20,'w','effect-unlock-1').setOrigin(.5,1).setScale(1.2).setDepth(b+5);s.play('unlock').once('animationcomplete',()=>s.destroy())},

@@ -400,7 +400,7 @@
 398|Kalamu ya dhahabu
 399|Soma hatua kwenye barua ya baraza bila msaada.
 400|Kofia ya baraza
-401|Fanya rokadi bila msaada katika Baraza la Malkia.
+401|Fanya rokadi bila msaada.
 402|Glavu ya chuma
 403|Kula vitunda vyote vya hazina ya Baldwin bila msaada.
 404|Ulinzi wa mara mbili
@@ -848,3 +848,7 @@
 846|Kwanza mle mlinzi huyo.
 847|Yuko doria. Subiri hadi asiweze kuona lango.
 848|Umemla! Lango liko huru sasa. Ingia tu.
+849|njia ya malkia
+850|Mimi ni ngome na askofu kwa pamoja. Moja kwa moja au kwa mshazari, mbali nitakavyo. Ndiyo maana najiamini.
+851|Kula vitunda vitatu kwa malkia.
+852|Anza kwa mshazari, na a4. Kisha moja kwa moja.

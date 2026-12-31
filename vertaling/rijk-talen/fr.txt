@@ -400,7 +400,7 @@
 398|Plume d’or
 399|Lis sans aide un coup dans une lettre de la cour.
 400|Heaume de la cour
-401|Roque sans aide à la Cour de la Dame.
+401|Roque sans aide.
 402|Gantelet de fer
 403|Prends sans aide tous les pions de la chasse au trésor de Baudouin.
 404|Double garde
@@ -848,3 +848,7 @@
 846|Prends d’abord ce garde.
 847|Il fait sa ronde. Attends qu’il ne voie plus la porte.
 848|Pris ! La porte est libre maintenant. Entre donc.
+849|le parcours de la dame
+850|Je suis tour et fou à la fois. Tout droit ou en diagonale, aussi loin que je veux. D’où mon assurance.
+851|Prends les trois pions avec la dame.
+852|Commence en diagonale, avec a4. Ensuite, tout droit.

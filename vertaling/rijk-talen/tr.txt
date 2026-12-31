@@ -400,7 +400,7 @@
 398|Altın tüy kalem
 399|Bir saray mektubundaki hamleyi yardımsız oku.
 400|Saray miğferi
-401|Vezirin Sarayı’nda yardımsız rok yap.
+401|Yardımsız rok yap.
 402|Demir eldiven
 403|Baldvin’in hazine avında bütün piyonları yardımsız al.
 404|Çifte nöbet
@@ -848,3 +848,7 @@
 846|Önce o muhafızı al.
 847|Devriye geziyor. Kapıyı göremediği anı bekle.
 848|Aldın! Kapı artık serbest. Gir içeri.
+849|vezirin yolu
+850|Ben hem kale hem filim. Düz ya da çapraz, istediğim kadar uzağa. Özgüvenim buradan geliyor.
+851|Üç piyonu vezirle al.
+852|Çapraz başla, a4 ile. Sonra düz git.

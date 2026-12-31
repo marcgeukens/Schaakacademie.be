@@ -400,7 +400,7 @@
 398|Golden Quill
 399|Read a move from a court letter without help.
 400|Court Helmet
-401|Castle without help in the Queen’s Court.
+401|Castle without help.
 402|Iron Gauntlet
 403|Capture all the pawns in Baldwin’s treasure hunt without help.
 404|Double Guard
@@ -848,3 +848,7 @@
 846|Capture that guard first.
 847|He’s on patrol. Wait until he can’t see the gate.
 848|Captured! The gate is clear now. Walk right in.
+849|the queen route
+850|I’m a rook and a bishop in one. Straight or diagonal, as far as I like. Hence the confidence.
+851|Capture the three pawns with the queen.
+852|Start diagonally, with a4. Then go straight.

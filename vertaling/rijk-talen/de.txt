@@ -400,7 +400,7 @@
 398|Goldene Feder
 399|Lies ohne Hilfe einen Zug aus einem Hofbrief.
 400|Hofhelm
-401|Rochiere am Hof der Dame ohne Hilfe.
+401|Rochiere ohne Hilfe.
 402|Eiserner Handschuh
 403|Schlag bei Balduins Schatzsuche alle Bauern ohne Hilfe.
 404|Doppelte Wache
@@ -848,3 +848,7 @@
 846|Schlag zuerst diese Wache.
 847|Sie macht ihre Runde. Warte, bis sie das Tor nicht mehr sieht.
 848|Geschlagen! Das Tor ist jetzt frei. Geh ruhig hinein.
+849|der Weg der Dame
+850|Ich bin Turm und Läufer zugleich. Gerade oder schräg, so weit ich will. Daher das Selbstbewusstsein.
+851|Schlag die drei Bauern mit der Dame.
+852|Beginne schräg, mit a4. Dann geradeaus.

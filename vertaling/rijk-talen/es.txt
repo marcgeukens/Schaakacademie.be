@@ -400,7 +400,7 @@
 398|Pluma de oro
 399|Lee sin ayuda una jugada de una carta de la corte.
 400|Yelmo de la corte
-401|Enrócate sin ayuda en la Corte de la Dama.
+401|Enroca sin ayuda.
 402|Guantelete de hierro
 403|Captura sin ayuda todos los peones de la búsqueda del tesoro de Balduino.
 404|Doble guardia
@@ -848,3 +848,7 @@
 846|Captura primero a ese guardia.
 847|Está de ronda. Espera a que no vea la puerta.
 848|¡Capturado! La puerta ya está libre. Entra.
+849|la ruta de la dama
+850|Soy torre y alfil a la vez. Recto o en diagonal, tan lejos como quiera. De ahí tanta seguridad.
+851|Captura los tres peones con la dama.
+852|Empieza en diagonal, con a4. Después, en línea recta.
