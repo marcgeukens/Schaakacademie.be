@@ -1,7 +1,7 @@
 9999|Pedro Malasartes
 0|Castelo Real
 1|Tabuleiro, vez de jogar, peão, rei e torre
-2|O Tabuleiro Real está incompleto. A torre sumiu, e ninguém sabe onde ela está.
+2|O Tabuleiro Real está quebrado em dez pedaços, espalhados por todo o reino. O primeiro caiu aqui perto.
 3|Não está comigo! Um mordomo não rouba, guarda. Olhe: três biscoitos e um mapa, só isso.
 4|Esse mapa vai ser útil. Primeiro, vamos seguir o rastro.
 5|O mapa é dividido em casas, igual a um tabuleiro. As letras vão da esquerda para a direita; os números, de baixo para cima.
@@ -38,7 +38,7 @@
 36|Há tesouros escondidos embaixo das casas da biblioteca. Sem pressa.
 37|Ache c3, f6 e depois b7.
 38|Primeiro a letra, depois o número.
-39|O jardim atrás do castelo é um grande tabuleiro. As torres de pedra nunca dormem, então fique longe das linhas delas.
+39|O pedaço caiu no jardim atrás do castelo. Desde então, a pedra ganhou vida! As torres nunca dormem, então fique longe das linhas delas.
 40|O caminho do portão
 41|Todas as lanternas precisam acender. A torre só viaja em linha reta.
 42|Leve a torre por d4, h4 e h7.
@@ -59,7 +59,7 @@
 57|Leve a torre até a saída, em d4.
 58|Sempre em frente, e você está fora de novo.
 59|d4 fica bem na frente da torre.
-60|A torre voltou para o lugar. Segundo Balduíno, ela estava no armário de biscoitos o tempo todo.
+60|O primeiro pedaço se encaixa. Balduíno diz que também o teria encontrado. Depois dos biscoitos.
 61|Terra dos Peões
 62|Captura, promoção, en passant e peões passados
 63|A ponte quebrou! Os lavradores não conseguem chegar à vila, e a sopa está esfriando!
@@ -914,7 +914,7 @@
 912|Reis e camponeses viviam ali lado a lado.
 913|Até que uma noite o fogo subiu das montanhas…
 914|…e uma luz se acendeu na Torre Negra.
-915|As relíquias sumiram. O Tabuleiro Real se despedaçou.
+915|O Tabuleiro Real se quebrou em dez pedaços. Onde eles caíram, a pedra ganhou vida.
 916|Ninguém mais ousava fazer um lance.
 917|Menos você.
 918|Começar a aventura
@@ -981,7 +981,7 @@
 979|Quem fica de fora com isto?
 980|Pegar a pista
 981|Pista encontrada!
-982|Numa única noite, o Tabuleiro Real partiu-se em dois. Ninguém ouviu nada. O mordomo ouviu principalmente o próprio ronco.
+982|Numa única noite, o Tabuleiro Real se quebrou. Ninguém ouviu nada. O mordomo ouviu principalmente o próprio ronco.
 983|A ponte não aguentou. Duas margens, um rio e um carpinteiro que estende a mão.
 984|Duas torres passaram anos na mesma tempestade sem se ver. Esta noite, finalmente acendem suas fogueiras.
 985|Nesta floresta, ir reto é dar uma volta. Quem quer avançar precisa aprender a saltar.
@@ -1000,3 +1000,21 @@
 998|O dragão abaixa a cabeça. Não fazia isso há trezentos anos. Da última vez, estava procurando os óculos.
 999|Uma aventura de xadrez com N como guia
 1000|Tela cheia
+1001|Que tal um joguinho?
+1002|Tenho um problema para você. Consegue resolver?
+1003|Resolver um problema
+1004|Você ganhou! Mais uma estrela no seu livro de amigos.
+1005|Um mensageiro chega sem fôlego: a ponte sobre o rio se quebrou.
+1006|Da ponte você vê ao longe duas torres de vigia. Nenhuma delas tem luz.
+1007|Ontem à noite, a guarda viu um mensageiro entrar a cavalo na floresta. Ele não saiu mais.
+1008|O mensageiro levava uma carta. O selo já estava rompido: alguém tinha lido. Um homem reconhece qualquer letra, o velho mestre.
+1009|O mestre reconhece o papel. Papel assim só existe na corte da rainha.
+1010|Pela janela do salão de baile você vê fumaça. Uma montanha que dormiu cem anos acordou.
+1011|O dragão olha para baixo. No fundo do pântano, algo brilha. E alguém pede ajuda.
+1012|O mensageiro conhece a velha estrada para o vale. Lá, dois reis esperam há anos por um lance.
+1013|Falta um pedaço. Ao longe brilha uma luz, no alto de uma torre negra.
+1014|Dez pedaços, um tabuleiro. Resta uma pergunta: quem sussurrava todos os segredos?
+1015|O pedaço está livre e a pedra voltou a dormir. Mas alguém não vai deixar você levá-lo tão fácil.
+1016|N de 10 pedaços
+1017|Reconstrua o Tabuleiro Real
+1018|Tabuleiros vivos

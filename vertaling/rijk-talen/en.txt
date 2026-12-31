@@ -1,7 +1,7 @@
 # Brontekst voor alle talen van het rijk. Nummers nooit wijzigen; nieuwe regels onderaan toevoegen.
 0|Royal Castle
 1|Board, turns, pawn, king and rook
-2|The Royal Chessboard is incomplete. The rook is gone, and nobody knows where.
+2|The Royal Chessboard lies in ten shards, scattered across the whole realm. The first one fell close by.
 3|I don’t have it! A steward doesn’t steal, he stores. Look: three biscuits and a map, that’s all.
 4|That map will come in handy. First, we follow the trail.
 5|The map is divided into squares, just like a chessboard. Letters go left to right, numbers go bottom to top.
@@ -38,7 +38,7 @@
 36|There are treasures hidden under the squares of the library. No rush.
 37|Find c3, f6 and then b7.
 38|First the letter, then the number.
-39|The garden behind the castle is one big chessboard. The stone rooks never sleep, so stay out of their lines.
+39|The shard fell in the garden behind the castle. The stone there has been alive ever since! The rooks never sleep, so stay out of their lines.
 40|Gate route
 41|Every lantern must be lit. The rook only travels in straight lines.
 42|Take the rook past d4, h4 and h7.
@@ -59,7 +59,7 @@
 57|Move the rook to the exit on d4.
 58|Straight ahead, and you’re out again.
 59|d4 is straight ahead of the rook.
-60|The rook is back where it belongs. According to Baldwin, it was in the biscuit cupboard all along.
+60|The first shard fits. Baldwin says he could have found it himself. After the biscuits.
 61|Pawnlands
 62|Capturing, promoting, en passant and passed pawns
 63|The bridge is broken! The farmers can’t reach the village and the soup is getting cold!
@@ -914,7 +914,7 @@
 912|Kings and farmers lived there side by side.
 913|Until one night, fire rose from the mountains…
 914|…and a light came on in the Black Tower.
-915|The relics vanished. The Royal Chessboard fell apart.
+915|The Royal Chessboard broke into ten shards. Where they fell, the stone came alive.
 916|No one dared to make another move.
 917|Except you.
 918|Begin the adventure
@@ -982,7 +982,7 @@
 980|Pick up the clue
 981|Clue found!
 
-982|In a single night, the Royal Chessboard broke in two. Nobody heard a thing. The steward mostly heard himself snore.
+982|In a single night, the Royal Chessboard broke. Nobody heard a thing. The steward mostly heard himself snore.
 983|The bridge gave way. Two banks, one river, and a carpenter reaching out his hand.
 984|Two towers stood in the same storm for years without seeing each other. Tonight they finally light their fires.
 985|In this forest, straight ahead is a detour. If you want to get anywhere, learn to jump.
@@ -1001,3 +1001,21 @@
 998|The dragon bows her head. She hasn’t done that in three hundred years. Last time, she was looking for her glasses.
 999|A chess adventure with N as your guide
 1000|Full screen
+1001|Fancy a game?
+1002|I’ve got a puzzle for you. Can you solve it?
+1003|Solve a puzzle
+1004|You won! That’s a star in your book of friends.
+1005|A messenger comes running, out of breath: the bridge across the river has broken.
+1006|From the bridge you can see two watchtowers in the distance. There’s no light in either of them.
+1007|Last night the guard saw a messenger ride into the forest. He never came out again.
+1008|The messenger was carrying a letter. The seal was already broken: someone had been reading along. One man knows every handwriting, the old master.
+1009|The master recognises the paper. Paper like that is only used at the queen’s court.
+1010|Through the ballroom window you can see smoke. A mountain that slept for a hundred years has woken up.
+1011|The dragon looks down. Something is glinting deep in the marsh. And someone is calling for help.
+1012|The messenger knows the old road to the valley. Two kings have been waiting there for years for someone to move.
+1013|One shard is still missing. In the distance a light is burning, at the top of a black tower.
+1014|Ten shards, one board. One question remains: who whispered every secret?
+1015|The shard is free, and the stone is asleep again. But one person won’t simply let you walk away with it.
+1016|N of 10 shards
+1017|Make the Royal Chessboard whole again
+1018|Living boards

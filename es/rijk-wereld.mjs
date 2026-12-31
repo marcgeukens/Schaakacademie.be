@@ -172,6 +172,8 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
    const vorige=this.gast[0];this.gast.forEach(g=>g.alles.forEach(o=>o.destroy()));this.gast=[];this.pijl?.destroy();this.pijl=null;this.poort=false;this.gloed?.forEach(o=>o.destroy());this.gloed=null;
    if(!d){const [a,b]=iso(...this.L.poort);this.poort=true;const s=this.add.sprite(a,b,'w','effect-portal-2').setScale(.85/1.35).setDepth(-55);if(!stil())s.play('portal');this.gloed=[s];return}
    let [x,y]=d.plek;if(x===this.x&&y===this.y||!this.vrij(x,y)){const r=DIAG.map(([i,j])=>[x+i,y+j]).find(([i,j])=>this.vrij(i,j)&&(i!==this.x||j!==this.y));if(r)[x,y]=r}
+   /* Niemand staat achter een kist, struik of bordje te wachten. */
+   {const L=this.L,voor=(p,q)=>[...L.o.map(o=>[o[1],o[2]]),L.kist,...L.w.map(w=>[w.x,w.y])].some(([i,j])=>i-p>=0&&j-q>=0&&i-p<=1&&j-q<=1&&i-p+j-q>0);if(voor(x,y)){const k=[];for(let i=-2;i<=2;i++)for(let j=-2;j<=2;j++)if((i||j)&&this.vrij(x+i,y+j)&&!voor(x+i,y+j)&&(x+i!==this.x||y+j!==this.y))k.push([Math.abs(i)+Math.abs(j),x+i,y+j]);k.sort((a,b)=>a[0]-b[0]);if(k[0]&&zoekPad((i,j)=>this.vrij(i,j),[this.x,this.y],[k[0][1],k[0][2]],true))[x,y]=k[0].slice(1)}}
    const [a,b]=iso(x,y),alles=[],r=d.g==='ridder';let f;
    const ring=this.add.ellipse(a,b+6,96,46).setStrokeStyle(4,0xffd25a).setDepth(-65);alles.push(ring,this.add.ellipse(a,b+12,52,22,0,.35).setDepth(-50));if(!stil())this.tweens.add({targets:ring,scale:1.22,alpha:.25,duration:1000,yoyo:true,repeat:-1});
    /* De Ridder heeft wandelbeelden, het hof staat er als figuur uit de atlas. */
@@ -179,7 +181,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
     const q=this.add.graphics();q.fillStyle(0xd9a441).fillTriangle(-20,-44,20,-44,0,2).fillCircle(0,-82,56).fillStyle(0x14223c).fillCircle(0,-82,50);const i=this.add.image(0,-80,'coach',5).setScale(.262),m=this.make.graphics({add:false});f=this.add.container(a,b+10,[q,i])}
    else if(r)f=this.add.image(a,b+14,'ridderfiguur').setOrigin(.5,1).setScale(1.07/1.35);else{const m=pivot[d.f];f=this.add.image(a,b+14,'w',d.f).setOrigin(m.p[0],1).setScale(1.06/m.q)}
    f.setDepth(b+1);alles.push(f);if(!stil()&&!r)this.tweens.add({targets:f,scaleY:f.scaleY*1.018,duration:1300,yoyo:true,repeat:-1,ease:'Sine.inOut'});
-   const u=this.add.container(a,b-(r&&coach?172:150)),ug=this.add.graphics();ug.fillStyle(0xffd25a).fillCircle(0,0,17).fillTriangle(-8,13,8,13,0,27).fillStyle(0x231606);d.duel?ug.fillRect(-2.5,-10,5,20).fillRect(-8,3,16,4):ug.fillRect(-2.5,-10,5,12).fillCircle(0,7,3.2);u.add(ug).setDepth(6000);alles.push(u);if(!stil())this.tweens.add({targets:u,y:u.y-9,duration:620,yoyo:true,repeat:-1,ease:'Sine.inOut'});
+   const u=this.add.container(a,Math.min(b-(r&&coach?186:164),b+14-(f.displayHeight||0)-46)),ug=this.add.graphics();ug.fillStyle(0xffd25a).fillCircle(0,0,17).fillTriangle(-8,13,8,13,0,27).fillStyle(0x231606);d.duel?ug.fillRect(-2.5,-10,5,20).fillRect(-8,3,16,4):ug.fillRect(-2.5,-10,5,12).fillCircle(0,7,3.2);u.add(ug).setDepth(6000);alles.push(u);if(!stil())this.tweens.add({targets:u,y:u.y-9,duration:620,yoyo:true,repeat:-1,ease:'Sine.inOut'});
    this.gast=[{x,y,q:{soort:'doel',g:d.g},alles}];
    this.pijl=this.add.container(0,0,[this.add.triangle(0,0,-14,-15,-14,15,16,0,0xffd25a).setStrokeStyle(3,0x231606)]).setDepth(7000).setVisible(false);alles.push(this.pijl);
    /* De Ridder loopt zelf naar de volgende plek als hij hier al stond. */

@@ -1,7 +1,7 @@
 9999|Nasreddin Hoca
 0|Kraliyet Kalesi
 1|Tahta, sıra, piyon, şah ve kale
-2|Kraliyet Satranç Tahtası eksik. Kale kayıp ve nerede olduğunu kimse bilmiyor.
+2|Kraliyet Satranç Tahtası on parçaya ayrıldı ve parçalar bütün krallığa dağıldı. İlki yakınlara düştü.
 3|Bende değil! Kâhya çalmaz, saklar. Bak: üç bisküvi ve bir harita, o kadar.
 4|Bu harita işimize yarar. Önce izleri takip edelim.
 5|Harita karelere bölünmüş, tıpkı satranç tahtası gibi. Harfler soldan sağa, sayılar aşağıdan yukarıya gider.
@@ -38,7 +38,7 @@
 36|Kütüphanenin karelerinin altında hazineler gizli. Acele yok.
 37|c3’ü, f6’yı, sonra da b7’yi bul.
 38|Önce harf, sonra sayı.
-39|Kalenin arkasındaki bahçe kocaman bir satranç tahtası. Taş kaleler hiç uyumaz, o yüzden onların hatlarından uzak dur.
+39|Parça, kalenin arkasındaki bahçeye düştü. O günden beri oradaki taşlar canlı! Kaleler hiç uyumaz, o yüzden onların hatlarından uzak dur.
 40|Kapı yolu
 41|Bütün fenerler yanmalı. Kale yalnızca düz gider.
 42|Kaleyi d4, h4 ve h7’den geçir.
@@ -59,7 +59,7 @@
 57|Kaleyi d4’teki çıkışa götür.
 58|Dosdoğru ileri, yine dışarıdasın.
 59|d4, kalenin tam karşısında.
-60|Kale yerine döndü. Baldvin’e bakılırsa baştan beri bisküvi dolabındaymış.
+60|İlk parça yerine oturdu. Baldvin, kendisinin de bulabileceğini söylüyor. Bisküvilerden sonra.
 61|Piyon Diyarı
 62|Alma, terfi, geçerken alma ve geçer piyonlar
 63|Köprü yıkıldı! Çiftçiler köye varamıyor, çorba da soğuyor!
@@ -914,7 +914,7 @@
 912|Krallar ve köylüler orada yan yana yaşardı.
 913|Ta ki bir gece dağlardan ateş yükselene dek…
 914|…ve Kara Kule’de bir ışık yanana dek.
-915|Yadigârlar kayboldu. Kraliyet Satranç Tahtası paramparça oldu.
+915|Kraliyet Satranç Tahtası on parçaya ayrıldı. Düştükleri yerde taşlar canlandı.
 916|Kimse bir hamle daha yapmaya cesaret edemedi.
 917|Senden başka.
 918|Maceraya başla
@@ -981,7 +981,7 @@
 979|Bu kimi eler?
 980|İpucunu al
 981|İpucu bulundu!
-982|Tek bir gecede Kraliyet Satranç Tahtası ikiye ayrıldı. Kimse bir şey duymadı. Kâhya en çok kendi horultusunu duydu.
+982|Tek bir gecede Kraliyet Satranç Tahtası kırıldı. Kimse bir şey duymadı. Kâhya en çok kendi horultusunu duydu.
 983|Köprü dayanamadı. İki kıyı, bir nehir ve elini uzatan bir marangoz.
 984|İki kule yıllarca aynı fırtınada birbirini görmeden durdu. Bu gece sonunda ateşlerini yakıyorlar.
 985|Bu ormanda dümdüz gitmek yolu uzatır. İlerlemek isteyen zıplamayı öğrenmeli.
@@ -1000,3 +1000,21 @@
 998|Ejderha başını eğiyor. Bunu üç yüz yıldır yapmamıştı. Geçen sefer gözlüğünü arıyordu.
 999|Rehberin N ile bir satranç macerası
 1000|Tam ekran
+1001|Küçük bir oyuna ne dersin?
+1002|Sana bir bulmacam var. Çözebilir misin?
+1003|Bulmaca çöz
+1004|Kazandın! Dostlar kitabına bir yıldız.
+1005|Bir haberci nefes nefese geliyor: nehrin üzerindeki köprü yıkılmış.
+1006|Köprüden uzakta iki gözetleme kulesi görünüyor. İkisinde de ışık yok.
+1007|Dün gece nöbetçi, atlı bir habercinin ormana girdiğini gördü. Bir daha çıkmadı.
+1008|Habercinin yanında bir mektup vardı. Mührü çoktan kırılmıştı: biri okumuştu. Her el yazısını tanıyan biri var, yaşlı usta.
+1009|Usta kâğıdı tanıdı. Böyle kâğıt yalnızca kraliçenin sarayında bulunur.
+1010|Balo salonunun penceresinden duman görünüyor. Yüz yıldır uyuyan bir dağ uyandı.
+1011|Ejderha aşağı bakıyor. Bataklığın derininde bir şey parlıyor. Ve biri yardım istiyor.
+1012|Haberci vadiye giden eski yolu biliyor. Orada iki şah yıllardır bir hamle bekliyor.
+1013|Bir parça daha eksik. Uzakta, kara bir kulenin tepesinde ışık yanıyor.
+1014|On parça, tek tahta. Geriye bir soru kaldı: bütün sırları kim fısıldıyordu?
+1015|Parça serbest, taşlar yine uykuda. Ama biri onu alıp gitmene kolay kolay izin vermeyecek.
+1016|10 parçadan N tanesi
+1017|Kraliyet Satranç Tahtası’nı yeniden birleştir
+1018|Canlı tahtalar

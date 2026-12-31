@@ -1,7 +1,7 @@
 9999|Pedro Urdemales
 0|Castillo Real
 1|Tablero, turnos, peón, rey y torre
-2|El Tablero Real está incompleto. Falta la torre, y nadie sabe dónde está.
+2|El Tablero Real está roto en diez fragmentos, repartidos por todo el reino. El primero cayó aquí cerca.
 3|¡Yo no la tengo! Un mayordomo no roba, guarda. Mira: tres galletas y un mapa, nada más.
 4|Ese mapa nos vendrá bien. Primero seguiremos el rastro.
 5|El mapa está dividido en casillas, igual que un tablero. Las letras van de izquierda a derecha; los números, de abajo arriba.
@@ -38,7 +38,7 @@
 36|Hay tesoros escondidos bajo las casillas de la biblioteca. Sin prisa.
 37|Encuentra c3, f6 y después b7.
 38|Primero la letra, después el número.
-39|El jardín de detrás del castillo es un gran tablero. Las torres de piedra no duermen nunca, así que aléjate de sus líneas.
+39|El fragmento cayó en el jardín de detrás del castillo. ¡Desde entonces, la piedra vive! Las torres no duermen nunca, así que aléjate de sus líneas.
 40|La ruta de la puerta
 41|Hay que encender todos los faroles. La torre solo viaja en línea recta.
 42|Lleva la torre por d4, h4 y h7.
@@ -59,7 +59,7 @@
 57|Lleva la torre a la salida, en d4.
 58|Todo recto, y ya estás fuera otra vez.
 59|d4 está justo delante de la torre.
-60|La torre vuelve a estar en su sitio. Según Balduino, estuvo todo el tiempo en el armario de las galletas.
+60|El primer fragmento encaja. Balduino dice que él también lo habría encontrado. Después de las galletas.
 61|Tierra de Peones
 62|Capturar, coronar, al paso y peones pasados
 63|¡El puente está roto! ¡Los campesinos no pueden llegar al pueblo y la sopa se enfría!
@@ -914,7 +914,7 @@
 912|Reyes y campesinos vivían allí codo con codo.
 913|Hasta que una noche el fuego brotó de las montañas…
 914|…y se encendió una luz en la Torre Negra.
-915|Las reliquias desaparecieron. El Tablero Real se hizo pedazos.
+915|El Tablero Real se rompió en diez fragmentos. Donde cayeron, la piedra cobró vida.
 916|Nadie se atrevía a hacer otra jugada.
 917|Excepto tú.
 918|Comenzar la aventura
@@ -981,7 +981,7 @@
 979|¿A quién descarta esto?
 980|Recoger la pista
 981|¡Pista encontrada!
-982|En una sola noche, el Tablero Real se partió en dos. Nadie oyó nada. El mayordomo se oyó sobre todo roncar a sí mismo.
+982|En una sola noche se rompió el Tablero Real. Nadie oyó nada. El mayordomo se oyó sobre todo roncar a sí mismo.
 983|El puente no aguantó. Dos orillas, un río y un carpintero que tiende la mano.
 984|Dos torres pasaron años en la misma tormenta sin verse. Esta noche por fin encienden sus fuegos.
 985|En este bosque, ir recto es dar un rodeo. Quien quiera avanzar tiene que aprender a saltar.
@@ -1000,3 +1000,21 @@
 998|La dragona inclina la cabeza. No lo hacía desde hace trescientos años. La última vez buscaba sus gafas.
 999|Una aventura de ajedrez con N como guía
 1000|Pantalla completa
+1001|¿Quieres jugar algo?
+1002|Tengo un problema para ti. ¿Podrás resolverlo?
+1003|Resolver un problema
+1004|¡Ganaste! Una estrella para tu libro de amigos.
+1005|Llega un mensajero sin aliento: el puente del río se ha roto.
+1006|Desde el puente se ven a lo lejos dos torres de vigilancia. En ninguna hay luz.
+1007|Anoche la guardia vio a un mensajero entrar a caballo en el bosque. No volvió a salir.
+1008|El mensajero llevaba una carta. El sello ya estaba roto: alguien la había leído. Un hombre reconoce cualquier letra, el viejo maestro.
+1009|El maestro reconoce el papel. Solo se usa en la corte de la reina.
+1010|Por la ventana del salón de baile se ve humo. Una montaña que durmió cien años ha despertado.
+1011|La dragona mira hacia abajo. En el fondo del pantano brilla algo. Y alguien pide ayuda.
+1012|El mensajero conoce el viejo camino al valle. Allí dos reyes esperan desde hace años una jugada.
+1013|Falta un fragmento. A lo lejos arde una luz, en lo alto de una torre negra.
+1014|Diez fragmentos, un tablero. Queda una pregunta: ¿quién susurraba todos los secretos?
+1015|El fragmento está libre y la piedra duerme de nuevo. Pero hay alguien que no te dejará marchar con él así como así.
+1016|N de 10 fragmentos
+1017|Recompón el Tablero Real
+1018|Tableros vivientes

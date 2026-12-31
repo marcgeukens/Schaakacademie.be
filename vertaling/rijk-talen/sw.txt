@@ -1,7 +1,7 @@
 9999|Abunuwasi
 0|Kasri la Kifalme
 1|Ubao, zamu, kitunda, mfalme na ngome
-2|Ubao wa Kifalme wa Sataranji haujakamilika. Ngome imetoweka, na hakuna ajuaye iko wapi.
+2|Ubao wa Kifalme wa Sataranji umevunjika vipande kumi, vimetawanyika katika ufalme wote. Cha kwanza kilianguka karibu na hapa.
 3|Sina mimi! Msimamizi haibi, anatunza. Tazama: biskuti tatu na ramani, basi.
 4|Ramani hiyo itatufaa. Kwanza tufuate nyayo.
 5|Ramani imegawanywa miraba, kama ubao wa sataranji. Herufi huenda kushoto kwenda kulia, namba kutoka chini kwenda juu.
@@ -38,7 +38,7 @@
 36|Kuna hazina chini ya miraba ya maktaba. Hakuna haraka.
 37|Tafuta c3, f6, kisha b7.
 38|Kwanza herufi, kisha namba.
-39|Bustani iliyo nyuma ya kasri ni ubao mmoja mkubwa. Ngome za mawe hazilali kamwe, kwa hiyo kaa mbali na mistari yao.
+39|Kipande kilianguka kwenye bustani nyuma ya kasri. Tangu hapo, mawe yako hai! Ngome hazilali kamwe, kwa hiyo kaa mbali na mistari yao.
 40|Njia ya lango
 41|Kila taa lazima iwake. Ngome husafiri moja kwa moja tu.
 42|Pitisha ngome d4, h4 na h7.
@@ -59,7 +59,7 @@
 57|Sogeza ngome hadi mlango wa kutokea ulio d4.
 58|Moja kwa moja mbele, na umetoka tena.
 59|d4 iko mbele kabisa ya ngome.
-60|Ngome imerudi mahali pake. Kwa mujibu wa Baldwin, ilikuwa kwenye kabati la biskuti muda wote.
+60|Kipande cha kwanza kimeingia mahali pake. Baldwin anasema hata yeye angekipata. Baada ya biskuti.
 61|Nchi ya Vitunda
 62|Kula, kupandishwa cheo, en passant na vitunda huru
 63|Daraja limevunjika! Wakulima hawawezi kufika kijijini na mchuzi unapoa!
@@ -914,7 +914,7 @@
 912|Wafalme na wakulima waliishi humo bega kwa bega.
 913|Hadi usiku mmoja moto ulipotoka milimani…
 914|…na taa ikawaka katika Mnara Mweusi.
-915|Kumbukumbu zikatoweka. Ubao wa Kifalme ukavunjika vipande.
+915|Ubao wa Kifalme wa Sataranji ulivunjika vipande kumi. Vilipoanguka, mawe yalipata uhai.
 916|Hakuna aliyethubutu kucheza hatua nyingine.
 917|Isipokuwa wewe.
 918|Anza safari
@@ -981,7 +981,7 @@
 979|Hii inamwondoa nani?
 980|Okota dalili
 981|Dalili imepatikana!
-982|Kwa usiku mmoja, Ubao wa Kifalme wa Sataranji ulivunjika vipande viwili. Hakuna aliyesikia chochote. Msimamizi alisikia zaidi mkoromo wake mwenyewe.
+982|Kwa usiku mmoja, Ubao wa Kifalme wa Sataranji ulivunjika. Hakuna aliyesikia chochote. Msimamizi alisikia zaidi mkoromo wake mwenyewe.
 983|Daraja halikuhimili. Kingo mbili, mto mmoja, na seremala anayenyoosha mkono.
 984|Minara miwili ilisimama miaka mingi katika dhoruba ileile bila kuonana. Usiku huu hatimaye inawasha mioto yake.
 985|Katika msitu huu, kwenda moja kwa moja ni kuzunguka. Anayetaka kusonga mbele lazima ajifunze kuruka.
@@ -1000,3 +1000,21 @@
 998|Joka anainamisha kichwa chake. Hajafanya hivyo kwa miaka mia tatu. Mara ya mwisho alikuwa akitafuta miwani yake.
 999|Safari ya sataranji pamoja na N kama kiongozi wako
 1000|Skrini nzima
+1001|Unataka mchezo mdogo?
+1002|Nina fumbo kwa ajili yako. Je, utaweza kulitatua?
+1003|Tatua fumbo
+1004|Umeshinda! Nyota moja kwenye kitabu chako cha marafiki.
+1005|Mjumbe anakuja mbio akihema: daraja la mto limevunjika.
+1006|Kutoka darajani unaona minara miwili ya ulinzi kwa mbali. Hakuna mwanga katika wowote.
+1007|Usiku wa jana mlinzi alimwona mjumbe akiingia msituni kwa farasi. Hakutoka tena.
+1008|Mjumbe alikuwa na barua. Muhuri ulikuwa umeshavunjwa: mtu fulani aliisoma. Mtu mmoja anajua kila mwandiko, mwalimu mzee.
+1009|Mwalimu anaitambua karatasi. Karatasi kama hiyo iko tu katika kasri la malkia.
+1010|Kupitia dirisha la ukumbi wa dansi unaona moshi. Mlima uliolala miaka mia umeamka.
+1011|Joka anatazama chini. Ndani ya bwawa kitu kinang’aa. Na kuna anayeomba msaada.
+1012|Mjumbe anajua njia ya zamani ya kwenda bondeni. Huko wafalme wawili wanasubiri hatua kwa miaka mingi.
+1013|Kipande kimoja bado hakipo. Kwa mbali mwanga unawaka, juu ya mnara mweusi.
+1014|Vipande kumi, ubao mmoja. Limebaki swali moja: nani alinong’ona siri zote?
+1015|Kipande kiko huru, na mawe yamelala tena. Lakini kuna mtu ambaye hatakuacha uondoke nacho hivi hivi.
+1016|Vipande N kati ya 10
+1017|Unganisha tena Ubao wa Kifalme
+1018|Mbao zilizo hai

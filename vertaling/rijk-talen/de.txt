@@ -1,7 +1,7 @@
 9999|Der Baron
 0|Königsburg
 1|Brett, Zugfolge, Bauer, König und Turm
-2|Das Königliche Schachbrett ist unvollständig. Der Turm ist weg, und niemand weiß, wohin.
+2|Das Königliche Schachbrett liegt in zehn Scherben, verstreut im ganzen Reich. Die erste fiel hier ganz in der Nähe.
 3|Ich hab ihn nicht! Ein Verwalter stiehlt nicht, er bewahrt auf. Schau: drei Kekse und eine Karte, mehr nicht.
 4|Die Karte kommt uns gelegen. Zuerst folgen wir der Spur.
 5|Die Karte ist in Felder geteilt, genau wie ein Schachbrett. Die Buchstaben laufen von links nach rechts, die Zahlen von unten nach oben.
@@ -38,7 +38,7 @@
 36|Unter den Feldern der Bibliothek liegen Schätze. Keine Eile.
 37|Finde c3, f6 und dann b7.
 38|Erst der Buchstabe, dann die Zahl.
-39|Der Garten hinter der Burg ist ein einziges großes Schachbrett. Die steinernen Türme schlafen nie, also bleib aus ihren Linien.
+39|Die Scherbe fiel in den Garten hinter der Burg. Seitdem lebt dort der Stein! Die Türme schlafen nie, also bleib aus ihren Linien.
 40|Der Weg zum Tor
 41|Jede Laterne muss brennen. Der Turm fährt nur geradeaus.
 42|Führ den Turm über d4, h4 und h7.
@@ -59,7 +59,7 @@
 57|Zieh den Turm zum Ausgang auf d4.
 58|Geradeaus, und schon bist du wieder draußen.
 59|d4 liegt direkt vor dem Turm.
-60|Der Turm steht wieder an seinem Platz. Laut Balduin war er die ganze Zeit im Keksschrank.
+60|Die erste Scherbe passt. Balduin sagt, er hätte sie auch selbst gefunden. Nach den Keksen.
 61|Bauernland
 62|Schlagen, umwandeln, en passant und Freibauern
 63|Die Brücke ist kaputt! Die Bauern kommen nicht ins Dorf, und die Suppe wird kalt!
@@ -914,7 +914,7 @@
 912|Könige und Bauern lebten dort Seite an Seite.
 913|Bis eines Nachts Feuer aus den Bergen stieg …
 914|… und im Schwarzen Turm ein Licht anging.
-915|Die Relikte verschwanden. Das Königliche Schachbrett zerbrach.
+915|Das Königliche Schachbrett zerbrach in zehn Scherben. Wo sie fielen, erwachte der Stein zum Leben.
 916|Niemand wagte mehr einen Zug.
 917|Außer dir.
 918|Das Abenteuer beginnen
@@ -981,7 +981,7 @@
 979|Wer scheidet dadurch aus?
 980|Spur aufheben
 981|Spur gefunden!
-982|In einer einzigen Nacht zerbrach das Königliche Schachbrett in zwei Teile. Niemand hörte etwas. Der Hofmeister hörte vor allem sich selbst schnarchen.
+982|In einer einzigen Nacht zerbrach das Königliche Schachbrett. Niemand hörte etwas. Der Hofmeister hörte vor allem sich selbst schnarchen.
 983|Die Brücke hat nicht gehalten. Zwei Ufer, ein Fluss und ein Zimmermann, der die Hand ausstreckt.
 984|Zwei Türme standen jahrelang im selben Sturm, ohne einander zu sehen. Heute Nacht entzünden sie endlich ihre Feuer.
 985|Geradeaus ist in diesem Wald ein Umweg. Wer vorankommen will, muss springen lernen.
@@ -1000,3 +1000,21 @@
 998|Der Drache senkt den Kopf. Das hat er seit dreihundert Jahren nicht mehr getan. Beim letzten Mal suchte er seine Brille.
 999|Ein Schachabenteuer mit N als Begleiter
 1000|Vollbild
+1001|Lust auf ein Spielchen?
+1002|Ich habe ein Rätsel für dich. Kommst du drauf?
+1003|Rätsel lösen
+1004|Gewonnen! Das gibt einen Stern in deinem Freundebuch.
+1005|Ein Bote kommt außer Atem angelaufen: Die Brücke über den Fluss ist eingestürzt.
+1006|Von der Brücke aus siehst du in der Ferne zwei Wachtürme. In keinem brennt Licht.
+1007|Letzte Nacht sah die Wache einen Boten in den Wald reiten. Er kam nicht wieder heraus.
+1008|Der Bote hatte einen Brief bei sich. Das Siegel war schon gebrochen: Jemand hatte mitgelesen. Einer erkennt jede Handschrift, der alte Meister.
+1009|Der Meister erkennt das Papier. Solches Papier gibt es nur am Hof der Königin.
+1010|Aus dem Fenster des Ballsaals siehst du Rauch. Ein Berg, der hundert Jahre schlief, ist erwacht.
+1011|Der Drache schaut nach unten. Tief im Sumpf glänzt etwas. Und jemand ruft um Hilfe.
+1012|Der Bote kennt den alten Weg ins Tal. Dort warten zwei Könige seit Jahren auf einen Zug.
+1013|Eine Scherbe fehlt noch. In der Ferne brennt Licht, hoch oben in einem schwarzen Turm.
+1014|Zehn Scherben, ein Brett. Eine Frage bleibt: Wer flüsterte alle Geheimnisse weiter?
+1015|Die Scherbe ist frei, und der Stein schläft wieder. Aber jemand lässt dich nicht so einfach damit ziehen.
+1016|N von 10 Scherben
+1017|Setze das Königliche Schachbrett wieder zusammen
+1018|Lebende Bretter

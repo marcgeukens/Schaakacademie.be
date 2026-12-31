@@ -1,7 +1,7 @@
 9999|Cyrano
 0|Château royal
 1|Échiquier, tours de jeu, pion, roi et tour
-2|L’Échiquier royal est incomplet. La tour a disparu, et personne ne sait où elle est.
+2|L’Échiquier royal est brisé en dix éclats, dispersés dans tout le royaume. Le premier est tombé tout près d’ici.
 3|Ce n’est pas moi ! Un intendant ne vole pas, il range. Regarde : trois biscuits et une carte, c’est tout.
 4|Cette carte nous sera utile. D’abord, suivons la piste.
 5|La carte est divisée en cases, comme un échiquier. Les lettres vont de gauche à droite, les chiffres de bas en haut.
@@ -38,7 +38,7 @@
 36|Des trésors sont cachés sous les cases de la bibliothèque. Rien ne presse.
 37|Trouve c3, f6, puis b7.
 38|D’abord la lettre, ensuite le chiffre.
-39|Le jardin derrière le château est un immense échiquier. Les tours de pierre ne dorment jamais, alors reste hors de leurs lignes.
+39|L’éclat est tombé dans le jardin derrière le château. Depuis, la pierre y est vivante ! Les tours ne dorment jamais, alors reste hors de leurs lignes.
 40|La route de la porte
 41|Toutes les lanternes doivent s’allumer. La tour ne voyage qu’en ligne droite.
 42|Fais passer la tour par d4, h4 et h7.
@@ -59,7 +59,7 @@
 57|Amène la tour à la sortie, en d4.
 58|Tout droit, et te revoilà dehors.
 59|d4 est juste devant la tour.
-60|La tour a retrouvé sa place. D’après Baudouin, elle était dans le placard à biscuits depuis le début.
+60|Le premier éclat s’emboîte. Baudouin dit qu’il l’aurait trouvé lui aussi. Après les biscuits.
 61|Pays des Pions
 62|Prendre, promouvoir, en passant et pions passés
 63|Le pont est cassé ! Les paysans ne peuvent plus aller au village et la soupe refroidit !
@@ -914,7 +914,7 @@
 912|Rois et paysans y vivaient côte à côte.
 913|Jusqu’à cette nuit où le feu jaillit des montagnes…
 914|…et où une lumière s’alluma dans la Tour Noire.
-915|Les reliques disparurent. L’Échiquier royal vola en éclats.
+915|L’Échiquier royal s’est brisé en dix éclats. Là où ils sont tombés, la pierre a pris vie.
 916|Plus personne n’osait jouer un coup.
 917|Sauf toi.
 918|Commencer l’aventure
@@ -981,7 +981,7 @@
 979|Qui est écarté par cet indice ?
 980|Ramasser l’indice
 981|Indice trouvé !
-982|En une seule nuit, l’Échiquier royal s’est brisé en deux. Personne n’a rien entendu. L’intendant s’est surtout entendu ronfler.
+982|En une seule nuit, l’Échiquier royal s’est brisé. Personne n’a rien entendu. L’intendant s’est surtout entendu ronfler.
 983|Le pont n’a pas tenu. Deux rives, une rivière et un charpentier qui tend la main.
 984|Deux tours ont passé des années dans la même tempête sans se voir. Cette nuit, elles allument enfin leurs feux.
 985|Dans cette forêt, aller tout droit est un détour. Pour avancer, il faut apprendre à sauter.
@@ -1000,3 +1000,21 @@
 998|La dragonne incline la tête. Elle ne l’avait plus fait depuis trois cents ans. La dernière fois, elle cherchait ses lunettes.
 999|Une aventure d’échecs avec N pour guide
 1000|Plein écran
+1001|Envie d’un petit jeu ?
+1002|J’ai un problème pour toi. Tu trouveras ?
+1003|Résoudre un problème
+1004|Gagné ! Une étoile de plus dans ton livre des amis.
+1005|Un messager arrive à bout de souffle : le pont sur la rivière s’est effondré.
+1006|Du pont, on aperçoit au loin deux tours de guet. Aucune lumière n’y brille.
+1007|Cette nuit, la garde a vu un messager entrer à cheval dans la forêt. Il n’en est pas ressorti.
+1008|Le messager portait une lettre. Le sceau était déjà brisé : quelqu’un l’avait lue. Un homme reconnaît toutes les écritures, le vieux maître.
+1009|Le maître reconnaît le papier. On n’en trouve qu’à la cour de la reine.
+1010|Par la fenêtre de la salle de bal, on voit de la fumée. Une montagne endormie depuis cent ans s’est réveillée.
+1011|La dragonne regarde en bas. Au fond du marais, quelque chose brille. Et quelqu’un appelle à l’aide.
+1012|Le messager connaît la vieille route de la vallée. Deux rois y attendent un coup depuis des années.
+1013|Il manque encore un éclat. Au loin brille une lumière, tout en haut d’une tour noire.
+1014|Dix éclats, un échiquier. Reste une question : qui murmurait tous les secrets ?
+1015|L’éclat est libre et la pierre s’est rendormie. Mais quelqu’un ne te laissera pas l’emporter si facilement.
+1016|N éclats sur 10
+1017|Répare l’Échiquier royal
+1018|Échiquiers vivants
