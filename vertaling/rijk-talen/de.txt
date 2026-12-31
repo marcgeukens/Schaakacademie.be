@@ -605,7 +605,7 @@
 603|Du hast den Schwarzen Ritter besiegt. Er verbeugte sich zuerst.
 604|Gemalte Karte des Reiches mit Burgen, einem Wald, einem Tempel, einem Feuerberg und einem dunklen Turm
 605|Betritt das Reich von Chesselot
-606|Neu: ein Schachabenteuer mit zehn Gebieten und 64 Relikten
+606|Erkunde zehn Gebiete, löse das Rätsel und besiege den Schwarzen Ritter.
 607|Bibliothekarin
 608|Ruhe in der Bibliothek! Die Springer lesen.
 609|Jedes Feld hat einen Namen: erst der Buchstabe, dann die Zahl. Wie Straße und Hausnummer.
@@ -852,3 +852,7 @@
 850|Ich bin Turm und Läufer zugleich. Gerade oder schräg, so weit ich will. Daher das Selbstbewusstsein.
 851|Schlag die drei Bauern mit der Dame.
 852|Beginne schräg, mit a4. Dann geradeaus.
+853|Wähl deine Figur, finde Schätze und schleich dich an den steinernen Türmen vorbei!
+854|Jetzt spielen
+855|Los geht’s!
+856|Zurück

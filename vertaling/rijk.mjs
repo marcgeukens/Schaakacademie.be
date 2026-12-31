@@ -100,9 +100,12 @@ const promoKeuze=(p,ms,f)=>{const d=document.createElement('div');d.className='r
 let ronde=0,motor=null,sleepAan=false;const na=(f,ms)=>{const r=ronde;setTimeout(()=>{if(r===ronde)f()},ms)};
 const wis=()=>{ronde++;document.querySelectorAll('.rk-venster').forEach(x=>x.remove())};
 function balk(nu){$('#rkMenu').innerHTML=[['kaart','🗺',T.kaart],['bord','♟',T.lb_kort],['mysterie','🔍',T.mys],['kasteel','🏰',T.kasteel],['kroniek','📖',T.kroniek],['relikwieen','💎',T.relikwieen],['dossier','🛡',T.dossier]].map(([h,i,t])=>'<a href="#'+h+'"'+(nu===h?' aria-current="page"':'')+'><span aria-hidden="true">'+i+'</span><b>'+t+'</b></a>').join('')}
+/* Altijd één stap terug: van een opgave naar het gebied, van het gebied naar de kaart. Je vordering blijft staan. */
+const terugNaar=h=>({verhaal:()=>S.loop&&S.nu?'wereld/'+S.nu.r:'kaart',kist:()=>S.loop?'wereld/'+h[1]:'kaart',wereld:()=>'kaart',bord:()=>h[1]?'bord':'kaart',mysterie:()=>h[1]?'mysterie':'kaart',oefen:()=>'dossier'}[h[0]]||(()=>h[0]&&h[0]!=='kaart'?'kaart':''))();
 function toon(){
  wis();const h=location.hash.slice(1).split('/');document.body.dataset.scherm=h[0]||'kaart';
  if(S.niveau===null&&h[0]!=='dossier'){WERELD?.slaap();$('#rkHud').hidden=true;return aankomst()}
+ const w=S.niveau===null?'':terugNaar(h),q=$('#rkTerug');q.hidden=!w;q.href='#'+(w||'kaart');
  WERELD?.slaap();$('#rkHud').hidden=h[0]!=='wereld';
  ({verhaal,wereld,kist,mysterie,bord:bordKeuze,kasteel,kroniek,relikwieen,dossier,oefen}[h[0]]||kaart)(h[1],h[2]);balk(/^(verhaal|oefen|wereld|kist|bord)$/.test(h[0])?'':h[0]||'kaart');
 }

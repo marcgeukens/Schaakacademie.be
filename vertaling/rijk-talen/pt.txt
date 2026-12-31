@@ -605,7 +605,7 @@
 603|Você derrotou o Cavaleiro Negro. Ele fez a reverência primeiro.
 604|Mapa pintado do reino, com castelos, uma floresta, um templo, uma montanha de fogo e uma torre escura
 605|Entre no reino de Chesselot
-606|Novo: uma aventura de xadrez com dez regiões e 64 relíquias
+606|Explore dez regiões, resolva o mistério e vença o Cavaleiro Negro.
 607|Bibliotecária
 608|Silêncio na biblioteca! Os cavalos estão lendo.
 609|Toda casa tem nome: primeiro a letra, depois o número. Como rua e número da casa.
@@ -852,3 +852,7 @@
 850|Sou torre e bispo ao mesmo tempo. Reto ou na diagonal, tão longe quanto eu quiser. Daí a confiança.
 851|Capture os três peões com a dama.
 852|Comece na diagonal, com a4. Depois, em linha reta.
+853|Escolha seu herói, ache tesouros e passe de fininho pelas torres de pedra!
+854|Jogar agora
+855|Vamos lá!
+856|Voltar

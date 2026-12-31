@@ -605,7 +605,7 @@
 603|Venciste al Caballero Negro. Él se inclinó primero.
 604|Mapa pintado del reino, con castillos, un bosque, un templo, una montaña de fuego y una torre oscura
 605|Entra en el reino de Chesselot
-606|Nuevo: una aventura de ajedrez con diez regiones y 64 reliquias
+606|Recorre diez regiones, resuelve el misterio y vence al Caballero Negro.
 607|Bibliotecaria
 608|¡Silencio en la biblioteca! Los caballos están leyendo.
 609|Cada casilla tiene nombre: primero la letra, luego el número. Como una calle y un número de portal.
@@ -852,3 +852,7 @@
 850|Soy torre y alfil a la vez. Recto o en diagonal, tan lejos como quiera. De ahí tanta seguridad.
 851|Captura los tres peones con la dama.
 852|Empieza en diagonal, con a4. Después, en línea recta.
+853|Elige tu héroe, encuentra tesoros y escabúllete entre las torres de piedra.
+854|Jugar ahora
+855|¡A la aventura!
+856|Volver

@@ -39,8 +39,7 @@ export async function maakWereld({houder,app,coach='',level,vloer,stil,op}){
   leeg(){this.tweens.killAll();this.time.removeAllEvents();for(const x of [...this.children.list])x.destroy();this.groep=[];this.gast=[];this.lagen=[];this.gloed=this.pijl=null}
   bouw(id,plek,speler){
    this.beurt=(this.beurt||0)+1;this.leeg();this.id=id;const L=level[id];this.L=L;const {v,dicht}=rooster(L);this.dicht=dicht;this.wie=speler;
-   /* rand van het eiland, dan de vloer */
-   const g=this.add.graphics().setDepth(-9000);this.groep.push(g);for(let y=0;y<L.h;y++)for(let x=0;x<L.b;x++){const [a,b]=iso(x,y);if(y===L.h-1)g.fillStyle(0x3a2c20).fillPoints([{x:a-64,y:b},{x:a,y:b+32},{x:a,y:b+62},{x:a-64,y:b+30}],true);if(x===L.b-1)g.fillStyle(0x54402d).fillPoints([{x:a,y:b+32},{x:a+64,y:b},{x:a+64,y:b+30},{x:a,y:b+62}],true)}
+   this.omgeving(id,L,v);
    for(let y=0;y<L.h;y++)for(let x=0;x<L.b;x++){const t=this.beeld(vloer[v[y][x]],x,y,{dy:0});t.setDepth(-8000+x+y);if(/[~=]/.test(v[y][x])&&!stil())this.tweens.add({targets:t,alpha:.82,duration:1500+(x*7+y*13)%9*120,yoyo:true,repeat:-1})}
    if(L.muur){for(let x=1;x<L.b;x+=2)this.muur('structure-wall-nw-se',x,0,1,0);for(let y=1;y<L.h;y+=2)this.muur('structure-wall-ne-sw',0,y,0,1);this.beeld('structure-pillar',0,0,{dy:26,s:1.1}).setDepth(-20)}
    for(const [b,x,y,s] of L.o){if(b==='vuur'){const f=this.beeld('effect-fire-2',x,y,{dy:14});f.destroy();this.vuur(x,y,14);continue}
@@ -50,7 +49,29 @@ export async function maakWereld({houder,app,coach='',level,vloer,stil,op}){
    this.kist=this.beeld('prop-chest-'+(op.kistOpen(id)?'open':'closed'),...L.kist,{dy:26});
    /* speler */
    const p=plek&&this.vrij(...plek)?plek:L.start;this.x=p[0];this.y=p[1];this.pad=[];this.bezig=false;this.kant='SE';this.sch=this.schaduw(...p,50);const [a,b]=iso(...p);this.ik=this.add.sprite(a,b+14,blad(speler),basis(speler)+'-SE-2').setOrigin(.5,1).setScale(1/1.35);this.groep.push(this.ik);this.ik.setDepth(b+1);
-   this.gast=[];const c=this.cameras.main;c.setBounds(...this.grens());this.zoom();c.startFollow(this.ik,true,.12,.12,0,40);c.centerOn(a,b);if(!stil())c.fadeIn(450,8,14,28);this.sfeer(id);
+   this.gast=[];const c=this.cameras.main;c.setBounds(...this.grens());this.zoom();c.startFollow(this.ik,true,.12,.12,0,40);c.centerOn(a,b);if(!stil())c.fadeIn(450,8,14,28);this.sfeer(id);this.wandelaars(speler);
+  }
+  /* Een paar voorbijgangers met echte wandelbeelden: ze kuieren, blijven even staan en lopen nooit iemand in de weg. */
+  async wandelaars(speler){
+   const beurt=this.beurt,L=this.L,kan=['player','player-alt'].flatMap(b=>[2,3,4,5,6].map(n=>b+'-'+n)).filter(h=>h!==speler),k=[];while(k.length<2){const h=kan.splice(Math.floor(Math.random()*kan.length),1)[0];if(!k.length||basis(h)!==basis(k[0]))k.push(h)}
+   for(const h of k){try{await haalHeld(h)}catch{continue}if(beurt!==this.beurt)return;
+    const vrij=[];for(let y=0;y<L.h;y++)for(let x=0;x<L.b;x++)if(this.vrij(x,y)&&Math.max(Math.abs(x-this.x),Math.abs(y-this.y))>2)vrij.push([x,y]);if(!vrij.length)return;
+    const plek=()=>vrij[Math.floor(Math.random()*vrij.length)],[x,y]=plek(),[a,b]=iso(x,y),sch=this.schaduw(x,y,46),s=this.add.sprite(a,b+14,h,basis(h)+'-SW-2').setOrigin(.5,1).setScale(.95/1.35).setDepth(b+.5),m={x,y,kant:'SW'};this.groep.push(s);
+    const rust=()=>{s.stop();s.setFrame(basis(h)+'-'+m.kant+'-2');this.time.delayedCall(1800+Math.random()*4200,kies)},
+     kies=()=>{const d=plek(),w=(zoekPad((i,j)=>this.vrij(i,j),[m.x,m.y],d)||[]).slice(0,7);if(w.length)loop(w);else rust()},
+     loop=w=>{const n=w.shift();if(!n||!this.vrij(...n)||!this.bezig&&n[0]===this.x&&n[1]===this.y||this.naar?.join()===n.join())return rust();const sx=(n[0]-n[1])-(m.x-m.y),sy=(n[0]+n[1])-(m.x+m.y),[i,j]=iso(...n);m.kant=(sy<0?'N':sy>0?'S':m.kant[0])+(sx<0?'W':sx>0?'E':m.kant[1]);m.x=n[0];m.y=n[1];s.play({key:h+m.kant,frameRate:5},true);
+      this.tweens.add({targets:s,x:i,y:j+14,duration:Math.hypot(sx*64,sy*42)*6.2,onUpdate:()=>{s.setDepth(s.y-13.5);sch.setPosition(s.x,s.y-2)},onComplete:()=>loop(w)})};
+    if(!stil())this.time.delayedCall(400+Math.random()*2500,kies)}
+  }
+  /* Buiten het speelveld loopt het landschap door: water en paden lopen verder, achteraan staan bomen, vooraan enkel laag groen, en alles verdwijnt in de nevel. */
+  omgeving(id,L,v){
+   const [thema,hoog,laag,dicht]={marsh:['q',['nature-willow','nature-willow','nature-reeds'],['nature-reeds','nature-fallen-log'],.2],'dragon-mountain':['D',['nature-boulder','nature-rock-cluster'],['nature-rock-cluster','nature-boulder'],.17],'black-tower':['D',['nature-boulder','nature-rock-cluster','nature-fallen-log'],['nature-rock-cluster'],.13],knightwood:['f',['nature-oak','nature-pine','nature-oak'],['nature-bush','nature-flowers'],.27],'kings-valley':['M',['nature-pine','nature-pine','nature-boulder'],['nature-flowers','nature-bush'],.15],pawnlands:['g',['nature-oak','nature-oak','nature-bush'],['nature-flowers','nature-bush'],.12]}[id]||['g',['nature-oak','nature-pine','nature-bush'],['nature-flowers','nature-bush'],.18];
+   const M=13,[gx,gy,gb,gh]=this.grens(),toeval=(x,y)=>{const n=Math.sin(x*127.1+y*311.7+id.length*17)*43758.5453;return n-Math.floor(n)};
+   for(let y=-M;y<L.h+M;y++)for(let x=-M;x<L.b+M;x++){if(x>=0&&y>=0&&x<L.b&&y<L.h)continue;const [a,b]=iso(x,y);if(a<gx-130||a>gx+gb+130||b<gy-60||b>gy+gh+260)continue;
+    const ver=Math.max(-x,-y,x-L.b+1,y-L.h+1),rand=v[Math.max(0,Math.min(L.h-1,y))][Math.max(0,Math.min(L.b-1,x))],buiten=/[a-zA-Z~=]/.test(rand)&&!/[iClhtq]/.test(rand)&&!(L.muur&&(x<0||y<0)),k=buiten?rand:thema,licht=Math.max(.3,1-ver*.07),kleur=(Math.round(255*licht*.94)<<16)|(Math.round(255*licht*.97)<<8)|Math.min(255,Math.round(255*(licht*.9+.1))),mist=Math.max(0,Math.min(1,(M-ver)/4));
+    this.beeld(vloer[k],x,y,{dy:0}).setDepth(-8600+(x+y)*.5).setTint(kleur).setAlpha(mist);
+    const voor=x>=L.b||y>=L.h,r=toeval(x,y);if(/[~=pdcs]/.test(k)||r>dicht)continue;const l=voor&&ver<6?laag:ver>1?hoog:laag,n=l[Math.floor(toeval(y,x)*l.length)];
+    this.beeld(n,x,y,{dy:/oak|pine|willow/.test(n)?18:24}).setDepth(voor?b+1:-900+(x+y)*.5).setTint(kleur).setAlpha(mist)}
   }
   grens(){const L=this.L,m=260;return [-(L.h)*64-m,-220-m*.4,(L.b+L.h)*64+m*2,(L.b+L.h)*32+300+m*.9]}
   muur(n,x,y,dx,dy){const [a,b]=iso(x+dx*.5,y+dy*.5),m=pivot[n],s=this.add.image(a,b+44,'w',n).setOrigin(.5,1).setScale(1.06/m.q);s.setDepth(-40+(x+y)*.1);this.groep.push(s)}

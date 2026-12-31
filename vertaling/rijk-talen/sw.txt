@@ -605,7 +605,7 @@
 603|Umemshinda Shujaa Mweusi. Yeye ndiye aliyeinama kwanza.
 604|Ramani iliyochorwa ya ufalme yenye makasri, msitu, mlima wa moto na mnara mweusi
 605|Ingia Ufalme wa Chesselot
-606|Mpya: safari ya sataranji yenye maeneo kumi na kumbukumbu 64
+606|Tembea maeneo kumi, tatua fumbo na umshinde Shujaa Mweusi.
 607|Mkutubi
 608|Kimya maktabani! Farasi wanasoma.
 609|Kila mraba una jina: kwanza herufi, kisha namba. Kama mtaa na namba ya nyumba.
@@ -852,3 +852,7 @@
 850|Mimi ni ngome na askofu kwa pamoja. Moja kwa moja au kwa mshazari, mbali nitakavyo. Ndiyo maana najiamini.
 851|Kula vitunda vitatu kwa malkia.
 852|Anza kwa mshazari, na a4. Kisha moja kwa moja.
+853|Chagua shujaa wako, tafuta hazina na uzipite ngome za mawe kimyakimya!
+854|Cheza sasa
+855|Twende!
+856|Rudi

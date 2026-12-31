@@ -605,7 +605,7 @@
 603|Kara Şövalye’yi yendin. Önce o eğildi.
 604|Diyarın boyalı haritası: kaleler, bir orman, bir saray, ateşli bir dağ ve karanlık bir kule
 605|Chesselot Diyarı’na gir
-606|Yeni: on bölgeli, 64 yadigârlı bir satranç macerası
+606|On bölgeyi gez, gizemi çöz ve Kara Şövalye’yi yen.
 607|Kütüphaneci
 608|Kütüphanede sessizlik! Atlar kitap okuyor.
 609|Her karenin bir adı var: önce harf, sonra sayı. Sokak ve kapı numarası gibi.
@@ -852,3 +852,7 @@
 850|Ben hem kale hem filim. Düz ya da çapraz, istediğim kadar uzağa. Özgüvenim buradan geliyor.
 851|Üç piyonu vezirle al.
 852|Çapraz başla, a4 ile. Sonra düz git.
+853|Kahramanını seç, hazineleri bul ve taş kalelerin yanından gizlice geç!
+854|Hemen oyna
+855|Maceraya!
+856|Geri

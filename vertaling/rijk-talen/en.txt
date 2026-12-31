@@ -605,7 +605,7 @@
 603|You defeated the Black Knight. He bowed first.
 604|Painted map of the realm with castles, a forest, a temple, a fiery mountain and a dark tower
 605|Enter the Realm of Chesselot
-606|New: a chess adventure with ten regions and 64 relics
+606|Explore ten regions, solve the mystery and defeat the Black Knight.
 607|Librarian
 608|Quiet in the library! The knights are reading.
 609|Every square has a name: first the letter, then the number. Just like a street and a house number.
@@ -852,3 +852,7 @@
 850|I’m a rook and a bishop in one. Straight or diagonal, as far as I like. Hence the confidence.
 851|Capture the three pawns with the queen.
 852|Start diagonally, with a4. Then go straight.
+853|Pick your hero, find treasure and sneak past the stone rooks!
+854|Play now
+855|Let’s go!
+856|Back

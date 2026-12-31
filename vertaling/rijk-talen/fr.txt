@@ -605,7 +605,7 @@
 603|Tu as vaincu le Chevalier noir. Il s’est incliné le premier.
 604|Carte peinte du royaume avec des châteaux, une forêt, un temple, une montagne de feu et une tour sombre
 605|Entre dans le royaume de Chesselot
-606|Nouveau : une aventure d’échecs avec dix régions et 64 reliques
+606|Parcours dix régions, résous le mystère et bats le Chevalier noir.
 607|Bibliothécaire
 608|Silence dans la bibliothèque ! Les cavaliers lisent.
 609|Chaque case a un nom : d’abord la lettre, puis le chiffre. Comme une rue et un numéro.
@@ -852,3 +852,7 @@
 850|Je suis tour et fou à la fois. Tout droit ou en diagonale, aussi loin que je veux. D’où mon assurance.
 851|Prends les trois pions avec la dame.
 852|Commence en diagonale, avec a4. Ensuite, tout droit.
+853|Choisis ton héros, trouve des trésors et faufile-toi entre les tours de pierre !
+854|Jouer
+855|À l’aventure !
+856|Retour
