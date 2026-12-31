@@ -7,7 +7,7 @@ for(const o of [GEBIED,RELIK,KUNDE,TEKST]){const nl=plat(kiesTaal(o,'nl')),en=pl
 /* Enkel het geschilderde hof, nooit de vrolijke bende. */
 assert(!/blub|piep|kwak|bliep|vonk|oehoe|kosma|dino|saurus/i.test(JSON.stringify([GEBIED,RELIK,TEKST])));assert.equal(GEBIED.length,10);assert.equal(RELIK.length,64);const soorten=new Set(),ids=new Set(),telbaar={},B=JSON.parse(fs.readFileSync(R+'klas.json','utf8')).thema;let n=0;
 const BANK=['vision','defense','mate','fork','pin','endgame','mate2','tactic'];
-const vraag=(g,s)=>{assert(TEKST&&s.b,g.id);if(s.k==='zeg'){assert(s.r.length);return}if(s.k==='bank'){assert(B[s.th].l.length>=s.n*3);soorten.add(s.th);return}if(s.k==='herhaal')return;
+const vraag=(g,s)=>{assert(TEKST&&s.b,g.id);if(s.k==='zeg'){assert(s.r.length);return}if(s.k==='bank'){assert(B[s.th].l.length>=s.n*3);soorten.add(s.th);return}if(s.k==='herhaal'||s.k==='bord')return;
  n++;assert(KUNDE[s.s],s.s);const id=g.id+':'+s.s+(s.id||'');assert(!ids.has(id),'dubbel '+id);ids.add(id);(telbaar[s.s]??=new Set()).add(id);soorten.add(s.s);
  const p=s.f&&K.parse(s.f);if(s.f){assert.equal(p.b.length,64,s.f)}
  if(s.k==='zet'){const l=K.legal(p),c=l.map(K.code);assert(s.a.length&&s.a.every(x=>c.includes(x)),id+s.a);assert(!K.inCheck({...p,c:p.c==='w'?'b':'w'}),id);if(/ladder|achterlijn/.test(s.s)||id==='marsh:patc'){const q=K.play(p,l.find(m=>K.code(m)===s.a[0]));assert(K.inCheck(q)&&!K.legal(q).length,id+' geen mat');assert.equal(l.filter(m=>{const q=K.play(p,m);return K.inCheck(q)&&!K.legal(q).length}).length,1,id+' meer dan één mat')}}
@@ -33,3 +33,9 @@ console.log('rijk ok',n,'opdrachten');
  console.log('loopwereld ok')}
 /* Nooit samenvoegtekens online zetten. */
 for(const f of ['vertaling/bron.html','index.html','en/index.html','ar/index.html','vertaling/klas.mjs','vertaling/build-uitleg.mjs'])assert(!/^(<{7} |>{7} )/m.test(fs.readFileSync(R+f,'utf8')),f);
+
+/* Het Levende Schaakbord: elk van de dertig borden is op te lossen in precies het opgegeven aantal zetten, en langs die weg word je nooit gezien. */
+{const LB=await import('../vertaling/rijk-bord.mjs'),X=JSON.parse(fs.readFileSync(R+'vertaling/rijk-borden.json','utf8'));let n=0;for(const g of GEBIED){assert.equal(X[g.id].length,3);for(const L of X[g.id]){const B=LB.lees(L),o=LB.losOp(B);assert(o&&o.length===L.par,g.id);let s=LB.begin(B),r;assert(!LB.bewaakt(B,s).has(s.i));for(const i of o){assert(LB.zetten(B,s).includes(i));r=LB.zet(B,s,i);assert(!r.gezien);s=r.s}assert(r.klaar&&s.j===(1<<B.juweel.length)-1);n++}}console.log('levende borden ok',n)}
+
+/* Het mysterie: precies één verdachte blijft over, elk ander wordt door één spoor vrijgepleit; antwoorden bestaan op het bord. */
+{const {SPOOR,VERDACHT,DADER}=await import('../vertaling/rijk-mysterie.mjs'),u=SPOOR.map(x=>x.uit).filter(Boolean);assert.equal(new Set(u).size,u.length);assert.deepEqual([...Object.keys(VERDACHT)].filter(k=>!u.includes(k)),[DADER]);for(const x of SPOOR){assert(GEBIED.some(g=>g.id===x.r));assert(x.o.k==='kies'?x.o.c[x.o.j]:x.o.d.length===1);assert(x.o.p&&x.o.h&&x.o.w&&x.z&&x.v)}console.log('mysterie ok',SPOOR.length)}

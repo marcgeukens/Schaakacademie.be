@@ -9,3 +9,4 @@ for(const [l,L] of Object.entries(X)){const map=R+(L.dir==='uitleg/'?'':L.dir.sp
 console.log('klaslessen ok',n);
 /* Leerlijn: schaak en mat vóór de eerste hele partij, nooit deel 2 van een opening zonder deel 1, elke les één keer. */
 {const K=maak(JSON.parse(fs.readFileSync(R+'klas.json','utf8')),X.nl.klas.T,'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -'),P=K.PLAN.flat(),i=c=>P.indexOf(c);assert.equal(new Set(P).size,60);for(let l=0;l<24;l++)assert(i('les:'+l)>=0,'les '+l);assert(i('les:11')<i('les:12')&&i('les:12')<i('les:13'));for(const c of P){const m=/^op:(.*)-2$/.exec(c);if(m)assert(i('op:'+m[1]+'-1')>=0&&i('op:'+m[1]+'-1')<i(c),c)}assert(K.lesStappen('les:6','').some(s=>s.k==='duo'&&s.pion));console.log('leerlijn ok')}
+process.exit(0);

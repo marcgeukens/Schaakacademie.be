@@ -18,7 +18,7 @@ for(const [taal,,,map] of TALEN){const D=R+map;if(!fs.existsSync(D+'index.html')
  p=p.split(sha(oud)).join(sha(nieuw)).replace('<script type="module">'+oud,()=>'<script type="module">'+nieuw).replace(/href="(\.\/)?([\w-]+\.css)(\?v=[^"]*)?"/g,(m,d='',n)=>fs.existsSync(D+n)?'href="'+d+n+'?v='+h(rd(D+n))+'"':m);
  p=p.replace(/<style id="klas-balk">[\s\S]*?<\/style>/,'').replace('</head>',()=>BALKSTIJL+'</head>');
  fs.writeFileSync(D+'index.html',p)}
-for(const f of ['rijk.html','en/realm.html'])if(fs.existsSync(R+f)){const D=R+(f.includes('/')?'en/':'');for(const n of ['rijk.mjs'])fs.writeFileSync(D+n,rd(D+n).replace(/(from\s*')\.\/(sleep\.mjs)(?:\?v=\w+)?'/g,(m,a,x)=>a+'./'+x+'?v='+h(rd(D+x))+"'"));fs.writeFileSync(R+f,rd(R+f).replace(/(src|href)="(rijk\.(?:mjs|css))(?:\?v=\w+)?"/g,(m,a,n)=>a+'="'+n+'?v='+h(rd(D+n))+'"'))}
+for(const f of ['rijk.html','en/realm.html'])if(fs.existsSync(R+f)){const D=R+(f.includes('/')?'en/':'');for(const n of ['rijk.mjs'])fs.writeFileSync(D+n,rd(D+n).replace(/((?:from|import\()\s*')\.\/(sleep\.mjs|rijk-bord\.mjs|rijk-wereld\.mjs)(?:\?v=\w+)?'/g,(m,a,x)=>a+'./'+x+'?v='+h(rd(D+x))+"'"));fs.writeFileSync(R+f,rd(R+f).replace(/(src|href)="(rijk\.(?:mjs|css))(?:\?v=\w+)?"/g,(m,a,n)=>a+'="'+n+'?v='+h(rd(D+n))+'"'))}
 /* Elke site heeft haar eigen contactadres; de Nederlandse site houdt info@schaakacademie.be. Alle drie komen bij Marc aan. */
 const CHESSELOT_MAIL='info@chesselot.com',ADRES=/info@(?:schaakacademie\.be|chesselot\.com|chessmahal\.com)/g;
 const MAHAL=['in','hi','ta','bn','mr','te'],paginas=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?(/^(assets|vendor)$/.test(e.name)?[]:paginas(d+e.name+'/')):e.name.endsWith('.html')?[d+e.name]:[]);
