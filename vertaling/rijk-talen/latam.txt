@@ -998,3 +998,4 @@
 996|Desafiar a la dragona
 997|Ahora no
 998|La dragona inclina la cabeza. No lo hacía desde hace trescientos años. La última vez buscaba sus gafas.
+999|Una aventura de ajedrez con N como guía

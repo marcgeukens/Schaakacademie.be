@@ -170,7 +170,13 @@ function spiegel(){
 let vorigePlek=null;
 /* Moeilijkheid van 1 tot 5: vijf stipjes in het naamplaatje. */
 const pips=g=>{const n=[1,1,2,2,3,3,4,3,4,5][G.indexOf(g)];return '<span class="rk-pips" role="img" aria-label="'+n+'/5">'+[1,2,3,4,5].map(i=>'<i'+(i<=n?' class="a"':'')+'></i>').join('')+'</span>'};
+/* Wie terugkomt, krijgt eerst het titelscherm: één keer per bezoek. */
+function titelscherm(){
+ try{if(stil()||!S.log.length||sessionStorage.getItem('rijk-titel'))return;sessionStorage.setItem('rijk-titel','1')}catch{return}
+ film({D,T,titel:D.titel,geluid:K.muziekAan,zeg:K.speel,verder:T.balk3,bij:()=>K.muziek('')}).then(()=>klankbeeld(location.hash.slice(1).split('/')));
+}
 function kaart(){
+ titelscherm();
  decor('kaart');const nu=S.nu?.r||G.find(g=>!klaar(g.id))?.id||G.at(-1).id,g=geb(nu),st=x=>klaar(x.id)?'klaar':S.nu?.r===x.id||S.geb[x.id]?'bezig':open(x.id)?'open':'dicht',alles=G.every(x=>klaar(x.id)),raad=G.find(g=>!klaar(g.id))?.id;
  el.innerHTML='<div class="rk-kaart"><h1 class="rk-weg">'+T.kaart+'</h1><div class="rk-wereld"><img src="'+D.map+'kaart.webp" width="1672" height="941" alt="'+T.kaartalt+'"><svg class="rk-pad" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+G.slice(1).map((x,i)=>'<path class="'+(klaar(G[i].id)?'af':'')+'" d="M'+G[i].x+' '+G[i].y+'Q'+((G[i].x+x.x)/2+(i%2?5:-5))+' '+((G[i].y+x.y)/2+4)+' '+x.x+' '+x.y+'"/>').join('')+'</svg><span class="rk-wolk a" aria-hidden="true"></span><span class="rk-wolk b" aria-hidden="true"></span>'
   +G.map(x=>'<button type="button" class="rk-plek '+st(x)+(x.id===nu?' nu':'')+(x.id===raad&&S.nu?.r!==x.id?' raad':'')+'" data-g="'+x.id+'" style="left:'+x.x+'%;top:'+x.y+'%"><span class="rk-punt" aria-hidden="true">'+(st(x)==='open'?G.indexOf(x)+1:{klaar:'✓',bezig:'⚔'}[st(x)])+'</span><b>'+esc(x.n)+pips(x)+'</b><small class="rk-weg">'+T[st(x)]+'</small></button>').join('')+'<span class="rk-pion'+(g.y<34?' zij':'')+'" id="rkPion" aria-hidden="true" style="left:'+g.x+'%;top:'+g.y+'%"><img src="'+heldBeeld(S.held)+'" alt=""></span></div><div><section class="rk-kader" id="rkInfo"></section><section class="rk-kader" id="rkSpiegel"></section><p class="rk-lied">♪ '+(D.thema?'“Land between the two Seas”':'“The Road Ahead”')+', “Calm Before the Storm”, “Taiko 1”: Wildfire Games (Omri Lahav, 0 A.D.), <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></p></div></div>';spiegel();

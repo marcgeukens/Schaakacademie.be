@@ -999,3 +999,4 @@
 996|Challenge the dragon
 997|Not now
 998|The dragon bows her head. She hasn’t done that in three hundred years. Last time, she was looking for her glasses.
+999|A chess adventure with N as your guide
