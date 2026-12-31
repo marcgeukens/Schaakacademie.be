@@ -1154,3 +1154,30 @@
 1154|Her alış yandaki piyonları da uçurur
 1155|Her katta bir hamleni geri alabilirsin
 1156|Art arda üç taş almak bir kalp geri verir
+1157|Son kalan
+1158|Her hamle kendi taşlarından birini alır. Sonunda yalnızca bir taş kalmalı.
+1159|Matı yerleştir
+1160|Bu taşın mat etmesi için durması gereken kareye dokun.
+1161|Şah avı
+1162|Siyah şahı kenara sür ve mat et. Onu asla pat bırakma!
+1163|Çatal avı
+1164|Atınla iki büyük taşa aynı anda saldırdığın bir kareye sıçra. Korunan karelerden kaçın.
+1165|Sessiz hırsız
+1166|Bir siyah taşı kimse korumuyor. Hangisi?
+1167|Değişim pazarı
+1168|Beyaz işaretli karede almaya başlıyor. Orada taş kazanır mı?
+1169|Şahı kurtar
+1170|Şah altındasın! Şahını kurtaran bir hamle bul.
+1171|Usta gibi oyna
+1172|Ünlü bir eski oyun. Beyaz burada hangi hamleyi oynadı?
+1173|Evet, al!
+1174|Hayır, dokunma!
+1175|Sıkıştın! Bir alışı geri al ya da baştan başla.
+1176|Şah, ama mat değil. İşaretli kareler siyahın nasıl kurtulduğunu gösteriyor.
+1177|Bu taş oradan şah çekmez.
+1178|Pat ya da beraberlik! Bu ava yeniden başla.
+1179|Orada seni alırlar!
+1180|O taş korunuyor. İşaretli kareye bak.
+1181|Hâlâ şah! Başka bir şey ara.
+1182|Saldıranlar: N. Savunanlar: M.
+1183|Usta bunu oynamadı. Bir daha bak.

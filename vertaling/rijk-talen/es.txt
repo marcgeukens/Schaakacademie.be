@@ -1154,3 +1154,30 @@
 1154|Cada captura hace volar también los peones de al lado
 1155|En cada piso puedes deshacer una jugada
 1156|Tres capturas seguidas devuelven un corazón
+1157|El último en pie
+1158|Cada jugada captura una de tus propias piezas. Al final solo puede quedar una.
+1159|Coloca el mate
+1160|Toca la casilla donde debe estar esta pieza para dar jaque mate.
+1161|La caza del rey
+1162|Lleva al rey negro hasta el borde y dale mate. ¡No lo dejes ahogado!
+1163|La caza de la horquilla
+1164|Salta con tu caballo a una casilla desde la que ataques dos piezas grandes a la vez. Evita las casillas vigiladas.
+1165|El ladrón silencioso
+1166|A una pieza negra no la protege nadie. ¿A cuál?
+1167|El mercado de cambios
+1168|Las blancas empiezan a capturar en la casilla marcada. ¿Ganan material ahí?
+1169|Salva al rey
+1170|¡Estás en jaque! Encuentra una jugada que salve a tu rey.
+1171|Juega como el maestro
+1172|Una famosa partida antigua. ¿Qué jugaron aquí las blancas?
+1173|Sí, ¡captura!
+1174|No, ¡déjala!
+1175|¡Atascado! Deshaz una captura o empieza de nuevo.
+1176|Jaque, pero no mate. Las casillas marcadas muestran cómo se salvan las negras.
+1177|Desde ahí esta pieza no da jaque.
+1178|¡Ahogado o tablas! Empieza esta caza de nuevo.
+1179|¡Ahí te capturan!
+1180|Esa pieza está protegida. Mira la casilla marcada.
+1181|¡Sigues en jaque! Busca otra cosa.
+1182|Atacantes: N. Defensores: M.
+1183|Eso no lo jugó el maestro. Mira otra vez.

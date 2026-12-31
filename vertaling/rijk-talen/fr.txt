@@ -1154,3 +1154,30 @@
 1154|Chaque prise fait aussi sauter les pions voisins
 1155|À chaque étage, tu peux reprendre un coup
 1156|Trois prises de suite rendent un cœur
+1157|Le dernier debout
+1158|Chaque coup prend une de tes propres pièces. À la fin, il ne doit en rester qu’une.
+1159|Place le mat
+1160|Touche la case où cette pièce doit se trouver pour faire échec et mat.
+1161|La chasse au roi
+1162|Repousse le roi noir vers le bord et mate-le. Ne le laisse jamais pat !
+1163|La chasse à la fourchette
+1164|Saute avec ton cavalier sur une case d’où tu attaques deux grosses pièces à la fois. Évite les cases gardées.
+1165|Le voleur silencieux
+1166|Une pièce noire n’est protégée par personne. Laquelle ?
+1167|Le marché des échanges
+1168|Les Blancs commencent à prendre sur la case marquée. Gagnent-ils du matériel ?
+1169|Sauve le roi
+1170|Tu es en échec ! Trouve un coup qui sauve ton roi.
+1171|Joue comme le maître
+1172|Une célèbre partie ancienne. Quel coup les Blancs ont-ils joué ici ?
+1173|Oui, prends !
+1174|Non, n’y touche pas !
+1175|Bloqué ! Reprends une prise ou recommence.
+1176|Échec, mais pas mat. Les cases marquées montrent comment les Noirs s’en sortent.
+1177|De là, cette pièce ne donne pas échec.
+1178|Pat ou nulle ! Recommence cette chasse.
+1179|Là, tu te fais prendre !
+1180|Cette pièce est protégée. Regarde la case marquée.
+1181|Toujours en échec ! Cherche autre chose.
+1182|Attaquants : N. Défenseurs : M.
+1183|Le maître n’a pas joué cela. Regarde encore.

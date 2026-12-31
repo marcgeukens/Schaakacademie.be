@@ -1154,3 +1154,30 @@
 1154|Kila unapokula, vitunda vya jirani vinaondolewa pia
 1155|Katika kila ghorofa unaweza kurudisha hatua moja
 1156|Kula mara tatu mfululizo hurudisha moyo mmoja
+1157|Wa mwisho kubaki
+1158|Kila hatua inakula kete yako mwenyewe. Mwishoni ibaki moja tu.
+1159|Weka mati
+1160|Gusa mraba ambao kete hii inapaswa kusimama ili kutoa shahi mati.
+1161|Kumwinda mfalme
+1162|Msukume mfalme mweusi hadi ukingoni umpige mati. Usimwache kamwe katika mkwamo!
+1163|Kuwinda uma
+1164|Ruka na farasi wako hadi mraba unaoshambulia kete mbili kubwa kwa pamoja. Epuka miraba inayolindwa.
+1165|Mwizi mkimya
+1166|Kete moja nyeusi hailindwi na yeyote. Ipi?
+1167|Soko la kubadilishana
+1168|Nyeupe anaanza kula kwenye mraba uliowekwa alama. Je, anapata faida hapo?
+1169|Mwokoe mfalme
+1170|Uko katika shahi! Tafuta hatua inayomwokoa mfalme wako.
+1171|Cheza kama bingwa
+1172|Mchezo maarufu wa zamani. Nyeupe alicheza hatua gani hapa?
+1173|Ndiyo, kula!
+1174|Hapana, iache!
+1175|Umekwama! Rudisha hatua moja au anza upya.
+1176|Shahi, lakini si mati. Miraba yenye alama inaonyesha jinsi nyeusi anavyotoka.
+1177|Kutoka hapo kete hii haitoi shahi.
+1178|Mkwamo au sare! Anza uwindaji huu upya.
+1179|Hapo utaliwa!
+1180|Kete hiyo inalindwa. Tazama mraba wenye alama.
+1181|Bado ni shahi! Tafuta kingine.
+1182|Wanaoshambulia: N. Wanaolinda: M.
+1183|Bingwa hakucheza hivyo. Tazama tena.

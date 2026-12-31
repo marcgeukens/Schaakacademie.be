@@ -1154,3 +1154,30 @@
 1154|Jeder Schlag fegt auch die Bauern daneben weg
 1155|In jedem Stockwerk darfst du einen Zug zurücknehmen
 1156|Dreimal hintereinander schlagen gibt ein Herz zurück
+1157|Der Letzte bleibt
+1158|Jeder Zug schlägt eine eigene Figur. Am Ende darf nur noch eine übrig sein.
+1159|Setz das Matt
+1160|Tippe auf das Feld, auf dem diese Figur stehen muss, um schachmatt zu setzen.
+1161|Königsjagd
+1162|Treib den schwarzen König an den Rand und setz ihn matt. Lass ihn nie patt stehen!
+1163|Gabeljagd
+1164|Spring mit deinem Springer auf ein Feld, von dem du zwei große Figuren zugleich angreifst. Meide bewachte Felder.
+1165|Der stille Dieb
+1166|Eine schwarze Figur wird von niemandem gedeckt. Welche?
+1167|Der Tauschmarkt
+1168|Weiß beginnt auf dem markierten Feld zu schlagen. Gewinnt Weiß dort Material?
+1169|Rette den König
+1170|Du stehst im Schach! Finde einen Zug, der deinen König rettet.
+1171|Spiel wie der Meister
+1172|Eine berühmte alte Partie. Welchen Zug spielte Weiß hier?
+1173|Ja, schlagen!
+1174|Nein, Finger weg!
+1175|Festgefahren! Nimm einen Schlag zurück oder fang neu an.
+1176|Schach, aber kein Matt. Die markierten Felder zeigen, wie Schwarz herauskommt.
+1177|Von dort gibt diese Figur kein Schach.
+1178|Patt oder remis! Beginne diese Jagd noch einmal.
+1179|Dort wirst du geschlagen!
+1180|Diese Figur ist gedeckt. Schau auf das markierte Feld.
+1181|Immer noch Schach! Such etwas anderes.
+1182|Angreifer: N. Verteidiger: M.
+1183|Das hat der Meister nicht gespielt. Schau noch einmal.

@@ -1154,3 +1154,30 @@
 1154|Cada captura também derruba os peões ao lado
 1155|Em cada andar você pode voltar um lance
 1156|Três capturas seguidas devolvem um coração
+1157|O último em pé
+1158|Cada lance captura uma das suas próprias peças. No final só pode sobrar uma.
+1159|Coloque o mate
+1160|Toque na casa onde esta peça deve ficar para dar xeque-mate.
+1161|Caça ao rei
+1162|Leve o rei preto até a borda e dê mate. Nunca o deixe afogado!
+1163|Caça ao garfo
+1164|Salte com o cavalo para uma casa de onde você ataca duas peças grandes ao mesmo tempo. Evite as casas vigiadas.
+1165|O ladrão silencioso
+1166|Uma peça preta não é protegida por ninguém. Qual?
+1167|O mercado das trocas
+1168|As brancas começam a capturar na casa marcada. Elas ganham material ali?
+1169|Salve o rei
+1170|Você está em xeque! Encontre um lance que salve o seu rei.
+1171|Jogue como o mestre
+1172|Uma famosa partida antiga. Que lance as brancas jogaram aqui?
+1173|Sim, capture!
+1174|Não, deixe quieto!
+1175|Travou! Volte uma captura ou recomece.
+1176|Xeque, mas não é mate. As casas marcadas mostram como as pretas escapam.
+1177|Dali esta peça não dá xeque.
+1178|Afogamento ou empate! Comece esta caça de novo.
+1179|Ali você é capturado!
+1180|Essa peça está protegida. Olhe a casa marcada.
+1181|Ainda em xeque! Procure outra coisa.
+1182|Atacantes: N. Defensores: M.
+1183|O mestre não jogou isso. Olhe de novo.

@@ -1155,3 +1155,30 @@
 1154|Every capture also blasts the pawns next to it
 1155|Take back one move on each floor
 1156|Three captures in a row give back a heart
+1157|Last one standing
+1158|Every move captures one of your own pieces. Make sure only one is left at the end.
+1159|Place the mate
+1160|Tap the square where this piece must stand to give checkmate.
+1161|King hunt
+1162|Chase the black king to the edge and checkmate him. Never leave him in stalemate!
+1163|Fork hunt
+1164|Jump with your knight to a square where you attack two big pieces at once. Avoid guarded squares.
+1165|The quiet thief
+1166|One black piece is protected by nobody. Which one?
+1167|The trading market
+1168|White starts capturing on the marked square. Does White win material there?
+1169|Save the king
+1170|You are in check! Find a move that saves your king.
+1171|Play like the master
+1172|A famous old game. Which move did White play here?
+1173|Yes, capture!
+1174|No, leave it!
+1175|Stuck! Take back a capture or start over.
+1176|Check, but no mate. The marked squares show how Black gets out.
+1177|From there this piece gives no check.
+1178|Stalemate or a draw! Start this hunt again.
+1179|You get captured there!
+1180|That piece is protected. Look at the marked square.
+1181|Still in check! Look for something else.
+1182|Attackers: N. Defenders: M.
+1183|The master did not play that. Look again.
