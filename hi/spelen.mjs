@@ -72,7 +72,7 @@ const foto={};const laadFoto=u=>foto[u]??=Object.assign(new Image(),{src:u});
 /* ---- doek ---- */
 function maakDoek(houder,o){
  const cv=document.createElement('canvas');cv.className='arc-doek';cv.tabIndex=0;houder.append(cv);const c=cv.getContext('2d');let W=800,schaal=1;
- const pas=()=>{const b=houder.clientWidth,h=klem(innerHeight-(b<600?210:220),300,620),b2=Math.min(b,h*1.75);W=Math.max(330,Math.round(b2/h*600));const d=Math.min(2,devicePixelRatio||1);cv.style.width=b2+'px';cv.style.height=h+'px';cv.width=Math.round(b2*d);cv.height=Math.round(h*d);schaal=cv.height/600;o.maat?.(W)};
+ const pas=()=>{const b=houder.clientWidth,h=klem(innerHeight-(document.documentElement.classList.contains('inrijk')?b<600?170:150:b<600?210:220),300,620),b2=Math.min(b,h*1.75);W=Math.max(330,Math.round(b2/h*600));const d=Math.min(2,devicePixelRatio||1);cv.style.width=b2+'px';cv.style.height=h+'px';cv.width=Math.round(b2*d);cv.height=Math.round(h*d);schaal=cv.height/600;o.maat?.(W)};
  const ro=new ResizeObserver(pas);ro.observe(houder);pas();
  return {cv,c,get W(){return W},wis:()=>c.setTransform(schaal,0,0,schaal,0,0),x:e=>{const r=cv.getBoundingClientRect();return (e.clientX-r.left)/r.width*W},weg:()=>ro.disconnect()};
 }

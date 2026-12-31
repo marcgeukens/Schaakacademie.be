@@ -1,6 +1,6 @@
 /* Het rijk van Chesselot: een schaakavontuur zonder account. Verhaal en opdrachten staan in rijk-inhoud.mjs; hier staat enkel hoe ze gespeeld worden.
    Alles blijft op het toestel (localStorage 'realm-progress-v1'). Onderdelen: voortgang, bord, verhaal, opdrachten, duel, kaart, kasteel, kroniek, relikwieën, dossier. */
-import {maakSleep} from './sleep.mjs?v=4e34cacb';import * as LB from './rijk-bord.mjs?v=2bffa4fb';import {maakKlank} from './rijk-klank.mjs';import {film,gebiedfilm} from './rijk-film.mjs';
+import {maakSleep} from './sleep.mjs?v=4e34cacb';import * as LB from './rijk-bord.mjs?v=2bffa4fb';import {maakKlank} from './rijk-klank.mjs';import {film,gebiedfilm} from './rijk-film.mjs';import {gevecht,vooraf,bezig as gevechtKlaar} from './rijk-gevecht.mjs';
 const FILES='abcdefgh', W='w', B='b';
 const opp=c=>c==='w'?'b':'w', color=p=>p&&(/[A-Z]/.test(p)?'w':'b'), type=p=>p?.toUpperCase(), xy=i=>[i%8,Math.floor(i/8)], at=(x,y)=>x>=0&&x<8&&y>=0&&y<8?y*8+x:-1, sq=i=>FILES[i%8]+(8-Math.floor(i/8)), idx=s=>at(FILES.indexOf(s[0]),8-Number(s[1]));
 const knight=[[1,2],[2,1],[-1,2],[-2,1],[1,-2],[2,-1],[-1,-2],[-2,-1]],diag=[[1,1],[1,-1],[-1,1],[-1,-1]],orth=[[1,0],[-1,0],[0,1],[0,-1]],king=[...orth,...diag];
@@ -87,7 +87,7 @@ const naam=g=>g[0]==='@'?T['u'+g.at(-1)]:g==='ridder'?D.ridder:D.wie[g]?.n||'',m
 const STEMMING={rust:[0,1,26],trots:[5,24,13],blij:[4,13,6,24],denk:[3,21,10,22],troost:[15,17,9],luister:[20,9,14],onderdeindruk:[16,6],schrik:[7,23],streng:[12,2,10],win:[18,6,4],hoffelijk:[19,1],opgelucht:[25,17],zorg:[11,8,23],gelijk:[17,13,3],uitleg:[1,2,9,26,21,20,13,22],goed:[18,24,6,16,5,4,19],hulp:[25,24,15,17,13],fout:[3,8,11,10,7,15,14,17]};
 const zaai=t=>Math.abs([...String(t)].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7)),ridder27=(m,t)=>{const l=STEMMING[m]||STEMMING.rust,n=l[zaai(t)%l.length];return '<span class="rk-ridder r27" style="background-image:url('+D.deel+'assets/rijk/ridder-27.webp);background-position:'+n%9*12.5+'% '+Math.floor(n/9)*50+'%"></span>'};
 /* Het hof: per persoon negen gezichten. 0 rustig 1 lacht 2 schrikt 3 denkt 4 geërgerd 5 trots 6 sip 7 smeedt plannen 8 klapt. */
-const HOF=D.thema?['fabiaan','joris','machteld','anselmus','liam','zwart']:['anselmus','isabeau','zwart'],HOFSTEM={'':[0],rust:[0],luister:[0,3],stoer:[5,7],trots:[5],blij:[1,8,5],goed:[1,8,5],hulp:[0,8],schrik:[2],denk:[3],streng:[4],fout:[3,6,4,2],uitleg:[0,5,3,1],troost:[6,0]},hof9=(g,m,t)=>{const l=HOFSTEM[m]||HOFSTEM[''],n=l[zaai(t)%l.length];return '<span class="rk-ridder hof9" style="background-image:url('+D.map+'hof-'+g+'.webp);background-position:'+n%3*50+'% '+Math.floor(n/3)*50+'%"></span>'};
+const HOF=['fabiaan','joris','machteld','roderik','anselmus','isabeau','liam','zwart'],HOFSTEM={'':[0],rust:[0],luister:[0,3],stoer:[5,7],trots:[5],blij:[1,8,5],goed:[1,8,5],hulp:[0,8],schrik:[2],denk:[3],streng:[4],fout:[3,6,4,2],uitleg:[0,5,3,1],troost:[6,0]},hof9=(g,m,t)=>{const l=HOFSTEM[m]||HOFSTEM[''],n=l[zaai(t)%l.length];return '<span class="rk-ridder hof9" style="background-image:url('+D.map+'hof-'+g+'.webp);background-position:'+n%3*50+'% '+Math.floor(n/3)*50+'%"></span>'};
 const kop=(g,m='',t='')=>g==='ridder'&&!D.coach?ridder27(m,t):HOF.includes(g)?hof9(g,m,t):g[0]==='@'?'<img src="'+D.deel+'assets/rijk/bew/g'+g.slice(1)+'.webp" alt="">':g==='ridder'?(m in mimiek||!m?'<span class="rk-ridder" style="background-position:'+(mimiek[m]||0)%3*50+'% '+(mimiek[m]>2?100:0)+'%"></span>':(p=>'<span class="rk-ridder hoek" style="background-position:'+p[0]*50+'% '+p[1]*50+'%"></span>')({onderdeindruk:[0,0],schrik:[2,0],streng:[0,1],win:[1,1],hoffelijk:[2,1],opgelucht:[0,2],zorg:[1,2],gelijk:[2,2]}[m]||[1,0])):'<img src="'+D.map+'gezicht-'+g+'.webp" alt="">';
 /* De coach kijkt niet altijd hetzelfde: per opdracht en per poging een passend gezicht. */
 const GEZICHT={uitleg:['rust','luister','trots','hoffelijk','gelijk','streng','blij'],goed:['win','blij','trots','onderdeindruk','hoffelijk'],hulp:['opgelucht','troost','gelijk','blij'],fout:['denk','zorg','streng','luister','schrik','troost']},gezicht=(soort,id,n=0)=>{if(!D.coach)return soort;const l=GEZICHT[soort];return l[(Math.abs([...id].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7))+n)%l.length]};
@@ -119,6 +119,8 @@ function mannetje(naar,van=null,ms=0,boog=0){
 /* Het stuk loopt van het oude naar het nieuwe veld. */
 function glij(van,naar){K.speel(slag===2?'schaak':slag?'slag':'zet');slag=0;if(ikzet){ikzet=0;return mannetje(naar,van,Math.min(620,300+Math.hypot(van%8-naar%8,(van>>3)-(naar>>3))*70))}if(stil())return;const a=el.querySelector('.pz-bord [data-i="'+van+'"]'),b=el.querySelector('.pz-bord [data-i="'+naar+'"]'),s=b?.querySelector('svg');if(!a||!s)return;const x=a.getBoundingClientRect(),y=b.getBoundingClientRect();b.style.zIndex=3;s.animate([{transform:'translate('+(x.left-y.left)+'px,'+(x.top-y.top)+'px)'},{transform:'none'}],{duration:210,easing:'ease-out'}).onfinish=()=>b.style.zIndex=''}
 let ikzet=0;
+/* Slaat een zet iets, dan komen de stukken even tot leven. */
+const vecht=(s,m)=>{const wat=s.b[m.t]||(m.ep?s.c==='w'?'p':'P':'');if(wat)gevecht({pad:D.map+'duel/',wie:s.b[m.f],wat,bord:el.querySelector('.rk-bord .pz-bord'),zeg:()=>K.speel('bons')})};
 /* Schaakmagie: toont na een goede zet wat die zet eigenlijk doet. Geen tekst, enkel licht: vork, penning, spies of mat. */
 const RICHTING={N:[[1,2],[2,1],[-1,2],[-2,1],[1,-2],[2,-1],[-1,-2],[-2,-1]],B:[[1,1],[1,-1],[-1,1],[-1,-1]],R:[[1,0],[-1,0],[0,1],[0,-1]]};
 export function patroon(s,t){
@@ -212,7 +214,7 @@ function vertrek(id){
 function schilderij(id,dan){
  if(!stil())return gebiedfilm({D,T,g:geb(id),i:G.findIndex(g=>g.id===id),zeg:K.speel}).then(()=>{if(dan)dan()});
  const o=document.createElement('div'),i=G.findIndex(g=>g.id===id);o.className='rk-doek';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label',geb(id).n);
- o.innerHTML='<img src="'+(D.thema?D.map+geb(id).bg:D.deel+'assets/rijk/verhaal-'+id)+'.webp" alt=""><div><small>'+(i+1)+' / 10</small><h2>'+esc(geb(id).n)+'</h2><p>'+esc(T['vs_'+i])+'</p><button type="button" class="rk-knop hoofd">'+T.volgende+' ›</button></div>';
+ o.innerHTML='<img src="'+D.map+'verhaal-'+id+'.webp" alt=""><div><small>'+(i+1)+' / 10</small><h2>'+esc(geb(id).n)+'</h2><p>'+esc(T['vs_'+i])+'</p><button type="button" class="rk-knop hoofd">'+T.volgende+' ›</button></div>';
  const weg=()=>{removeEventListener('hashchange',weg);o.animate([{opacity:1},{opacity:0}],{duration:stil()?1:420,fill:'both'}).onfinish=()=>o.remove()};
  o.querySelector('button').onclick=()=>{weg();dan?.()};document.body.append(o);addEventListener('hashchange',weg);if(!stil())o.animate([{opacity:0},{opacity:1}],{duration:700});K.speel('gong');o.querySelector('button').focus({preventScroll:true});
 }
@@ -269,13 +271,22 @@ async function stap(s,kopje,v){
  return opdracht(s,taakId(geb(S.nu.r),s),kopje,v,()=>verder());
 }
 /* Eén opdracht op het scherm: velden tikken, kiezen, een zet of een route. */
+/* De dierenvriend geeft zelf antwoord: hij rent over het bord, gaat bij het goede veld zitten en tikt het aan. */
+const dierVan=f=>{for(const g of G)for(const w of D.level[g.id].w)if(w.f===f)return w;return {n:'',t:['']}},dierPraat=()=>{const w=dierVan(S.mee),k=/^[^.!?。！？।(（]+[.!?。！？।]*/.exec(w.t[0]||'')?.[0]||'';return '<div class="rk-praat rk-dierpraat"><img class="rk-dierkop" src="'+D.deel+'assets/rijk/bew/'+S.mee+'.webp" alt=""><div class="rk-woord"><strong>'+esc(w.n)+'</strong><p>'+esc(k)+' 🐾 '+esc(D.tipvast)+'</p></div></div>'};
+function dierWijst(i,loopt){
+ const b=el.querySelector('.pz-bord'),v=b?.querySelector('[data-i="'+i+'"]');if(!v)return;const x=document.createElement('img'),R=b.getBoundingClientRect(),q=v.getBoundingClientRect(),m=q.width*1.15,rechts=q.left-R.left<R.width*.8,X=q.left-R.left+(rechts?q.width*.72:-m*.86),Y=q.bottom-R.top-m*.98;
+ x.className='rk-dierloopt';x.alt='';x.src=D.deel+'assets/rijk/bew/'+(S.mee==='05-4'?'05-4v':S.mee)+'.webp';x.style.cssText='left:'+X+'px;top:'+Y+'px;width:'+m+'px;height:'+m+'px';b.append(x);const kijk=rechts?'scaleX(-1)':'scaleX(1)',tik=()=>{if(!x.isConnected)return;v.classList.add('rk-aangetikt');x.animate([{transform:kijk},{transform:kijk+' translate(9%,3%) rotate(9deg)',offset:.25},{transform:kijk,offset:.5},{transform:kijk+' translate(9%,3%) rotate(9deg)',offset:.75},{transform:kijk}],{duration:620})};
+ x.style.transform=kijk;if(!loopt||stil())return v.classList.add('rk-aangetikt');
+ const van=rechts?R.width-X+20:-X-m-20,n=Math.max(4,Math.min(9,Math.round(Math.abs(van)/(q.width*.8)))),F=[];for(let k=0;k<=n*2;k++){const p=k/(n*2);F.push({transform:'translate('+van*(1-p)+'px,'+(k%2?-m*.2:0)+'px) '+kijk+' rotate('+(k%2?-5:6)+'deg) scaleY('+(k%2?1.05:.94)+')',easing:k%2?'ease-in':'ease-out'})}F.at(-1).transform=kijk;
+ K.speel('dier');x.animate(F,{duration:n*190}).onfinish=()=>{tik();setTimeout(tik,2600)};
+}
 function opdracht(s,id,kopje,v,klaarF){
- let p=s.f?parse(s.f):parse('8/8/8/8/8/8/8/8 w - -'),kies=null,fout=0,hulp=0,af=false,tip=[],goed=[],laatst=[],gedaan=[],zetten=0,uit='',goedeKeuze=-1,wijs=1;const kant=p.c==='b'&&s.k==='zet'?'b':'w',begin=p,doelen=(s.d||[]).map(idx),r=ronde;
+ let p=s.f?parse(s.f):parse('8/8/8/8/8/8/8/8 w - -'),kies=null,fout=0,hulp=0,af=false,tip=[],goed=[],laatst=[],gedaan=[],zetten=0,uit='',goedeKeuze=-1,wijs=1,wijst=0;const kant=p.c==='b'&&s.k==='zet'?'b':'w',begin=p,doelen=(s.d||[]).map(idx),r=ronde;
  const magZien=()=>s.k==='veld'?doelen.slice(gedaan.length,gedaan.length+1):s.k==='pad'?doelen.filter(d=>!gedaan.includes(d)).slice(0,1):s.k==='zet'?[idx(s.a[0])]:[];
  const teken=(m=null)=>{
   if(r!==ronde)return;const doel=kies===null||af?[]:mogelijk().filter(m=>m.f===kies).map(m=>m.t),g=s.g||'ridder';
   el.innerHTML='<div class="rk-spel'+(s.k==='kies'&&!s.f?' zonder':'')+'">'+(s.k==='kies'&&!s.f?'':'<div class="rk-bord">'+bord(p,{kant,kies,doel,tip,goed,laatst,merk:s.k==='pad'?doelen.filter(d=>!gedaan.includes(d)):[],gedaan:s.k==='pad'||s.k==='veld'?gedaan:[]})+(af&&s.r?'<div class="rk-reeks" role="group">'+[['0','⏮',T.leeg],['-','◀',T.vorigezet],['+','▶',T.volgendezet],['9','⏭',T.laatste]].map(([d,i,t])=>'<button type="button" data-w="'+d+'" aria-label="'+t+'"'+((/[0-]/.test(d)?wijs<1:wijs>=s.r.length)?' disabled':'')+'>'+i+'</button>').join('')+'<span>'+wijs+' / '+s.r.length+'</span></div>':'')+'</div>')
-   +'<div class="rk-zij">'+'<a class="rk-terug" href="#'+terugDoel+'"><i aria-hidden="true">‹</i> '+T.terug+'</a>'+''+(RACE?raceBalk():meter(kopje,v))+(s.sp?'<h2 class="rk-spelnaam">'+esc(s.sp)+'</h2>':'')+praat(g,g==='ridder'?gezicht(af?(fout||hulp?'hulp':'goed'):fout||uit?'fout':'uitleg',id,fout):af?(fout||hulp?'hulp':'goed'):fout||uit?'fout':'uitleg',af?een_():uit||s.i||een2())+'<div class="rk-kader"><p class="rk-vraag">'+esc(KIND&&s.puzzel?T.neutraal:s.p)+'</p>'+(s.k==='zet'&&!af&&!KIND?'<p class="rk-klein">'+(p.c==='w'?T.wit:T.zwart)+'</p>':'')+(s.k==='pad'?'<p class="rk-klein">'+T.oefenvariant+'</p>':'')
+   +'<div class="rk-zij">'+'<a class="rk-terug" href="#'+terugDoel+'"><i aria-hidden="true">‹</i> '+T.terug+'</a>'+''+(RACE?raceBalk():meter(kopje,v))+(s.sp?'<h2 class="rk-spelnaam">'+esc(s.sp)+'</h2>':'')+(wijst&&!af?dierPraat():praat(g,g==='ridder'?gezicht(af?(fout||hulp?'hulp':'goed'):fout||uit?'fout':'uitleg',id,fout):af?(fout||hulp?'hulp':'goed'):fout?'fout':'uitleg',af?een_():uit||s.i||een2()))+'<div class="rk-kader"><p class="rk-vraag">'+esc(KIND&&s.puzzel?T.neutraal:s.p)+'</p>'+(s.k==='zet'&&!af&&!KIND?'<p class="rk-klein">'+(p.c==='w'?T.wit:T.zwart)+'</p>':'')+(s.k==='pad'?'<p class="rk-klein">'+T.oefenvariant+'</p>':'')
    +(s.k==='kies'?'<div class="rk-rij kolom">'+volg.map(i=>'<button type="button" class="rk-knop'+(af&&i===s.j?' juist':'')+(goedeKeuze===i&&i!==s.j?' mis':'')+'" data-c="'+i+'"'+(af?' disabled':'')+'>'+esc(s.c[i])+'</button>').join('')+'</div>':'')
    +'<p class="rk-uit" role="status" aria-live="polite">'+(af?'<strong>'+(fout||hulp?T.hulp:T.zelf)+'.</strong> '+esc(kort(s.w||'')):'')+'</p><div class="rk-rij">'+(af?KN('oV',T.volgende+' ›','hoofd'):(s.k==='pad'&&zetten?KN('oL',T.leeg):'')+KN('oT','💡 '+T.tip)+(S.mee&&S.rust>4&&!hulp&&!tip.length&&magZien().length?'<button type="button" class="rk-knop rk-dierhulp" id="oD"><img src="'+D.deel+'assets/rijk/bew/'+S.mee+'.webp" alt="">'+T.vb_vraag+'</button>':'')+(hulp||fout>1?KN('oO',T.oplossing):''))+'</div></div></div></div>';
   if(m){ikzet=color(p.b[m.t]||'')===kant?1:0;glij(m.f,m.t)}else if(s.k==='pad'){const e=p.b.map((c,i)=>c&&color(c)==='w'&&type(c)!=='K'?i:-1).filter(i=>i>=0);if(e.length===1)mannetje(e[0])}bind();
@@ -298,7 +309,7 @@ function opdracht(s,id,kopje,v,klaarF){
   /* Na de oplossing: met pijltjes de hele reeks naspelen. */
   el.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const d=b.dataset.w;wijs=d==='0'?0:d==='9'?s.r.length:Math.max(0,Math.min(s.r.length,wijs+(d==='+'?1:-1)));p=begin;laatst=[];let m=null;for(const z of s.r.slice(0,wijs)){m=legal(p).find(m=>code(m)===z);if(!m)break;p=play(p,m);laatst=[m.f,m.t]}goed=[];teken(d==='+'?m:null);el.querySelector('[data-w="'+d+'"]')?.focus({preventScroll:true})});
   const o=(i,f)=>{const b=$('#'+i);if(b)b.onclick=f};
-  o('oV',()=>klaarF(!fout&&!hulp));o('oT',()=>{hulp=1;uit=s.h||D.tipvast;tip=magZien();teken()});o('oD',()=>{S.rust=0;bewaar();uit=s.h||D.tipvast;tip=magZien();teken()});o('oL',()=>{p=begin;gedaan=[];zetten=0;laatst=[];kies=null;teken()});
+  o('oV',()=>klaarF(!fout&&!hulp));o('oT',()=>{hulp=1;uit=s.h||D.tipvast;tip=magZien();teken()});o('oD',()=>{S.rust=0;bewaar();tip=magZien();wijst=1;teken()});if(wijst&&!af&&tip.length){dierWijst(tip[0],wijst===1);wijst=2}else wijst=0;o('oL',()=>{p=begin;gedaan=[];zetten=0;laatst=[];kies=null;teken()});
   o('oO',()=>{hulp=1;fout=Math.max(1,fout);if(s.k==='zet'){const m=legal(p).find(m=>code(m)===(s.r?.[0]||s.a[0]));kies=null;p=play(p,m);laatst=[m.f,m.t];return raak(m)}if(s.k==='kies'||s.k==='veld'){goed=doelen;return raak()}
    p=begin;gedaan=[];zetten=0;const weg=route(begin,doelen,s.m);const doe=()=>{const m=weg.shift();if(!m||af)return;zet(m);if(!af)na(doe,520)};teken();na(doe,350)});
  };teken();
@@ -343,11 +354,11 @@ function duel(g){
   if(e)el.querySelector('#uV').focus({preventScroll:true});
  };
  const klink=(v,m,q)=>{slag=inCheck(q)?2:v.b[m.t]||m.ep?1:0;const e=uitslag([...P.fens,fen4(q)],d.doel);if(e)setTimeout(()=>K.speel(e.u==='w'?'win':e.u==='v'?'verlies':'goed'),420)};
- const speel=m=>{const v=parse(P.fens.at(-1)),s=play(v,m);klink(v,m,s);P.fens.push(fen4(s));laatst=[m.f,m.t];kies=null;tip=[];bewaar();if(!uitslag(P.fens,d.doel))bezig=true;teken(m);if(bezig)antwoord()};
- const antwoord=async()=>{bezig=true;const s=parse(P.fens.at(-1)),t0=Date.now(),m=await denk(s,k);await new Promise(f=>setTimeout(f,Math.max(0,550-(Date.now()-t0))));if(r!==ronde||S.nu?.pot!==P)return;const pak=s.b[m.t],q=play(s,m);klink(s,m,q);P.fens.push(fen4(q));laatst=[m.f,m.t];bezig=false;bewaar();const b=balans(q);if(pak||inCheck(q)||P.fens.length%8===1){zeg=een(D.roep[b>=3?'sip':b<=-3?'blij':'gelijk']);mood=b>=3?'schrik':b<=-3?'blij':'stoer'}teken(m)};
+ const speel=m=>{const v=parse(P.fens.at(-1)),s=play(v,m);klink(v,m,s);P.fens.push(fen4(s));laatst=[m.f,m.t];kies=null;tip=[];bewaar();if(!uitslag(P.fens,d.doel))bezig=true;teken(m);vecht(v,m);if(bezig)antwoord()};
+ const antwoord=async()=>{bezig=true;const s=parse(P.fens.at(-1)),t0=Date.now(),m=await denk(s,k);await new Promise(f=>setTimeout(f,Math.max(0,550-(Date.now()-t0))));await gevechtKlaar();if(r!==ronde||S.nu?.pot!==P)return;const pak=s.b[m.t],q=play(s,m);klink(s,m,q);P.fens.push(fen4(q));laatst=[m.f,m.t];bezig=false;bewaar();const b=balans(q);if(pak||inCheck(q)||P.fens.length%8===1){zeg=een(D.roep[b>=3?'sip':b<=-3?'blij':'gelijk']);mood=b>=3?'schrik':b<=-3?'blij':'stoer'}teken(m);vecht(s,m)};
  const af=e=>{const x=S.geb[g.id],f=P.fens.at(-1),z=P.fens.length>>1;schrijf(e.u==='w'?'win':e.u==='r'?'remise':'verlies',{r:g.id,f,z});n.keer=(n.keer||0)+1;
   stelBij('duel',e.u==='w'?P.h?0:.7:e.u==='r'?-.4:-1.2,-4,3);if(e.u==='w'){x.w=1;n.hulp=P.h?1:0;if(!P.h)reliken('zonderhulp');if(x.v)reliken('revanche');if(g.id==='black-tower')schrijf('einde')}else{x.v=1;if(e.u==='r')reliken('remise')}reliken();fase(e.u==='w'?'win':e.u==='r'?'remise':'verlies')};
- teken();if(parse(P.fens.at(-1)).c==='b'&&!uitslag(P.fens,d.doel)){bezig=true;teken();antwoord()}
+ vooraf(D.map+'duel/');teken();if(parse(P.fens.at(-1)).c==='b'&&!uitslag(P.fens,d.doel)){bezig=true;teken();antwoord()}
 }
 /* ---- beloning ---- */
 function loon(gewonnen,na=0){const n=S.nu,g=geb(n.r),x=S.geb[g.id];if(!na&&g.id==='dragon-mountain'&&S.draak<3){n.g=gewonnen;n.f='draak';delete n.pot;bewaar();toon();return scrollTo(0,0)}if(x.st==='klaar'){n.f='loon';reliken('terug')}else{x.st='klaar';x.t=Date.now();n.f='loon';schrijf(gewonnen?'gebied':'gebied2',{r:g.id});reliken()}n.g=gewonnen;delete n.pot;bewaar();feestje=true;toon();scrollTo(0,0)}
@@ -423,7 +434,7 @@ function bordspel(id,n,{intro=null,meter:mt=null,klaar}){
 }
 /* ================= HET MYSTERIE ================= */
 /* Negen sporen, acht verdachten. De speler streept zelf weg; het spel verraadt nooit wie er nog over is. */
-const naamM=k=>k===D.mys.dader?T.mys_steen:naam(k),kopM=k=>k===D.mys.dader?'<span class="rk-steen"><img src="'+D.deel+'assets/rijk/gezicht-isabeau.webp" alt=""></span>':kop(k);
+const naamM=k=>k===D.mys.dader?T.mys_steen:naam(k),kopM=k=>k===D.mys.dader?'<span class="rk-steen"><img src="'+D.map+'gezicht-steen.webp" alt=""></span>':kop(k);
 const vindSpoor=r=>{if(!D.mys.spoor.some(x=>x.r===r)||S.spoor.includes(r))return;S.spoor.push(r);opgelost('detect','spoor:'+r,true)};
 /* Het onderzoeksbord: bovenaan acht even grote portretten, eronder negen briefjes. Elke gevonden aanwijzing geeft één kans om iemand te beschuldigen; je hoeft dus niet alles uit te spelen. */
 let verdacht='';
@@ -446,7 +457,7 @@ function mysterie(id){
 let WERELD=null,Wbezig=null,hier='';
 const spreker=s=>s.k==='zeg'?s.r[0][0]:s.g||'ridder';
 function doelVan(id){const n=S.nu,L=D.level[id],g=geb(id);if(n?.r!==id||n.f==='loon')return null;const l=stappen(g);if(n.f==='stap'&&n.i<l.length){const w=spreker(l[n.i]),h=hoofdstuk(l).filter(i=>i<=n.i).length-1;return {g:w,f:D.figuur[w],plek:L.post[h%L.post.length]}}return {g:g.gast,f:D.figuur[g.gast],plek:L.poort,duel:1}}
-const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=c0dc0e06').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
+const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=6c2de85d').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
   kistOpen:i=>S.schat.includes(i),klank:n=>K.speel(n),plek:(x,y)=>{K.speel('stap');S.plek={r:hier,x,y};if(!wereld.t)wereld.t=setTimeout(()=>{wereld.t=0;bewaar()},900)},dichtbij:q=>knopHUD(q),doe:q=>doe(q),waar:LB.waar}})))};
 async function wereld(id){
  id=geb(id)?.id||S.nu?.r||S.plek?.r;if(!id||!open(id))return ga('kaart');if(!S.loop&&S.nu?.r===id)return ga('verhaal');
@@ -506,7 +517,7 @@ const BEURTROL=['kluis','puzzel','geheugen','weeg','puzzel','memo','vlieg','puzz
 const spelWin=f=>{const nieuw=!S.spel.includes(f);if(nieuw){S.spel.push(f);if(!S.ken.includes(f))S.ken.push(f);bewaar()}return nieuw};
 function spelVenster(k,w){
  const o=document.createElement('div'),vorig=document.activeElement;let gewonnen=0;o.className='rk-spelvenster';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label',D.spel.n[k]);
- o.innerHTML='<div class="rk-svtop"><button type="button" class="rk-terug"><i aria-hidden="true">‹</i> '+T.terug+'</button><img src="'+D.deel+'assets/rijk/bew/'+w.f+'.webp" alt=""><strong>'+esc(w.n)+'</strong></div><iframe title="'+esc(D.spel.n[k])+'" src="'+D.spel.url+'?rijk=1#'+k+'"></iframe>';
+ o.innerHTML='<div class="rk-svtop"><button type="button" class="rk-terug"><i aria-hidden="true">‹</i> '+T.terug+'</button><img src="'+D.deel+'assets/rijk/bew/'+w.f+'.webp" alt=""><strong>'+esc(w.n)+'</strong></div><iframe title="'+esc(D.spel.n[k])+'" src="'+D.spel.url+'?rijk=1#'+k+(KIND&&/^(vlieg|invasie)$/.test(k)?'-k':'')+'"></iframe>';
  const hoor=e=>{if(e.origin!==location.origin||e.source!==o.querySelector('iframe').contentWindow||!e.data?.rijkspel)return;if(e.data.goed&&!gewonnen){gewonnen=1;K.speel('win');const n=spelWin(w.f);if(n)feest();o.querySelector('strong').textContent=w.n+' ⭐ '+T.sp_ster}},weg=()=>{removeEventListener('message',hoor);removeEventListener('hashchange',weg);removeEventListener('keydown',toets);o.remove();K.sfeer(hier);const h=$('#hudOnder');if(h){h.innerHTML='';knopHUD(nabij)}vorig?.isConnected&&vorig.focus({preventScroll:true})},toets=e=>{if(e.key==='Escape')weg()};
  addEventListener('message',hoor);addEventListener('hashchange',weg);addEventListener('keydown',toets);o.querySelector('.rk-terug').onclick=weg;K.sfeer('');document.body.append(o);o.querySelector('iframe').onload=e=>e.target.contentWindow.focus();
 }

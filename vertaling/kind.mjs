@@ -1,4 +1,4 @@
-/* De kindversie tijdens een partij: heel korte zinnetjes. Volgorde: gevaar | kans | schaak | lof | wacht | feest | kies | nog eens | jouw beurt | jouw kracht */
+/* De kindversie tijdens een partij: heel korte zinnetjes. Volgorde: gevaar | kans | schaak | lof | wacht | feest | kies | nog eens | jouw beurt | jouw kracht | meer uitleg */
 export const KIND={
 "nl": [
 "Kijk uit: {stuk}!",
@@ -10,7 +10,8 @@ export const KIND={
 "Tik op iemand en speel!",
 "Nog eens!",
 "Jij bent!",
-"Jouw kracht"
+"Jouw kracht",
+"Meer uitleg"
 ],
 "en": [
 "Watch out: {stuk}!",
@@ -22,7 +23,8 @@ export const KIND={
 "Tap someone and play!",
 "Again!",
 "Your turn!",
-"Your power"
+"Your power",
+"More coaching"
 ],
 "es": [
 "¡Cuidado: {stuk}!",
@@ -34,7 +36,8 @@ export const KIND={
 "¡Toca a alguien y juega!",
 "¡Otra vez!",
 "¡Te toca!",
-"Tu fuerza"
+"Tu fuerza",
+"Más ayuda del maestro"
 ],
 "fr": [
 "Attention : {stuk} !",
@@ -46,7 +49,8 @@ export const KIND={
 "Touche quelqu’un et joue !",
 "Encore !",
 "À toi !",
-"Ta force"
+"Ta force",
+"Plus d’explications"
 ],
 "de": [
 "Achtung: {stuk}!",
@@ -58,7 +62,8 @@ export const KIND={
 "Tippe jemanden an und spiel!",
 "Noch mal!",
 "Du bist dran!",
-"Deine Kraft"
+"Deine Kraft",
+"Mehr Erklärung"
 ],
 "pt": [
 "Cuidado: {stuk}!",
@@ -70,7 +75,8 @@ export const KIND={
 "Toque em alguém e jogue!",
 "De novo!",
 "Sua vez!",
-"Sua força"
+"Sua força",
+"Mais explicações"
 ],
 "tr": [
 "Dikkat: {stuk}!",
@@ -82,7 +88,8 @@ export const KIND={
 "Birine dokun ve oyna!",
 "Bir daha!",
 "Sıra sende!",
-"Gücün"
+"Gücün",
+"Daha çok açıklama"
 ],
 "ar": [
 "انتبه: {stuk}!",
@@ -94,7 +101,8 @@ export const KIND={
 "المس أحدهم والعب!",
 "مرة أخرى!",
 "دورك!",
-"قوتك"
+"قوتك",
+"شرح أكثر"
 ],
 "sw": [
 "Angalia: {stuk}!",
@@ -106,7 +114,8 @@ export const KIND={
 "Mguse mmoja ucheze!",
 "Tena!",
 "Zamu yako!",
-"Nguvu yako"
+"Nguvu yako",
+"Maelezo zaidi"
 ],
 "zh": [
 "小心：{stuk}！",
@@ -118,7 +127,8 @@ export const KIND={
 "点一个对手，开始玩！",
 "再来一局！",
 "轮到你了！",
-"你的战力"
+"你的战力",
+"更多讲解"
 ],
 "yue": [
 "小心：{stuk}！",
@@ -130,7 +140,8 @@ export const KIND={
 "撳一個對手就玩得！",
 "再嚟一盤！",
 "到你喇！",
-"你嘅戰力"
+"你嘅戰力",
+"多啲講解"
 ],
 "hi": [
 "ध्यान दो: {stuk}!",
@@ -142,7 +153,8 @@ export const KIND={
 "किसी को छुओ और खेलो!",
 "फिर से!",
 "तुम्हारी बारी!",
-"तुम्हारी ताक़त"
+"तुम्हारी ताक़त",
+"ज़्यादा समझाओ"
 ],
 "mr": [
 "सांभाळ: {stuk}!",
@@ -154,7 +166,8 @@ export const KIND={
 "कुणालाही टच कर आणि खेळ!",
 "पुन्हा एकदा!",
 "तुझी पाळी!",
-"तुझी ताकद"
+"तुझी ताकद",
+"जास्त समजावून सांग"
 ],
 "bn": [
 "সাবধান: {stuk}!",
@@ -166,7 +179,8 @@ export const KIND={
 "কাউকে ছুঁয়ে খেলা শুরু করো!",
 "আবার!",
 "তোমার পালা!",
-"তোমার শক্তি"
+"তোমার শক্তি",
+"আরও ব্যাখ্যা"
 ],
 "ta": [
 "கவனம்: {stuk}!",
@@ -178,7 +192,8 @@ export const KIND={
 "யாரையாவது தொட்டு விளையாடு!",
 "மறுபடியும்!",
 "உன் முறை!",
-"உன் பலம்"
+"உன் பலம்",
+"கூடுதல் விளக்கம்"
 ],
 "te": [
 "జాగ్రత్త: {stuk}!",
@@ -190,7 +205,8 @@ export const KIND={
 "ఎవరినైనా తాకి ఆడు!",
 "మళ్లీ!",
 "నీ వంతు!",
-"నీ బలం"
+"నీ బలం",
+"మరింత వివరణ"
 ]
 };
 KIND.in=KIND.en;KIND.latam=KIND.es;

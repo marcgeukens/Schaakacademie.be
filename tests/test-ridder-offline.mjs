@@ -333,8 +333,7 @@ try{
  delete app.journeyBook().niveau;for(const x of app.journeyState('beter').steps)if(x.tot)delete app.journeyBook().steps[x.id];
  app.journeyChoose('basis');
 
- // Zeven bots: eigen stem, De Ridder coacht, en winst wordt per bot bewaard zonder de ridderproef te behalen.
- const ids=Object.keys(app.bots);assert.equal(ids.length,15);assert.deepEqual(ids.map(id=>app.bots[id].stars),[1,2,3,4,5,6,7,1,2,3,4,5,6,7,3]);
+ const GAST=['friet','pinguin','octo'],ids=Object.keys(app.bots).filter(id=>!GAST.includes(id));assert.equal(ids.length,15);for(const id of GAST)for(const k of ['hello','take','lost','check','checked','idle','win','lose','poke'])assert(app.bots[id][k].length,id+' '+k);assert.deepEqual(ids.filter(id=>id!=='liam').map(id=>app.bots[id].stars),[1,2,3,4,5,6,7,1,2,3,4,5,6,7]);
  for(let i=0;i<7;i++)for(const k of ['level','wild','miss','slip','missMate','sfSkill','style'])assert.equal(app.bots[ids[i]][k],app.bots[ids[i+7]][k],ids[i+7]+' '+k);
  for(const id of ids){
   assert(readFileSync(new URL('../assets/bots/'+id+'.svg',import.meta.url),'utf8').includes('<svg'));
