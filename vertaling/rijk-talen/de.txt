@@ -1029,3 +1029,71 @@
 1027|Erwischt. Jede Nacht bin ich zum Turm gerutscht, um alles weiterzusagen. Daher die Kratzer im Boden.
 1028|Schade. Sie war meine beste Spionin. Sie hat nie zu viel geredet.
 1029|Ab jetzt steht sie im Garten. Dort kann sie nur noch die Amseln belauschen. Rätsel gelöst!
+1030|Du bewegst dich noch! Zum Glück. Seit das Brett zerbrach, wird das Reich jede Nacht ein bisschen mehr zu Stein.
+1031|Die Karte kommt gerade recht. Zehn Scherben, zehn Gebiete. Und die letzte hat der Schwarze Ritter selbst.
+1032|Die erste Scherbe! Und sieh dir den Thronsaal an: Der Stein weicht zurück. Es funktioniert.
+1035|Das weiße Pferd hat unsere Scherbe! Durch diesen Wald führen viele Wege. Ich schlage vor, wir schreiben sie erst alle auf.
+1036|Das weiße Pferd gibt dir die Scherbe. Es suchte nur jemanden, der mithalten kann.
+1037|Er kennt jede Handschrift im Reich. Löse seine Rätsel, dann verrät er, wer das eingeritzt hat.
+1038|Der Meister betrachtet die Kratzer auf der Scherbe. Er sagt nur ein Wort: einsam.
+1039|Alle Briefe sind herausgefischt. Sie sind vom Schwarzen Ritter, und in jedem steht dasselbe: „Möchte jemand spielen?“
+1040|Hier lernte einst ein Junge Schach. Nach einer Woche schlug er beide Könige. Danach wollte niemand mehr mit ihm spielen.
+1041|Dieser Junge … war der Schwarze Ritter.
+1042|Die beiden Könige stehen auf, zum ersten Mal seit Jahren. „Sag ihm, dass es uns leidtut“, sagen sie.
+1043|Du hast es geschafft. So lange hat sich noch nie jemand mit mir beschäftigt.
+1044|Gib uns die letzte Scherbe. Das ganze Reich wird zu Stein.
+1045|Dann gewinn sie. Erst vier Tore, dann ich. Eine ganze Partie. Nicht weglaufen, versprochen?
+1046|Das Königliche Schachbrett liegt in Stücken. Am Tisch ist ein Stuhl leer. Niemand will sagen, wem er gehörte.
+1047|Jeden Tag trug der Bote Briefe aus dem Schwarzen Turm aus. Heute liegen sie alle im Schlamm.
+1048|Zwei alte Könige spielten einst mit einem Jungen, der immer gewann. Seitdem rühren sie keine Figur mehr an.
+1049|Oben im Turm steht ein Brett bereit. Zwei Stühle. Einer davon ist für dich.
+1050|Neben der Scherbe führt eine Spur aus schwarzem Sand geradewegs zum Fluss.
+1051|Die Wache sah ein weißes Pferd mit etwas Glänzendem im Maul. Es lief in den Wald.
+1052|In die Scherbe ist etwas eingeritzt. Ein Mann kennt jede Handschrift: der alte Meister.
+1053|Der Meister sah ihn zuletzt auf dem Ball der Königin. Er stand allein in einer Ecke.
+1054|Der Drache blickt hinunter. Im Moor ruft jemand um Hilfe, zwischen Hunderten von Briefen.
+1055|Jeder Brief nennt denselben Ort: das Tal, in dem er als Kind Schach lernte.
+1056|Mach das Brett ganz, bevor alles Stein ist
+1057|Ein Brief mit schwarzem Siegel
+1058|Drei Scherben. Das hat noch niemand geschafft. Gib sie zurück! Wenn ich nicht mitspielen darf, spielt keiner.
+1059|Schon sechs. Du läufst nicht weg, wenn es schwer wird. Das bin ich nicht gewohnt.
+1060|Komm ruhig herauf. Ich habe das Brett aufgestellt. Für zwei.
+1061|„Du bist der erste Mensch, der sitzen blieb“, sagt er. „Mehr wollte ich nie.“
+1062|Die letzte Scherbe fällt an ihren Platz.
+1063|Feld für Feld bekommt das Reich seine Farben zurück.
+1064|Am großen Tisch ist kein Stuhl mehr leer.
+1065|Und jeden Abend fragt jemand: „Willst du spielen?“
+1066|Das Reich lebt wieder
+1067|Aufträge
+1068|Hauptauftrag
+1069|Nebenaufträge
+1070|Bring mich hin
+1071|Jemand verrät dem Schwarzen Ritter alles. Wer?
+1072|Tierfreunde
+1073|Sechs Tiere suchen einen Freund. Löse ihre Rätsel.
+1074|Der leere Saal
+1075|Hilf den Bewohnern. Ihre Geschenke füllen dein Schloss.
+1076|Am schnellsten im Reich
+1077|Sechs Herausforderer halten sich für schneller als dich.
+1078|Das verlorene Tagebuch
+1079|In jedem Gebiet steht eine Truhe mit einer Seite. Wem gehört sie?
+1080|Meister des Reichs
+1081|Jeder Bewohner kennt ein Spiel oder ein Rätsel. Besiege sie alle.
+1082|Rucksack
+1083|Lupe
+1084|Zeigt die richtige Figur. Zählt nicht als Tipp.
+1085|Schild
+1086|Löscht deinen Fehler, als wäre nichts gewesen.
+1087|Nimm im Duell einen Zug zurück oder gewinne Zeit im Rennen.
+1088|Für deinen Rucksack:
+1089|Dein Schild hat den Fehler abgefangen. Versuch es noch mal!
+1090|In 3D spielen
+1091|Es war einmal ein Reich aus vierundsechzig Feldern. Streit löste man dort auf dem Königlichen Schachbrett.
+1092|So herrschte immer Frieden.
+1093|Einer durfte nie mitmachen: der Schwarze Ritter. Er gewann immer, also spielte niemand mehr mit ihm.
+1094|Eines Nachts zerschlug er das Brett in zehn Scherben.
+1095|Der Schlag weckte sogar den Drachen.
+1096|Seitdem wird das Reich jede Nacht ein bisschen mehr zu Stein.
+1097|Finde die zehn Scherben. Mach das Brett ganz. Du bist am Zug.
+1098|Hierher reisen
+1099|Hineingehen

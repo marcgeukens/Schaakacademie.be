@@ -1029,3 +1029,71 @@
 1027|Me has pillado. Cada noche me deslizaba hasta la torre para contarlo todo. De ahí los arañazos del suelo.
 1028|Lástima. Era mi mejor espía. Nunca hablaba de más.
 1029|Desde ahora estará en el jardín. Allí solo podrá espiar a los mirlos. ¡Misterio resuelto!
+1030|¡Tú aún te mueves! Menos mal. Desde que se rompió el tablero, el reino se vuelve cada noche un poco más de piedra.
+1031|Ese mapa nos viene bien. Diez fragmentos, diez regiones. Y el último lo tiene el propio Caballero Negro.
+1032|¡El primer fragmento! Y mira la sala del trono: la piedra retrocede. Funciona.
+1035|¡Ese caballo blanco tiene nuestro fragmento! Por este bosque pasan muchos caminos. Propongo que primero los anotemos todos.
+1036|El caballo blanco te da el fragmento. Solo buscaba a alguien que pudiera seguirle el paso.
+1037|Conoce todas las letras del reino. Resuelve sus acertijos y nos dirá quién grabó esto.
+1038|El maestro mira los arañazos del fragmento. Solo dice una palabra: solo.
+1039|Ya hemos pescado todas las cartas. Son del Caballero Negro y en todas pone lo mismo: «¿Alguien quiere jugar?»
+1040|Aquí aprendió a jugar un niño. En una semana ganó a los dos reyes. Después nadie quiso jugar más con él.
+1041|Ese niño… era el Caballero Negro.
+1042|Los dos reyes se levantan por primera vez en años. «Dile que lo sentimos», dicen.
+1043|Has llegado. Nadie me había dedicado nunca tanto tiempo.
+1044|Danos el último fragmento. Todo el reino se está volviendo de piedra.
+1045|Pues gánalo. Primero cuatro puertas, luego yo. Una partida entera. Sin escapar, ¿prometido?
+1046|El Tablero Real está hecho pedazos. En la mesa hay una silla vacía. Nadie quiere decir de quién era.
+1047|Cada día el mensajero repartía cartas de la Torre Negra. Hoy están todas en el barro.
+1048|Dos viejos reyes jugaron una vez con un niño que siempre ganaba. Desde entonces no mueven ni una pieza.
+1049|En lo alto de la torre hay un tablero preparado. Dos sillas. Una es para ti.
+1050|Junto al fragmento hay un rastro de arena negra. Va directo al río.
+1051|El guardia vio un caballo blanco con algo brillante en la boca. Entró corriendo en el bosque.
+1052|Hay algo grabado en el fragmento. Un hombre conoce todas las letras: el viejo maestro.
+1053|El maestro lo vio por última vez en el baile de la reina. Estaba solo, en un rincón.
+1054|El dragón mira hacia abajo. En el pantano alguien pide ayuda entre cientos de cartas.
+1055|Todas las cartas nombran el mismo lugar: el valle donde aprendió a jugar de niño.
+1056|Recompón el tablero antes de que todo sea piedra
+1057|Una carta con un sello negro
+1058|Tres fragmentos. Nadie lo había logrado. ¡Devuélvelos! Si yo no puedo jugar, no juega nadie.
+1059|Ya van seis. No te vas cuando se pone difícil. No estoy acostumbrado a eso.
+1060|Sube. He preparado el tablero. Para dos.
+1061|«Eres la primera persona que se quedó», dice. «Nunca quise nada más.»
+1062|El último fragmento encaja en su sitio.
+1063|Casilla a casilla, el reino recupera sus colores.
+1064|En la gran mesa ya no queda ninguna silla vacía.
+1065|Y cada noche alguien pregunta: «¿Quieres jugar?»
+1066|El reino vuelve a vivir
+1067|Misiones
+1068|Misión principal
+1069|Misiones secundarias
+1070|Llévame allí
+1071|Alguien se lo cuenta todo al Caballero Negro. ¿Quién?
+1072|Amigos animales
+1073|Seis animales buscan un amigo. Resuelve sus acertijos.
+1074|La sala vacía
+1075|Ayuda a los habitantes. Sus regalos llenarán tu castillo.
+1076|Lo más rápido del reino
+1077|Seis retadores creen que son más rápidos que tú.
+1078|El diario perdido
+1079|En cada región hay un cofre con una página. ¿De quién es?
+1080|Campeonato del reino
+1081|Cada habitante conoce un juego o un problema. Gánales a todos.
+1082|Mochila
+1083|Lupa
+1084|Muestra la pieza correcta. No cuenta como pista.
+1085|Escudo
+1086|Borra tu error, como si nada hubiera pasado.
+1087|Deshaz una jugada en un duelo o gana tiempo en una carrera.
+1088|Para tu mochila:
+1089|Tu escudo paró el error. ¡Inténtalo otra vez!
+1090|Jugar en 3D
+1091|Había una vez un reino de sesenta y cuatro casillas. Las peleas se resolvían en el Tablero Real.
+1092|Por eso siempre había paz.
+1093|A un hombre nunca lo dejaban jugar: el Caballero Negro. Siempre ganaba, así que ya nadie jugaba con él.
+1094|Una noche rompió el tablero en diez fragmentos.
+1095|El golpe despertó hasta al dragón.
+1096|Desde entonces, el reino se vuelve cada noche un poco más de piedra.
+1097|Encuentra los diez fragmentos. Recompón el tablero. Te toca.
+1098|Viajar aquí
+1099|Entrar

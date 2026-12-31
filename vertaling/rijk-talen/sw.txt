@@ -1029,3 +1029,71 @@
 1027|Nimekamatwa. Kila usiku niliteleza hadi mnarani kupeleka habari zote. Ndiyo maana sakafu ina mikwaruzo.
 1028|Pole. Alikuwa jasusi wangu bora. Hakuwahi kuongea sana.
 1029|Kuanzia sasa atakaa bustanini. Huko ataweza kuwasikiliza ndege tu. Fumbo limetatuliwa!
+1030|Wewe bado unasogea! Afadhali. Tangu ubao uvunjike, ufalme unageuka jiwe zaidi kidogo kila usiku.
+1031|Ramani hiyo itatufaa. Vipande kumi, maeneo kumi. Na cha mwisho anacho Shujaa Mweusi mwenyewe.
+1032|Kipande cha kwanza! Na tazama chumba cha enzi: jiwe linarudi nyuma. Inafanya kazi.
+1035|Farasi yule mweupe ana kipande chetu! Njia nyingi zinapita msituni humu. Napendekeza tuziandike zote kwanza.
+1036|Farasi mweupe anakupa kipande. Alikuwa anamtafuta tu mtu anayeweza kumfuata.
+1037|Anajua kila mwandiko katika ufalme. Tegua mafumbo yake, naye atatuambia nani alichora hivi.
+1038|Mwalimu anatazama mikwaruzo kwenye kipande. Anasema neno moja tu: mpweke.
+1039|Barua zote zimeopolewa. Zinatoka kwa Shujaa Mweusi, na zote zinasema jambo lile lile: “Kuna anayetaka kucheza?”
+1040|Hapa mvulana mmoja alijifunza chesi. Baada ya wiki moja aliwashinda wafalme wote wawili. Kisha hakuna aliyetaka kucheza naye.
+1041|Mvulana huyo… alikuwa Shujaa Mweusi.
+1042|Wafalme wawili wanasimama kwa mara ya kwanza baada ya miaka. “Mwambie tunasikitika,” wanasema.
+1043|Umefika. Hakuna aliyewahi kunijali kwa muda mrefu hivi.
+1044|Tupe kipande cha mwisho. Ufalme wote unageuka jiwe.
+1045|Basi kishinde. Kwanza milango minne, kisha mimi. Mchezo mzima. Hakuna kukimbia, ahadi?
+1046|Ubao wa Kifalme umevunjika vipande. Kiti kimoja mezani ni kitupu. Hakuna anayetaka kusema kilikuwa cha nani.
+1047|Kila siku mjumbe alipeleka barua kutoka Mnara Mweusi. Leo zote ziko matopeni.
+1048|Wafalme wawili wazee walicheza na mvulana aliyeshinda daima. Tangu hapo hawajasogeza kete.
+1049|Juu ya mnara kuna ubao tayari. Viti viwili. Kimoja ni chako.
+1050|Kando ya kipande kuna alama za mchanga mweusi. Zinaelekea moja kwa moja mtoni.
+1051|Mlinzi alimwona farasi mweupe mwenye kitu king’aacho mdomoni. Alikimbilia msituni.
+1052|Kuna kitu kimechorwa kwenye kipande. Mtu mmoja anajua kila mwandiko: mwalimu mzee.
+1053|Mwalimu alimwona mara ya mwisho kwenye dansi ya malkia. Alisimama peke yake pembeni.
+1054|Joka linatazama chini. Mtu anaomba msaada kwenye kinamasi, kati ya mamia ya barua.
+1055|Kila barua inataja mahali pale pale: bonde alikojifunza chesi akiwa mtoto.
+1056|Tengeneza ubao kabla kila kitu hakijawa jiwe
+1057|Barua yenye muhuri mweusi
+1058|Vipande vitatu. Hakuna aliyewahi kufanikiwa. Virudishe! Nisipocheza mimi, hachezi mtu.
+1059|Sita tayari. Hukimbii mambo yanapokuwa magumu. Sijazoea hilo.
+1060|Panda juu. Nimeandaa ubao. Wa watu wawili.
+1061|“Wewe ni wa kwanza kubaki,” anasema. “Sikuwahi kutaka zaidi ya hilo.”
+1062|Kipande cha mwisho kinaingia mahali pake.
+1063|Mraba kwa mraba, ufalme unarudishiwa rangi zake.
+1064|Kwenye meza kubwa hakuna kiti kitupu tena.
+1065|Na kila jioni mtu huuliza: “Unataka kucheza?”
+1066|Ufalme uko hai tena
+1067|Kazi
+1068|Kazi kuu
+1069|Kazi za ziada
+1070|Nipeleke huko
+1071|Mtu anamwambia Shujaa Mweusi kila kitu. Nani?
+1072|Marafiki wanyama
+1073|Wanyama sita wanatafuta rafiki. Tegua mafumbo yao.
+1074|Ukumbi mtupu
+1075|Wasaidie wakazi. Zawadi zao zitajaza ngome yako.
+1076|Mwenye kasi zaidi
+1077|Washindani sita wanadhani wana kasi kuliko wewe.
+1078|Shajara iliyopotea
+1079|Kila eneo lina sanduku lenye ukurasa. Ni wa nani?
+1080|Bingwa wa ufalme
+1081|Kila mkazi anajua mchezo au fumbo. Washinde wote.
+1082|Mkoba
+1083|Kioo cha kukuza
+1084|Huonyesha kete sahihi. Hakihesabiwi kama dokezo.
+1085|Ngao
+1086|Hufuta kosa lako, kana kwamba hakuna kilichotokea.
+1087|Rudisha mwendo kwenye pambano, au pata muda kwenye mbio.
+1088|Kwa mkoba wako:
+1089|Ngao yako imezuia kosa. Jaribu tena!
+1090|Cheza kwa 3D
+1091|Hapo zamani palikuwa na ufalme wa miraba sitini na minne. Ugomvi uliamuliwa kwenye Ubao wa Kifalme.
+1092|Hivyo kulikuwa na amani daima.
+1093|Mtu mmoja hakuruhusiwa kucheza: Shujaa Mweusi. Alishinda daima, hivyo hakuna aliyecheza naye tena.
+1094|Usiku mmoja aliuvunja ubao vipande kumi.
+1095|Kishindo hicho kiliamsha hata joka.
+1096|Tangu hapo, ufalme unageuka jiwe zaidi kidogo kila usiku.
+1097|Tafuta vipande kumi. Tengeneza ubao. Ni zamu yako.
+1098|Safiri hapa
+1099|Ingia ndani

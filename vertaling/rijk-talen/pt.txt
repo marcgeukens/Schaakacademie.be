@@ -1029,3 +1029,71 @@
 1027|Fui descoberta. Toda noite eu deslizava até a torre para contar tudo. Daí os arranhões no chão.
 1028|Que pena. Era a minha melhor espiã. Nunca falava demais.
 1029|A partir de agora ela fica no jardim. Lá só pode espionar os melros. Mistério resolvido!
+1030|Você ainda se mexe! Que bom. Desde que o tabuleiro quebrou, o reino vira um pouco mais de pedra a cada noite.
+1031|Esse mapa vem a calhar. Dez cacos, dez regiões. E o último está com o próprio Cavaleiro Negro.
+1032|O primeiro caco! E olhe a sala do trono: a pedra está recuando. Funciona.
+1035|Aquele cavalo branco está com o nosso caco! Muitos caminhos cruzam esta floresta. Sugiro anotar todos primeiro.
+1036|O cavalo branco lhe dá o caco. Ele só procurava alguém que conseguisse acompanhá-lo.
+1037|Ele conhece todas as letras do reino. Resolva os enigmas dele e ele dirá quem riscou isto.
+1038|O mestre examina os riscos no caco. Diz apenas uma palavra: sozinho.
+1039|Todas as cartas foram pescadas. São do Cavaleiro Negro, e todas dizem a mesma coisa: “Alguém quer jogar?”
+1040|Aqui um menino aprendeu xadrez. Em uma semana venceu os dois reis. Depois disso, ninguém mais quis jogar com ele.
+1041|Aquele menino… era o Cavaleiro Negro.
+1042|Os dois reis se levantam pela primeira vez em anos. “Diga a ele que sentimos muito”, dizem.
+1043|Você chegou. Ninguém nunca passou tanto tempo comigo.
+1044|Entregue o último caco. O reino inteiro está virando pedra.
+1045|Então ganhe. Primeiro quatro portões, depois eu. Uma partida inteira. Sem fugir, promete?
+1046|O Tabuleiro Real está em pedaços. Há uma cadeira vazia à mesa. Ninguém quer dizer de quem era.
+1047|Todo dia o mensageiro levava cartas da Torre Negra. Hoje estão todas na lama.
+1048|Dois velhos reis jogavam com um menino que sempre vencia. Desde então não movem uma peça.
+1049|No alto da torre há um tabuleiro pronto. Duas cadeiras. Uma delas é para você.
+1050|Ao lado do caco há um rastro de areia preta. Ele vai direto para o rio.
+1051|O guarda viu um cavalo branco com algo brilhante na boca. Ele correu para a floresta.
+1052|Há algo riscado no caco. Um homem conhece todas as letras: o velho mestre.
+1053|O mestre o viu pela última vez no baile da rainha. Estava sozinho, num canto.
+1054|O dragão olha para baixo. No pântano alguém pede ajuda, no meio de centenas de cartas.
+1055|Todas as cartas falam do mesmo lugar: o vale onde ele aprendeu xadrez quando criança.
+1056|Refaça o tabuleiro antes que tudo vire pedra
+1057|Uma carta com um selo preto
+1058|Três cacos. Ninguém tinha conseguido. Devolva! Se eu não posso jogar, ninguém joga.
+1059|Já são seis. Você não foge quando fica difícil. Não estou acostumado com isso.
+1060|Pode subir. Eu arrumei o tabuleiro. Para dois.
+1061|“Você foi a primeira pessoa que ficou”, diz ele. “Eu nunca quis mais do que isso.”
+1062|O último caco se encaixa no lugar.
+1063|Casa por casa, o reino recupera suas cores.
+1064|Na grande mesa, nenhuma cadeira está mais vazia.
+1065|E toda noite alguém pergunta: “Quer jogar?”
+1066|O reino vive de novo
+1067|Missões
+1068|Missão principal
+1069|Missões secundárias
+1070|Leve-me até lá
+1071|Alguém conta tudo ao Cavaleiro Negro. Quem?
+1072|Amigos dos animais
+1073|Seis animais procuram um amigo. Resolva os enigmas deles.
+1074|O salão vazio
+1075|Ajude os moradores. Os presentes deles enchem o seu castelo.
+1076|O mais rápido do reino
+1077|Seis desafiantes acham que são mais rápidos do que você.
+1078|O diário perdido
+1079|Em cada região há um baú com uma página. De quem é?
+1080|Campeão do reino
+1081|Cada morador conhece um jogo ou um desafio. Vença todos.
+1082|Mochila
+1083|Lupa
+1084|Mostra a peça certa. Não conta como dica.
+1085|Escudo
+1086|Apaga o seu erro, como se nada tivesse acontecido.
+1087|Volte um lance num duelo ou ganhe tempo numa corrida.
+1088|Para a sua mochila:
+1089|Seu escudo segurou o erro. Tente de novo!
+1090|Jogar em 3D
+1091|Era uma vez um reino de sessenta e quatro casas. As brigas eram resolvidas no Tabuleiro Real.
+1092|Assim, sempre havia paz.
+1093|Um homem nunca podia participar: o Cavaleiro Negro. Ele sempre vencia, então ninguém mais jogava com ele.
+1094|Uma noite, ele quebrou o tabuleiro em dez cacos.
+1095|A pancada acordou até o dragão.
+1096|Desde então, o reino vira um pouco mais de pedra a cada noite.
+1097|Encontre os dez cacos. Refaça o tabuleiro. É a sua vez.
+1098|Viajar até aqui
+1099|Entrar

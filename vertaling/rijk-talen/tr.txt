@@ -1029,3 +1029,71 @@
 1027|Yakalandım. Her gece kuleye kayıp her şeyi anlatıyordum. Yerdeki çizikler oradan.
 1028|Yazık. En iyi casusumdu. Hiç fazla konuşmazdı.
 1029|Artık bahçede duracak. Orada yalnızca karatavukları dinleyebilir. Gizem çözüldü!
+1030|Sen hâlâ hareket ediyorsun! Neyse ki. Tahta kırıldığından beri krallık her gece biraz daha taşa dönüyor.
+1031|Bu harita işimize yarar. On parça, on bölge. Sonuncusu da Kara Şövalye’nin kendisinde.
+1032|İlk parça! Taht odasına bak: taş geri çekiliyor. İşe yarıyor.
+1035|Parçamız o beyaz atta! Bu ormandan pek çok yol geçer. Önce hepsini yazalım derim.
+1036|Beyaz at sana parçayı veriyor. Yalnızca ona yetişebilecek birini arıyormuş.
+1037|Krallıktaki her el yazısını tanır. Bilmecelerini çöz, bunu kimin kazıdığını söylesin.
+1038|Usta parçadaki çiziklere bakıyor. Tek bir kelime söylüyor: yalnız.
+1039|Bütün mektuplar çıkarıldı. Hepsi Kara Şövalye’den ve hepsinde aynı şey yazıyor: “Oynamak isteyen var mı?”
+1040|Burada bir çocuk satranç öğrendi. Bir haftada iki kralı da yendi. Sonra kimse onunla oynamak istemedi.
+1041|O çocuk… Kara Şövalye’ydi.
+1042|İki kral yıllar sonra ilk kez ayağa kalkıyor. “Ona üzgün olduğumuzu söyle” diyorlar.
+1043|Buraya ulaştın. Hiç kimse benimle bu kadar uzun uğraşmamıştı.
+1044|Bize son parçayı ver. Bütün krallık taşa dönüyor.
+1045|O zaman kazan. Önce dört kapı, sonra ben. Tam bir oyun. Kaçmak yok, söz mü?
+1046|Kraliyet Satranç Tahtası parçalanmış. Masada bir sandalye boş. Kimin olduğunu kimse söylemek istemiyor.
+1047|Ulak her gün Kara Kule’den mektup taşırdı. Bugün hepsi çamurda yatıyor.
+1048|İki yaşlı kral bir zamanlar hep kazanan bir çocukla oynardı. O günden beri tek taş oynatmadılar.
+1049|Kulenin tepesinde bir tahta hazır. İki sandalye. Biri senin için.
+1050|Parçanın yanında siyah kumdan bir iz var. Doğruca nehre gidiyor.
+1051|Nöbetçi, ağzında parlak bir şey olan beyaz bir at görmüş. Ormana koşmuş.
+1052|Parçaya bir şey kazınmış. Her el yazısını tanıyan biri var: yaşlı usta.
+1053|Usta onu son kez kraliçenin balosunda görmüş. Bir köşede tek başına duruyormuş.
+1054|Ejderha aşağı bakıyor. Bataklıkta, yüzlerce mektubun arasında biri yardım istiyor.
+1055|Her mektup aynı yeri anlatıyor: çocukken satranç öğrendiği vadiyi.
+1056|Her şey taş olmadan tahtayı onar
+1057|Siyah mühürlü bir mektup
+1058|Üç parça. Bunu kimse başaramamıştı. Geri ver! Ben oynayamıyorsam kimse oynamaz.
+1059|Şimdiden altı. Zorlaşınca kaçmıyorsun. Buna alışık değilim.
+1060|Yukarı gel. Tahtayı kurdum. İki kişilik.
+1061|“Yanımda kalan ilk kişi sensin” diyor. “Hiçbir zaman daha fazlasını istemedim.”
+1062|Son parça yerine oturuyor.
+1063|Krallık kare kare renklerine kavuşuyor.
+1064|Büyük masada artık boş sandalye yok.
+1065|Ve her akşam biri soruyor: “Oynamak ister misin?”
+1066|Krallık yeniden canlandı
+1067|Görevler
+1068|Ana görev
+1069|Yan görevler
+1070|Beni oraya götür
+1071|Biri Kara Şövalye’ye her şeyi anlatıyor. Kim?
+1072|Hayvan dostlar
+1073|Altı hayvan bir dost arıyor. Bilmecelerini çöz.
+1074|Boş salon
+1075|Halka yardım et. Hediyeleri kaleni doldurur.
+1076|Krallığın en hızlısı
+1077|Altı rakip senden hızlı olduğunu sanıyor.
+1078|Kayıp günlük
+1079|Her bölgede içinde bir sayfa olan bir sandık var. Kimin?
+1080|Krallığın şampiyonu
+1081|Herkesin bildiği bir oyun ya da bulmaca var. Hepsini yen.
+1082|Sırt çantası
+1083|Büyüteç
+1084|Doğru taşı gösterir. İpucu sayılmaz.
+1085|Kalkan
+1086|Hatanı siler, hiç olmamış gibi.
+1087|Düelloda bir hamleyi geri al ya da yarışta zaman kazan.
+1088|Çantana eklendi:
+1089|Kalkanın hatayı durdurdu. Tekrar dene!
+1090|3D oyna
+1091|Bir zamanlar altmış dört kareli bir krallık vardı. Kavgalar Kraliyet Satranç Tahtası’nda çözülürdü.
+1092|Böylece hep barış vardı.
+1093|Bir kişi hiç katılamazdı: Kara Şövalye. Hep kazandığı için artık kimse onunla oynamıyordu.
+1094|Bir gece tahtayı on parçaya ayırdı.
+1095|Bu darbe ejderhayı bile uyandırdı.
+1096|O günden beri krallık her gece biraz daha taşa dönüyor.
+1097|On parçayı bul. Tahtayı onar. Hamle sırası sende.
+1098|Buraya git
+1099|İçeri gir
