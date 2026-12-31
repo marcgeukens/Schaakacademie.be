@@ -1021,8 +1021,8 @@
 1019|Mguse mmoja.
 1020|Hana hatia
 1021|Mshukiwa tena
-1022|Kila kidokezo kinakupa nafasi moja ya kushutumu. Nafasi: N
-1023|Tafuta kidokezo kwanza, kisha unaweza kumshutumu mtu.
+1022|Kila vidokezo vitatu vinakupa nafasi moja ya kushtaki. Nafasi: N
+1023|Tafuta kwanza vidokezo vitatu, kisha unaweza kumshtaki mtu.
 1024|Si mimi!
 1025|Umegundua vizuri! Malkia wa jiwe ndiye Mnong’onaji. Yupo daima kwenye ukumbi wa dansi, anasikia kila kitu, na hakuna anayejali sanamu.
 1026|Kumbe ndiyo maana Shujaa Mweusi alijua siri zangu zote! Nilizisimulia kando yake kabisa.
@@ -1098,3 +1098,14 @@
 1098|Safiri hapa
 1099|Ingia ndani
 1100|Kanyaga duara la dhahabu na utakuwa kete hiyo.
+1101|Kesi mpya
+1102|Kitu kimeibiwa! Mmoja wa hawa wanne alikuwa mahali pa wizi. Nani?
+1103|Kila mmoja alikuwa mahali tofauti, saa tofauti. Gusa kisanduku ili kukifuta au kukiweka alama.
+1104|Mahali pa wizi
+1105|Fumbo kwa dokezo
+1106|baadaye kuliko
+1107|Umeona vizuri! Kila kitu kinalingana.
+1108|Pole, mhalifu ametoroka. Alikuwa N.
+1109|Kesi zilizotatuliwa: N
+1110|Kesi inayofuata
+1111|Kazi ya ziada

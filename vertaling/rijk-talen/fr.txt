@@ -1021,8 +1021,8 @@
 1019|Touche quelqu’un.
 1020|Innocent
 1021|De nouveau suspect
-1022|Chaque indice te donne une chance d’accuser. Chances : N
-1023|Trouve d’abord un indice, puis tu pourras accuser quelqu’un.
+1022|Trois indices te donnent une chance d’accuser. Chances : N
+1023|Trouve d’abord trois indices, ensuite tu pourras accuser quelqu’un.
 1024|Ce n’est pas moi !
 1025|Bien vu ! La reine de pierre est la Chuchoteuse. Elle est toujours dans la salle de bal, elle entend tout, et personne ne se méfie d’une statue.
 1026|Voilà comment le Chevalier noir connaissait tous mes secrets ! Je les racontais juste à côté d’elle.
@@ -1098,3 +1098,14 @@
 1098|Voyager ici
 1099|Entrer
 1100|Marche sur un cercle doré et tu deviens cette pièce.
+1101|Nouvelle affaire
+1102|Quelque chose a été volé ! L’un de ces quatre était sur les lieux. Qui ?
+1103|Chacun était à un endroit différent, à une heure différente. Touche une case pour la barrer ou la cocher.
+1104|Lieu du vol
+1105|Un problème pour un indice
+1106|plus tard que
+1107|Bien vu ! Tout concorde.
+1108|Dommage, le coupable s’est échappé. C’était N.
+1109|Affaires résolues : N
+1110|Affaire suivante
+1111|Quête secondaire

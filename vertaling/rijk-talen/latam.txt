@@ -1021,8 +1021,8 @@
 1019|Toca a alguien.
 1020|Inocente
 1021|Sospechoso otra vez
-1022|Cada pista te da una oportunidad de acusar. Oportunidades: N
-1023|Primero busca una pista; después podrás acusar a alguien.
+1022|Cada tres pistas te dan una oportunidad de acusar. Oportunidades: N
+1023|Encuentra primero tres pistas; después podrás acusar a alguien.
 1024|¡Yo no fui!
 1025|¡Bien visto! La reina de piedra es la Susurradora. Siempre está en el salón de baile, lo oye todo y nadie se fija en una estatua.
 1026|¡Por eso el Caballero Negro conocía todos mis secretos! Los contaba justo a su lado.
@@ -1098,3 +1098,14 @@
 1098|Viajar aquí
 1099|Entrar
 1100|Pisa un círculo dorado y te conviertes en esa pieza.
+1101|Nuevo caso
+1102|¡Han robado algo! Uno de estos cuatro estaba en el lugar del robo. ¿Quién?
+1103|Cada uno estaba en un lugar distinto, a una hora distinta. Toca una casilla para tacharla o marcarla.
+1104|Lugar del robo
+1105|Problema por una pista
+1106|más tarde que
+1107|¡Bien visto! Todo encaja.
+1108|Qué pena, el culpable ha escapado. Era N.
+1109|Casos resueltos: N
+1110|Siguiente caso
+1111|Misión secundaria

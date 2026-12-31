@@ -1021,8 +1021,8 @@
 1019|Tippe jemanden an.
 1020|Unschuldig
 1021|Doch verdächtig
-1022|Jeder Hinweis gibt dir eine Chance, jemanden zu beschuldigen. Chancen: N
-1023|Finde zuerst einen Hinweis, dann darfst du jemanden beschuldigen.
+1022|Je drei Hinweise geben dir eine Chance, jemanden zu beschuldigen. Chancen: N
+1023|Finde zuerst drei Hinweise, dann darfst du jemanden beschuldigen.
 1024|Ich war es nicht!
 1025|Gut erkannt! Die steinerne Königin ist die Flüsterin. Sie steht immer im Ballsaal, hört alles, und niemand achtet auf eine Statue.
 1026|Daher kannte der Schwarze Ritter all meine Geheimnisse! Ich habe sie direkt neben ihr erzählt.
@@ -1098,3 +1098,14 @@
 1098|Hierher reisen
 1099|Hineingehen
 1100|Tritt auf einen goldenen Kreis, dann wirst du zu dieser Figur.
+1101|Neuer Fall
+1102|Etwas wurde gestohlen! Einer von diesen vieren war am Tatort. Wer?
+1103|Jeder war an einem anderen Ort, zu einer anderen Stunde. Tippe auf ein Feld, um es durchzustreichen oder abzuhaken.
+1104|Tatort
+1105|Rätsel für einen Hinweis
+1106|später als
+1107|Gut erkannt! Alles passt.
+1108|Schade, der Täter ist entwischt. Es war N.
+1109|Gelöste Fälle: N
+1110|Nächster Fall
+1111|Nebenauftrag

@@ -1021,8 +1021,8 @@
 1019|Toque em alguém.
 1020|Inocente
 1021|Suspeito de novo
-1022|Cada pista dá uma chance de acusar. Chances: N
-1023|Encontre primeiro uma pista; depois você pode acusar alguém.
+1022|Cada três pistas dão uma chance de acusar. Chances: N
+1023|Encontre primeiro três pistas; depois você pode acusar alguém.
 1024|Não fui eu!
 1025|Muito bem! A rainha de pedra é a Sussurradora. Ela está sempre no salão de baile, ouve tudo, e ninguém repara numa estátua.
 1026|Então foi assim que o Cavaleiro Negro soube de todos os meus segredos! Eu contava tudo bem ao lado dela.
@@ -1098,3 +1098,14 @@
 1098|Viajar até aqui
 1099|Entrar
 1100|Pise num círculo dourado e você vira aquela peça.
+1101|Novo caso
+1102|Algo foi roubado! Um destes quatro estava no local. Quem?
+1103|Cada um estava num lugar diferente, numa hora diferente. Toque numa casa para riscá-la ou marcá-la.
+1104|Local do roubo
+1105|Desafio por uma pista
+1106|mais tarde que
+1107|Muito bem! Tudo se encaixa.
+1108|Que pena, o culpado escapou. Era N.
+1109|Casos resolvidos: N
+1110|Próximo caso
+1111|Missão secundária

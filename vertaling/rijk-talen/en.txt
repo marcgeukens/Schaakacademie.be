@@ -1022,8 +1022,8 @@
 1019|Tap someone.
 1020|Innocent
 1021|Suspect after all
-1022|Every clue gives you one chance to accuse. Chances: N
-1023|Find a clue first, then you may accuse someone.
+1022|Every three clues give you one chance to accuse. Chances: N
+1023|Find three clues first, then you may accuse someone.
 1024|It wasn’t me!
 1025|Well spotted! The stone queen is the Whisperer. She is always in the ballroom, she hears everything, and nobody pays attention to a statue.
 1026|So that’s how the Black Knight knew all my secrets! I told them standing right next to her.
@@ -1099,3 +1099,14 @@
 1098|Travel here
 1099|Go inside
 1100|Step on a golden circle and you become that piece.
+1101|New case
+1102|Something has been stolen! One of these four was at the scene. Who?
+1103|Everyone was in a different place, at a different hour. Tap a box to cross it off or tick it.
+1104|Scene of the theft
+1105|Puzzle for a clue
+1106|later than
+1107|Well spotted! It all fits.
+1108|Too bad, the culprit got away. It was N.
+1109|Cases solved: N
+1110|Next case
+1111|Side quest

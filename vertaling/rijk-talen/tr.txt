@@ -1021,8 +1021,8 @@
 1019|Birine dokun.
 1020|Suçsuz
 1021|Yine şüpheli
-1022|Her ipucu sana bir suçlama hakkı verir. Hakkın: N
-1023|Önce bir ipucu bul, sonra birini suçlayabilirsin.
+1022|Her üç ipucu sana bir suçlama hakkı verir. Hak: N
+1023|Önce üç ipucu bul, sonra birini suçlayabilirsin.
 1024|Ben yapmadım!
 1025|İyi buldun! Fısıldayan, taş kraliçeymiş. Hep balo salonunda durur, her şeyi duyar ve kimse bir heykele dikkat etmez.
 1026|Demek Kara Şövalye bütün sırlarımı böyle öğrenmiş! Hepsini tam onun yanında anlatıyordum.
@@ -1098,3 +1098,14 @@
 1098|Buraya git
 1099|İçeri gir
 1100|Altın bir daireye bas, o taşa dönüş.
+1101|Yeni dava
+1102|Bir şey çalındı! Bu dördünden biri olay yerindeydi. Kim?
+1103|Herkes farklı bir yerde, farklı bir saatteydi. Bir kutuyu elemek ya da işaretlemek için dokun.
+1104|Hırsızlığın yeri
+1105|İpucu için bulmaca
+1106|daha geç:
+1107|İyi yakaladın! Her şey uyuyor.
+1108|Ne yazık ki suçlu kaçtı. Suçlu: N.
+1109|Çözülen davalar: N
+1110|Sonraki dava
+1111|Yan görev
