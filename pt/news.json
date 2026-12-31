@@ -1,23 +1,32 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "articles": [
   {
    "region": "world",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "section": "Mundial de blitz",
-   "title": "Bodhana (11) vence três campeãs mundiais",
-   "summary": "Dez partidas e nenhuma derrota! Aos 11 anos, a inglesa Bodhana Sivanandan está em segundo lugar depois do primeiro dia do Mundial feminino de blitz, com 8½ pontos. Ela venceu, entre outras, Bibisara Assaubayeva, três vezes campeã mundial de blitz.",
-   "source": "ChessBase India",
-   "url": "https://chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship"
+   "title": "Bodhana (11) é prata no Mundial de blitz",
+   "summary": "Nunca alguém tão jovem tinha chegado a esta final! A inglesa Bodhana Sivanandan, de 11 anos, venceu a semifinal por 2½–½. Na final, a chinesa Zhu Jiner foi mais forte e ganhou por 3–1. É o primeiro título mundial de Zhu.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-30",
+   "section": "Mundial de blitz",
+   "title": "Décimo título de blitz para Magnus Carlsen",
+   "summary": "Dez títulos mundiais de blitz, cinco deles seguidos! Na semifinal, Magnus Carlsen empatou quatro partidas com Yu Yangyi e só venceu numa partida extra de desempate. A final foi mais rápida: 2½–½ contra o turco Ediz Gurel, de 18 anos.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },
   {
    "region": "world",
    "date": "2026-12-29",
-   "section": "Mundial de blitz",
-   "title": "Surpresa na liderança",
-   "summary": "No blitz você só tem alguns minutos, então é pensar rápido! O americano Hans Niemann lidera o torneio aberto com 10½ pontos em 13 partidas. Entre as mulheres, a chinesa Song Yuxin está na frente com 9 em 10. E olho no turco Ediz Gurel: era o 45º da lista inicial e divide o segundo lugar.",
+   "section": "Mundial escolar",
+   "title": "Kurchatov School é campeã mundial",
+   "summary": "As escolas também têm o seu Mundial! Em Istambul, 16 equipes escolares disputaram o título. A Kurchatov School venceu a final por 3–1 contra a Wisdom School, do Uzbequistão. Em abril, a Kurchatov ainda tinha ficado atrás dessa mesma escola.",
    "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
   },
   {
    "region": "world",
@@ -25,15 +34,6 @@
    "section": "Mundial de rápidas",
    "title": "Pranav (20) termina à frente de Magnus Carlsen",
    "summary": "Ninguém conseguiu vencê-lo: Pranav Venkatesh, indiano de 20 anos, fez 10 pontos em 13 partidas e é campeão mundial de xadrez rápido. E olha que ele era só o 45º da lista inicial. Magnus Carlsen ficou a meio ponto.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "Mundial de rápidas",
-   "title": "Começou perdendo, terminou campeã",
-   "summary": "Lei Tingjie perdeu a primeira partida, mas não desistiu. Ganhou as quatro últimas em sequência. Na partida decisiva, o tempo de Kateryna Lagno acabou, e Lei levou o título mundial feminino.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },

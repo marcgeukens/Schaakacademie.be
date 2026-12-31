@@ -1,23 +1,32 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "articles": [
   {
    "region": "world",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "section": "World Blitz",
-   "title": "Bodhana (11) beats three champions",
-   "summary": "Ten games and not a single loss! After day one, 11-year-old Bodhana Sivanandan from England is second in the Women's World Blitz with 8½ points. One of her wins came against Bibisara Assaubayeva, who has been World Blitz Champion three times.",
-   "source": "ChessBase India",
-   "url": "https://chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship"
+   "title": "Bodhana (11) wins World Blitz silver",
+   "summary": "No one this young has ever reached this final! Bodhana Sivanandan from England, aged 11, won her semifinal 2½–½. In the final Zhu Jiner from China was too strong and won 3–1. It is Zhu's first world title.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-30",
+   "section": "World Blitz",
+   "title": "Ten World Blitz titles for Magnus Carlsen",
+   "summary": "Ten blitz titles, and now five in a row! Magnus Carlsen drew four games with Yu Yangyi in the semifinal before winning one extra deciding game. The final went faster: he beat 18-year-old Ediz Gurel from Türkiye 2½–½.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },
   {
    "region": "world",
    "date": "2026-12-29",
-   "section": "World Blitz",
-   "title": "Arjun just one point behind the leader",
-   "summary": "After day one, India's Arjun Erigaisi has 9½ points from 13 games. Hans Niemann from the USA leads with 10½. In the women's event Song Yuxin from China is first with 9 out of 10.",
+   "section": "World Schools",
+   "title": "Kurchatov School are world champions",
+   "summary": "Schools have a world championship too! In Istanbul 16 school teams played for the title. Kurchatov School won the final 3–1 against Wisdom School from Uzbekistan. India's Velammal school came seventh.",
    "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
   },
   {
    "region": "world",
@@ -25,15 +34,6 @@
    "section": "World Rapid",
    "title": "Pranav (20) is World Champion!",
    "summary": "Pranav Venkatesh from India scored 10 points from 13 games in the World Rapid. Nobody could beat him, and Magnus Carlsen finished half a point behind.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "World Rapid",
-   "title": "Lost the first, won the title",
-   "summary": "Lei Tingjie lost her first game but didn't give up. She won her last four games in a row. In the deciding game Kateryna Lagno ran out of time, and so Lei took the women's world title.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },

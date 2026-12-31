@@ -1,23 +1,32 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "articles": [
   {
    "region": "world",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "section": "Dünya Yıldırım Şampiyonası",
-   "title": "Bodhana (11) üç dünya şampiyonunu yendi",
-   "summary": "On oyun, tek yenilgi yok! İngiltere’den 11 yaşındaki Bodhana Sivanandan, kadınlar dünya yıldırım şampiyonasının ilk gününü 8½ puanla ikinci bitirdi. Yendikleri arasında üç kez dünya yıldırım şampiyonu olan Bibisara Assaubayeva da var.",
-   "source": "ChessBase India",
-   "url": "https://chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship"
+   "title": "Ediz Gürel (18) dünya ikincisi!",
+   "summary": "18 yaşındaki Ediz Gürel yarı finalde Hans Niemann’ı 2½–½ yenerek gümüş madalyayı garantiledi. Finalde Magnus Carlsen’e 2½–½ yenildi. Carlsen böylece onuncu kez, üstelik üst üste beşinci kez dünya yıldırım şampiyonu oldu.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-30",
+   "section": "Dünya Yıldırım Şampiyonası",
+   "title": "Bodhana (11) dünya ikincisi oldu",
+   "summary": "Bu finale daha önce hiç bu kadar genç biri çıkmamıştı! İngiltere’den 11 yaşındaki Bodhana Sivanandan yarı finali 2½–½ kazandı. Finalde Çin’den Zhu Jiner daha güçlüydü ve 3–1 galip geldi. Bu, Zhu’nun ilk dünya şampiyonluğu.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },
   {
    "region": "world",
    "date": "2026-12-29",
-   "section": "Dünya Yıldırım Şampiyonası",
-   "title": "Ediz Gürel ikinciliği paylaşıyor",
-   "summary": "Yıldırımda yalnızca birkaç dakikan var, yani çabuk düşün! 45. sıradan başlayan Ediz Gürel ilk günün sonunda ikinciliği paylaşıyor. Açık turnuvada ABD’den Hans Niemann 13 oyunda 10½ puanla önde. Kadınlarda Çin’den Song Yuxin 10 oyunda 9 puan topladı.",
+   "section": "Dünya Okullar Şampiyonası",
+   "title": "Dünya şampiyonu Kurchatov School",
+   "summary": "Okulların da dünya şampiyonası var! İstanbul’da 16 okul takımı şampiyonluk için yarıştı. Kurchatov School finalde Özbekistan’dan Wisdom School’u 3–1 yendi. Oysa nisan ayında aynı okulun gerisinde kalmıştı.",
    "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
   },
   {
    "region": "world",
@@ -25,15 +34,6 @@
    "section": "Dünya Hızlı Şampiyonası",
    "title": "Pranav (20) Magnus Carlsen’i geride bıraktı",
    "summary": "Onu kimse yenemedi: Hindistan’dan 20 yaşındaki Pranav Venkatesh, 13 oyunda 10 puanla dünya hızlı satranç şampiyonu oldu. Oysa başlangıç listesinde ancak 45. sıradaydı. Magnus Carlsen yarım puan geride kaldı.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "Dünya Hızlı Şampiyonası",
-   "title": "Yenilgiyle başladı, zaferle bitirdi",
-   "summary": "Lei Tingjie ilk oyununu kaybetti ama pes etmedi. Son dört oyununu üst üste kazandı. Belirleyici oyunda Kateryna Lagno’nun süresi bitti ve kadınlar dünya şampiyonluğu Lei’nin oldu.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },

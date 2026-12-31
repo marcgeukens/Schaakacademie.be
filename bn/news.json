@@ -1,23 +1,32 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "articles": [
   {
    "region": "world",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "section": "বিশ্ব ব্লিৎজ",
-   "title": "১১ বছরের বোধনার চমক",
-   "summary": "দশটা খেলা, একটাও হার নেই! প্রথম দিনের শেষে ইংল্যান্ডের ১১ বছরের বোধনা শিবানন্দন ৮½ পয়েন্ট নিয়ে মেয়েদের বিভাগে দ্বিতীয়। তিনবারের বিশ্ব ব্লিৎজ চ্যাম্পিয়ন বিবিসারা আসাউবায়েভাকেও সে হারিয়েছে।",
-   "source": "ChessBase India",
-   "url": "https://chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship"
+   "title": "রুপো জিতল ১১ বছরের বোধনা",
+   "summary": "এত কম বয়সে এই ফাইনালে আগে কেউ ওঠেনি! ইংল্যান্ডের ১১ বছরের বোধনা শিবানন্দন সেমিফাইনাল জিতেছে ২½–½ ব্যবধানে। ফাইনালে চিনের ঝু জিনার তাকে ৩–১ ব্যবধানে হারান। এটাই ঝু-র প্রথম বিশ্বখেতাব।",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-30",
+   "section": "বিশ্ব ব্লিৎজ",
+   "title": "কার্লসেনের দশম ব্লিৎজ খেতাব",
+   "summary": "দশবার বিশ্ব ব্লিৎজ চ্যাম্পিয়ন, তার মধ্যে এবার টানা পঞ্চমবার! সেমিফাইনালে ম্যাগনাস কার্লসেন আর ইউ ইয়াংইর চারটে খেলাই ড্র হয়, তারপর একটা বাড়তি ফয়সালার খেলা জেতেন কার্লসেন। ফাইনালে তুরস্কের ১৮ বছরের এদিজ গুরেলকে হারান ২½–½ ব্যবধানে।",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },
   {
    "region": "world",
    "date": "2026-12-29",
-   "section": "বিশ্ব ব্লিৎজ",
-   "title": "মাত্র এক পয়েন্ট পিছনে অর্জুন",
-   "summary": "প্রথম দিনের শেষে ভারতের অর্জুন এরিগাইসির ১৩ খেলায় ৯½ পয়েন্ট। আমেরিকার হান্স নিম্যান ১০½ পয়েন্ট নিয়ে সবার আগে। মেয়েদের মধ্যে ১০-এ ৯ পেয়ে প্রথম চিনের সং ইউশিন।",
+   "section": "বিশ্ব স্কুল দাবা",
+   "title": "বিশ্বচ্যাম্পিয়ন কুরচাতভ স্কুল",
+   "summary": "স্কুলেরও বিশ্বচ্যাম্পিয়নশিপ আছে! ইস্তানবুলে খেলেছে ১৬টা স্কুলের দল। ফাইনালে কুরচাতভ স্কুল উজবেকিস্তানের উইজডম স্কুলকে ৩–১ ব্যবধানে হারিয়েছে। ভারতের ভেলাম্মাল স্কুল হয়েছে সপ্তম।",
    "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
   },
   {
    "region": "world",
@@ -25,15 +34,6 @@
    "section": "বিশ্ব র‍্যাপিড",
    "title": "কার্লসেনকে টপকে গেলেন প্রণব (২০)",
    "summary": "কেউ তাঁকে হারাতে পারেনি: ২০ বছরের প্রণব ভেঙ্কটেশ ১৩ খেলায় ১০ পয়েন্ট নিয়ে বিশ্ব র‍্যাপিড চ্যাম্পিয়ন। অথচ শুরুর তালিকায় তিনি ছিলেন ৪৫ নম্বরে। ম্যাগনাস কার্লসেন থামলেন আধ পয়েন্ট পিছনে।",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "বিশ্ব র‍্যাপিড",
-   "title": "হার দিয়ে শুরু, জয় দিয়ে শেষ",
-   "summary": "লেই তিংজিয়ে প্রথম খেলায় হেরেছিলেন, কিন্তু হাল ছাড়েননি। শেষ চারটে খেলা পরপর জেতেন। ফয়সালার খেলায় কাতেরিনা লাগনোর সময় ফুরিয়ে যায়, আর মেয়েদের বিশ্বখেতাব পান লেই।",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },

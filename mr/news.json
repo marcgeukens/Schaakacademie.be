@@ -1,23 +1,32 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "articles": [
   {
    "region": "world",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "section": "जागतिक ब्लिट्झ",
-   "title": "११ वर्षांच्या बोधनाची कमाल",
-   "summary": "दहा डाव आणि एकही पराभव नाही! इंग्लंडची ११ वर्षांची बोधना शिवानंदन पहिल्या दिवसानंतर ८½ गुणांसह महिलांमध्ये दुसरी आहे. तीन वेळा जागतिक ब्लिट्झ विजेती ठरलेल्या बिबिसारा असाउबायेवालाही तिने हरवलं.",
-   "source": "ChessBase India",
-   "url": "https://chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship"
+   "title": "११ वर्षांच्या बोधनाला रौप्य",
+   "summary": "इतक्या लहान वयात या अंतिम फेरीत याआधी कोणीच पोहोचलं नव्हतं! इंग्लंडच्या ११ वर्षांच्या बोधना शिवानंदनने उपांत्य फेरी २½–½ अशी जिंकली. अंतिम फेरीत चीनच्या झू जिनरने तिला ३–१ असं हरवलं. झूचं हे पहिलंच विश्वविजेतेपद आहे.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-30",
+   "section": "जागतिक ब्लिट्झ",
+   "title": "कार्लसनचं दहावं ब्लिट्झ विजेतेपद",
+   "summary": "दहा वेळा जागतिक ब्लिट्झ विजेता, आणि आता सलग पाचव्यांदा! उपांत्य फेरीत मॅग्नस कार्लसन आणि यू यांगयी यांचे चारही डाव बरोबरीत सुटले. मग कार्लसनने एक जादा निर्णायक डाव जिंकला. अंतिम फेरीत त्याने तुर्कीच्या १८ वर्षांच्या एदिझ गुरेलला २½–½ असं हरवलं.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },
   {
    "region": "world",
    "date": "2026-12-29",
-   "section": "जागतिक ब्लिट्झ",
-   "title": "अर्जुन फक्त एका गुणाने मागे",
-   "summary": "पहिल्या दिवसानंतर भारताच्या अर्जुन एरिगैसीचे १३ डावांत ९½ गुण झाले आहेत. अमेरिकेचा हान्स नीमन १०½ गुणांसह सर्वांत पुढे आहे. महिलांमध्ये चीनची सोंग युशिन १० पैकी ९ गुणांसह पहिली आहे.",
+   "section": "जागतिक शालेय स्पर्धा",
+   "title": "कुर्चातोव्ह स्कूल विश्वविजेती",
+   "summary": "शाळांचीही जागतिक स्पर्धा असते! इस्तंबूलमध्ये १६ शालेय संघ खेळले. अंतिम फेरीत कुर्चातोव्ह स्कूलने उझबेकिस्तानच्या विस्डम स्कूलला ३–१ असं हरवलं. भारताची वेलम्मल शाळा सातवी आली.",
    "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
   },
   {
    "region": "world",
@@ -25,15 +34,6 @@
    "section": "जागतिक रॅपिड",
    "title": "कार्लसनला मागे टाकून प्रणव (२०) पुढे",
    "summary": "कोणीच त्याला हरवू शकलं नाही: २० वर्षांच्या प्रणव वेंकटेशने १३ डावांत १० गुण मिळवले आणि तो जागतिक रॅपिड विजेता झाला. सुरुवातीच्या यादीत तो फक्त ४५वा होता. मॅग्नस कार्लसन अर्ध्या गुणाने मागे राहिला.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "जागतिक रॅपिड",
-   "title": "सुरुवात पराभवाने, शेवट विजयाने",
-   "summary": "लेई तिंगजिए पहिला डाव हरली, पण खचली नाही. शेवटचे चार डाव तिने सलग जिंकले. निर्णायक डावात कॅटेरिना लाग्नोची वेळ संपली आणि महिलांचं विश्वविजेतेपद लेईला मिळालं.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },

@@ -1,23 +1,32 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "articles": [
   {
    "region": "world",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "section": "ప్రపంచ బ్లిట్జ్",
-   "title": "11 ఏళ్ళ బోధన అదరగొట్టింది",
-   "summary": "పది ఆటలు, ఒక్క ఓటమీ లేదు! ఇంగ్లండ్‌కు చెందిన 11 ఏళ్ళ బోధన శివానందన్ మొదటి రోజు తర్వాత 8½ పాయింట్లతో మహిళల విభాగంలో రెండో స్థానంలో ఉంది. మూడుసార్లు ప్రపంచ బ్లిట్జ్ ఛాంపియన్ అయిన బిబిసారా అసౌబయేవానూ ఓడించింది.",
-   "source": "ChessBase India",
-   "url": "https://chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship"
+   "title": "11 ఏళ్ళ బోధనకు రజతం",
+   "summary": "ఇంత చిన్న వయసులో ఈ ఫైనల్‌కు ఇంతకుముందు ఎవరూ చేరలేదు! ఇంగ్లండ్‌కు చెందిన 11 ఏళ్ళ బోధన శివానందన్ సెమీఫైనల్‌ను 2½–½ తేడాతో గెలిచింది. ఫైనల్లో చైనాకు చెందిన ఝు జినర్ 3–1తో గెలిచింది. ఝుకి ఇది మొదటి ప్రపంచ టైటిల్.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-30",
+   "section": "ప్రపంచ బ్లిట్జ్",
+   "title": "కార్ల్‌సన్‌కు పదో బ్లిట్జ్ టైటిల్",
+   "summary": "పదిసార్లు ప్రపంచ బ్లిట్జ్ ఛాంపియన్, అందులో ఇది వరుసగా ఐదోసారి! సెమీఫైనల్లో మాగ్నస్ కార్ల్‌సన్, యు యాంగీ నాలుగు ఆటలూ డ్రా చేసుకున్నారు. తర్వాత ఒక అదనపు నిర్ణయాత్మక ఆటలో కార్ల్‌సన్ గెలిచాడు. ఫైనల్లో టర్కీకి చెందిన 18 ఏళ్ళ ఎడిజ్ గురెల్‌ను 2½–½తో ఓడించాడు.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },
   {
    "region": "world",
    "date": "2026-12-29",
-   "section": "ప్రపంచ బ్లిట్జ్",
-   "title": "ఒక్క పాయింట్ వెనకే అర్జున్",
-   "summary": "మొదటి రోజు తర్వాత భారత ఆటగాడు అర్జున్ ఎరిగైసికి 13 ఆటల్లో 9½ పాయింట్లు ఉన్నాయి. అమెరికాకు చెందిన హాన్స్ నీమన్ 10½ పాయింట్లతో అందరికంటే ముందున్నాడు. మహిళల్లో చైనాకు చెందిన సాంగ్ యుషిన్ 10కి 9 పాయింట్లతో మొదటి స్థానంలో ఉంది.",
+   "section": "ప్రపంచ పాఠశాలల పోటీ",
+   "title": "కుర్చతోవ్ స్కూల్ ప్రపంచ ఛాంపియన్",
+   "summary": "పాఠశాలలకూ ప్రపంచ ఛాంపియన్‌షిప్ ఉంది! ఇస్తాంబుల్‌లో 16 పాఠశాల జట్లు ఆడాయి. ఫైనల్లో కుర్చతోవ్ స్కూల్ ఉజ్బెకిస్తాన్‌కు చెందిన విజ్డమ్ స్కూల్‌ను 3–1తో ఓడించింది. భారత్‌కు చెందిన వేలమ్మాళ్ స్కూల్ ఏడో స్థానంలో నిలిచింది.",
    "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
   },
   {
    "region": "world",
@@ -25,15 +34,6 @@
    "section": "ప్రపంచ ర్యాపిడ్",
    "title": "కార్ల్‌సన్‌ను దాటేసిన ప్రణవ్ (20)",
    "summary": "అతన్ని ఎవరూ ఓడించలేకపోయారు: 20 ఏళ్ళ ప్రణవ్ వెంకటేష్ 13 ఆటల్లో 10 పాయింట్లతో ప్రపంచ ర్యాపిడ్ ఛాంపియన్ అయ్యాడు. ఆరంభ జాబితాలో అతను 45వ స్థానంలోనే ఉన్నాడు. మాగ్నస్ కార్ల్‌సన్ అర పాయింట్ వెనక ఆగిపోయాడు.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "ప్రపంచ ర్యాపిడ్",
-   "title": "ఓటమితో ఆరంభం, గెలుపుతో ముగింపు",
-   "summary": "లేయ్ టింగ్‌జియే మొదటి ఆట ఓడిపోయింది, కానీ పట్టు వదలలేదు. చివరి నాలుగు ఆటలనూ వరుసగా గెలిచింది. నిర్ణయాత్మక ఆటలో కాటెరినా లాగ్నో సమయం అయిపోయింది, మహిళల ప్రపంచ టైటిల్ లేయ్‌కి దక్కింది.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },

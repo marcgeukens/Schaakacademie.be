@@ -1,23 +1,32 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "articles": [
   {
    "region": "world",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "section": "世界超快棋赛",
-   "title": "宋宇新首日领跑",
-   "summary": "超快棋每盘只有几分钟，得想得快！中国棋手宋宇新10盘拿下9分，在女子组排名第一。公开组由美国棋手尼曼领先，13盘得10½分。",
+   "title": "朱锦尔首夺世界冠军",
+   "summary": "中国棋手朱锦尔赢得女子世界超快棋冠军，这是她的第一个世界冠军！决赛中她以3–1战胜英格兰的博达娜·西瓦南丹。博达娜只有11岁，是这项赛事历史上最年轻的决赛选手。",
    "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-30",
+   "section": "世界超快棋赛",
+   "title": "卡尔森第十次夺得超快棋世界冠军",
+   "summary": "十次夺冠，而且是连续第五次！半决赛里，卡尔森和中国棋手余泱漪连下四盘和棋，最后靠一盘加赛才分出胜负。决赛就快多了：他以2½–½战胜18岁的土耳其棋手居雷尔。",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },
   {
    "region": "world",
    "date": "2026-12-29",
-   "section": "世界超快棋赛",
-   "title": "11岁的博达娜连克三位名将",
-   "summary": "下了十盘，一盘没输！11岁的英格兰棋手博达娜·西瓦南丹首日拿到8½分，在女子组排名第二，只比宋宇新少半分。她还赢了三届世界超快棋冠军阿萨乌巴耶娃。",
-   "source": "ChessBase India",
-   "url": "https://chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship"
+   "section": "世界学校团体赛",
+   "title": "库尔恰托夫学校夺得世界冠军",
+   "summary": "学校也有自己的世界锦标赛！16支校队在伊斯坦布尔争夺冠军。决赛中，库尔恰托夫学校以3–1战胜乌兹别克斯坦的Wisdom学校。今年4月，他们的名次还排在这所学校后面呢。",
+   "source": "FIDE",
+   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
   },
   {
    "region": "world",
@@ -25,15 +34,6 @@
    "section": "世界快棋赛",
    "title": "雷挺婕：先输一盘，再当冠军",
    "summary": "中国棋手雷挺婕输掉了第一盘，但她没有放弃，最后四盘全胜。决胜局里拉格诺超时，雷挺婕成为女子世界快棋冠军！",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "世界快棋赛",
-   "title": "普拉纳夫（20岁）力压卡尔森",
-   "summary": "没人能赢他：20岁的印度棋手普拉纳夫·文卡特什13盘拿下10分，成为世界快棋冠军。赛前他只排在第45位。卡尔森只差半分。",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },

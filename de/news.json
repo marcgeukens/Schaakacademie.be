@@ -1,23 +1,32 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "articles": [
   {
    "region": "world",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "section": "Blitz-WM",
-   "title": "Bodhana (11) schlägt drei Weltmeisterinnen",
-   "summary": "Zehn Partien und keine einzige verloren! Die 11-jährige Bodhana Sivanandan aus England liegt nach dem ersten Tag der Blitz-WM der Frauen mit 8½ Punkten auf Platz zwei. Sie besiegte unter anderem Bibisara Assaubayeva, die schon dreimal Blitz-Weltmeisterin war.",
-   "source": "ChessBase India",
-   "url": "https://chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship"
+   "title": "Bodhana (11) holt WM-Silber",
+   "summary": "So jung stand noch niemand in diesem Finale! Die 11-jährige Bodhana Sivanandan aus England gewann ihr Halbfinale mit 2½–½. Im Finale war Zhu Jiner aus China zu stark und siegte 3–1. Für Zhu ist es der erste WM-Titel.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
+  },
+  {
+   "region": "world",
+   "date": "2026-12-30",
+   "section": "Blitz-WM",
+   "title": "Zehnter Blitz-Titel für Magnus Carlsen",
+   "summary": "Zehnmal Blitz-Weltmeister, und das jetzt fünfmal in Folge! Im Halbfinale spielte Magnus Carlsen viermal remis gegen Yu Yangyi. Erst eine zusätzliche Entscheidungspartie brachte den Sieg. Im Finale ging es schneller: 2½–½ gegen den 18-jährigen Ediz Gurel aus der Türkei.",
+   "source": "FIDE",
+   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },
   {
    "region": "world",
    "date": "2026-12-29",
-   "section": "Blitz-WM",
-   "title": "Überraschung an der Spitze",
-   "summary": "Beim Blitz hast du nur wenige Minuten, da heißt es schnell denken! Hans Niemann aus den USA führt im offenen Turnier mit 10½ Punkten aus 13 Partien. Bei den Frauen liegt Song Yuxin aus China mit 9 aus 10 vorn. Stark ist auch Ediz Gurel aus der Türkei: als Nummer 45 gestartet, jetzt geteilter Zweiter.",
+   "section": "Schul-WM",
+   "title": "Kurchatov School ist Weltmeister",
+   "summary": "Auch Schulen haben eine WM! In Istanbul spielten 16 Schulteams um den Titel. Die Kurchatov School gewann das Finale 3–1 gegen die Wisdom School aus Usbekistan. Im April war Kurchatov noch hinter genau dieser Schule gelandet.",
    "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
   },
   {
    "region": "world",
@@ -25,15 +34,6 @@
    "section": "Schnellschach-WM",
    "title": "Pranav (20) landet vor Magnus Carlsen",
    "summary": "Niemand konnte ihn schlagen: Der 20-jährige Pranav Venkatesh aus Indien holte 10 Punkte aus 13 Partien und ist Weltmeister im Schnellschach. Dabei war er nur als Nummer 45 gestartet. Magnus Carlsen fehlte am Ende ein halber Punkt.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "Schnellschach-WM",
-   "title": "Mit einer Niederlage gestartet, mit Gold nach Hause",
-   "summary": "Lei Tingjie verlor ihre erste Partie, gab aber nicht auf. Ihre letzten vier Partien gewann sie alle. In der entscheidenden Partie lief bei Kateryna Lagno die Zeit ab, und so holte Lei den WM-Titel der Frauen.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },
