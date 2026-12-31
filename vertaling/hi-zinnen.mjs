@@ -157,7 +157,7 @@ function newsPage(){
 }
 function newsPageOld(){`;
 export const HOME=[
-["const links=[['home','Start','♞'],['rijk','Avontuur','⚔'],['duel','Spelen','♚'],['beginner','Leren','♟'],['training','Trainen','◎'],['news','Ontdek','✦'],['progress','Mijn voortgang','★']];","const links=[['home','होम','🏠'],['rijk','रोमांच','🗺️'],['beginner','सीखो','📖'],['duel','खेलो','♞'],['training','अभ्यास','🎯'],['news','खोजो','🔎'],['progress','इनाम','🏆']];"],
+["const links=[['home','Start','♞'],['rijk','Avontuur','⚔'],['duel','Partij','♚'],['beginner','Leren','♟'],['training','Trainen','◎'],['news','Ontdek','✦'],['progress','Mijn voortgang','★']];","const links=[['home','होम','🏠'],['rijk','रोमांच','🗺️'],['beginner','सीखो','📖'],['duel','बाज़ी','♞'],['training','अभ्यास','🎯'],['news','खोजो','🔎'],['progress','इनाम','🏆']];"],
 ["(v==='progress'?'<span class=\"nav-long\">Mijn </span>voortgang':t)","t"],
 ["else if(view==='news')newsPage()","else if(view==='mela')melaPage();else if(view==='news')newsPage()"],
 ["function trackEvent(event,once=true){","function trackEvent(){}\nfunction trackEventOff(event,once=true){"],

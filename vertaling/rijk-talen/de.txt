@@ -999,3 +999,4 @@
 997|Jetzt nicht
 998|Der Drache senkt den Kopf. Das hat er seit dreihundert Jahren nicht mehr getan. Beim letzten Mal suchte er seine Brille.
 999|Ein Schachabenteuer mit N als Begleiter
+1000|Vollbild

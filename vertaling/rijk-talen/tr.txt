@@ -999,3 +999,4 @@
 997|Şimdi değil
 998|Ejderha başını eğiyor. Bunu üç yüz yıldır yapmamıştı. Geçen sefer gözlüğünü arıyordu.
 999|Rehberin N ile bir satranç macerası
+1000|Tam ekran

@@ -999,3 +999,4 @@
 997|Agora não
 998|O dragão abaixa a cabeça. Não fazia isso há trezentos anos. Da última vez, estava procurando os óculos.
 999|Uma aventura de xadrez com N como guia
+1000|Tela cheia

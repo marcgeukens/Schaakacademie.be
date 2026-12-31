@@ -1,6 +1,6 @@
 /* De intro van het rijk: een geschilderde film van een minuut, volledig in de browser. Altijd over te slaan. */
 const w=ms=>new Promise(f=>setTimeout(f,ms));
-export function film({D,T,titel,geluid,zeg,direct=false,verder='',bij}){
+export function film({D,T,titel,geluid,zeg,direct=false,verder='',bij,vol}){
  return new Promise(klaar=>{
   const F=D.map+'film/',DF=D.deel+'assets/rijk/film/',mahal=!!D.thema,o=document.createElement('div');o.className='rf';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label',titel);
   o.innerHTML='<div class="rf-doek"></div><canvas class="rf-vonk" aria-hidden="true"></canvas><div class="rf-rand" aria-hidden="true"></div><p class="rf-tekst" role="status" aria-live="polite"></p><button type="button" class="rf-over">'+T.i_over+' ›</button>';document.body.append(o);
@@ -30,6 +30,6 @@ export function film({D,T,titel,geluid,zeg,direct=false,verder='',bij}){
   /* Beelden vooraf ophalen; het begint pas na een tik, zodat ook de muziek mag spelen. */
   for(const s of [D.map+'kaart.webp',F+'burcht.webp',F+'zwart.webp',D.map+'troon.webp',D.map+'uitkijk.webp',D.deel+'assets/rijk/relikwie1.webp'])new Image().src=s;
   if(direct){speel();return}
-  const s=scene(kaart(50,40,1.25,1.05,26000,'donker')+'<div class="rf-titel"><h1>'+titel+'</h1><span class="rf-lijn"></span><button type="button" class="rk-knop hoofd rf-start">▶ '+(verder||T.i_start)+'</button>'+(verder?'<button type="button" class="rf-weer">🎬 '+T.i_weer+'</button>':'')+'</div>');const b=s.querySelector('.rf-start');if(verder){over.hidden=true;vonken();b.onclick=einde;s.querySelector('.rf-weer').onclick=()=>{bij?.();over.hidden=false;cancelAnimationFrame(lus);s.querySelectorAll('button').forEach(x=>x.disabled=true);speel()}}else b.onclick=()=>{b.disabled=true;speel()};b.focus({preventScroll:true});
+  const s=scene(kaart(50,40,1.25,1.05,26000,'donker')+'<div class="rf-titel"><h1>'+titel+'</h1><span class="rf-lijn"></span><button type="button" class="rk-knop hoofd rf-start">▶ '+(verder||T.i_start)+'</button>'+(verder?'<button type="button" class="rf-weer">🎬 '+T.i_weer+'</button>':'')+'</div>');const b=s.querySelector('.rf-start');if(verder){over.hidden=true;vonken();b.onclick=()=>{vol?.();einde()};s.querySelector('.rf-weer').onclick=()=>{vol?.();bij?.();over.hidden=false;cancelAnimationFrame(lus);s.querySelectorAll('button').forEach(x=>x.disabled=true);speel()}}else b.onclick=()=>{vol?.();b.disabled=true;speel()};b.focus({preventScroll:true});
  });
 }

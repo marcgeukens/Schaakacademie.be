@@ -4,7 +4,7 @@ import fs from 'node:fs';import {createHash} from 'node:crypto';import {TALEN} f
 import {werkSeoBij} from './seo.mjs';import {ingang,ingangStijl,PAGINA} from './build-rijk.mjs';
 const R=new URL('../',import.meta.url).pathname,rd=f=>fs.readFileSync(f,'utf8'),h=t=>createHash('sha256').update(t).digest('hex').slice(0,8),sha=t=>'sha256-'+createHash('sha256').update(t).digest('base64');
 /* Balk naar de schaakklas op de startpagina, onder de puzzel van de dag. */
-const X=JSON.parse(rd(R+'vertaling/uitleg.json')),balk=(s,taal)=>{const L=X[taal],pad='./'+(taal==='nl'?L.dir:L.dir.split('/').slice(1).join('/'))+L.klas.s+'.html',[a,b]=L.klas.balk,ontdek=/\['news','([^']+)'/.exec(s)[1];
+const X=JSON.parse(rd(R+'vertaling/uitleg.json')),balk=(s,taal)=>{const L=X[taal],MATCH={en:'Match',in:'Match',bn:'ম্যাচ',sw:'Mechi',tr:'Maç',te:'మ్యాచ్'}[taal];if(MATCH)s=s.replace(/(\['duel',')[^']+(','[♚♞]'\])/,(m,a,b)=>a+MATCH+b);const pad='./'+(taal==='nl'?L.dir:L.dir.split('/').slice(1).join('/'))+L.klas.s+'.html',[a,b]=L.klas.balk,ontdek=/\['news','([^']+)'/.exec(s)[1];
  s=s.replace(/<a class="klas-strip"[\s\S]*?<\/a>/g,'');let n=0;s=s.replace(/<a class="day-strip"[\s\S]*?<\/a>/g,m=>{n++;return m+'<a class="klas-strip" href="'+pad+'"><b aria-hidden="true">✎</b><span><strong>'+a+'</strong><small>'+b+'</small></span><i aria-hidden="true">›</i></a><a class="klas-strip ontdek-strip" href="#discover"><b aria-hidden="true">✦</b><span><strong>'+ontdek+'</strong></span><i aria-hidden="true">›</i></a>'});if(n!==2)throw Error('balk '+taal+' '+n);
  s=s.replace(/(dataset\.nav==='rijk'\)location\.href='\.\/)[\w-]+\.html/,(m,a)=>a+PAGINA[taal].bestand);
  /* Bovenaan de startpagina: de poort naar het rijk, waar die taal bestaat. */

@@ -148,7 +148,7 @@ const ga=h=>{if(location.hash==='#'+h)toon();else location.hash=h};
 /* ---- aankomst ---- */
 let filmGezien=0;
 function aankomst(){K.muziek('');
- if(!filmGezien&&!stil()&&!S.log.length){filmGezien=1;document.body.dataset.scherm='aankomst';decor('intro');$('#rkMenu').innerHTML='';el.innerHTML='';film({D,T,titel:D.titel,geluid:K.muziekAan,zeg:K.speel}).then(()=>{if(S.niveau===null)aankomst()});return}
+ if(!filmGezien&&!stil()&&!S.log.length){filmGezien=1;document.body.dataset.scherm='aankomst';decor('intro');$('#rkMenu').innerHTML='';el.innerHTML='';film({D,T,titel:D.titel,geluid:K.muziekAan,zeg:K.speel,vol:()=>volledig(1)}).then(()=>{if(S.niveau===null)aankomst()});return}
  document.body.dataset.scherm='aankomst';decor('intro');$('#rkMenu').innerHTML='';
  el.innerHTML='<div class="rk-aankomst"><h1>'+D.titel+'</h1><p class="rk-lood">'+T.lood+'</p><div class="rk-kader"><strong>'+esc(D.ridder)+'</strong><p>'+esc(D.vraag)+'</p><div class="rk-rij kolom">'+D.antw.map((x,i)=>KN('n'+i,x,'')).join('')+'</div><p id="rkAntw" role="status"></p></div></div>';
  D.antw.forEach((_,i)=>$('#n'+i).onclick=()=>{S.niveau=i;schrijf('begin');bewaar();el.querySelector('.rk-rij').innerHTML='';$('#rkAntw').textContent=D.reactie[i];const b=document.createElement('div');b.className='rk-rij';b.innerHTML='<strong class="rk-wie">'+T.wie+'</strong>'+'<div class="rk-helden">'+helden()+'</div>';el.querySelector('.rk-kader').append(b);b.querySelectorAll('[data-held]').forEach(x=>x.onclick=()=>{S.held=x.dataset.held;vertrek('castle')});b.querySelector('.rk-held').focus()});
@@ -170,10 +170,16 @@ function spiegel(){
 let vorigePlek=null;
 /* Moeilijkheid van 1 tot 5: vijf stipjes in het naamplaatje. */
 const pips=g=>{const n=[1,1,2,2,3,3,4,3,4,5][G.indexOf(g)];return '<span class="rk-pips" role="img" aria-label="'+n+'/5">'+[1,2,3,4,5].map(i=>'<i'+(i<=n?' class="a"':'')+'></i>').join('')+'</span>'};
+/* Volledig scherm mag enkel na een klik. De startknop zet het aan; wie het zelf verlaat, wordt er niet meer mee lastiggevallen. */
+const VS=document.documentElement,volKan=!!(VS.requestFullscreen||VS.webkitRequestFullscreen),isVol=()=>!!(document.fullscreenElement||document.webkitFullscreenElement);
+function volledig(auto=0){
+ try{if(!volKan||auto&&(isVol()||localStorage.getItem('schaak-vol')==='off'))return;if(isVol())(document.exitFullscreen||document.webkitExitFullscreen).call(document);else{if(!auto)localStorage.setItem('schaak-vol','on');(VS.requestFullscreen||VS.webkitRequestFullscreen).call(VS)?.catch?.(()=>{})}}catch{}
+}
+for(const e of ['fullscreenchange','webkitfullscreenchange'])document.addEventListener(e,()=>{const v=isVol(),b=$('#rkVol');if(b)b.setAttribute('aria-pressed',String(v));if(!v&&!document.hidden)try{localStorage.setItem('schaak-vol','off')}catch{}});
 /* Wie terugkomt, krijgt eerst het titelscherm: één keer per bezoek. */
 function titelscherm(){
  try{if(stil()||!S.log.length||sessionStorage.getItem('rijk-titel'))return;sessionStorage.setItem('rijk-titel','1')}catch{return}
- film({D,T,titel:D.titel,geluid:K.muziekAan,zeg:K.speel,verder:T.balk3,bij:()=>K.muziek('')}).then(()=>klankbeeld(location.hash.slice(1).split('/')));
+ film({D,T,titel:D.titel,geluid:K.muziekAan,zeg:K.speel,verder:T.balk3,vol:()=>volledig(1),bij:()=>K.muziek('')}).then(()=>klankbeeld(location.hash.slice(1).split('/')));
 }
 function kaart(){
  titelscherm();
@@ -525,7 +531,7 @@ const pak=o=>btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify
 const tl=$('#rkTaal');if(tl)tl.onchange=()=>{let u=tl.value;if(S.niveau!==null){const x={...S,log:S.log.slice(-40)};if(x.nu?.pot)x.nu={...x.nu,pot:{...x.nu.pot,fens:x.nu.pot.fens.slice(-30)}};u+='#reis='+pak(x)}location.href=u};
 if(location.hash.startsWith('#reis=')){try{const x=lees(uitpak(location.hash.slice(6)));if(x){S=voegSamen(S,x);bewaar()}}catch{}history.replaceState(null,'',location.pathname+(S.nu?'#verhaal':''))}
 /* Stukken slepen werkt ook, behalve bij tikken en kiezen. */
-maakSleep(el);{const b=$('#rkGeluid'),p=document.createElement('div');p.id='rkKlank';p.hidden=true;p.setAttribute('role','group');p.setAttribute('aria-label',T.geluid);b.after(p);b.setAttribute('aria-expanded','false');
+maakSleep(el);{const b=$('#rkVol');b.hidden=!volKan;b.onclick=()=>volledig()}{const b=$('#rkGeluid'),p=document.createElement('div');p.id='rkKlank';p.hidden=true;p.setAttribute('role','group');p.setAttribute('aria-label',T.geluid);b.after(p);b.setAttribute('aria-expanded','false');
  const z=()=>{const m=K.muziekAan(),g=K.aan();b.firstElementChild.textContent=m||g?'🔊':'🔇';p.innerHTML=[['muziek','🎵',T.i_muziek,m],['geluid','🔔',T.geluid,g]].map(([k,i,t,a])=>'<button type="button" role="switch" data-kl="'+k+'" aria-checked="'+a+'"><span>'+i+' '+t+'</span><i></i></button>').join('');p.querySelectorAll('button').forEach(x=>x.onclick=e=>{e.stopPropagation();K.wissel(x.dataset.kl);z();p.querySelector('[data-kl='+x.dataset.kl+']').focus()})};
  const dicht=()=>{p.hidden=true;b.setAttribute('aria-expanded','false')};b.onclick=e=>{e.stopPropagation();p.hidden=!p.hidden;b.setAttribute('aria-expanded',String(!p.hidden))};document.addEventListener('click',e=>{if(!p.contains(e.target))dicht()});document.addEventListener('keydown',e=>{if(e.key==='Escape')dicht()});z()}addEventListener('hashchange',toon);addEventListener('pagehide',()=>bewaar());
 /* Laatste stand uit een ander tabblad overnemen zodra je hier terugkomt. */

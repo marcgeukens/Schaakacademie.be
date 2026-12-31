@@ -1,6 +1,7 @@
 /* Zet de Hindi schermen uit hi-zinnen.mjs om naar Engels voor India. Langste teksten eerst. */
 const P=`होम|Home
 सीखो|Learn
+बाज़ी|Match
 खेलो|Play
 मेला|Mela
 अभ्यास|Train
