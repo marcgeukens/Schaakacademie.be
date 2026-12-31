@@ -843,3 +843,4 @@
 841|Hili unaliweza vizuri. Tujaribu gumu zaidi?
 842|Si sasa
 843|Shaha ni shambulio dhidi ya mfalme. Shahamati ni shaha isiyo na njia ya kutoka: hawezi kukimbia, kete yako haiwezi kuliwa, na hakuna kinachoweza kuingia katikati. Hapo umeshinda.
+844|Vitunda viwili vinaota taji. Wewe unachagua njia.

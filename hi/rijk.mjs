@@ -180,12 +180,18 @@ const meter=(t,v)=>'<div class="rk-meter"><span>'+esc(t)+'</span><i><u style="wi
 /* ================= OPDRACHTEN ================= */
 let BOEK=null;const laad=async()=>BOEK??=await fetch(D.app+'klas.json').then(r=>{if(!r.ok)throw Error('klas');return r.json()});
 /* Puzzels passend bij het niveau, eerst wat je nog niet probeerde. */
-/* In het verhaal loopt de moeilijkheid op met het gebied, en binnen een reeks van makkelijk naar moeilijk. Het kasteel leerde enkel de toren: daar zet je ook mat met de toren. */
-function kiesVerhaal(th,n){const gi=G.findIndex(g=>g.id===S.nu.r),toren=o=>{const [z]=[].concat(o.a),r=o.f.split(' ')[0].split('/')[8-z[1]].replace(/\d/g,d=>'-'.repeat(d));return /r/i.test(r['abcdefgh'.indexOf(z[0])])},alle=BOEK.thema[th].l.map((o,i)=>i).filter(i=>gi>0||th!=='mate'||toren(BOEK.thema[th].l[i])),a=Math.floor(alle.length*[0,.12,.35,.6][S.niveau??0]*(.3+.7*gi/9)),ken=new Set(S.kunde[th]?.a||[]),p=alle.slice(a,a+Math.max(n*4,Math.floor(alle.length*.35))).sort(()=>Math.random()-.5);return [...p.filter(i=>!ken.has(th+i)),...p.filter(i=>ken.has(th+i))].slice(0,n).sort((x,y)=>x-y).map(i=>({th,i}))}
-function kiesBank(th,n){const l=BOEK.thema[th].l,a=Math.floor(l.length*[0,.12,.35,.6][S.niveau??0]),b=Math.min(l.length,a+Math.floor(l.length*.4)),ken=new Set(S.kunde[th]?.a||[]),p=[...Array(b-a).keys()].map(i=>i+a).sort(()=>Math.random()-.5);return [...p.filter(i=>!ken.has(th+i)),...p.filter(i=>ken.has(th+i))].slice(0,n).map(i=>({th,i}))}
+/* Het puzzelboek staat niet op moeilijkheid. Hier meten we die: veel stukken, veel zetten, veel afleidende schaaks en een verre of stille zet maken een puzzel zwaarder; meer goede antwoorden maken hem lichter. */
+const RANG={};
+function rang(th){return RANG[th]??=BOEK.thema[th].l.map((o,i)=>{const s=parse(o.f),l=legal(s),z=[].concat(o.a)[0],n=x=>x.charCodeAt(0)-97+(8-x[1])*8,f=n(z.slice(0,2)),t=n(z.slice(2,4)),m=l.find(m=>m.f===f&&m.t===t),stil=m&&!s.b[t]&&!inCheck(play(s,m));
+ return [i,s.b.filter(Boolean).length*.5+l.length*.18+l.filter(m=>inCheck(play(s,m))).length*.7+Math.max(Math.abs(f%8-t%8),Math.abs((f>>3)-(t>>3)))*.4+(stil?4:0)-(s.b[t]?1.5:0)-1.5*([].concat(o.a).length-1)+(o.r?.length||0)*.5]}).sort((a,b)=>a[1]-b[1]).map(x=>x[0])}
+/* deel = hoe ver in het verhaal (0-1). Kiest rond het niveau van de speler en zet makkelijk voor moeilijk. In het kasteel leer je de toren: daar zet je ook mat met de toren. */
+function kiesBank(th,n,deel=.5,kasteel=0){const toren=i=>{const o=BOEK.thema[th].l[i],z=[].concat(o.a)[0];return /r/i.test(parse(o.f).b[z.charCodeAt(0)-97+(8-z[1])*8]||'')},l=rang(th).filter(i=>!kasteel||toren(i)),a=Math.floor(l.length*[0,.16,.4,.68][S.niveau??0]*(.45+.55*deel)),plek=new Map(l.map((i,k)=>[i,k])),ken=new Set(S.kunde[th]?.a||[]),p=l.slice(a,a+Math.max(n*4,Math.floor(l.length*.2))).sort(()=>Math.random()-.5);return [...p.filter(i=>!ken.has(th+i)),...p.filter(i=>ken.has(th+i))].slice(0,n).sort((x,y)=>plek.get(x)-plek.get(y)).map(i=>({th,i}))}
+/* Wie nog leert, krijgt geen mat in twee of lange combinaties. */
+const LICHTER=[{mate2:'mate',tactic:'fork'},{tactic:'fork'}];
+function kiesVerhaal(th,n){const gi=G.findIndex(g=>g.id===S.nu.r);return kiesBank(LICHTER[S.niveau??0]?.[th]||th,n,gi/9,gi===0&&th==='mate')}
 function kiesHerhaal(n){const m=[...S.mist].reverse().slice(0,n),zwak=['mate','defense','fork','pin','vision','endgame'].sort((a,b)=>(S.kunde[a]?.z.length||0)-(S.kunde[b]?.z.length||0));let i=0;while(m.length<n){const x=kiesBank(zwak[i%zwak.length],1)[0];i++;if(!m.some(y=>y.th===x.th&&y.i===x.i))m.push(x)}return m}
 async function stap(s,kopje,v){
- decor(s.b||achter||'hof');if(s.k==='bord'){const r=geb(S.nu.r).id;return bordspel(r,s.n,{intro:s,meter:[kopje,v],klaar:()=>verder()})}if(s.k==='zeg')return gesprek(s.b,s.r,null,'',v);
+ decor(s.b||achter||'hof');if(s.k==='bord'){const r=geb(S.nu.r).id;return bordspel(r,s.n||+(S.niveau===3),{intro:s,meter:[kopje,v],klaar:()=>verder()})}if(s.k==='zeg')return gesprek(s.b,s.r,null,'',v);
  if(s.k==='bank'||s.k==='herhaal'){
   el.innerHTML='<p class="rk-laden">…</p>';const r=ronde;try{await laad()}catch{if(r!==ronde)return;el.innerHTML='<div class="rk-toneel"><div class="rk-rij">'+KN('bWeer',T.probeer,'hoofd')+'</div></div>';$('#bWeer').onclick=toon;return}if(r!==ronde)return;
   const n=S.nu;if(!n.k||n.k.some(x=>!BOEK.thema[x.th]?.l[x.i])){n.k=s.k==='herhaal'?kiesHerhaal(s.n):kiesVerhaal(s.th,s.n);n.b=0;bewaar()}
@@ -234,7 +240,8 @@ export function route(s,doelen,max=9){
  let laag=[[s,[],doelen.filter(()=>true)]];const gezien=new Set();for(let d=0;d<(max||9);d++){const nieuw=[];for(const [p,w,rest] of laag)for(const m of legal(p)){if(type(p.b[m.f])==='K')continue;const q={...play(p,m),c:'w',ep:-1},r=rest.filter(x=>x!==m.t),k=fen4(q)+r;if(gezien.has(k))continue;gezien.add(k);const z=[...w,m];if(!r.length)return z;nieuw.push([q,z,r])}laag=nieuw;if(laag.length>4000)break}return [];
 }
 /* ================= DUEL ================= */
-const KRACHT={mat:[[0,1,.55],[0,1,.35],[1,2,.14],[4,6,.02]],zwart:[[0,1,.4],[0,2,.22],[3,5,.05],[9,10,0]]};
+/* [vaardigheid, diepte, kans op een misser]; de tegenstanders worden sterker naarmate het gebied verder in het verhaal ligt. */
+const KRACHT={zwart:[[0,1,.4],[0,2,.22],[3,5,.05],[9,10,0]],mat:[[[0,1,.6],[0,1,.55],[0,1,.5]],[[0,1,.42],[0,1,.35],[0,1,.28]],[[0,2,.22],[1,2,.15],[1,3,.1]],[[2,4,.1],[3,5,.05],[5,7,.02]]]},kracht=g=>g.id==='black-tower'?KRACHT.zwart[S.niveau??0]:KRACHT.mat[S.niveau??0][Math.min(2,Math.floor(G.indexOf(g)/3))];
 const WAARDE={P:1,N:3,B:3,R:5,Q:9,K:0},balans=s=>s.b.reduce((n,p)=>n+(p?WAARDE[type(p)]*(p<'a'?1:-1):0),0);
 const plaats=s=>s.b.map(p=>p||'.').join('')+s.c+s.rights+(s.ep>=0&&legal(s).some(m=>m.ep)?s.ep:'');
 /* Uitslag uit de echte stellingen: w, r of v, met de reden. */
@@ -253,7 +260,7 @@ export function uitslag(fens,doel){
 async function denk(s,k){const l=legal(s);try{if(Math.random()>=k[2]){motor??=new (await import(D.app+'stockfish-client.mjs')).StockfishClient();const u=await motor.search(fen4(s)+' 0 1',{skill:k[0],depth:k[1],movetime:350,recover:true}),m=l.find(m=>code(m)===u.move);if(m)return m}}catch{}
  const slag=l.filter(m=>s.b[m.t]);return slag.length&&Math.random()<.5?een(slag):een(l)}
 function duel(g){
- const n=S.nu,d=g.duel,k=KRACHT[g.id==='black-tower'?'zwart':'mat'][S.niveau??0];decor(d.b);n.pot??={fens:[d.f[S.niveau??0]],h:0};const P=n.pot;let kies=null,laatst=[],tip=[],bezig=false,zeg=d.i,mood='stoer';const r=ronde;bewaar();
+ const n=S.nu,d=g.duel,k=kracht(g);decor(d.b);n.pot??={fens:[d.f[S.niveau??0]],h:0};const P=n.pot;let kies=null,laatst=[],tip=[],bezig=false,zeg=d.i,mood='stoer';const r=ronde;bewaar();
  const teken=m=>{
   if(r!==ronde)return;const s=parse(P.fens.at(-1)),e=uitslag(P.fens,d.doel),mijn=s.c==='w'&&!e,doel=kies===null?[]:legal(s).filter(m=>m.f===kies).map(m=>m.t);
   el.innerHTML='<div class="rk-spel"><div class="rk-bord">'+bord(s,{kies,doel,laatst,tip})+'</div><div class="rk-zij"><h2 class="rk-spelnaam">⚔ '+esc(g.n)+'</h2>'+praat(g.gast,e?e.u==='w'?'sip':e.u==='v'?'blij':'denk':bezig?'denk':mood,zeg)+'<div class="rk-kader"><p class="rk-vraag">'+T.doel[d.doel]+'</p><p class="rk-uit" role="status" aria-live="polite">'+(e?'<strong>'+T[e.r]+'</strong>':bezig?esc(naam(g.gast))+' '+T.denkt:(inCheck(s)?'<strong>'+T.schaak+'</strong> ':'')+T.jij+(d.doel==='opening'?' · '+Math.min(10,(P.fens.length+1)/2|0)+'/10':''))+'</p><div class="rk-rij">'

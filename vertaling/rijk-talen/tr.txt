@@ -843,3 +843,4 @@
 841|Bunu iyi yapıyorsun. Daha zoruna geçelim mi?
 842|Şimdi değil
 843|Şah, şaha yapılan saldırıdır. Şah mat ise kurtuluşu olmayan şahtır: Kaçamaz, taşın alınamaz ve araya hiçbir şey giremez. O zaman kazandın demektir.
+844|İki piyon taç hayali kuruyor. Yolu sen seçiyorsun.

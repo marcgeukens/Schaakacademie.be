@@ -843,3 +843,4 @@
 841|Você está indo bem. Que tal algo mais difícil?
 842|Agora não
 843|Xeque é um ataque ao rei. Xeque-mate é um xeque sem saída: ele não pode fugir, a tua peça não pode ser capturada e nada se pode pôr no meio. Então ganhaste.
+844|Dois peões sonham com uma coroa. Tu escolhes o caminho.

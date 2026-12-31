@@ -843,3 +843,4 @@
 841|You’re good at this. Time for something harder?
 842|Not now
 843|Check is an attack on the king. Checkmate is check with no way out: he can’t move away, your piece can’t be captured and nothing can step in between. Then you’ve won.
+844|Two pawns dream of a crown. You choose the way.
