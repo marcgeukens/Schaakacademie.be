@@ -35,7 +35,7 @@ try{
  const home=node('#main').innerHTML;
  assert(home.includes('Ik wil leren schaken')&&home.includes('Ik ben al tot ridder geslagen')&&home.includes('Training van vandaag'));
  for(const label of ['Mijn gespeelde partijen','Stellingen beoordelen','Naar thematraining','Openingen leren'])assert(!home.includes(label));
- assert.deepEqual([...node('#nav').innerHTML.matchAll(/data-nav="([^"]+)"/g)].map(match=>match[1]),['home','duel','beginner','training','news','progress']);
+ assert.deepEqual([...node('#nav').innerHTML.matchAll(/data-nav="([^"]+)"/g)].map(match=>match[1]),['home','rijk','duel','beginner','training','news','progress']);
  // De weg naar ridder vertrekt van de bestaande voortgang en verandert die niet.
  app.go('journey');
  assert.equal((node('#main').innerHTML.match(/data-journey=/g)||[]).length,45);

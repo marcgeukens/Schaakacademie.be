@@ -17,7 +17,7 @@ export function rooster(L){
  for(const [b,x,y,s] of L.o){if(s===0)continue;dicht.add(x+','+y);if(b==='prop-fountain')for(const [i,j] of [[1,0],[0,1],[1,1]])dicht.add((x+i)+','+(y+j))}
  for(const w of L.w)dicht.add(w.x+','+w.y);dicht.add(L.kist.join());return {v,dicht};
 }
-const basis=h=>h.replace(/-\d$/,''),blad=h=>/-\d$/.test(h)?h:'w';
+const basis=h=>h.replace(/-\d+$/,''),blad=h=>/-\d+$/.test(h)?h:'w';
 export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',level,vloer,stil,op}){
  await haalPhaser(app);const P=window.Phaser;let scene=null,doel=null,nu=null,wacht=null,klaarF;const klaar=new Promise(f=>klaarF=f);
  const dpr=()=>Math.min(2,window.devicePixelRatio||1),maat=()=>[houder.clientWidth||innerWidth,houder.clientHeight||innerHeight];
@@ -137,7 +137,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
    const g=this.add.graphics(),R=[[1,0],[0,1],[-1,0],[0,-1]],D=[[1,1],[1,-1],[-1,1],[-1,-1]];g.fillStyle(0xffe08a,1).lineStyle(1.5,0x5a3a08,.8);
    for(const [x,y] of s.t==='N'?[]:s.t==='R'?R:s.t==='B'?D:[...R,...D]){let [p,q]=iso(x,y);const l=Math.hypot(p,q),u=p/l,v=q/l,r=.5/Math.max(Math.abs(x),Math.abs(y)),a=p*r*1.06,b=q*r*1.06+4;{const P=[{x:a+u*9,y:b+v*9},{x:a-u*4-v*7,y:b-v*4+u*7},{x:a-u*4+v*7,y:b-v*4-u*7}];g.fillPoints(P,true).strokePoints(P,true,true)}}
    o.addAt(g,1);if(!stil())this.tweens.add({targets:g,alpha:.45,duration:850,yoyo:true,repeat:-1});
-   const pl=await this.plaatje2(s.t),m=this.add.container(27,2),c=this.add.graphics();c.fillStyle(0x14223c,1).fillCircle(0,0,17).lineStyle(2.5,0xffd25a).strokeCircle(0,0,17);m.add([c,this.add.image(0,0,pl).setDisplaySize(25,25)]);o.add(m);
+   const pl=await this.plaatje2(s.t),m=this.add.container(42,-18),c=this.add.graphics();c.fillStyle(0x14223c,1).fillCircle(0,0,27).lineStyle(4,0xffd25a).strokeCircle(0,0,27);m.add([c,this.add.image(0,0,pl).setDisplaySize(42,42)]);if(!o.scene)return;o.add(m);
    o.scaleY=1/(this.F||1);this.recht?.push(o);this.groep.push(o)}
   /* Goud = daar mag je heen, rood = bewaakt. */
   bordStand(B,s,o){this.lagen?.forEach(x=>x.destroy());this.lagen=[];this.bordTik=o.tik;this.kan=o.doelen;const v=(i,kl,al,d)=>{const [a,b]=iso(i%8,i>>3),p=this.add.polygon(a,b,[0,32,64,0,128,32,64,64],kl,al).setDepth(d);this.lagen.push(p);return p};for(const i of o.gevaar)v(i,0xe0261c,.42,-75);

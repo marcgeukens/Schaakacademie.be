@@ -3,9 +3,9 @@
 const HOUT=/*SFX*/{};
 export function maakKlank({indisch=false}={}){
  const SL='schaakacademie-geluid';let C=null,uit=null,ruis=null,bed=null,klok=[],plaats='',laatst=0;const B={},P={};
- const aan=()=>{try{return localStorage.getItem(SL)!=='off'}catch{return true}};
+ const MU='schaak-muziek',lees=k=>{try{return localStorage.getItem(k)!=='off'}catch{return true}},aan=()=>lees(SL),muziekAan=()=>lees(MU);
  const open=()=>{
-  if(!aan())return null;const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;
+  if(!aan()&&!muziekAan())return null;const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;
   try{if(!C){C=new A();const k=C.createDynamicsCompressor();uit=C.createGain();uit.gain.value=.85;uit.connect(k);k.connect(C.destination);
     ruis=C.createBuffer(1,C.sampleRate*3,C.sampleRate);const d=ruis.getChannelData(0);let b=0;for(let i=0;i<d.length;i++){b=.97*b+.03*(Math.random()*2-1);d[i]=b*5+(Math.random()*2-1)*.12}
     for(const [n,t] of Object.entries(HOUT)){const y=Uint8Array.from(atob(t),c=>c.charCodeAt(0));C.decodeAudioData(y.buffer).then(x=>B[n]=x).catch(()=>{})}}
@@ -27,25 +27,27 @@ export function maakKlank({indisch=false}={}){
   poort:()=>{plof(0,.5,500,.9);[0,3,5].forEach((n,i)=>snaar(D*2*R[n],i*.09,.3))},gezien:()=>{toon(92,0,.7,.7,'sine',uit,38);plof(0,.6,240,.3);toon(233,.05,.5,.1,'sawtooth',uit,150)},
   kist:()=>{for(let i=0;i<7;i++)plof(i*.045,.2,420+i*60,.04);[1318,1760].forEach((f,i)=>bel(f,.42+i*.1,.12))},verlies:()=>[5,3,2,0].forEach((n,i)=>snaar(D*R[n],i*.24,.36)),
   bons:()=>{toon(105,0,.2,.5,'sine',uit,44);plof(0,.4,300,.13)},
+  sluip:()=>{plof(0,.13,520,.05);plof(.15,.11,470,.05)},gong:()=>{toon(98,0,1.6,.4,'sine',uit,92);toon(233,0,1.1,.12);plof(0,.2,900,.05)},tik:()=>{plof(0,.35,1500,.03);plof(.12,.3,1100,.03)},
   praat:()=>{snaar(D*2*R[Math.floor(Math.random()*5)],0,.17)},stap:()=>plof(0,.1,plaats==='marsh'?300:620+Math.random()*160,.05),dier:()=>[0,3,5,3,5].forEach((n,i)=>snaar(D*4*R[n],i*.09,.24))};
- const speel=n=>{const nu=performance.now();if(!open()||C.state!=='running'||n==='stap'&&nu-laatst<150)return;if(n==='stap')laatst=nu;try{KLANK[n]?.()}catch{}};
+ const speel=n=>{const nu=performance.now();if(!aan()||!open()||C.state!=='running'||n==='stap'&&nu-laatst<150)return;if(n==='stap')laatst=nu;try{KLANK[n]?.()}catch{}};
  /* Sfeer: een zacht ruisbed, natuurgeluiden en nu en dan enkele snaren. Tijdens het schaken is het stil. */
- const SFEER={castle:{r:[2100,.045],m:1},pawnlands:{r:[700,.03],v:1,m:1},rookfort:{r:[380,.07],m:1},knightwood:{r:[900,.03],v:1.5,m:1},'bishop-temple':{r:[260,.04],b:1,m:1},'queens-court':{r:[2100,.045],v:.4,m:1},'dragon-mountain':{r:[120,.24],k:1,m:.5},marsh:{r:[520,.035],f:1,m:.6},'kings-valley':{r:[1500,.04],v:1,m:1},'black-tower':{r:[310,.11],m:.5,d:1}};
+ const SFEER={castle:{r:[2100,.045],m:1},pawnlands:{r:[700,.03],v:1,m:1},rookfort:{r:[380,.07],m:1},knightwood:{r:[900,.03],v:1.5,m:1},'bishop-temple':{r:[260,.04],b:1,m:1},'queens-court':{r:[2100,.045],v:.4,m:1},'dragon-mountain':{r:[120,.24],k:1,m:.5},marsh:{r:[520,.035],f:1,m:.6},'kings-valley':{r:[1500,.04],v:1,m:1},'black-tower':{r:[310,.11],m:.5,d:1},sluip:{r:[190,.09],h:1,m:.55,d:1},geheim:{r:[260,.05],b:1,m:.6,d:1},zaal:{r:[900,.012],k:.35,m:1.1}};
  const later=(f,ms)=>{const i=setTimeout(()=>{klok=klok.filter(x=>x!==i);if(bed){try{f()}catch{}}},ms);klok.push(i)};
  const stop=()=>{klok.forEach(clearTimeout);klok=[];if(bed&&C){const g=bed,t=C.currentTime;g.gain.cancelScheduledValues(t);g.gain.setTargetAtTime(0,t,.25);setTimeout(()=>{g.bron?.stop();g.lfo?.stop();g.disconnect()},1400)}bed=null};
  function sfeer(id){
-  if(id===plaats&&(bed||!id))return;stop();plaats=id;const F=SFEER[id];if(!F||!open())return;const t=C.currentTime,g=bed=C.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(1,t+2.5);g.connect(uit);
-  const s=g.bron=C.createBufferSource(),l=C.createBiquadFilter(),v=C.createGain(),o=g.lfo=C.createOscillator(),og=C.createGain();s.buffer=ruis;s.loop=true;l.type=F.r[0]<200?'lowpass':'bandpass';l.frequency.value=F.r[0];l.Q.value=.6;v.gain.value=F.r[1];o.frequency.value=.09;og.gain.value=F.r[1]*.45;o.connect(og);og.connect(v.gain);s.connect(l);l.connect(v);v.connect(g);s.start();o.start();
-  if(F.v){const fluit=()=>{const f=2300+Math.random()*1900,n=2+Math.floor(Math.random()*4);for(let i=0;i<n;i++)toon(f*(1+Math.random()*.12),i*.13,.08,.028,'sine',g,f*(.82+Math.random()*.45));later(fluit,(1800+Math.random()*5200)/F.v)};later(fluit,1200)}
-  if(F.f){const kwaak=()=>{const f=150+Math.random()*70;for(let i=0;i<2;i++)toon(f,i*.2,.12,.05,'sawtooth',g,f*.7);later(kwaak,2600+Math.random()*5200)};later(kwaak,1700)}
-  if(F.k){const knap=()=>{plof(0,.05+Math.random()*.09,1700+Math.random()*1700,.03,g);later(knap,120+Math.random()*620)};later(knap,500)}
-  if(F.b){const klep=()=>{toon(196,0,3.2,.05,'sine',g);toon(541,0,1.6,.016,'sine',g);later(klep,11000+Math.random()*9000)};later(klep,2500)}
-  if(F.m){let n=2;const lijn=()=>{const aantal=3+Math.floor(Math.random()*4),rust=indisch?.46:.38;let w=0;for(let i=0;i<aantal;i++){n=Math.max(0,Math.min(5,n+[-2,-1,-1,1,1,2][Math.floor(Math.random()*6)]));if(i===aantal-1)n=Math.random()<.6?0:3;snaar(D*(F.d?1:2)*R[n],w,.085*F.m,g);if(!i||i===aantal-1)snaar(D*(F.d?.5:1),w,.06*F.m,g);w+=rust*(Math.random()<.3?2:1)}later(lijn,w*1000+3800+Math.random()*4500)};later(lijn,1600)}
+  if(id===plaats&&(bed||!id))return;stop();plaats=id;const zacht=/~$/.test(id),F=SFEER[id.replace('~','')];if(!F||!open())return;const nat=aan(),mel=muziekAan()&&!zacht;if(!nat&&!mel)return;const t=C.currentTime,g=bed=C.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(zacht?.6:1,t+2.5);g.connect(uit);
+  const s=g.bron=C.createBufferSource(),l=C.createBiquadFilter(),v=C.createGain(),o=g.lfo=C.createOscillator(),og=C.createGain();s.buffer=ruis;s.loop=true;l.type=F.r[0]<200?'lowpass':'bandpass';l.frequency.value=F.r[0];l.Q.value=.6;v.gain.value=F.r[1];o.frequency.value=.09;og.gain.value=F.r[1]*.45;o.connect(og);og.connect(v.gain);s.connect(l);l.connect(v);v.connect(g);s.start();o.start();if(!nat)v.disconnect();
+  if(nat&&F.v){const fluit=()=>{const f=2300+Math.random()*1900,n=2+Math.floor(Math.random()*4);for(let i=0;i<n;i++)toon(f*(1+Math.random()*.12),i*.13,.08,.028,'sine',g,f*(.82+Math.random()*.45));later(fluit,(1800+Math.random()*5200)/F.v)};later(fluit,1200)}
+  if(nat&&F.f){const kwaak=()=>{const f=150+Math.random()*70;for(let i=0;i<2;i++)toon(f,i*.2,.12,.05,'sawtooth',g,f*.7);later(kwaak,2600+Math.random()*5200)};later(kwaak,1700)}
+  if(nat&&F.h){const klop=()=>{toon(54,0,.16,.2,'sine',g,40);toon(50,.24,.15,.13,'sine',g,38);later(klop,1500)};later(klop,900)}
+  if(nat&&F.k){const knap=()=>{plof(0,(.05+Math.random()*.09)*F.k,1700+Math.random()*1700,.03,g);later(knap,120+Math.random()*620)};later(knap,500)}
+  if(nat&&F.b){const klep=()=>{toon(196,0,3.2,.05,'sine',g);toon(541,0,1.6,.016,'sine',g);later(klep,11000+Math.random()*9000)};later(klep,2500)}
+  if(mel&&F.m){let n=2;const lijn=()=>{const aantal=3+Math.floor(Math.random()*4),rust=indisch?.46:.38;let w=0;for(let i=0;i<aantal;i++){n=Math.max(0,Math.min(5,n+[-2,-1,-1,1,1,2][Math.floor(Math.random()*6)]));if(i===aantal-1)n=Math.random()<.6?0:3;snaar(D*(F.d?1:2)*R[n],w,.085*F.m,g);if(!i||i===aantal-1)snaar(D*(F.d?.5:1),w,.06*F.m,g);w+=rust*(Math.random()<.3?2:1)}later(lijn,w*1000+3800+Math.random()*4500)};later(lijn,1600)}
  }
  /* Achtergrondmuziek: zacht, in een lus, met een vloeiende overgang. */
- let lied=null,bron='';const muziek=src=>{if(src===bron)return;bron=src;const oud=lied;lied=null;if(oud){const v=oud.volume;let i=0;const t=setInterval(()=>{oud.volume=Math.max(0,v*(1-++i/12));if(i>=12){clearInterval(t);oud.pause()}},60)}if(!src||!aan())return;const m=lied=new Audio(src);m.loop=true;m.volume=0;const op=()=>{let i=0;const t=setInterval(()=>{if(lied!==m)return clearInterval(t);m.volume=Math.min(.32,.32*++i/25);if(i>=25)clearInterval(t)},80)};m.play().then(op).catch(()=>{const f=()=>{if(lied===m)m.play().then(op).catch(()=>{})};addEventListener('pointerdown',f,{once:true})})};
+ let lied=null,bron='';const muziek=src=>{if(src===bron&&(lied||!src))return;bron=src;const oud=lied;lied=null;if(oud){const v=oud.volume;let i=0;const t=setInterval(()=>{oud.volume=Math.max(0,v*(1-++i/12));if(i>=12){clearInterval(t);oud.pause()}},60)}if(!src||!muziekAan())return;const m=lied=new Audio(src);m.loop=true;m.volume=0;const op=()=>{let i=0;const t=setInterval(()=>{if(lied!==m)return clearInterval(t);m.volume=Math.min(.32,.32*++i/25);if(i>=25)clearInterval(t)},80)};m.play().then(op).catch(()=>{const f=()=>{if(lied===m)m.play().then(op).catch(()=>{})};addEventListener('pointerdown',f,{once:true})})};
  const eerste=()=>{if(open()&&plaats&&!bed){const p=plaats;plaats='';C.resume().then(()=>sfeer(p)).catch(()=>{})}};
  addEventListener('pointerdown',eerste,{passive:true});addEventListener('keydown',eerste,{passive:true});
- document.addEventListener('visibilitychange',()=>{if(lied)document.hidden?lied.pause():aan()&&lied.play().catch(()=>{});if(C)document.hidden?C.suspend().catch(()=>{}):aan()&&C.resume().catch(()=>{})});
- return {aan,speel,sfeer,muziek,wissel(){const v=!aan();try{localStorage.setItem(SL,v?'on':'off')}catch{}if(v){open();C?.resume().then(()=>speel('praat')).catch(()=>{});const p=plaats;plaats='';if(p)sfeer(p);const b=bron;bron='';if(b)muziek(b)}else{lied?.pause();lied=null;stop();C?.suspend().catch(()=>{})}return v}};
+ document.addEventListener('visibilitychange',()=>{if(lied)document.hidden?lied.pause():muziekAan()&&lied.play().catch(()=>{});if(C)document.hidden?C.suspend().catch(()=>{}):C.resume().catch(()=>{})});
+ return {aan,muziekAan,speel,sfeer,muziek,wissel(w){const k=w==='muziek'?MU:SL,v=!lees(k);try{localStorage.setItem(k,v?'on':'off')}catch{}open();C?.resume().catch(()=>{});const p=plaats,b=bron;stop();plaats='';if(p)sfeer(p);if(w==='muziek'){bron='';if(lied){lied.pause();lied=null}if(b)v?muziek(b):bron=b}else if(v)setTimeout(()=>speel('praat'),120);return v}};
 }

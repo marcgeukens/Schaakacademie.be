@@ -5,6 +5,7 @@ const P=`होम|Home
 मेला|Mela
 अभ्यास|Train
 खोजो|Discover
+रोमांच|Adventure
 इनाम|Prizes
 आज की पहेली|Puzzle of the day
 तीन कोशिशें। कर पाओगे?|Three tries. Can you crack it?

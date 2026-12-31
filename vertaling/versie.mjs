@@ -6,6 +6,7 @@ const R=new URL('../',import.meta.url).pathname,rd=f=>fs.readFileSync(f,'utf8'),
 /* Balk naar de schaakklas op de startpagina, onder de puzzel van de dag. */
 const X=JSON.parse(rd(R+'vertaling/uitleg.json')),balk=(s,taal)=>{const L=X[taal],pad='./'+(taal==='nl'?L.dir:L.dir.split('/').slice(1).join('/'))+L.klas.s+'.html',[a,b]=L.klas.balk;
  s=s.replace(/<a class="klas-strip"[\s\S]*?<\/a>/g,'');let n=0;s=s.replace(/<a class="day-strip"[\s\S]*?<\/a>/g,m=>{n++;return m+'<a class="klas-strip" href="'+pad+'"><b aria-hidden="true">✎</b><span><strong>'+a+'</strong><small>'+b+'</small></span><i aria-hidden="true">›</i></a>'});if(n!==2)throw Error('balk '+taal+' '+n);
+ s=s.replace(/(dataset\.nav==='rijk'\)location\.href='\.\/)[\w-]+\.html/,(m,a)=>a+PAGINA[taal].bestand);
  /* Bovenaan de startpagina: de poort naar het rijk, waar die taal bestaat. */
  const poort=ingang(taal),plek='<div class="club-home">';if(poort){s=s.replace(/<a class="rijk-poort"[\s\S]*?<\/a>/g,'');if(!s.includes("innerHTML='"+plek))throw Error('poort '+taal);s=s.replaceAll("innerHTML='"+plek,()=>"innerHTML='"+plek+poort)}
  return s};
