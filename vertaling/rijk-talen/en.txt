@@ -838,3 +838,7 @@
 836|I’ll have to think about that.
 837|Your turn. I’ll wait.
 838|Nice position.
+839|The mirror
+840|There’s something to gain here. Shall we practise this together?
+841|You’re good at this. Time for something harder?
+842|Not now

@@ -838,3 +838,7 @@
 836|Tengo que pensarlo.
 837|Te toca. Yo espero.
 838|Bonita posición.
+839|El espejo
+840|Aquí puedes ganar algo. ¿Lo practicamos juntos?
+841|Esto se te da bien. ¿Probamos algo más difícil?
+842|Ahora no

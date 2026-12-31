@@ -45,3 +45,7 @@ for(const f of ['vertaling/bron.html','index.html','en/index.html','ar/index.htm
  const velden=t=>[...new Set(t.match(/[a-h][1-8]/g)||[])].sort().join(),ph=t=>/^(A knight|A pawn)/.test(t)?'':(t.match(/(?<![\w-])[NMH](?![\w-])/g)||[]).sort().join('');
  for(const f of fs.readdirSync(T).filter(f=>f!=='en.txt')){const v=lees(f);assert(v.get(9999),f);for(const [i,t] of v){if(i===9999)continue;const e=EN.get(i);if(!e){fout.push(f+' '+i+' onbekend');continue}if(velden(t)!==velden(e))fout.push(f+' '+i+' velden: '+t);if(ph(e)&&![192].includes(i)&&ph(t)!==ph(e))fout.push(f+' '+i+' plaatshouder: '+t);if(/ $/.test(e)!==/ $/.test(t)&&!/^(zh|yue)/.test(f))fout.push(f+' '+i+' spatie');if(!t.trim())fout.push(f+' '+i+' leeg')}}
  assert.deepEqual(fout,[]);console.log('talen van het rijk ok',fs.readdirSync(T).length)}
+
+/* De spiegel: pas na drie opgaven, zwak gaat voor sterk, weigeren werkt tot er drie nieuwe opgaven zijn. */
+{const b=fs.readFileSync(R+'rijk.mjs','utf8'),i=b.indexOf('const ZWAARDER='),V=new Function(b.slice(i,b.indexOf('function spiegel(')).replace('export ','')+';return voorstel')(),k=(a,z)=>({a:Array(a).fill('x'),z:Array(z).fill('x'),t:1});
+ assert.equal(V({fork:k(2,0)}),null);assert.deepEqual(V({fork:k(4,1),mate:k(9,9)}),{soort:'oef',k:'fork',naar:'fork',z:1,h:3});assert.equal(V({mate:k(5,4)}).naar,'mate2');assert.equal(V({fork:k(4,1)},{fork:7}),null);assert.equal(V({fork:k(7,1)},{fork:7}).k,'fork');assert.equal(V({levend:k(9,0)}),null);console.log('spiegel ok')}

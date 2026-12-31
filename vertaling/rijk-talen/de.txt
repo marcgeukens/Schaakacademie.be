@@ -838,3 +838,7 @@
 836|Darüber muss ich nachdenken.
 837|Du bist dran. Ich warte.
 838|Schöne Stellung.
+839|Der Spiegel
+840|Hier ist noch etwas zu holen. Wollen wir das zusammen üben?
+841|Das kannst du gut. Zeit für etwas Schwierigeres?
+842|Jetzt nicht

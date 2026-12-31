@@ -838,3 +838,7 @@
 836|Bunu bir düşünmem gerek.
 837|Sıra sende. Beklerim.
 838|Güzel konum.
+839|Ayna
+840|Burada kazanacağın bir şey var. Birlikte çalışalım mı?
+841|Bunu iyi yapıyorsun. Daha zoruna geçelim mi?
+842|Şimdi değil

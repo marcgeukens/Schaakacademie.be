@@ -838,3 +838,7 @@
 836|Vou ter que pensar nisso.
 837|Sua vez. Eu espero.
 838|Bonita posição.
+839|O espelho
+840|Aqui dá para melhorar. Vamos treinar isto juntos?
+841|Você está indo bem. Que tal algo mais difícil?
+842|Agora não

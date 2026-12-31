@@ -838,3 +838,7 @@
 836|Il faut que j’y réfléchisse.
 837|À toi. J’attends.
 838|Jolie position.
+839|Le miroir
+840|Il y a quelque chose à gagner ici. On s’entraîne ensemble ?
+841|Tu te débrouilles bien. On passe à plus difficile ?
+842|Pas maintenant
