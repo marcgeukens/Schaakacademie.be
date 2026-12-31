@@ -957,3 +957,19 @@
 955|Personne ne sait qui je suis. Même pas mon club d’échecs.
 956|Je flaire un mat à trois lieues.
 957|Je connais quatre cents ouvertures par cœur. Je ne sais juste plus où je les ai rangées.
+958|Regarde, je sais le faire aussi. Un pas, tout droit.
+959|Donne échec et mat avec la dame.
+960|Attention en cherchant le mat : si le roi ne peut plus bouger sans être en échec, la partie est nulle.
+961|Un cavalier menace par-dessus tout le monde. Regarde où il pourra sauter après ton coup.
+962|Attaque la tour avec ton cavalier.
+963|Depuis c3, le cavalier peut sauter en d5. La tour doit partir et tu as gagné du temps.
+964|Depuis quelle case d5 est-elle à un saut de cavalier ?
+965|Toutes les pièces n’ont pas la même valeur. Pion 1, cavalier et fou 3, tour 5, dame 9.
+966|Quel échange est bon pour toi ?
+967|Je donne un fou et je reçois une tour
+968|Je donne une dame et je reçois une tour
+969|Je donne un cavalier et je reçois un pion
+970|Donner trois et recevoir cinq : c’est tout bénéfice.
+971|Compte ce que tu donnes et ce que tu reçois.
+972|Cette région est plus corsée. Ce sera plus facile si tu fais d’abord N.
+973|Passer

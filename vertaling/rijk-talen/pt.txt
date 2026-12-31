@@ -957,3 +957,19 @@
 955|Ninguém sabe quem eu sou. Nem o meu clube de xadrez.
 956|Sinto cheiro de xeque-mate a três léguas.
 957|Sei quatrocentas aberturas de cor. Só não lembro onde as deixei.
+958|Olha, eu também sei. Um passo, sempre em frente.
+959|Dê xeque-mate com a dama.
+960|Cuidado ao buscar o mate: se o rei não pode se mover, mas não está em xeque, a partida é empate.
+961|O cavalo ameaça por cima de tudo. Veja para onde ele pode pular depois do seu lance.
+962|Ataque a torre com o seu cavalo.
+963|De c3 o cavalo pode pular para d5. A torre precisa sair, e você ganhou tempo.
+964|De qual casa d5 fica a um pulo de cavalo?
+965|Nem toda peça vale o mesmo. Peão 1, cavalo e bispo 3, torre 5, dama 9.
+966|Qual troca é boa para você?
+967|Dou um bispo e recebo uma torre
+968|Dou uma dama e recebo uma torre
+969|Dou um cavalo e recebo um peão
+970|Dar três e receber cinco: isso é lucro.
+971|Conte o que você dá e o que recebe.
+972|Esta região é mais difícil. Fica mais fácil se você fizer N primeiro.
+973|Pular

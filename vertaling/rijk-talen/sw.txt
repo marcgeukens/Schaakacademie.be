@@ -957,3 +957,19 @@
 955|Hakuna anayejua mimi ni nani. Hata klabu yangu ya sataranji.
 956|Nanusa mati kutoka maili tatu.
 957|Nimekariri fursa mia nne. Sikumbuki tu nilikoziweka.
+958|Tazama, nami naweza. Hatua moja, mbele moja kwa moja.
+959|Piga mati kwa malkia.
+960|Kuwa makini unapotafuta mati: mfalme akikosa pa kwenda lakini hayuko kwenye shaha, mchezo ni sare.
+961|Farasi hutishia juu ya kila kitu. Tazama anaweza kuruka wapi baada ya hatua yako.
+962|Shambulia ngome kwa farasi wako.
+963|Kutoka c3 farasi anaweza kuruka hadi d5. Ngome lazima iondoke, nawe umepata muda.
+964|Kutoka mraba upi d5 iko umbali wa mruko mmoja wa farasi?
+965|Kete hazina thamani sawa. Kitunda 1, farasi na askofu 3, ngome 5, malkia 9.
+966|Mabadilishano yapi ni mazuri kwako?
+967|Natoa askofu na kupata ngome
+968|Natoa malkia na kupata ngome
+969|Natoa farasi na kupata kitunda
+970|Kutoa tatu na kupata tano: hiyo ni faida.
+971|Hesabu unachotoa na unachopata.
+972|Eneo hili ni gumu zaidi. Itakuwa rahisi ukianza na N.
+973|Ruka

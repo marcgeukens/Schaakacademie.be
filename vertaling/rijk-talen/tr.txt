@@ -957,3 +957,19 @@
 955|Kim olduğumu kimse bilmiyor. Satranç kulübüm bile.
 956|Matın kokusunu üç fersah öteden alırım.
 957|Dört yüz açılışı ezbere bilirim. Sadece nereye koyduğumu hatırlamıyorum.
+958|Bak, ben de yapabilirim. Tek adım, dümdüz.
+959|Vezirle mat et.
+960|Mat ararken dikkat et: şah oynayamıyor ama şah çekilmiş değilse oyun berabere biter.
+961|At her şeyin üzerinden tehdit eder. Hamlenden sonra nereye sıçrayabileceğine bak.
+962|Atınla kaleye saldır.
+963|At c3 karesinden d5 karesine sıçrayabilir. Kale kaçmak zorunda, sen de zaman kazandın.
+964|Hangi kareden d5 bir at sıçraması uzaklıktadır?
+965|Her taşın değeri aynı değildir. Piyon 1, at ve fil 3, kale 5, vezir 9.
+966|Hangi değişim senin için iyi?
+967|Bir fil verip bir kale alırım
+968|Bir vezir verip bir kale alırım
+969|Bir at verip bir piyon alırım
+970|Üç verip beş almak: bu kârdır.
+971|Ne verdiğini ve ne aldığını say.
+972|Bu bölge daha zorlu. Önce şunu yaparsan daha kolay olur: N.
+973|Geç

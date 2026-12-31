@@ -957,3 +957,19 @@
 955|Nadie sabe quién soy. Ni siquiera mi club de ajedrez.
 956|Huelo un jaque mate a tres leguas.
 957|Me sé de memoria cuatrocientas aperturas. Lo que no recuerdo es dónde las dejé.
+958|Mira, yo también puedo. Un paso, todo recto.
+959|Da jaque mate con la dama.
+960|Cuidado al buscar el mate: si el rey no puede moverse pero no está en jaque, la partida es tablas.
+961|Un caballo amenaza por encima de todo. Mira adónde puede saltar después de tu jugada.
+962|Ataca la torre con tu caballo.
+963|Desde c3 el caballo puede saltar a d5. La torre tiene que irse y tú has ganado tiempo.
+964|¿Desde qué casilla está d5 a un salto de caballo?
+965|No todas las piezas valen lo mismo. Peón 1, caballo y alfil 3, torre 5, dama 9.
+966|¿Qué cambio te conviene?
+967|Doy un alfil y recibo una torre
+968|Doy una dama y recibo una torre
+969|Doy un caballo y recibo un peón
+970|Dar tres y recibir cinco: eso es ganancia.
+971|Cuenta lo que das y lo que recibes.
+972|Esta región es más difícil. Si haces antes N, te resultará más fácil.
+973|Saltar

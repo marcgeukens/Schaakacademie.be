@@ -957,3 +957,19 @@
 955|Nobody knows who I am. Not even my chess club.
 956|I can smell a checkmate three miles away.
 957|I’ve memorised four hundred openings. I just can’t remember where I left them.
+958|Look, I can do it too. One step, straight ahead.
+959|Give checkmate with the queen.
+960|Be careful when you go for mate: if the king can’t move but isn’t in check, the game is a draw.
+961|A knight threatens over everything. Look where it can jump after your move.
+962|Attack the rook with your knight.
+963|From c3 the knight can jump to d5. The rook has to move, and you’ve gained time.
+964|From which square is d5 one knight’s jump away?
+965|Not every piece is worth the same. Pawn 1, knight and bishop 3, rook 5, queen 9.
+966|Which trade is good for you?
+967|I give a bishop and get a rook
+968|I give a queen and get a rook
+969|I give a knight and get a pawn
+970|Give three, get five: that’s a profit.
+971|Count what you give and what you get.
+972|This region is tougher. It’ll be easier if you do N first.
+973|Skip

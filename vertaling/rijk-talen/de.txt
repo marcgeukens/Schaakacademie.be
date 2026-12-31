@@ -957,3 +957,19 @@
 955|Niemand weiß, wer ich bin. Nicht einmal mein Schachklub.
 956|Ich rieche ein Matt drei Meilen gegen den Wind.
 957|Ich kenne vierhundert Eröffnungen auswendig. Ich weiß nur nicht mehr, wo ich sie hingelegt habe.
+958|Schau, ich kann das auch. Ein Schritt, geradeaus.
+959|Setze matt mit der Dame.
+960|Vorsicht beim Mattsetzen: Kann der König nicht ziehen, steht aber nicht im Schach, dann ist die Partie unentschieden.
+961|Ein Springer droht über alles hinweg. Schau, wohin er nach deinem Zug springen kann.
+962|Greif den Turm mit deinem Springer an.
+963|Von c3 kann der Springer nach d5 springen. Der Turm muss weg, und du hast Zeit gewonnen.
+964|Von welchem Feld ist d5 einen Springerzug entfernt?
+965|Nicht jede Figur ist gleich viel wert. Bauer 1, Springer und Läufer 3, Turm 5, Dame 9.
+966|Welcher Tausch ist gut für dich?
+967|Ich gebe einen Läufer und bekomme einen Turm
+968|Ich gebe eine Dame und bekomme einen Turm
+969|Ich gebe einen Springer und bekomme einen Bauern
+970|Drei geben, fünf bekommen: Das ist Gewinn.
+971|Zähl, was du gibst und was du bekommst.
+972|Dieses Gebiet ist kniffliger. Wenn du zuerst N machst, geht es leichter.
+973|Überspringen
