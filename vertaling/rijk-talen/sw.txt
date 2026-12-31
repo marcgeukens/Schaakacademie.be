@@ -1018,3 +1018,9 @@
 1016|Vipande N kati ya 10
 1017|Unganisha tena Ubao wa Kifalme
 1018|Mbao zilizo hai
+1019|Mguse mmoja.
+1020|Hana hatia
+1021|Mshukiwa tena
+1022|Kila kidokezo kinakupa nafasi moja ya kushutumu. Nafasi: N
+1023|Tafuta kidokezo kwanza, kisha unaweza kumshutumu mtu.
+1024|Si mimi!

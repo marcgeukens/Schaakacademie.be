@@ -1019,3 +1019,9 @@
 1016|N of 10 shards
 1017|Make the Royal Chessboard whole again
 1018|Living boards
+1019|Tap someone.
+1020|Innocent
+1021|Suspect after all
+1022|Every clue gives you one chance to accuse. Chances: N
+1023|Find a clue first, then you may accuse someone.
+1024|It wasn’t me!

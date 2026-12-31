@@ -1018,3 +1018,9 @@
 1016|N von 10 Scherben
 1017|Setze das Königliche Schachbrett wieder zusammen
 1018|Lebende Bretter
+1019|Tippe jemanden an.
+1020|Unschuldig
+1021|Doch verdächtig
+1022|Jeder Hinweis gibt dir eine Chance, jemanden zu beschuldigen. Chancen: N
+1023|Finde zuerst einen Hinweis, dann darfst du jemanden beschuldigen.
+1024|Ich war es nicht!

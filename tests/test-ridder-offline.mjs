@@ -46,6 +46,8 @@ try{
  assert(node('#main').innerHTML.includes('Partij van de week'));
  assert(node('#main').innerHTML.includes('Clubs in België'));
  // The explanation setting updates the coach's own words without starting a game.
+ // De kindversie toont alleen figuren om aan te tikken; de volledige keuzes horen bij jeugd en volwassenen.
+ app.go('duel');assert(node('#main').innerHTML.includes('data-kind="blub"')&&!node('#main').innerHTML.includes('Hoeveel uitleg wil je?'));app.knightMode(true);
  app.go('duel');
  assert(node('#main').innerHTML.includes('Hoeveel uitleg wil je?'));
  assert(node('#main').innerHTML.includes('Oefen je eigen verbeterpunten'));

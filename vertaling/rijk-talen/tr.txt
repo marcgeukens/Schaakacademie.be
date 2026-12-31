@@ -1018,3 +1018,9 @@
 1016|10 parçadan N tanesi
 1017|Kraliyet Satranç Tahtası’nı yeniden birleştir
 1018|Canlı tahtalar
+1019|Birine dokun.
+1020|Suçsuz
+1021|Yine şüpheli
+1022|Her ipucu sana bir suçlama hakkı verir. Hakkın: N
+1023|Önce bir ipucu bul, sonra birini suçlayabilirsin.
+1024|Ben yapmadım!

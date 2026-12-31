@@ -1018,3 +1018,9 @@
 1016|N de 10 pedaços
 1017|Reconstrua o Tabuleiro Real
 1018|Tabuleiros vivos
+1019|Toque em alguém.
+1020|Inocente
+1021|Suspeito de novo
+1022|Cada pista dá uma chance de acusar. Chances: N
+1023|Encontre primeiro uma pista; depois você pode acusar alguém.
+1024|Não fui eu!

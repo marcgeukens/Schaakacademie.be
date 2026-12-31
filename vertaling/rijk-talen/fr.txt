@@ -1018,3 +1018,9 @@
 1016|N éclats sur 10
 1017|Répare l’Échiquier royal
 1018|Échiquiers vivants
+1019|Touche quelqu’un.
+1020|Innocent
+1021|De nouveau suspect
+1022|Chaque indice te donne une chance d’accuser. Chances : N
+1023|Trouve d’abord un indice, puis tu pourras accuser quelqu’un.
+1024|Ce n’est pas moi !

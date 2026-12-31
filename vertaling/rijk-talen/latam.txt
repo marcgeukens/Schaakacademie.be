@@ -1018,3 +1018,9 @@
 1016|N de 10 fragmentos
 1017|Recompón el Tablero Real
 1018|Tableros vivientes
+1019|Toca a alguien.
+1020|Inocente
+1021|Sospechoso otra vez
+1022|Cada pista te da una oportunidad de acusar. Oportunidades: N
+1023|Primero busca una pista; después podrás acusar a alguien.
+1024|¡Yo no fui!
