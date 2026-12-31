@@ -1088,7 +1088,7 @@
 1088|Für deinen Rucksack:
 1089|Dein Schild hat den Fehler abgefangen. Versuch es noch mal!
 1090|In 3D spielen
-1091|Es war einmal ein Reich aus vierundsechzig Feldern. Streit löste man dort auf dem Königlichen Schachbrett.
+1091|Es war einmal ein Reich, in dem niemand kämpfte. Streit löste man dort auf dem Königlichen Schachbrett.
 1092|So herrschte immer Frieden.
 1093|Einer durfte nie mitmachen: der Schwarze Ritter. Er gewann immer, also spielte niemand mehr mit ihm.
 1094|Eines Nachts zerschlug er das Brett in zehn Scherben.

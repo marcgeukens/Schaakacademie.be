@@ -1088,7 +1088,7 @@
 1088|Pour ta besace :
 1089|Ton bouclier a paré l’erreur. Essaie encore !
 1090|Jouer en 3D
-1091|Il était une fois un royaume de soixante-quatre cases. Les disputes se réglaient sur l’Échiquier royal.
+1091|Il était une fois un royaume où personne ne se battait. Les disputes se réglaient sur l’Échiquier royal.
 1092|Ainsi, la paix régnait toujours.
 1093|Un homme ne pouvait jamais jouer : le Chevalier noir. Il gagnait toujours, alors plus personne ne jouait avec lui.
 1094|Une nuit, il a brisé l’échiquier en dix éclats.

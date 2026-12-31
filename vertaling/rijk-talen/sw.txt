@@ -1088,7 +1088,7 @@
 1088|Kwa mkoba wako:
 1089|Ngao yako imezuia kosa. Jaribu tena!
 1090|Cheza kwa 3D
-1091|Hapo zamani palikuwa na ufalme wa miraba sitini na minne. Ugomvi uliamuliwa kwenye Ubao wa Kifalme.
+1091|Hapo zamani palikuwa na ufalme ambao hakuna aliyepigana. Ugomvi uliamuliwa kwenye Ubao wa Kifalme.
 1092|Hivyo kulikuwa na amani daima.
 1093|Mtu mmoja hakuruhusiwa kucheza: Shujaa Mweusi. Alishinda daima, hivyo hakuna aliyecheza naye tena.
 1094|Usiku mmoja aliuvunja ubao vipande kumi.

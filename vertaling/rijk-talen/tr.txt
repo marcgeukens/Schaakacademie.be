@@ -1088,7 +1088,7 @@
 1088|Çantana eklendi:
 1089|Kalkanın hatayı durdurdu. Tekrar dene!
 1090|3D oyna
-1091|Bir zamanlar altmış dört kareli bir krallık vardı. Kavgalar Kraliyet Satranç Tahtası’nda çözülürdü.
+1091|Bir zamanlar kimsenin savaşmadığı bir krallık vardı. Kavgalar Kraliyet Satranç Tahtası’nda çözülürdü.
 1092|Böylece hep barış vardı.
 1093|Bir kişi hiç katılamazdı: Kara Şövalye. Hep kazandığı için artık kimse onunla oynamıyordu.
 1094|Bir gece tahtayı on parçaya ayırdı.

@@ -1089,7 +1089,7 @@
 1088|For your backpack:
 1089|Your shield caught the mistake. Try again!
 1090|Play in 3D
-1091|Once there was a realm of sixty-four squares. Every quarrel was settled on the Royal Chessboard.
+1091|Once there was a realm where nobody ever fought. Every quarrel was settled on the Royal Chessboard.
 1092|And so there was always peace.
 1093|One man was never allowed to join in: the Black Knight. He always won, so nobody played him any more.
 1094|One night, he smashed the board into ten shards.

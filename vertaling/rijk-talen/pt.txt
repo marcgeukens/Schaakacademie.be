@@ -1088,7 +1088,7 @@
 1088|Para a sua mochila:
 1089|Seu escudo segurou o erro. Tente de novo!
 1090|Jogar em 3D
-1091|Era uma vez um reino de sessenta e quatro casas. As brigas eram resolvidas no Tabuleiro Real.
+1091|Era uma vez um reino onde ninguém fazia guerra. As brigas eram resolvidas no Tabuleiro Real.
 1092|Assim, sempre havia paz.
 1093|Um homem nunca podia participar: o Cavaleiro Negro. Ele sempre vencia, então ninguém mais jogava com ele.
 1094|Uma noite, ele quebrou o tabuleiro em dez cacos.

@@ -1088,7 +1088,7 @@
 1088|Para tu mochila:
 1089|Tu escudo paró el error. ¡Inténtalo otra vez!
 1090|Jugar en 3D
-1091|Había una vez un reino de sesenta y cuatro casillas. Las peleas se resolvían en el Tablero Real.
+1091|Había una vez un reino donde nadie peleaba. Las peleas se resolvían en el Tablero Real.
 1092|Por eso siempre había paz.
 1093|A un hombre nunca lo dejaban jugar: el Caballero Negro. Siempre ganaba, así que ya nadie jugaba con él.
 1094|Una noche rompió el tablero en diez fragmentos.
