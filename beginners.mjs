@@ -369,7 +369,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
   }).join('')+'</div><p class="begin-boardtip">'+(q.kind==='move'?'Tik eerst op je stuk en daarna op het doelveld.':q.kind==='tap'?'Tik op het gevraagde veld.':'Lees de stelling en kies een antwoord.')+'</p></div>';
  }
  function showFeedback(kind,heading,body){feedback={kind,heading,body};render(false)}
- function squareClick(i){if(solved)return;const q=lessons[l].items[j];if(q.kind==='tap'){if(q.answer.includes(sq(i))){solvedNow(q);render(false)}else{hint=2;assisted=true;showFeedback('warning','Bijna!','Kijk nog eens naar het bord. '+q.hint)}focusSquare(i);return}
+ function squareClick(i){if(solved)return;const q=lessons[l].items[j];if(q.kind==='tap'){if(q.answer.includes(sq(i))){solvedNow(q);render(false)}else{/* eerst een hint in woorden, pas bij de tweede fout het vakje */hint=Math.min(2,hint+1);assisted=true;showFeedback('warning','Bijna!','Kijk nog eens naar het bord. '+q.hint)}focusSquare(i);return}
   if(q.kind!=='move')return;
   const p=position.b[i],own=p&&(p===p.toUpperCase()?'w':'b')===position.c;
   if(own){selected=selected===i?-1:i;render(false);focusSquare(i);return}
@@ -381,7 +381,7 @@ export function createBeginnerCourse({parse,legal,play,code,sq,idx,pieceMarkup,g
   lastMove=[m.f,m.t];position=play(position,m);selected=-1;solvedNow(q);render(false);slide(m.f,m.t);
  }
  function choose(i){if(solved)return;const q=lessons[l].items[j];chosen=i;if(i===q.correct){solvedNow(q);render(false)}else{assisted=true;showFeedback('warning','Probeer het nog eens',q.hint)}}
- function help(){if(solved)return;assisted=true;const q=lessons[l].items[j];hint=q.kind==='tap'?2:Math.min(2,hint+1);showFeedback('','Tip',q.hint+(q.kind==='move'&&hint===2?' Het doelveld is nu gemarkeerd.':''))}
+ function help(){if(solved)return;assisted=true;const q=lessons[l].items[j];hint=Math.min(2,hint+1);showFeedback('','Tip',q.hint+(q.kind==='move'&&hint===2?' Het doelveld is nu gemarkeerd.':''))}
  function solution(){if(solved)return;const q=lessons[l].items[j];if(q.kind==='move'){const m=legal(position).find(m=>q.answer.includes(code(m)));if(m){lastMove=[m.f,m.t];position=play(position,m)}}else if(q.kind==='quiz')chosen=q.correct;selected=-1;solvedNow(q,true);render(false);if(lastMove)slide(...lastMove)}
  function next(){if(!solved)return;if(rangeEnd()){overview();return}if(range&&j+1===lessons[l].items.length){range.at++;l=range.list[range.at];j=0;load();render();showTop();return}if(j+1<lessons[l].items.length){j++;load();render();showTop()}else if(l+1<lessons.length&&!lessons[l+1].pro===!lessons[l].pro){l++;j=0;load();render();showTop()}else{overview()}}
  /* In de allereerste les kent niemand de namen al: toon het gevraagde stuk bij de vraag. */
