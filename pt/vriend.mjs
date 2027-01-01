@@ -59,7 +59,7 @@ const naam=a=>String(a??'').normalize('NFC').replace(/[^\p{L}\p{M}\p{N} '’-]/g
 let mij={};try{mij=JSON.parse(localStorage.getItem(IKKEY))||{}}catch{}
 const look=(()=>{try{return localStorage.getItem('schaak-look')}catch{}})();if(look==='hof')document.documentElement.classList.add('hof');
 const eerste=!figuur(mij.f);if(eerste){const l=D.figuren.filter(x=>!x.w&&!!x.h===(look==='hof'));mij={f:l[Math.floor(Math.random()*l.length)].i,a:''}}mij.a=naam(mij.a);
-const prent=(f,m='')=>{const x=figuur(f);return x.w?'https://schaakacademie.be/'+x.w+(m?'-'+m:'')+(x.h?'.webp':'.svg'):D.app+'assets/bots/'+(x.h?'hof/':'')+f+(m?'-'+m:'')+(x.h?'.webp':'.svg')};
+const prent=(f,m='')=>{const x=figuur(f);return x.w?(w=>{const l=w.split('/')[0];return (/^(hi|ta|bn|mr|te|in)$/.test(l)?'https://chessmahal.com/':l==='assets'?'https://chesselot.com/nl/':'https://chesselot.com/')+w.replace(/^(en|in)\//,'')})(x.w)+(m?'-'+m:'')+(x.h?'.webp':'.svg'):D.app+'assets/bots/'+(x.h?'hof/':'')+f+(m?'-'+m:'')+(x.h?'.webp':'.svg')};
 /* Speelsterkte: uit de app gelezen; na een partij via een link gaat de uitslag terug naar de app. */
 const sterk=()=>{try{return Math.round(Number(localStorage.getItem('schaak-sterkte')))||0}catch{return 0}};
 function telMee(e){

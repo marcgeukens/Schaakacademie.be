@@ -88,7 +88,7 @@ export const ridders={
   poke:['You\'re poking a princess. Brave, or foolish.','My crown is held on by nine pins. Careful.','Yes? Do you need help with your position?']},
  zwart:{als:'kosma',name:'The Black Knight',title:'Nobody knows his name',his:'his',
   about:'He appears at sunset, says little and almost never loses. Rumour has it he knits beautifully.',
-  tip:'This is the toughest of the seven opponents. Play calmly, protect everything and trade when you\'re ahead.',
+  tip:'This is the toughest of them all. Play calmly, protect everything and trade when you\'re ahead.',
   hello:['I have been waiting for you. Since Tuesday.','My name? It vanished long ago. Like my keys.','The mist is lifting. The ravens fall silent. Your move.'],
   take:['Your {stuk} has fallen.','One {stuk} fewer. The ravens are counting too.','Night is coming. For your {stuk}, it is already here.','Farewell, {stuk}. It was nothing personal.'],
   lost:['A {stuk}. It was already dark in my heart. Now on that square too.','You struck my {stuk}. I almost felt something.','…','Well struck. In the taverns, they shall say nothing about it.'],
