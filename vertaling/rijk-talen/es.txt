@@ -1208,3 +1208,5 @@
 1208|Aquí abajo hay silencio. Se oye pensar hasta a un peón.
 1209|Anoche vi al caballo saltar más allá de Júpiter. Muy limpio, en forma de L.
 1210|Las nubes nunca están terminadas. Las aperturas tampoco.
+1211|Caballo alado
+1212|¡Hiii! (Quiere volar. ¿Te atreves a subirte a su lomo?)

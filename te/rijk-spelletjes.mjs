@@ -13,10 +13,31 @@ function blijft(R,g,z){const n=[3,4,4,5,5,6,7][z],soort=z<2?['R','B','Q','N','R'
  return {s:stand(best.b)}}
 /* ---- Zet het mat neer: plaats één stuk zodat het schaakmat is. ---- */
 export function matvelden(R,b,p){const k=b.indexOf('k'),l=[];for(let i=0;i<64;i++){if(b[i]||p==='P'&&(i<8||i>55))continue;const c=b.slice();c[i]=p;if(!R.attacks(c,i).includes(k))continue;if(!R.legal(stand(c,'b')).length)l.push(i)}return l}
-function bouw(R,g,z){for(;;){const b=leeg(),p=z<2?kies(g,['Q','Q','R']):z<4?kies(g,['Q','R','N','B']):kies(g,['Q','R','N','B','P']),k=z<3||g()<.75?kies(g,[0,1,2,3,4,5,6,7,8,15,16,23]):Math.floor(g()*32);b[k]='k';const bij=[1,-1,8,-8,7,9,-7,-9].map(d=>k+d).filter(i=>i>=0&&i<64&&afst(i,k)===1);
-  for(let n=Math.floor(g()*4);n--;){const i=kies(g,bij);if(!b[i])b[i]=i>7&&i<56&&g()<.75?'p':kies(g,['r','b','n'])}plaats(g,b,'K',i=>afst(i,k)>1&&(z>3||i>15||g()<.5));for(let n=1+(g()<.6);n--;)plaats(g,b,kies(g,['R','B','N','Q','P','P']));if(z>2)plaats(g,b,kies(g,['r','b','q','n']));
-  const s=stand(b,'b');if(R.inCheck(s)||R.attacked(b,b.indexOf('K'),'b'))continue;const m=matvelden(R,b,p);if(m.length<1||m.length>(z<2?2:1))continue;
-  const schaaks=b.reduce((n,c,i)=>{if(c||p==='P'&&(i<8||i>55))return n;const d=b.slice();d[i]=p;return n+R.attacks(d,i).includes(k)},0);if(schaaks<Math.min(5,2+z))continue;return {s,p,m}}}
+/* Echte matbeelden, van makkelijk naar moeilijk: achter de paaltjes, ladder, herdersmat, steun van pion, paard, loper of koning, epaulet, Damiano, stikmat, Arabisch, Anastasia, hoek, Morphy, Greco, opera, Boden, Légal… */
+export const MATBEELD=`R 6k1/5ppp/8/8/8/8/5PPP/6K1
+R 4k3/R7/8/8/8/8/5PPP/6K1
+Q r1bqkbnr/pppp2pp/2n5/4p3/2B1P3/8/PPPP1PPP/RNB1K1NR
+Q 5rk1/5pp1/8/8/8/3B4/5PPP/6K1
+Q 5rk1/5pp1/8/6N1/8/8/5PPP/6K1
+Q 5rk1/5p1p/5Pp1/8/8/8/5PPP/6K1
+Q 5rk1/5p1p/6p1/8/8/2B5/5PPP/6K1
+Q 5rk1/6p1/6P1/8/8/8/5PPP/6K1
+Q 3rkr2/8/8/8/8/8/5PPP/6K1
+N 6rk/6pp/8/8/8/8/5PPP/6K1
+R 7k/8/5N2/8/8/8/5PPP/6K1
+Q 3r1r2/4k3/8/5P2/8/8/5PPP/6K1
+N 7k/7p/8/8/8/8/5P1P/5KR1
+R 5r2/4Nppk/8/8/8/8/5PPP/6K1
+P 6bk/7p/5P2/8/8/8/5PPP/6K1
+Q 5r2/6pk/8/8/2B5/8/5PP1/5K2
+B 5r1k/5p1p/8/8/3P4/8/5P1P/5KR1
+R 4kb1r/p2n1ppp/4q3/4p1B1/4P3/8/PPP2PPP/2K5
+N 5rk1/5p1p/8/8/8/8/1B3PPP/6K1
+B 2kr4/3p4/2p5/8/5B2/8/5PPP/6K1
+N r2q1bnr/ppp1kBpp/2np4/4N3/4P3/8/PPPP1PPP/R1BbK2R`.split('\n').map(x=>x.split(' '));
+const pas=[];
+function bouw(R,g,z){const n=MATBEELD.length,a=Math.min(n-9,Math.round(z*2.2)),b_=Math.min(n,a+9+z),l=[];for(let i=a;i<b_;i++)if(!pas.includes(i))l.push(i);const i=kies(g,l);pas.push(i);if(pas.length>6)pas.shift();
+ const [p,f]=MATBEELD[i],r=g()<.5;let b=f.split('/').flatMap(x=>{const q=[...x].flatMap(c=>/\d/.test(c)?Array(+c).fill(null):[c]);return r?q.reverse():q});return {s:stand(b,'b'),p,m:matvelden(R,b,p)}}
 /* ---- Koningsjacht: zet een kale koning mat. ---- */
 export const JACHT={RR:9,Q:14,R:22};
 function jacht(R,g,z){const wat=['RR','RR','Q','Q','R','R','R'][z];for(;;){const b=leeg();plaats(g,b,'k',i=>i%8>1&&i%8<6&&i>15&&i<48);plaats(g,b,'K',i=>i>47);for(const p of wat)plaats(g,b,p);const s=stand(b);if(R.inCheck({...s,c:'b'})||R.inCheck(s)||afst(b.indexOf('k'),b.indexOf('K'))<2)continue;if([...b.keys()].some(i=>/[RQ]/.test(b[i]||'')&&afst(i,b.indexOf('k'))<2))continue;return {s,par:JACHT[wat],wat}}}

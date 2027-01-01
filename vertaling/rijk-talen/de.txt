@@ -1208,3 +1208,5 @@
 1208|Es ist still hier unten. Man hört sogar einen Bauern nachdenken.
 1209|Letzte Nacht sah ich den Springer am Jupiter vorbeispringen. Ganz sauber, in L-Form.
 1210|Wolken sind nie fertig. Eröffnungen auch nicht.
+1211|Geflügeltes Pferd
+1212|Wieher! (Es will fliegen. Traust du dich auf seinen Rücken?)

@@ -28,6 +28,14 @@ const INRIJK=window.parent!==window&&new URLSearchParams(location.search).has('r
 let kind=false,mild=false,spel_=null;const gast=()=>kind?D.bende:D.hof,kop=(x,m='')=>kind?D.app+'assets/bots/'+x.i+(m?'-'+m:'')+'.svg':prent(x.i,m);
 const naam=i=>D.hof.find(x=>x.i===i)?.n||'',prent=(i,m='')=>D.app+'assets/bots/hof/'+i+(m?'-'+m:'')+'.webp';
 const stuk=c=>'<svg viewBox="0 0 64 64" class="'+(c<'a'?'w':'b')+'" aria-hidden="true"><use href="#pz-'+c.toUpperCase()+'"/></svg>';
+const BEGIN_='rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR',FEITBORD={0:{b:'8/8/8/8/3Q4/8/8/8',m:['c5','e5','c3','e3']},1:{b:'6k1/5ppp/8/8/8/8/5PPP/3R2K1',z:['d1d8'],r:['g8']},3:{b:'8/4P3/8/8/8/8/8/8',z:['e7e8Q'],m:['e8']},4:{b:BEGIN_,z:['f2f3','e7e5','g2g4','d8h4'],r:['e1']},7:{b:'4r1k1/8/8/8/8/8/5PPP/4K2R',r:['e1','e8']},8:{b:'8/8/8/8/8/8/8/N7',t:1},12:{b:'4k3/8/8/1QQQ4/2Q1Q3/1QQQ4/3Q4/4K3',m:['b5','c5','d5','c4','e4','b3','c3','d3','d2']},13:{b:BEGIN_,m:['h1']}};
+const veldnr=v=>v.charCodeAt(0)-97+(8-v[1])*8;
+function miniBord(k,f){
+ let klok=0;const teken=(b,m=[],r=[],s=[])=>{k.innerHTML=b.map((p,i)=>'<i class="'+((i%8+(i>>3))%2?'d':'l')+(m.includes(i)?' m':r.includes(i)?' r':s.includes(i)?' s':'')+'">'+(p?stuk(p):'')+'</i>').join('')},
+ zetten=f.t?(()=>{const sp=i=>[[1,2],[2,1],[-1,2],[-2,1],[1,-2],[2,-1],[-1,-2],[-2,-1]].map(([x,y])=>[i%8+x,(i>>3)+y]).filter(([x,y])=>x>=0&&y>=0&&x<8&&y<8).map(([x,y])=>x+y*8);for(;;){const w=[56],z=new Set(w);for(;;){const o=sp(w.at(-1)).filter(i=>!z.has(i)).map(i=>[sp(i).filter(j=>!z.has(j)).length+Math.random()*.5,i]).sort((a,b)=>a[0]-b[0])[0];if(!o)break;w.push(o[1]);z.add(o[1])}if(w.length===64)return w.slice(1).map((t,i)=>[w[i],t])}})():(f.z||[]).map(z=>[veldnr(z),veldnr(z.slice(2)),z[4]]),
+ speel=()=>{clearTimeout(klok);let b=f.b.split('/').flatMap(x=>[...x].flatMap(c=>/\d/.test(c)?Array(+c).fill(null):[c])),n=0;const m=(f.m||[]).map(veldnr),r=(f.r||[]).map(veldnr),was=[];teken(b,zetten.length?[]:m,zetten.length?[]:r);
+  const stap=()=>{if(!k.isConnected)return;const [v,t,p]=zetten[n++];b=b.slice();b[t]=p||b[v];b[v]=null;was.push(v);const af=n===zetten.length;teken(b,af?m:[],af?r:[],f.t?was:af?[]:[v,t]);if(!af)klok=setTimeout(stap,f.t?170:1000)};if(zetten.length)klok=setTimeout(stap,f.t?500:900)};
+ k.onclick=speel;speel()}
 const schud=l=>{const k=[...l];for(let i=k.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[k[i],k[j]]=[k[j],k[i]]}return k},een=l=>l[Math.floor(Math.random()*l.length)];
 const KN=(id,t,k='')=>'<button type="button" id="'+id+'" class="sp-knop '+k+'">'+t+'</button>';
 const nog=n=>T.nog.replace(/(?<![A-Za-z])N(?![A-Za-z])/,n);
@@ -211,11 +219,11 @@ const SPELEN={
    $('#kOk').onclick=()=>{const m=merk(nuR);rijen.push({r:nuR,...m});nuR=m.goed===4?['','','','']:nuR.map((c,i)=>m.k[i]==='r'?c:'');teken();if(m.goed===4)einde(true,rijen.length);else if(rijen.length===8)einde(false,null,'<p>'+T.code+'</p><div class="sp-code">'+geheim.map(vakje).join('')+'</div>');else zeg(nog(8-rijen.length),m.goed>2?'schrik':'denk')}};
   doek('kluis','');teken();
  },
- /* Feit of fabel: tien stellingen. */
+ /* Feit of fabel: tien stellingen. Wat je op een bord kunt laten zien, toont een klein bord na je antwoord: b = stelling, z = zetten, m = goud, r = rood, t = paardentocht. */
  fabel(){
   stop();const l=schud(T.feiten).slice(0,10);let i=0,s=0;doek('fabel','');
   const toon=()=>{const [q]=l[i];tel((i+1)+' / 10');$('#spVeld').innerHTML='<div class="sp-blad"><p class="sp-stelling">'+esc(q)+'</p><div class="sp-rij">'+KN('fJa',T.waar,'hoofd')+KN('fNee',T.nietwaar,'hoofd')+'</div></div>';$('#fJa').onclick=()=>kies(1);$('#fNee').onclick=()=>kies(0)};
-  const kies=a=>{const [q,w,u]=l[i],ok=a===w;s+=ok;zeg((ok?'✓ ':'✗ ')+(w?T.waar:T.nietwaar),ok?'blij':'schrik');$('#spVeld').innerHTML='<div class="sp-blad '+(ok?'goed':'fout')+'"><p class="sp-stelling">'+esc(q)+'</p><p class="sp-antw">'+esc(u)+'</p><div class="sp-rij">'+KN('fVer','›','hoofd')+'</div></div>';$('#fVer').setAttribute('aria-label',i<9?String(i+2):T.juist);$('#fVer').onclick=()=>{if(++i<10){zeg(T.fabel_d);toon()}else{$('#spVeld').innerHTML='<p class="sp-groot">'+s+' / 10</p>';einde(s>=7,s)}};$('#fVer').focus({preventScroll:true})};
+  const kies=a=>{const [q,w,u]=l[i],ok=a===w;s+=ok;zeg((ok?'✓ ':'✗ ')+(w?T.waar:T.nietwaar),ok?'blij':'schrik');$('#spVeld').innerHTML='<div class="sp-blad '+(ok?'goed':'fout')+'"><p class="sp-stelling">'+esc(q)+'</p><p class="sp-antw">'+esc(u)+'</p>'+(FEITBORD[T.feiten.indexOf(l[i])]?'<button type="button" class="sp-mini" id="fBord" aria-label="↻"></button>':'')+'<div class="sp-rij">'+KN('fVer','›','hoofd')+'</div></div>';$('#fVer').setAttribute('aria-label',i<9?String(i+2):T.juist);$('#fVer').onclick=()=>{if(++i<10){zeg(T.fabel_d);toon()}else{$('#spVeld').innerHTML='<p class="sp-groot">'+s+' / 10</p>';einde(s>=7,s)}};$('#fVer').focus({preventScroll:true});const f=FEITBORD[T.feiten.indexOf(l[i])];if(f)miniBord($('#fBord'),f)};
   toon();
  },
  /* De weegschaal: tel sneller dan de tijd. */

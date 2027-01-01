@@ -1208,3 +1208,5 @@
 1208|Burası çok sessiz. Bir piyonun düşündüğünü bile duyarsın.
 1209|Dün gece atın Jüpiter’in yanından sıçradığını gördüm. Tertemiz, L şeklinde.
 1210|Bulutlar hiç bitmez. Açılışlar da öyle.
+1211|Kanatlı at
+1212|İhihi! (Uçmak istiyor. Sırtına binmeye cesaretin var mı?)

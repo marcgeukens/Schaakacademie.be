@@ -1208,3 +1208,5 @@
 1208|C’est calme ici. On entend même un pion réfléchir.
 1209|Cette nuit, j’ai vu le cavalier sauter par-dessus Jupiter. Bien proprement, en L.
 1210|Les nuages ne sont jamais finis. Les ouvertures non plus.
+1211|Cheval ailé
+1212|Hiii ! (Il veut voler. Tu oses monter sur son dos ?)
