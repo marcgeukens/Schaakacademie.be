@@ -1192,3 +1192,19 @@
 1192|Hapana, ziache
 1193|Cheza hadi mwisho
 1194|Malizia mwenyewe! Nitajilinda kadiri niwezavyo.
+1195|Jiko la Ngome
+1196|Vyumba vya Chini
+1197|Mnara wa Nyota
+1198|Mwoka biskuti
+1199|Mtengeneza jibini
+1200|Fundi wa kufuli
+1201|Msichana wa taa
+1202|Mtazama nyota
+1203|Mchoraji wa mawingu
+1204|Ninaoka biskuti zenye umbo la vipande vya sataranji. Malkia huisha wa kwanza kila mara.
+1205|Ngome moja ni sawa na vitunda vitano, farasi mmoja ni vitatu. Kwenye unga na kwenye ubao.
+1206|Kubadilishana? Kwa furaha. Lakini hesabu kwanza unachopata na unachotoa.
+1207|Nyuma ya mlango huu kuna siri ya zamani. Ufunguo ninao. Sikumbuki tu niliuweka wapi.
+1208|Huku chini ni kimya. Unaweza hata kusikia kitunda kikifikiri.
+1209|Jana usiku nilimwona farasi akiruka kupita Mshtarii. Vizuri kabisa, kwa umbo la L.
+1210|Mawingu hayamaliziki kamwe. Na mianzo ya mchezo pia.

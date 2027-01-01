@@ -1192,3 +1192,19 @@
 1192|No, déjalos
 1193|Juégala hasta el final
 1194|¡Termínala tú! Yo me defiendo lo mejor que puedo.
+1195|Cocina del castillo
+1196|Las bóvedas
+1197|Torre de las estrellas
+1198|Galletera
+1199|Quesero
+1200|Cerrajero
+1201|Niña del farol
+1202|Observadora de estrellas
+1203|Pintora de nubes
+1204|Hago galletas con forma de piezas de ajedrez. La dama siempre se acaba primero.
+1205|Una torre pesa cinco peones; un caballo, tres. En la masa y en el tablero.
+1206|¿Un cambio? Con gusto. Pero cuenta primero lo que recibes y lo que das.
+1207|Detrás de esta puerta hay un viejo secreto. Tengo la llave. Solo que ya no sé dónde.
+1208|Aquí abajo hay silencio. Se oye pensar hasta a un peón.
+1209|Anoche vi al caballo saltar más allá de Júpiter. Muy limpio, en forma de L.
+1210|Las nubes nunca están terminadas. Las aperturas tampoco.

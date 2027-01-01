@@ -1192,3 +1192,19 @@
 1192|Não, deixe ligadas
 1193|Jogue até o fim
 1194|Termine você! Eu me defendo o melhor que puder.
+1195|Cozinha do castelo
+1196|As galerias
+1197|Torre das estrelas
+1198|Biscoiteira
+1199|Queijeiro
+1200|Chaveiro
+1201|Menina da lanterna
+1202|Observadora de estrelas
+1203|Pintora de nuvens
+1204|Faço biscoitos em forma de peças de xadrez. A dama sempre acaba primeiro.
+1205|Uma torre pesa cinco peões, um cavalo três. Na massa e no tabuleiro.
+1206|Uma troca? Com prazer. Mas conte primeiro o que você ganha e o que você dá.
+1207|Atrás desta porta há um velho segredo. Eu tenho a chave. Só não lembro onde.
+1208|Aqui embaixo é silencioso. Dá para ouvir até um peão pensar.
+1209|Esta noite vi o cavalo saltar além de Júpiter. Certinho, em forma de L.
+1210|As nuvens nunca ficam prontas. As aberturas também não.

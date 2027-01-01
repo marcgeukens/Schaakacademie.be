@@ -1192,3 +1192,19 @@
 1192|Hayır, açık kalsın
 1193|Sonuna kadar oyna
 1194|Kendin bitir! Ben elimden geldiğince savunacağım.
+1195|Kale Mutfağı
+1196|Mahzenler
+1197|Yıldız Kulesi
+1198|Kurabiyeci
+1199|Peynirci
+1200|Çilingir
+1201|Fenerli kız
+1202|Yıldız gözlemcisi
+1203|Bulut ressamı
+1204|Satranç taşı şeklinde kurabiye yapıyorum. İlk biten hep vezir oluyor.
+1205|Bir kale beş piyon eder, bir at üç. Hamurda da tahtada da.
+1206|Değişim mi? Seve seve. Ama önce ne aldığını ve ne verdiğini say.
+1207|Bu kapının ardında eski bir sır var. Anahtar bende. Sadece nerede olduğunu hatırlamıyorum.
+1208|Burası çok sessiz. Bir piyonun düşündüğünü bile duyarsın.
+1209|Dün gece atın Jüpiter’in yanından sıçradığını gördüm. Tertemiz, L şeklinde.
+1210|Bulutlar hiç bitmez. Açılışlar da öyle.

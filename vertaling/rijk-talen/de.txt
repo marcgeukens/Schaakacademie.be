@@ -1192,3 +1192,19 @@
 1192|Nein, lass sie an
 1193|Zu Ende spielen
 1194|Bring es selbst zu Ende! Ich verteidige mich, so gut ich kann.
+1195|Schlossküche
+1196|Die Gewölbe
+1197|Sternenturm
+1198|Keksbäcker
+1199|Käsemeister
+1200|Schlossermeister
+1201|Laternenmädchen
+1202|Sternguckerin
+1203|Wolkenmalerin
+1204|Ich backe Kekse in Form von Schachfiguren. Die Dame ist immer zuerst weg.
+1205|Ein Turm wiegt fünf Bauern, ein Springer drei. Im Teig und auf dem Brett.
+1206|Tauschen? Gern. Aber zähl zuerst, was du bekommst und was du gibst.
+1207|Hinter dieser Tür liegt ein altes Geheimnis. Ich habe den Schlüssel. Ich weiß nur nicht mehr, wo.
+1208|Es ist still hier unten. Man hört sogar einen Bauern nachdenken.
+1209|Letzte Nacht sah ich den Springer am Jupiter vorbeispringen. Ganz sauber, in L-Form.
+1210|Wolken sind nie fertig. Eröffnungen auch nicht.

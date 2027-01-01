@@ -1193,3 +1193,19 @@
 1192|No, leave them on
 1193|Play it out
 1194|Finish it yourself! I’ll defend as well as I can.
+1195|Castle Kitchen
+1196|The Vaults
+1197|Star Tower
+1198|Biscuit baker
+1199|Cheesemaker
+1200|Locksmith
+1201|Lantern girl
+1202|Stargazer
+1203|Cloud painter
+1204|I bake biscuits shaped like chess pieces. The queen always goes first.
+1205|A rook weighs five pawns, a knight three. In dough and on the board.
+1206|A trade? Gladly. But first count what you get and what you give.
+1207|There’s an old secret behind this door. I have the key. I just can’t remember where.
+1208|It’s quiet down here. You can even hear a pawn think.
+1209|Last night I saw the knight leap past Jupiter. Neatly, in an L shape.
+1210|Clouds are never finished. Neither are openings.

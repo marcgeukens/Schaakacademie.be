@@ -1192,3 +1192,19 @@
 1192|Non, laisse-les
 1193|Jouer jusqu’au bout
 1194|Termine toi-même ! Je me défends du mieux que je peux.
+1195|Cuisine du château
+1196|Les caveaux
+1197|Tour des étoiles
+1198|Pâtissière aux biscuits
+1199|Fromager
+1200|Serrurier
+1201|Fille à la lanterne
+1202|Observatrice d’étoiles
+1203|Peintre de nuages
+1204|Je fais des biscuits en forme de pièces d’échecs. La dame part toujours en premier.
+1205|Une tour pèse cinq pions, un cavalier trois. Dans la pâte comme sur l’échiquier.
+1206|Un échange ? Volontiers. Mais compte d’abord ce que tu gagnes et ce que tu donnes.
+1207|Derrière cette porte dort un vieux secret. J’ai la clé. Je ne sais juste plus où.
+1208|C’est calme ici. On entend même un pion réfléchir.
+1209|Cette nuit, j’ai vu le cavalier sauter par-dessus Jupiter. Bien proprement, en L.
+1210|Les nuages ne sont jamais finis. Les ouvertures non plus.

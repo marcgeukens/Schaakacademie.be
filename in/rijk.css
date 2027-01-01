@@ -237,3 +237,6 @@ body[data-decor=wolken] #rkDecor i{filter:none!important;transform:none!importan
 @media(max-width:820px){.tr #tS{display:none}}
 @media(min-width:821px) and (min-height:560px){body[data-scherm=trap]:has(.tr){overflow:hidden}}
 .rk-beurt{display:flex;align-items:center;gap:8px;margin:4px 0 0;font-weight:600;color:#ffe3a6}.rk-beurt svg{width:30px;height:30px;flex:none;stroke-width:2;stroke-linejoin:round}.rk-beurt svg.w{fill:#fffdf5;color:#fffdf5;stroke:#5a3a12;--rand:#5a3a12;--fijn:#b98a3c;--oog:#5a3a12}.rk-beurt svg.b{fill:#2c2420;color:#2c2420;stroke:#f2dfae;--rand:#f2dfae;--fijn:#e3a94a;--oog:#f2dfae}
+@media(max-width:820px){#rkHud .rk-gids:not(.bordgids) .rk-stappen{margin-inline:4px 196px}#rkHud .rk-gids:not(.bordgids) .rk-boeken{gap:8px}}
+.tr-zij .rk-knop.stil{background:#21111bd9;border-radius:12px;padding:8px 14px;text-decoration:none}
+.rk-spoorlijn{z-index:1}.rk-wereld:has(.rk-pion.reist) #kR{visibility:hidden}
