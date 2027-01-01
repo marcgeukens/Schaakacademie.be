@@ -877,7 +877,7 @@
 875|Raposa
 876|(A raposa não diz nada. Só sorri. Conte suas peças.)
 877|Cavalo
-878|Iiihi! (Tradução livre: tem uma cenoura em f3.)
+878|Hiii! (Ela está com fome. Há cenouras por aqui, mas só a um salto de cavalo.)
 879|Traça de livros
 880|Este livro tem trezentas páginas sobre uma única diagonal. O final é surpreendentemente torto.
 881|Mestra do chá
@@ -1136,7 +1136,7 @@
 1136|Esperar
 1137|Escolha um poder mágico
 1138|Chefão!
-1139|Você está acima da biblioteca! Mas a escada continua…
+1139|Você está acima das nuvens! Mas a escada continua…
 1140|Você chegou ao andar N
 1141|Novo recorde!
 1142|Mais uma vez
@@ -1185,7 +1185,7 @@
 1185|Vença M em um duelo e o fragmento é seu.
 1186|O fragmento voltou! Agora jogue com todos que moram aqui.
 1187|Fale com as pessoas daqui e jogue os jogos delas.
-1188|Suba a escada em caracol ou jogue uma partida dos velhos mestres.
+1188|Suba a escada em caracol. Um novo tabuleiro espera em cada andar.
 1189|Cores
 1190|Quer desligar as cores? Aí você mesmo descobre quais casas são seguras.
 1191|Sim, eu encaro!
@@ -1219,3 +1219,10 @@
 1219|Que delícia! Está tudo na sua cesta.
 1220|Terraço das nuvens
 1221|Clique! A grande porta se abre. Eu também estou curioso para ver o que há atrás dela.
+1222|Um tabuleiro esquecido
+1223|Alguém deixou esta posição aqui. O que você jogaria?
+1224|Bem achado! Havia também algo na gavetinha.
+1225|Tabuleiros esquecidos
+1226|Estão espalhados pelo reino. Encontre-os e resolva-os.
+1227|Caça às cenouras
+1228|Salte como um cavalo até todas as cenouras.

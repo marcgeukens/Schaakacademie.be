@@ -155,7 +155,7 @@ function vlieg({houder,kind,mild=kind,T,ruiter,score,klaar}){
 /* ================= PIONNENINVASIE ================= */
 function invasie({houder,kind,mild=kind,T,ruiter,score,klaar}){
  const dk=maakDoek(houder,{}),{cv,c}=dk,dl=deeltjes(),W0={p:10,n:30,b:30,r:50,q:200},HP={p:1,n:2,b:2,r:3,q:26},im=k=>laadStuk(k,kind),kast=laadStuk('R',0),schild=laadStuk('P',0),gz=laadFoto(ruiter);
- let st='wacht',t=0,mx=dk.W/2,doel=mx,s=0,golf=0,levens=mild?5:3,knip=0,V=[],K=[],B=[],M=[],G=[],richting=1,schiet=0,dubbel=0,schok=0,pauze=0,kop=0,toetsen=new Set(),dood=0,volgende=0,eind=1;const DOEL=8,golfTekst=()=>T.golf.replace(/(?<![A-Za-z])N(?![A-Za-z])/,eind?golf+'/'+DOEL:golf);
+ let st='wacht',t=0,mx=dk.W/2,doel=mx,s=0,golf=0,levens=mild?5:3,knip=0,V=[],K=[],B=[],M=[],G=[],richting=1,schiet=0,dubbel=0,schok=0,pauze=0,kop=0,toetsen=new Set(),dood=0,volgende=0,eind=1;const DOEL=4,golfTekst=()=>T.golf.replace(/(?<![A-Za-z])N(?![A-Za-z])/,eind?golf+'/'+DOEL:golf);
  const zetSchilden=()=>{const n=dk.W<520?4:6;M=[...Array(n)].map((_,i)=>({x:dk.W*(i+.5)/n,y:430,h:4}))};
  const nieuweGolf=()=>{golf++;K=[];B=[];richting=1;kop=2;const W=dk.W,kol=klem(Math.floor((W-60)/62),5,10),baas=golf%4===0,rijen=baas?['p']:[...(golf>2?['r']:[]),golf>1?'nb':'n','p',...(golf>1?['p']:[]),...(golf>5?['p']:[])];V=[];
   rijen.forEach((r,y)=>{for(let i=0;i<kol;i++){const k=r==='nb'?(i%2?'b':'n'):r;if(r==='r'&&i%3)continue;V.push({k,x:W/2+(i-(kol-1)/2)*58,y:(baas?215:78)+y*50,h:HP[k],f:rnd(0,6),duik:0,a:0})}});
@@ -187,7 +187,7 @@ function invasie({houder,kind,mild=kind,T,ruiter,score,klaar}){
   for(const k of K){if(k.weg)continue;const v=V.find(v=>v.h>0&&Math.abs(v.x-k.x)<(v.baas?46:23)&&Math.abs(v.y-k.y)<(v.baas?46:24));if(v){k.weg=1;v.h--;v.a=.12;if(v.h<=0)plof(v);else dl.knal(k.x,k.y,4,['#fff'],90)}}
   for(const g of G){g.y+=120*d;if(Math.hypot(g.x-mx,g.y-500)<38){g.weg=1;geluid.promo();if(g.k==='♥')levens=Math.min(mild?5:4,levens+1);else{dubbel=9;dl.tekst(mx,450,T.promo,'#ffd76a')}}}
   for(const v of V)v.a=Math.max(0,v.a-d);V=V.filter(v=>v.h>0);K=K.filter(k=>!k.weg&&k.y>-20);B=B.filter(b=>!b.weg&&b.y<560);G=G.filter(g=>!g.weg&&g.y<560);
-  if(!V.length&&eind&&golf>=DOEL){/* Acht golven gehaald: het kasteel is gered. */st='win';dood=0;volgende=0;K=[];B=[];s+=levens*100;score(s);geluid.promo();dl.tekst(W/2,250,T.gered,'#ffd76a');return}
+  if(!V.length&&eind&&golf>=DOEL){/* Vier golven gehaald: het kasteel is gered. */st='win';dood=0;volgende=0;K=[];B=[];s+=levens*100;score(s);geluid.promo();dl.tekst(W/2,250,T.gered,'#ffd76a');return}
   if(!V.length){volgende+=d;if(volgende>1.1){volgende=0;nieuweGolf()}}};
  const teken=()=>{const W=dk.W;dk.wis();c.save();if(schok>0)c.translate(rnd(-8,8)*schok*2,rnd(-8,8)*schok*2);decor(c,W,t*14,t,kind,Math.floor(Math.max(0,golf-1)/2)+(kind?2:0));
   for(const m of M)if(m.h>0){c.globalAlpha=.4+m.h*.15;beeld(c,schild,m.x,m.y,46);c.globalAlpha=1}

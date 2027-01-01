@@ -877,7 +877,7 @@
 875|Fuchs
 876|(Der Fuchs sagt nichts. Er lächelt. Zähl deine Figuren.)
 877|Pferd
-878|Wieher! (Frei übersetzt: Auf f3 liegt eine Möhre.)
+878|Wieher! (Sie hat Hunger. Hier liegen Karotten, aber immer nur einen Springerzug entfernt.)
 879|Bücherwurm
 880|Dieses Buch hat dreihundert Seiten über eine einzige Diagonale. Das Ende ist erstaunlich schräg.
 881|Teemeisterin
@@ -1136,7 +1136,7 @@
 1136|Warten
 1137|Wähle eine Zauberkraft
 1138|Endgegner!
-1139|Du bist über der Bibliothek! Aber die Treppe geht einfach weiter …
+1139|Du bist über den Wolken! Aber die Treppe geht einfach weiter…
 1140|Du kamst bis Stockwerk N
 1141|Neuer Rekord!
 1142|Noch einmal
@@ -1185,7 +1185,7 @@
 1185|Besiege M im Duell und die Scherbe gehört dir.
 1186|Die Scherbe ist zurück! Spiel jetzt mit allen, die hier wohnen.
 1187|Sprich mit den Leuten hier und spiel ihre Spiele.
-1188|Steig die Wendeltreppe hinauf oder spiel eine Partie der alten Meister.
+1188|Nimm die Wendeltreppe. Auf jeder Etage wartet ein neues Brett.
 1189|Farben
 1190|Willst du die Farben ausschalten? Dann findest du die sicheren Felder selbst.
 1191|Ja, ich trau mich!
@@ -1219,3 +1219,10 @@
 1219|Lecker! Alles liegt in deinem Korb.
 1220|Wolkenterrasse
 1221|Klick! Die große Tür geht auf. Ich bin selbst gespannt, was dahinter ist.
+1222|Ein vergessenes Schachbrett
+1223|Jemand hat diese Stellung stehen lassen. Was würdest du spielen?
+1224|Schön gefunden! In der Schublade lag auch noch etwas.
+1225|Vergessene Schachbretter
+1226|Sie liegen im ganzen Reich verstreut. Finde und löse sie.
+1227|Karottensuche
+1228|Spring wie ein Springer zu allen Karotten.

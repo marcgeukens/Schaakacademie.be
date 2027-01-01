@@ -877,7 +877,7 @@
 875|Tilki
 876|(Tilki bir şey demiyor. Gülümsüyor. Taşlarını say.)
 877|At
-878|İhihi! (Serbest çeviri: f3’te bir havuç var.)
+878|İhihi! (Karnı aç. Etrafta havuçlar var, ama hep bir at sıçrayışı uzakta.)
 879|Kitap kurdu
 880|Bu kitapta tek bir çapraz hakkında üç yüz sayfa var. Sonu şaşırtıcı derecede yamuk.
 881|Çay ustası
@@ -1136,7 +1136,7 @@
 1136|Bekle
 1137|Bir büyü gücü seç
 1138|Büyük rakip!
-1139|Kütüphanenin üstündesin! Ama merdiven devam ediyor…
+1139|Bulutların üstündesin! Ama merdiven devam ediyor…
 1140|Ulaştığın kat: N
 1141|Yeni rekor!
 1142|Bir daha
@@ -1185,7 +1185,7 @@
 1185|Düelloyu kazan (M), parça senin olsun.
 1186|Parça geri döndü! Şimdi burada yaşayan herkesle oyna.
 1187|Buradaki insanlarla konuş ve oyunlarını oyna.
-1188|Döner merdiveni çık ya da eski ustaların bir oyununu oyna.
+1188|Döner merdiveni çık. Her katta yeni bir tahta bekliyor.
 1189|Renkler
 1190|Renkleri kapatmak ister misin? O zaman güvenli kareleri kendin bulursun.
 1191|Evet, varım!
@@ -1219,3 +1219,10 @@
 1219|Nefis! Hepsi sepetinde.
 1220|Bulut Terası
 1221|Klik! Büyük kapı açılıyor. Ardında ne olduğunu ben de merak ediyorum.
+1222|Unutulmuş bir satranç tahtası
+1223|Biri bu konumu böyle bırakmış. Sen ne oynardın?
+1224|İyi buldun! Çekmecede bir şey daha vardı.
+1225|Unutulmuş satranç tahtaları
+1226|Krallığın dört bir yanına dağılmışlar. Bul ve çöz.
+1227|Havuç Avı
+1228|Bütün havuçlara at gibi sıçra.

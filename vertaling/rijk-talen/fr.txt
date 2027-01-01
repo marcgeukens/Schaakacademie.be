@@ -877,7 +877,7 @@
 875|Renard
 876|(Le renard ne dit rien. Il sourit. Compte tes pièces.)
 877|Cheval
-878|Hiii ! (Traduction libre : il y a une carotte en f3.)
+878|Hiii ! (Elle a faim. Il y a des carottes par ici, mais seulement à un saut de cavalier.)
 879|Rat de bibliothèque
 880|Ce livre consacre trois cents pages à une seule diagonale. La fin est étonnamment de travers.
 881|Maîtresse de thé
@@ -1136,7 +1136,7 @@
 1136|Attendre
 1137|Choisis un pouvoir magique
 1138|Boss !
-1139|Tu es au-dessus de la bibliothèque ! Mais l’escalier continue encore…
+1139|Tu es au-dessus des nuages ! Mais l’escalier continue encore…
 1140|Tu as atteint l’étage N
 1141|Nouveau record !
 1142|Encore une fois
@@ -1185,7 +1185,7 @@
 1185|Bats M en duel et l’éclat est à toi.
 1186|L’éclat est de retour ! Joue maintenant avec tous ceux qui vivent ici.
 1187|Parle aux gens d’ici et joue à leurs jeux.
-1188|Monte l’escalier en colimaçon ou joue une partie des vieux maîtres.
+1188|Prends l’escalier en colimaçon. Un nouvel échiquier t’attend à chaque étage.
 1189|Couleurs
 1190|Veux-tu éteindre les couleurs ? À toi alors de trouver les cases sûres.
 1191|Oui, j’ose !
@@ -1219,3 +1219,10 @@
 1219|Miam ! Tout est dans ton panier.
 1220|Terrasse des nuages
 1221|Clic ! La grande porte s’ouvre. Je suis curieux, moi aussi, de voir ce qu’il y a derrière.
+1222|Un échiquier oublié
+1223|Quelqu’un a laissé cette position. Que jouerais-tu ?
+1224|Bien trouvé ! Il y avait aussi quelque chose dans le petit tiroir.
+1225|Échiquiers oubliés
+1226|Ils sont éparpillés dans le royaume. Trouve-les et résous-les.
+1227|La chasse aux carottes
+1228|Saute comme un cavalier jusqu’à toutes les carottes.

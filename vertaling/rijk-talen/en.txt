@@ -877,7 +877,7 @@
 875|Fox
 876|(The fox says nothing. He smiles. Count your pieces.)
 877|Horse
-878|Neigh! (Loosely translated: there’s a carrot on f3.)
+878|Neigh! (She’s hungry. There are carrots about, but only a knight’s jump away.)
 879|Bookworm
 880|This book has three hundred pages about one diagonal. The ending is surprisingly slanted.
 881|Tea master
@@ -1137,7 +1137,7 @@
 1136|Wait
 1137|Choose one magic power
 1138|Boss!
-1139|You are above the library! But the stairs just keep going…
+1139|You are above the clouds! But the stairs just keep going…
 1140|You reached floor N
 1141|New record!
 1142|Once more
@@ -1186,7 +1186,7 @@
 1185|Beat M in a duel and the shard is yours.
 1186|The shard is back! Now play with everyone who lives here.
 1187|Talk to the people here and play their games.
-1188|Climb the spiral stairs, or play a game by the old masters.
+1188|Take the spiral stairs. A new board awaits on every floor.
 1189|Colours
 1190|Want to turn off the colours? Then you find the safe squares yourself.
 1191|Yes, I dare!
@@ -1220,3 +1220,10 @@
 1219|Yum! Everything is in your basket.
 1220|Cloud Terrace
 1221|Click! The great door swings open. I’m curious myself what’s behind it.
+1222|A forgotten chessboard
+1223|Someone left this position behind. What would you play?
+1224|Nicely found! There was something in the drawer, too.
+1225|Forgotten chessboards
+1226|They’re scattered across the realm. Find them and solve them.
+1227|Carrot Hunt
+1228|Jump like a knight to all the carrots.

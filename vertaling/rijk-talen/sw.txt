@@ -877,7 +877,7 @@
 875|Mbweha
 876|(Mbweha hasemi kitu. Anatabasamu. Hesabu kete zako.)
 877|Farasi
-878|Hiihii! (Tafsiri huru: kuna karoti kwenye f3.)
+878|Hihihi! (Ana njaa. Kuna karoti hapa, lakini kwa mruko wa farasi tu.)
 879|Mpenda vitabu
 880|Kitabu hiki kina kurasa mia tatu kuhusu mshazari mmoja tu. Mwisho wake umepinda ajabu.
 881|Bibi wa chai
@@ -1136,7 +1136,7 @@
 1136|Subiri
 1137|Chagua nguvu moja ya uchawi
 1138|Mkubwa wao!
-1139|Uko juu ya maktaba! Lakini ngazi inaendelea tu…
+1139|Uko juu ya mawingu! Lakini ngazi zinaendelea tu…
 1140|Umefika ghorofa N
 1141|Rekodi mpya!
 1142|Mara nyingine
@@ -1185,7 +1185,7 @@
 1185|Mshinde M katika pambano na kipande ni chako.
 1186|Kipande kimerudi! Sasa cheza na kila anayeishi hapa.
 1187|Ongea na watu wa hapa na ucheze michezo yao.
-1188|Panda ngazi ya mzunguko, au cheza mchezo wa mabingwa wa zamani.
+1188|Panda ngazi za mzunguko. Ubao mpya unasubiri kila ghorofa.
 1189|Rangi
 1190|Unataka kuzima rangi? Kisha utatafuta mwenyewe miraba iliyo salama.
 1191|Ndiyo, nathubutu!
@@ -1219,3 +1219,10 @@
 1219|Tamu! Kila kitu kiko kwenye kikapu chako.
 1220|Roshani ya Mawingu
 1221|Klik! Mlango mkubwa unafunguka. Hata mimi nina hamu ya kujua kilicho nyuma yake.
+1222|Ubao wa sataranji uliosahaulika
+1223|Mtu aliacha mpangilio huu. Wewe ungecheza nini?
+1224|Umeupata vizuri! Kulikuwa na kitu kwenye droo pia.
+1225|Mbao za sataranji zilizosahaulika
+1226|Zimetawanyika kote katika ufalme. Zitafute na uzitatue.
+1227|Kutafuta Karoti
+1228|Ruka kama farasi hadi kwenye karoti zote.

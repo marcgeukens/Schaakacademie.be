@@ -1,6 +1,6 @@
 /* De Eindeloze Trap op het scherm. De regels staan in rijk-trap.mjs; hier staat hoe je ze ziet, hoort en aanraakt. */
 import {B,begin,beurt,zetten,terug,kiesGave,geldig,baas,gevaar,bereik} from './rijk-trap.mjs';
-const SLEUTEL='realm-trap-v1',ICOON={hart:'❤️',adem:'💗',schild:'🛡️',haast:'💨',sprong:'🪽',paard:'♞',loper:'♝',toren:'♜',knal:'💥',terug:'↶',reeks:'🔥'},LUCHT=['bibliotheek','kaartkamer','trap-uitzicht'];
+const SLEUTEL='realm-trap-v1',ICOON={hart:'❤️',adem:'💗',schild:'🛡️',haast:'💨',sprong:'🪽',paard:'♞',loper:'♝',toren:'♜',knal:'💥',terug:'↶',reeks:'🔥'},LUCHT=['uitkijk','kaartkamer','trap-uitzicht'];
 const lees=()=>{try{const o=JSON.parse(localStorage.getItem(SLEUTEL))||{},g=x=>geldig(x)?x:null;return {kleur:o.kleur!==false,gevraagd:!!o.gevraagd,nu:g(o.nu),dag:o.dag&&/^\d{4}-\d\d-\d\d$/.test(o.dag.d)?{d:o.dag.d,nu:g(o.dag.nu),best:o.dag.best}:null,boek:(Array.isArray(o.boek)?o.boek:[]).filter(x=>x&&Number.isInteger(x.v)&&Number.isInteger(x.p)&&x.t>0).slice(0,6)}}catch{return {kleur:true,gevraagd:false,nu:null,dag:null,boek:[]}}};
 const schrijf=M=>{try{localStorage.setItem(SLEUTEL,JSON.stringify(M,(k,v)=>k==='oud'?undefined:v))}catch{}};
 export const vandaag=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
@@ -11,7 +11,7 @@ export function trapspel({el,D,T,K,esc,stuk,KN,decor,stil,feest,niveau,klom,leef
  let s=null,isDag=false,bezig=false;
  const boek=()=>'<section class="tr-boek"><h2>'+T.tr_boek+'</h2>'+(M.boek.length?'<ol>'+M.boek.map(x=>'<li><b>'+nr(T.tr_v,x.v)+'</b><span>⭐ '+x.p+'</span><small>'+(x.dag?'☀️ ':'')+datum(x.t)+'</small></li>').join('')+'</ol>':'<p>'+T.tr_leeg+'</p>')+'</section>';
  function start(){
-  s=null;decor('bibliotheek');el.innerHTML='<div class="tr-start"><section class="rk-kader"><h1>'+T.tr_t+'</h1><p class="rk-lood">'+T.tr_d+'</p><ul class="tr-regels"><li><span>'+stuk('N')+'</span>'+T.tr_r1+'</li><li><span><i class="tr-punt"></i><i class="tr-punt rood"></i></span>'+T.tr_r2+'</li><li><span>🎁</span>'+T.tr_r3+'</li></ul><div class="rk-rij">'+(M.nu?KN('tV','▶ '+nr(T.tr_verder,M.nu.n),'hoofd'):'')+KN('tN',(M.nu?'↻ ':'▶ ')+T.tr_go,M.nu?'':'hoofd')+KN('tD','☀️ '+T.tr_dag)+'</div><p class="rk-klein">☀️ '+T.tr_dagd+(M.dag.best?' '+nr(T.tr_v,M.dag.best.v)+' · ⭐ '+M.dag.best.p:'')+'</p></section>'+boek()+'</div>';
+  s=null;decor('uitkijk');el.innerHTML='<div class="tr-start"><section class="rk-kader"><h1>'+T.tr_t+'</h1><p class="rk-lood">'+T.tr_d+'</p><ul class="tr-regels"><li><span>'+stuk('N')+'</span>'+T.tr_r1+'</li><li><span><i class="tr-punt"></i><i class="tr-punt rood"></i></span>'+T.tr_r2+'</li><li><span>🎁</span>'+T.tr_r3+'</li></ul><div class="rk-rij">'+(M.nu?KN('tV','▶ '+nr(T.tr_verder,M.nu.n),'hoofd'):'')+KN('tN',(M.nu?'↻ ':'▶ ')+T.tr_go,M.nu?'':'hoofd')+KN('tD','☀️ '+T.tr_dag)+'</div><p class="rk-klein">☀️ '+T.tr_dagd+(M.dag.best?' '+nr(T.tr_v,M.dag.best.v)+' · ⭐ '+M.dag.best.p:'')+'</p></section>'+boek()+'</div>';
   const v=$('#tV');if(v)v.onclick=()=>speel(M.nu,false);$('#tN').onclick=()=>speel(begin('t'+Math.random()+Date.now(),niveau),false);$('#tD').onclick=()=>speel(M.dag.nu||begin('dag'+dag,1),true);
  }
  const bewaar=()=>{if(isDag)M.dag.nu=s.af?null:s;else M.nu=s.af?null:s;schrijf(M)};
