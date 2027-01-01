@@ -273,3 +273,6 @@ body[data-decor=wolken] #rkDecor i{filter:none!important;transform:none!importan
 @media(min-width:1000px) and (min-aspect-ratio:13/10) and (max-aspect-ratio:40/10){.rk-kaart .rk-wereld,.rk-zee{top:0;transform:translate(-50%,0)}.rk-introknop{bottom:calc(max(var(--h),calc(var(--bw)*.49)) - var(--h) + 14px)}}
 /* Het schervenkader staat linksonder, boven de open zee; rechtsonder ligt de Zwarte Toren. */
 @media(min-width:1000px) and (min-aspect-ratio:13/10) and (max-aspect-ratio:40/10){.rk-kaart .rk-doel,[dir=rtl] .rk-kaart .rk-doel{left:18px;right:auto}.rk-introknop{left:auto;right:max(14px,calc((var(--bw) - 100vw)/2 + 14px))}}
+/* Ook de twee eerste helden staan als hele figuur op de kaart, niet als rond kopje. */
+.rk-staat.kop{height:96%;aspect-ratio:138/192;border:0;border-radius:0;background:50% 100%/contain no-repeat}
+.rk-staat.kop{height:80%}
