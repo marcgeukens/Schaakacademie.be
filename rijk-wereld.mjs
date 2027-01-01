@@ -32,7 +32,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
  const dpr=()=>Math.min(innerWidth<821?2.6:2,window.devicePixelRatio||1),maat=()=>[houder.clientWidth||innerWidth,houder.clientHeight||innerHeight];
  class Rijk extends P.Scene{
   constructor(){super('rijk')}
-  preload(){if(coach)this.load.spritesheet('coach',coach,{frameWidth:360,frameHeight:360});this.load.image('ridderfiguur',app+'assets/rijk/ridder-figuur.webp?2');this.load.atlas('w',map+'wereld.webp',map+'wereld.json')}
+  preload(){if(coach)this.load.spritesheet('coach',coach,{frameWidth:360,frameHeight:360});this.load.image('ridderfiguur',app+'assets/rijk/ridder-figuur.webp?3');this.load.atlas('w',map+'wereld.webp',map+'wereld.json')}
   create(){
    const F=this.textures.get('w');this.meta={};for(const [n,f] of Object.entries(F.frames))this.meta[n]=f.customData||{};
    for(const p of ['player','player-alt','ridder'])for(const r of ['SE','SW','NW','NE'])this.anims.create({key:p+r,frames:[1,2,3,4].map(i=>({key:'w',frame:p+'-'+r+'-'+i})).filter(f=>F.has(f.frame)),frameRate:8,repeat:-1});
@@ -80,7 +80,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
   /* Wie in de buurt staat, kijkt naar jou. Verder weg kijkt de ene naar links en de andere naar rechts. */
   draai_(){const k=this.ik;if(!k)return;const naar=(f,eigen,rust)=>{const dx=k.x-f.x,dy=k.y-f.y,w=Math.hypot(dx,dy*1.6)<520?Math.abs(dx)<26?f.flipX:(dx<0)!==eigen:rust;if(w===f.flipX)return false;f.setFlipX(w);return true};
    for(const n in this.bew||{}){const f=this.bew[n]?.[0];if(f?.scene&&naar(f,false,n%2===1))this.zetMerk(+n)}
-   const g=this.gk;if(g?.f.scene&&g.f.setFlipX){const links=g.f.texture.key==='ridderfiguur';if(naar(g.f,links,links)){if(g.o!==.5)g.f.setOrigin(g.f.flipX?1-g.o:g.o,1);if(g.u.scene)g.u.x=hoofdX(g.f)}}}
+   const g=this.gk;if(g?.f.scene&&g.f.setFlipX){if(naar(g.f,false,false)){if(g.o!==.5)g.f.setOrigin(g.f.flipX?1-g.o:g.o,1);if(g.u.scene)g.u.x=hoofdX(g.f)}}}
   /* Een vergeten schaakbord op de grond: klein, met af en toe een glinstering. Opgelost? Dan ligt het er dof bij. */
   zetVondsten(){this.vo?.forEach(o=>o.destroy());this.vo=[];(this.L.vondst||[]).forEach(([x,y],n)=>{const [a,b]=iso(x,y),af=this.vondst?.[n],c=this.add.container(a,b).setDepth(b-2),g=this.add.graphics(),P=(u,v)=>({x:(u-v)*6.6,y:(u+v-6)*3.3}),vlak=(u,v,w,h,k)=>g.fillStyle(k).fillPoints([P(u,v),P(u+w,v),P(u+w,v+h),P(u,v+h)],true);
    g.fillStyle(0x000000,.32).fillEllipse(3,9,92,42);g.fillStyle(0x4a2a12).fillPoints([P(-.4,6.4),P(6.4,6.4),{x:P(6.4,6.4).x,y:P(6.4,6.4).y+8},{x:P(-.4,6.4).x,y:P(-.4,6.4).y+8}],true).fillStyle(0x6b3f1c).fillPoints([P(6.4,-.4),P(6.4,6.4),{x:P(6.4,6.4).x,y:P(6.4,6.4).y+8},{x:P(6.4,-.4).x,y:P(6.4,-.4).y+8}],true);vlak(-.4,-.4,6.8,6.8,0xb07a35);
@@ -292,7 +292,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',lev
    /* De Ridder heeft wandelbeelden, het hof staat er als figuur uit de atlas. */
    if(r&&coach){/* Elke taal heeft een eigen coach: diens portret in een gouden medaillon, als een baken in het landschap. */
     const q=this.add.graphics();q.fillStyle(0xd9a441).fillTriangle(-20,-44,20,-44,0,2).fillCircle(0,-82,56).fillStyle(0x14223c).fillCircle(0,-82,50);const i=this.add.image(0,-80,'coach',5).setScale(.262),m=this.make.graphics({add:false});f=this.add.container(a,b+10,[q,i])}
-   else if(r)f=this.add.image(a,b+14,'ridderfiguur').setOrigin(.5,1).setScale(1.07/1.35/4);else{const m=pivot[d.f];f=this.add.image(a,b+14,'w',d.f).setOrigin(m.p[0],1).setScale(1.06/m.q)}
+   else if(r)f=this.add.image(a,b+14,'ridderfiguur').setOrigin(.43,1).setScale(.192);else{const m=pivot[d.f];f=this.add.image(a,b+14,'w',d.f).setOrigin(m.p[0],1).setScale(1.06/m.q)}
    f.setDepth(b+1);alles.push(f);if(!stil()&&!r)this.tweens.add({targets:f,scaleY:f.scaleY*1.018,duration:1300,yoyo:true,repeat:-1,ease:'Sine.inOut'});
    const u=this.add.container(r&&coach?a:hoofdX(f),Math.min(b-(r&&coach?186:164),b+14-(f.displayHeight||0)-46)),ug=this.add.graphics();ug.fillStyle(0xffd25a).fillCircle(0,0,17).fillTriangle(-8,13,8,13,0,27).fillStyle(0x231606);d.duel?ug.fillRect(-2.5,-10,5,20).fillRect(-8,3,16,4):ug.fillRect(-2.5,-10,5,12).fillCircle(0,7,3.2);u.add(ug).setDepth(6000);u.isMerk=1;this.gk=r&&coach?null:{f,u,o:f.originX};alles.push(u);if(!stil())this.tweens.add({targets:u,y:u.y-9,duration:620,yoyo:true,repeat:-1,ease:'Sine.inOut'});
    this.gast=[{x,y,q:{soort:'doel',g:d.g},alles}];
