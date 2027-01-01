@@ -72,7 +72,9 @@ const schrijf=(k,x={})=>{S.log.push({k,t:Date.now(),...x});S.log=S.log.slice(-12
 /* Eén opdracht afgerond. id = vaste naam van de stelling, dus twee keer dezelfde telt nooit dubbel. */
 /* Op maat: wat je vlot zelf oplost, maakt het volgende iets moeilijker; hulp of fouten maken het iets lichter. Per soort puzzel, en een beetje over alles heen. Blijft op dit toestel. */
 const stelBij=(k,d,min,max)=>{S.maat[k]=Math.round(Math.max(min,Math.min(max,(S.maat[k]||0)+d))*100)/100},sterkte=th=>Math.max(0,Math.min(3,(S.niveau??0)+(S.maat[th]||0)+(S.maat.alg||0)));
+const tel=s=>dispatchEvent(new CustomEvent('schaak-tel',{detail:s}));
 function opgelost(s,id,zelf){
+ if(!Object.keys(S.kunde).length)tel('rijk_nieuw');tel('rijk_speel');
  S.rust=Math.min(9,S.rust+1);if(!RACE)S.zin=Math.min(9,S.zin+1);
  if(BANK.includes(s)){stelBij(s,zelf?.14:-.24,-1,1.4);stelBij('alg',zelf?.04:-.07,-.5,.6)}
  const k=S.kunde[s]??={z:[],a:[],t:0};k.t=Date.now();if(!k.a.includes(id))k.a.push(id);if(zelf&&!k.z.includes(id)){k.z.push(id);if(k.z.length===1)schrijf('eerst',{s})}k.z=k.z.slice(-400);k.a=k.a.slice(-400);
@@ -436,7 +438,7 @@ function duel(g){
  vooraf(D.map+'duel/');teken();if(parse(P.fens.at(-1)).c==='b'&&!uitslag(P.fens,d.doel)){bezig=true;teken();antwoord()}
 }
 /* ---- beloning ---- */
-function loon(gewonnen,na=0){const n=S.nu,g=geb(n.r),x=S.geb[g.id];if(!na&&g.id==='dragon-mountain'&&S.draak<3){n.g=gewonnen;n.f='draak';delete n.pot;bewaar();toon();return scrollTo(0,0)}if(x.st==='klaar'){n.f='loon';reliken('terug')}else{x.st='klaar';x.t=Date.now();n.f='loon';schrijf(gewonnen?'gebied':'gebied2',{r:g.id});reliken();zakPlus('s')}n.g=gewonnen;delete n.pot;bewaar();feestje=true;toon();scrollTo(0,0)}
+function loon(gewonnen,na=0){const n=S.nu,g=geb(n.r),x=S.geb[g.id];if(!na&&g.id==='dragon-mountain'&&S.draak<3){n.g=gewonnen;n.f='draak';delete n.pot;bewaar();toon();return scrollTo(0,0)}if(x.st==='klaar'){n.f='loon';reliken('terug')}else{x.st='klaar';x.t=Date.now();tel(G.every(g=>klaar(g.id))?'rijk_uit':'rijk_kap');n.f='loon';schrijf(gewonnen?'gebied':'gebied2',{r:g.id});reliken();zakPlus('s')}n.g=gewonnen;delete n.pot;bewaar();feestje=true;toon();scrollTo(0,0)}
 let feestje=false;
 /* Het grote doel: het Koninklijke Schaakbord, in tien scherven. Elk hersteld gebied legt zijn scherf terug. */
 const SCHERF='0001112200331122033314425536644255566477586699778889997788899997',heel=()=>G.filter(g=>klaar(g.id)).length;
