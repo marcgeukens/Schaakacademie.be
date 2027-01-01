@@ -1299,3 +1299,17 @@
 1299|El rey da un paso en cualquier dirección. Pero nunca a una casilla atacada.
 1300|¿Vas ganando? Cambia piezas, no peones.
 1301|Mira siempre qué ataca la última jugada. Ahí empieza toda amenaza.
+1302|¡Sube! Te llevo remando a la cabaña en la niebla. También puedes nadar, pero el cocodrilo es tímido.
+1303|La barca cuelga bajo el suelo. Práctico si hay que irse deprisa o si se sale la sopa.
+1304|Cabaña en la niebla
+1305|Reina de la niebla
+1306|No he desaparecido. Solo estoy muy quieta.
+1307|¿Te regalan algo? Pregúntate siempre: ¿qué deja atrás mi pieza?
+1308|¿Bocado o trampa?
+1309|¿Puedes capturar sin peligro la pieza marcada? Mira también qué deja atrás tu pieza.
+1310|¡Bocado!
+1311|¡Trampa!
+1312|¡Trampa! Tu pieza protegía al rey. Ahora es jaque mate.
+1313|¡Trampa! Esa pieza estaba defendida. Pierdes más de lo que ganas.
+1314|¡Trampa! Tu pieza protegía otra cosa, y ahora la pierdes.
+1315|¡Un bocado! Ganas material y no pasa nada malo.

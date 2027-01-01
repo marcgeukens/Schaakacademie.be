@@ -1299,3 +1299,17 @@
 1299|Şah her yöne tek adım atar. Ama asla saldırı altındaki bir kareye gitmez.
 1300|Öndeysen taşları değiş, piyonları değil.
 1301|Son hamlenin neye saldırdığına hep bak. Her tehdit orada başlar.
+1302|Atla! Seni sisteki kulübeye kürekle götüreyim. Yüzebilirsin de ama timsah utangaç.
+1303|Kayık döşemenin altında asılı. Acele çıkman gerekirse ya da çorba taşarsa işe yarar.
+1304|Sisteki Kulübe
+1305|Sis Kraliçesi
+1306|Kaybolmadım. Sadece çok hareketsiz duruyorum.
+1307|Sana bedava bir şey mi sunuluyor? Hep kendine sor: Taşım arkasında ne bırakıyor?
+1308|Lokma mı, tuzak mı?
+1309|İşaretli taşı güvenle alabilir misin? Taşının arkasında ne bıraktığına da bak.
+1310|Lokma!
+1311|Tuzak!
+1312|Tuzak! Taşın şahı koruyordu. Şimdi şah mat.
+1313|Tuzak! O taş korunuyordu. Kazandığından fazlasını kaybedersin.
+1314|Tuzak! Taşın başka bir şeyi koruyordu, şimdi onu kaybediyorsun.
+1315|Bir lokma! Taş kazanırsın ve kötü bir şey olmaz.

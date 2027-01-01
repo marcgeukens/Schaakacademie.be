@@ -1299,3 +1299,17 @@
 1299|Le roi fait un pas dans n’importe quelle direction. Mais jamais sur une case attaquée.
 1300|Tu as l’avantage ? Échange des pièces, pas des pions.
 1301|Regarde toujours ce que le dernier coup attaque. C’est là que commence chaque menace.
+1302|Monte ! Je t’emmène à la rame jusqu’à la cabane dans la brume. Tu peux aussi nager, mais le crocodile est timide.
+1303|La barque est accrochée sous le plancher. Pratique pour partir vite, ou si la soupe déborde.
+1304|Cabane dans la brume
+1305|Reine de la brume
+1306|Je n’ai pas disparu. Je me tiens juste très tranquille.
+1307|On t’offre quelque chose ? Demande-toi toujours : que laisse ma pièce derrière elle ?
+1308|Bouchée ou piège ?
+1309|Peux-tu prendre la pièce marquée sans danger ? Regarde aussi ce que ta pièce laisse derrière elle.
+1310|Bouchée !
+1311|Piège !
+1312|Piège ! Ta pièce gardait le roi. Maintenant, c’est échec et mat.
+1313|Piège ! Cette pièce était protégée. Tu perds plus que tu ne gagnes.
+1314|Piège ! Ta pièce gardait autre chose, et maintenant tu le perds.
+1315|Une bouchée ! Tu gagnes du matériel et rien de grave n’arrive.

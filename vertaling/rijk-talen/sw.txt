@@ -1299,3 +1299,17 @@
 1299|Mfalme hupiga hatua moja upande wowote. Lakini kamwe si kwenye mraba unaoshambuliwa.
 1300|Uko mbele? Basi badilishana kete kubwa, si vitunda.
 1301|Kila mara tazama hatua ya mwisho inashambulia nini. Hapo ndipo kila tishio huanzia.
+1302|Panda! Nitakupigia makasia hadi kibanda kwenye ukungu. Unaweza kuogelea pia, lakini mamba ana haya.
+1303|Mtumbwi umening’inia chini ya sakafu. Unafaa ukitaka kuondoka haraka, au supu ikimwagika.
+1304|Kibanda kwenye Ukungu
+1305|Malkia wa Ukungu
+1306|Sijatoweka. Nimesimama kimya kabisa tu.
+1307|Unapewa kitu bure? Jiulize kila mara: kete yangu inaacha nini nyuma?
+1308|Kitafunio au mtego?
+1309|Je, unaweza kula kete iliyotiwa alama kwa usalama? Angalia pia kete yako inaacha nini nyuma.
+1310|Kitafunio!
+1311|Mtego!
+1312|Mtego! Kete yako ilikuwa inamlinda mfalme. Sasa ni shahamati.
+1313|Mtego! Kete hiyo ilikuwa inalindwa. Unapoteza zaidi ya unachopata.
+1314|Mtego! Kete yako ilikuwa inalinda kitu kingine, na sasa unakipoteza.
+1315|Kitafunio! Unapata kete na hakuna baya linalotokea.

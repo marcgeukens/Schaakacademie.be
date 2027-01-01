@@ -1299,3 +1299,17 @@
 1299|Der König macht einen Schritt in jede Richtung. Aber nie auf ein angegriffenes Feld.
 1300|Liegst du vorn? Dann tausche Figuren, keine Bauern.
 1301|Schau immer, was der letzte Zug angreift. Dort beginnt jede Drohung.
+1302|Steig ein! Ich rudere dich zur Hütte im Nebel. Schwimmen geht auch, aber das Krokodil ist schüchtern.
+1303|Das Boot hängt unter dem Boden. Praktisch, wenn man schnell weg muss oder die Suppe überkocht.
+1304|Hütte im Nebel
+1305|Nebelkönigin
+1306|Ich bin nicht verschwunden. Ich stehe nur sehr still.
+1307|Bekommst du etwas geschenkt? Frag dich immer: Was lässt meine Figur zurück?
+1308|Happen oder Falle?
+1309|Kannst du die markierte Figur gefahrlos schlagen? Schau auch, was deine Figur zurücklässt.
+1310|Happen!
+1311|Falle!
+1312|Falle! Deine Figur hat den König bewacht. Jetzt ist es schachmatt.
+1313|Falle! Diese Figur war gedeckt. Du verlierst mehr, als du gewinnst.
+1314|Falle! Deine Figur hat etwas anderes bewacht, und das verlierst du jetzt.
+1315|Ein Happen! Du gewinnst Material und nichts Schlimmes passiert.

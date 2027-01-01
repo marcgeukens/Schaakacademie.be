@@ -1299,3 +1299,17 @@
 1299|O rei dá um passo em qualquer direção. Mas nunca para uma casa atacada.
 1300|Está na frente? Troque peças, não peões.
 1301|Olhe sempre o que o último lance ataca. É ali que toda ameaça começa.
+1302|Suba! Eu remo até a cabana na neblina. Dá para nadar também, mas o crocodilo é tímido.
+1303|O barco fica pendurado debaixo do chão. Prático para sair depressa ou se a sopa transbordar.
+1304|Cabana na neblina
+1305|Rainha da neblina
+1306|Eu não sumi. Só estou muito quieta.
+1307|Ganhou algo de graça? Pergunte sempre: o que minha peça deixa para trás?
+1308|Petisco ou armadilha?
+1309|Você pode capturar a peça marcada com segurança? Veja também o que sua peça deixa para trás.
+1310|Petisco!
+1311|Armadilha!
+1312|Armadilha! Sua peça protegia o rei. Agora é xeque-mate.
+1313|Armadilha! Essa peça estava protegida. Você perde mais do que ganha.
+1314|Armadilha! Sua peça protegia outra coisa, e agora você a perde.
+1315|Um petisco! Você ganha material e nada de ruim acontece.

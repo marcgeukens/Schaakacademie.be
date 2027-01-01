@@ -1300,3 +1300,17 @@
 1299|The king takes one step in any direction. But never onto a square that is under attack.
 1300|Are you ahead? Then trade pieces, not pawns.
 1301|Always look at what the last move attacks. That’s where every threat begins.
+1302|Hop in! I’ll row you to the hut in the fog. You could swim, but the crocodile is shy.
+1303|The boat hangs under the floor. Handy if you need to leave quickly, or if the soup boils over.
+1304|Hut in the Fog
+1305|Queen of the Mist
+1306|I haven’t vanished. I’m simply standing very still.
+1307|Being offered something for free? Always ask yourself: what does my piece leave behind?
+1308|Snack or trap?
+1309|Can you safely capture the marked piece? Also check what your piece leaves behind.
+1310|Snack!
+1311|Trap!
+1312|Trap! Your piece was guarding the king. Now it’s checkmate.
+1313|Trap! That piece was protected. You lose more than you gain.
+1314|Trap! Your piece was guarding something else, and now you lose it.
+1315|A snack! You win material and nothing bad happens.

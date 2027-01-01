@@ -537,7 +537,7 @@ async function zaakpuzzel(){
 let WERELD=null,Wbezig=null,hier='';
 const spreker=s=>s.k==='zeg'?s.r[0][0]:s.g||'ridder';
 function doelVan(id){const n=S.nu,L=D.level[id],g=geb(id);if(n?.r!==id||n.f==='loon')return null;const l=stappen(g);if(n.f==='stap'&&n.i<l.length){const w=spreker(l[n.i]),h=hoofdstuk(l).filter(i=>i<=n.i).length-1;return {g:w,f:D.figuur[w],plek:L.post[h%L.post.length]}}return {g:g.gast,f:D.figuur[g.gast],plek:L.poort,duel:1}}
-const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=4b36aaaf').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
+const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=e248d159').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
   kistOpen:i=>S.schat.includes(i),klank:n=>K.speel(n),plek:(x,y)=>{K.speel('stap');$('.rk-welkom')?.click();{const o=$('#hudOnder');if(o?.querySelector('.rk-praat')){o.innerHTML='';knopHUD(nabij)}}S.plek={r:hier,x,y};if(!wereld.t)wereld.t=setTimeout(()=>{wereld.t=0;bewaar()},900)},dichtbij:q=>knopHUD(q),doe:q=>doe(q),waar:LB.waar,deurNaam}})))};
 async function wereld(id){
  id=geb(id)?.id||S.nu?.r||S.plek?.r;if(!id||!open(id))return ga('kaart');if(!S.loop&&(S.nu?.r===id||geb(id).kamer))return ga(S.nu?'verhaal':'kaart');
@@ -551,6 +551,8 @@ async function wereld(id){
  if(net){net=false;WERELD.kistOpen();K.speel('kist')}
 }
 /* Een deur met een slot verschijnt pas als je die bewoner verslagen hebt. */
+/* De veerman roeit je door de mist naar de hut. Tikken slaat de overtocht over. */
+function roei(dan){if(stil()||$('.rk-vaart'))return dan();const o=document.createElement('button');o.type='button';o.className='rk-vaart';o.setAttribute('aria-label',T.verder||'›');o.innerHTML='<span class="va-beeld" style="background-image:url('+D.map+'veld/marsh.webp)"></span><i class="va-mist a"></i><span class="va-boot"><span class="va-dein"><img src="'+D.deel+'assets/rijk/boot.webp" alt=""><img class="va-held" src="'+heldBeeld(S.held)+'" alt=""><img class="va-man" src="'+D.deel+'assets/rijk/bew/27-6.webp" alt=""><img src="'+D.deel+'assets/rijk/boot-voor.webp" alt=""></span></span><i class="va-mist b"></i>';document.body.append(o);K.speel('zet');let klaar_=0;const weg=()=>{if(klaar_)return;klaar_=1;dan();o.classList.add('weg');setTimeout(()=>o.remove(),900)};o.onclick=weg;setTimeout(weg,4200)}
 let versDeur=0;const deuren=id=>{const L=D.level[id];if(!L.deur)return [];L.alle??=L.deur;return L.deur=L.alle.filter(d=>d.slot===undefined||S.spel.includes(L.w[d.slot].f))};
 /* Bij elk binnenkomen: in één zin wat hier te doen is. Tikken of wandelen haalt het weg. */
 const watNu=(id,g,d)=>g.kamer?T[id==='castle-tower'?'wm_boek':'wm_kamer']:!d?T.wm_klaar:n_(T[d.duel?'wm_duel':'wm_stap'],naam(d.g),naam(g.gast));
@@ -578,7 +580,7 @@ function doe(q=nabij){
  if(q.soort==='doel'){/* Ook wie bij het verhaal hoort, spreekt je eerst aan; jij kiest zelf wanneer het begint. */
   const d=doelVan(hier),G_=geb(hier),st=stappen(G_)[S.nu?.i],eerste=t=>String(t||'').match(/[^.!?。！？।]+[.!?。！？।…”’»]*/)?.[0]?.trim()||'';if(!d)return ga('verhaal');
   zegHUD(d.g,d.duel?T.doel[G_.duel.doel]:eerste(st?.k==='zeg'?st.r[0][2]:st?.i)||T.sch_doel,naam(d.g));o.querySelector('.rk-woord').insertAdjacentHTML('afterbegin',hoofdLabel(hier));o.querySelector('.rk-rij').innerHTML=KN('hudGa',(d.duel?'⚔ '+T.rc_ja:T.voort)+' ›','hoofd')+KN('hudOk',T.rc_nee);$('#hudGa').onclick=()=>ga('verhaal');$('#hudOk').onclick=()=>{o.innerHTML='';knopHUD(nabij)};return}
- if(q.soort==='deur'){K.speel('poort');if(q.naar==='trap')return ga('trap');S.plek={r:q.naar,x:q.op[0],y:q.op[1]};bewaar();return ga('wereld/'+q.naar)}if(q.soort==='poort')return ga('kaart');if(q.soort==='kist')return S.schat.includes(hier)?zegHUD('!blad',D.level[hier].blad,T.bladen):ga('kist/'+hier);
+ if(q.soort==='deur'){K.speel('poort');if(q.naar==='trap')return ga('trap');S.plek={r:q.naar,x:q.op[0],y:q.op[1]};bewaar();if(q.naar==='marsh-hut')return roei(()=>ga('wereld/'+q.naar));return ga('wereld/'+q.naar)}if(q.soort==='poort')return ga('kaart');if(q.soort==='kist')return S.schat.includes(hier)?zegHUD('!blad',D.level[hier].blad,T.bladen):ga('kist/'+hier);
  if(q.soort==='vondst')return ga('vondst/'+hier+'/'+q.i);
  if(q.soort==='spoor'){vindSpoor(hier);nabij=null;WERELD.raap();zegHUD('!spoor',D.mys.spoor.find(x=>x.r===hier).z,T.mys_gev);K.speel('kist');o.querySelector('.rk-rij').insertAdjacentHTML('afterbegin',KN('hudMys','📓 '+T.mys));$('#hudMys').onclick=()=>ga('mysterie');const b=$('#hudSpoor');if(b)b.textContent='✓';return}
  if(q.soort==='uitdager'){const g='@'+(D.thema?23:22)+'-'+q.n;zegHUD(g,T['p'+q.n],T['u'+q.n]);const rij=o.querySelector('.rk-rij');o.querySelector('.rk-woord').insertAdjacentHTML('beforeend','<p class="rk-klein">'+T.rc_d+'</p>');rij.innerHTML=KN('hudJa','⚡ '+T.rc_ja,'hoofd')+KN('hudOk',T.rc_nee);$('#hudJa').onclick=()=>ga('race/'+hier+'/'+q.n);$('#hudOk').onclick=()=>{S.zin=0;bewaar();o.innerHTML='';wereld(hier)};return}
