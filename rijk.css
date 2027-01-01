@@ -268,3 +268,6 @@ body[data-decor=wolken] #rkDecor i{filter:none!important;transform:none!importan
 .rk-vaart.terug .va-boot{animation-name:vaterug}@keyframes vaterug{from{transform:translate(14%,-46%) scale(.56)}to{transform:translate(-120%,70%) scale(1.15)}}.rk-vaart.terug .va-dein{scale:-1 1}
 /* Onderweg is de wagen kleiner, zodat hij geen naambordjes verstopt. */
 .rk-pion.reist{width:clamp(92px,6.9%,128px)}
+/* De kaart hangt bovenaan vast: wat niet past, valt onderaan weg (daar is enkel zee). Zo staat er nooit iemand zonder hoofd. */
+.rk-staat{height:96%}
+@media(min-width:1000px) and (min-aspect-ratio:13/10) and (max-aspect-ratio:40/10){.rk-kaart .rk-wereld,.rk-zee{top:0;transform:translate(-50%,0)}.rk-introknop{bottom:calc(max(var(--h),calc(var(--bw)*.49)) - var(--h) + 14px)}}
