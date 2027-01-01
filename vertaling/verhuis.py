@@ -6,8 +6,8 @@ Gebruik: python3 vertaling/verhuis.py wortel   |   python3 vertaling/verhuis.py 
 import re,sys,shutil,hashlib,base64,pathlib
 OUD='https://schaakacademie.be/';NL='https://chesselot.com/nl/'
 TALEN={'en':'https://chesselot.com/',**{l:f'https://chesselot.com/{l}/' for l in 'es latam fr de pt tr sw ar zh yue'.split()},'in':'https://chessmahal.com/',**{l:f'https://chessmahal.com/{l}/' for l in 'hi ta bn mr te'.split()}}
-BLIJFT=('wachtwoord.html','statistieken.html')  # blijven op schaakacademie.be: de mails en het dashboard wijzen daarheen
-PAGINAS=['index.html','rijk.html','leren-schaken.html','over.html','privacy.html']
+BLIJFT=('wachtwoord.html',)  # blijft op schaakacademie.be: de mails wijzen daarheen
+PAGINAS=['index.html','rijk.html','leren-schaken.html','over.html','privacy.html','statistieken.html']
 def adressen(t):
     """Volledige adressen van de oude naar de nieuwe plaats."""
     for l,a in TALEN.items():t=t.replace(OUD+l+'/',a)
@@ -33,7 +33,7 @@ def pagina(t,diep):
 def maak(src,doel):
     src,doel=pathlib.Path(src),pathlib.Path(doel);shutil.rmtree(doel,ignore_errors=True);doel.mkdir(parents=True)
     for p in src.iterdir():
-        if p.is_file() and (p.name in PAGINAS or p.name=='verhuis.js' or p.suffix in('.mjs','.css') or p.name in('news.json','klas.json','questions.js')) and not p.name.startswith(('wachtwoord','statistieken','app.')):shutil.copyfile(p,doel/p.name)
+        if p.is_file() and (p.name in PAGINAS or p.name=='verhuis.js' or p.suffix in('.mjs','.css') or p.name in('news.json','klas.json','questions.js')) and not p.name.startswith(('wachtwoord','app.')):shutil.copyfile(p,doel/p.name)
     shutil.copytree(src/'uitleg',doel/'uitleg')
     shutil.copytree(src/'vendor',doel/'vendor',ignore=shutil.ignore_patterns('phaser'))
     shutil.copytree(src/'assets',doel/'assets',ignore=lambda d,n:['rijk'] if pathlib.Path(d)==src/'assets' else [x for x in n if x.startswith('schaakacademie-')])
