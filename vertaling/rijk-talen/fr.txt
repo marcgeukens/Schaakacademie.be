@@ -1228,3 +1228,53 @@
 1228|Saute comme un cavalier jusqu’à toutes les carottes.
 1229|Le sortilège
 1230|Transforme une de tes pièces en une autre pour faire échec et mat.
+1231|Couturière royale
+1232|Je couds une cape pour la dame. Elle voyage si loin qu’elle n’est jamais assez longue.
+1233|Chat royal
+1234|C’est moi le chef ici depuis des années. Le roi ne le sait pas encore.
+1235|Fillette aux livres
+1236|Six livres d’ouvertures. Je voulais juste celui avec les images.
+1237|Professeur Hibou
+1238|Avant chaque coup, pose-toi une question : que veut l’autre ?
+1239|Gardienne des livres magiques
+1240|Attention. Dans ce livre, les pièces changent de forme quand on dit le bon mot.
+1241|Apprenti magicien
+1242|J’ai changé mon pion en dame. Ma maîtresse dit qu’il suffit de le mener de l’autre côté.
+1243|Ver de bibliothèque
+1244|Je mange un livre d’échecs par jour. Les finales sont les plus croustillantes.
+1245|Veilleur de nuit
+1246|Ouaaah… Tous les rois dorment. Ils ne se réveillent qu’en finale.
+1247|Horloger
+1248|Regarde d’abord l’échiquier, puis la pendule. Jamais l’inverse.
+1249|Armure vivante
+1250|Il n’y a personne en moi. Mais on ne m’a jamais pris non plus.
+1251|Petit dragon de cuisine
+1252|C’est moi qui allume le four. Une fois, les rideaux aussi.
+1253|Jeune inventeur
+1254|Mon invention sait voler, chanter et dire échec. Parfois tout à la fois.
+1255|Jardinier royal
+1256|Je taille des pièces d’échecs dans la haie. Le cavalier m’a pris trois étés.
+1257|Nain de jardin
+1258|Je suis sur cette case depuis quarante ans. Voilà ce que j’appelle un avant-poste solide.
+1259|Fille au chevalier de papier
+1260|Mes roues vont tout droit, comme une tour. Et aussi vite !
+1261|Garçon à l’échiquier
+1262|Je m’entraîne toujours seul ici. On essaie un problème ensemble ?
+1263|Garçon au cheval de bois
+1264|Mon cheval saute par-dessus tout. Même par-dessus ma petite sœur.
+1265|Jumelles
+1266|Nous jouons toujours le même coup. C’est pour ça que c’est toujours nul.
+1267|Dame masquée
+1268|Personne ne sait qui je suis. Comme un pion : il peut encore tout devenir.
+1269|Alpiniste
+1270|Pas de précipitation. Chaque sommet commence par un bon pas.
+1271|Passeur du marais
+1272|Le brouillard cache les pièges. Regarde donc deux fois avant de prendre quelque chose.
+1273|Messagère royale
+1274|Une lettre urgente pour le roi ! Il ne fait qu’un pas à la fois, je vais vite le rattraper.
+1275|Écuyer de l’ombre
+1276|Je porte le heaume du Chevalier noir. Il trouve que je parle trop.
+1277|Gardienne des corbeaux
+1278|Mon corbeau voit toutes les cases. Il ne parle que contre un biscuit.
+1279|Salle des livres magiques
+1280|Jardin royal

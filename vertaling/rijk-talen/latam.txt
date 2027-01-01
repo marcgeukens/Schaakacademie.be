@@ -1228,3 +1228,53 @@
 1228|Salta como un caballo hasta todas las zanahorias.
 1229|El hechizo
 1230|Transforma una de tus piezas en otra y da jaque mate.
+1231|Costurera real
+1232|Coso una capa para la dama. Viaja tan lejos que nunca es lo bastante larga.
+1233|Gato real
+1234|Hace años que mando aquí. Solo que el rey aún no lo sabe.
+1235|Niña de los libros
+1236|Seis libros de aperturas. Yo solo quería el de los dibujos.
+1237|Profesor Búho
+1238|Antes de cada jugada, hazte una pregunta: ¿qué quiere el otro?
+1239|Guardiana de los libros mágicos
+1240|Cuidado. En este libro las piezas cambian de forma si dices la palabra correcta.
+1241|Aprendiz de mago
+1242|Convertí mi peón en dama. Mi maestra dice que también basta con llevarlo al otro lado.
+1243|Ratón de biblioteca
+1244|Me como un libro de ajedrez al día. Los finales son los más crujientes.
+1245|Vigilante nocturno
+1246|Uaaah… Todos los reyes duermen. Solo despiertan en el final.
+1247|Relojero
+1248|Mira primero el tablero y después el reloj. Nunca al revés.
+1249|Armadura viviente
+1250|Dentro de mí no hay nadie. Pero a mí tampoco me han capturado nunca.
+1251|Dragoncito de la cocina
+1252|Yo enciendo el horno. Una vez, también las cortinas.
+1253|Joven inventor
+1254|Mi invento puede volar, cantar y decir jaque. A veces, todo a la vez.
+1255|Jardinero real
+1256|Recorto piezas de ajedrez en los setos. El caballo me llevó tres veranos.
+1257|Gnomo del jardín
+1258|Llevo cuarenta años en esta casilla. A eso lo llamo yo un buen puesto avanzado.
+1259|Niña del caballero de papel
+1260|Mis ruedas van en línea recta, como una torre. ¡Y igual de rápido!
+1261|Niño del tablero
+1262|Siempre practico solo aquí. ¿Probamos un problema juntos?
+1263|Niño del caballo de madera
+1264|Mi caballo salta por encima de todo. Hasta de mi hermanita.
+1265|Gemelas
+1266|Siempre hacemos la misma jugada. Por eso siempre son tablas.
+1267|Dama enmascarada
+1268|Nadie sabe quién soy. Como un peón, que todavía puede serlo todo.
+1269|Montañera
+1270|Sin prisa. Toda cima empieza con un buen paso.
+1271|Barquero del pantano
+1272|La niebla esconde las trampas. Mira dos veces antes de capturar algo.
+1273|Mensajera real
+1274|¡Carta urgente para el rey! Solo da un paso cada vez, así que pronto lo alcanzo.
+1275|Escudero de las sombras
+1276|Llevo el yelmo del Caballero Negro. Dice que hablo demasiado.
+1277|Guardiana de cuervos
+1278|Mi cuervo ve todas las casillas. Solo te lo cuenta por una galleta.
+1279|Sala de los libros mágicos
+1280|Jardín real

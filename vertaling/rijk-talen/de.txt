@@ -1228,3 +1228,53 @@
 1228|Spring wie ein Springer zu allen Karotten.
 1229|Der Zauberspruch
 1230|Verwandle eine deiner Figuren in eine andere, sodass es schachmatt ist.
+1231|Hofschneiderin
+1232|Ich nähe einen Umhang für die Dame. Sie reist so weit, dass er nie lang genug ist.
+1233|Schlosskatze
+1234|Ich bin hier seit Jahren der Chef. Der König weiß es nur noch nicht.
+1235|Büchermädchen
+1236|Sechs Bücher über Eröffnungen. Ich wollte nur das mit den Bildern.
+1237|Professor Uhu
+1238|Stell dir vor jedem Zug eine Frage: Was will der andere?
+1239|Hüterin der Zauberbücher
+1240|Vorsicht. In diesem Buch ändern die Figuren ihre Gestalt, wenn du das richtige Wort sagst.
+1241|Zauberlehrling
+1242|Ich habe meinen Bauern in eine Dame verzaubert. Meine Meisterin sagt, man kann auch einfach ans andere Ende laufen.
+1243|Bücherwurm
+1244|Ich esse jeden Tag ein Schachbuch. Endspiele sind am knusprigsten.
+1245|Nachtwächter
+1246|Gähn… Alle Könige schlafen. Erst im Endspiel wachen sie auf.
+1247|Uhrmacher
+1248|Schau zuerst aufs Brett und dann auf die Uhr. Nie umgekehrt.
+1249|Lebende Rüstung
+1250|In mir steckt niemand. Aber geschlagen hat mich auch noch keiner.
+1251|Küchendrache
+1252|Ich zünde den Ofen an. Einmal auch die Vorhänge.
+1253|Junger Erfinder
+1254|Meine Erfindung kann fliegen, singen und Schach sagen. Manchmal alles gleichzeitig.
+1255|Hofgärtner
+1256|Ich schneide Schachfiguren aus der Hecke. Für den Springer brauchte ich drei Sommer.
+1257|Gartenzwerg
+1258|Ich stehe seit vierzig Jahren auf diesem Feld. Das nenne ich einen starken Vorposten.
+1259|Mädchen mit dem Papierritter
+1260|Meine Räder fahren geradeaus, wie ein Turm. Und genauso schnell!
+1261|Junge mit dem Schachbrett
+1262|Ich übe hier immer allein. Wollen wir zusammen eine Aufgabe lösen?
+1263|Junge mit dem Holzpferd
+1264|Mein Pferd springt über alles. Sogar über meine kleine Schwester.
+1265|Zwillinge
+1266|Wir machen immer denselben Zug. Darum wird es immer remis.
+1267|Maskierte Dame
+1268|Niemand weiß, wer ich bin. Wie ein Bauer, aus dem noch alles werden kann.
+1269|Bergsteigerin
+1270|Nicht hetzen. Jeder Gipfel beginnt mit einem guten Schritt.
+1271|Fährmann im Sumpf
+1272|Der Nebel verbirgt die Fallen. Schau also zweimal, bevor du etwas schlägst.
+1273|Königliche Botin
+1274|Ein eiliger Brief für den König! Er macht immer nur einen Schritt, den hole ich schnell ein.
+1275|Schattenknappe
+1276|Ich trage den Helm des Schwarzen Ritters. Er findet, ich rede zu viel.
+1277|Rabenhüterin
+1278|Mein Rabe sieht jedes Feld. Er verrät es nur für einen Keks.
+1279|Zimmer der Zauberbücher
+1280|Königlicher Garten

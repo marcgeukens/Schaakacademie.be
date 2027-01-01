@@ -1228,3 +1228,53 @@
 1228|Ruka kama farasi hadi kwenye karoti zote.
 1229|Neno la Uchawi
 1230|Geuza kete yako moja iwe kete nyingine ili iwe shahamati.
+1231|Mshonaji wa kifalme
+1232|Ninamshonea malkia joho. Husafiri mbali sana, kwa hiyo halitoshi urefu kamwe.
+1233|Paka wa kifalme
+1234|Mimi ndiye bosi hapa kwa miaka mingi. Mfalme bado hajui tu.
+1235|Msichana wa vitabu
+1236|Vitabu sita vya mianzo ya mchezo. Nilitaka kile chenye picha tu.
+1237|Profesa Bundi
+1238|Kabla ya kila hatua, jiulize swali moja: mwenzangu anataka nini?
+1239|Mlinzi wa vitabu vya uchawi
+1240|Uwe mwangalifu. Katika kitabu hiki kete hubadilika ukisema neno sahihi.
+1241|Mwanafunzi wa mchawi
+1242|Niligeuza kitunda changu kuwa malkia. Mwalimu wangu anasema unaweza pia kukitembeza tu hadi upande wa pili.
+1243|Mdudu wa vitabu
+1244|Ninakula kitabu kimoja cha chesi kila siku. Miisho ya mchezo ndiyo mitamu zaidi.
+1245|Mlinzi wa usiku
+1246|Aaah… Wafalme wote wamelala. Huamka tu mwishoni mwa mchezo.
+1247|Fundi wa saa
+1248|Tazama ubao kwanza, kisha saa. Kamwe usifanye kinyume.
+1249|Vazi la chuma lililo hai
+1250|Hakuna mtu ndani yangu. Lakini pia sijawahi kuliwa.
+1251|Joka dogo la jikoni
+1252|Mimi ndiye ninayewasha oveni. Siku moja niliwasha na mapazia.
+1253|Mvumbuzi mchanga
+1254|Uvumbuzi wangu unaweza kuruka, kuimba na kusema shaha. Wakati mwingine vyote kwa pamoja.
+1255|Mtunza bustani wa kifalme
+1256|Ninachonga kete za chesi kwenye ua wa miti. Farasi alinichukua misimu mitatu.
+1257|Kibete wa bustani
+1258|Nimesimama kwenye mraba huu miaka arobaini. Hiyo ndiyo ngome ya mbele imara.
+1259|Msichana mwenye shujaa wa karatasi
+1260|Magurudumu yangu huenda moja kwa moja, kama ngome. Na kwa kasi ileile!
+1261|Mvulana mwenye ubao wa chesi
+1262|Huwa nafanya mazoezi hapa peke yangu. Tujaribu fumbo pamoja?
+1263|Mvulana mwenye farasi wa mbao
+1264|Farasi wangu huruka juu ya kila kitu. Hata juu ya dada yangu mdogo.
+1265|Mapacha
+1266|Sisi hucheza hatua ileile kila mara. Ndiyo maana huwa sare kila mara.
+1267|Bibi mwenye kinyago
+1268|Hakuna anayejua mimi ni nani. Kama kitunda, ambacho bado kinaweza kuwa chochote.
+1269|Mpanda milima
+1270|Usikimbilie. Kila kilele huanza kwa hatua moja nzuri.
+1271|Mwendesha mtumbwi wa kinamasi
+1272|Ukungu huficha mitego. Kwa hiyo tazama mara mbili kabla ya kula kete.
+1273|Mjumbe wa kifalme
+1274|Barua ya haraka kwa mfalme! Anapiga hatua moja tu kwa wakati, kwa hiyo nitamfikia upesi.
+1275|Msaidizi wa kivuli
+1276|Mimi hubeba kofia ya chuma ya Shujaa Mweusi. Anasema naongea sana.
+1277|Mlinzi wa kunguru
+1278|Kunguru wangu huona kila mraba. Atakuambia tu ukimpa biskuti.
+1279|Chumba cha Vitabu vya Uchawi
+1280|Bustani ya Kifalme

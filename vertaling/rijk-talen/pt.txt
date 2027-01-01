@@ -1228,3 +1228,53 @@
 1228|Salte como um cavalo até todas as cenouras.
 1229|O feitiço
 1230|Transforme uma das suas peças em outra e dê xeque-mate.
+1231|Costureira real
+1232|Estou costurando uma capa para a dama. Ela viaja tão longe que nunca é comprida o bastante.
+1233|Gato real
+1234|Eu mando aqui há anos. O rei é que ainda não sabe.
+1235|Menina dos livros
+1236|Seis livros de aberturas. Eu só queria o das figuras.
+1237|Professor Coruja
+1238|Antes de cada lance, faça uma pergunta: o que o outro quer?
+1239|Guardiã dos livros mágicos
+1240|Cuidado. Neste livro as peças mudam de forma quando você diz a palavra certa.
+1241|Aprendiz de mago
+1242|Transformei meu peão em dama. Minha mestra diz que também dá para simplesmente levá-lo ao outro lado.
+1243|Traça de livros
+1244|Como um livro de xadrez por dia. Os finais são os mais crocantes.
+1245|Vigia noturno
+1246|Uaah… Todos os reis estão dormindo. Só acordam no final.
+1247|Relojoeiro
+1248|Olhe primeiro para o tabuleiro e depois para o relógio. Nunca ao contrário.
+1249|Armadura viva
+1250|Não há ninguém dentro de mim. Mas também nunca me capturaram.
+1251|Dragãozinho da cozinha
+1252|Eu acendo o forno. Uma vez, acendi também as cortinas.
+1253|Jovem inventor
+1254|Minha invenção voa, canta e diz xeque. Às vezes, tudo ao mesmo tempo.
+1255|Jardineiro real
+1256|Eu recorto peças de xadrez na cerca viva. O cavalo me custou três verões.
+1257|Gnomo do jardim
+1258|Estou nesta casa há quarenta anos. Isso é que é um bom posto avançado.
+1259|Menina do cavaleiro de papel
+1260|Minhas rodas andam em linha reta, como uma torre. E são tão rápidas quanto ela!
+1261|Menino do tabuleiro
+1262|Eu sempre treino sozinho aqui. Vamos tentar um problema juntos?
+1263|Menino do cavalo de madeira
+1264|Meu cavalo salta por cima de tudo. Até da minha irmãzinha.
+1265|Gêmeas
+1266|Nós sempre fazemos o mesmo lance. Por isso é sempre empate.
+1267|Dama mascarada
+1268|Ninguém sabe quem eu sou. Como um peão, que ainda pode virar qualquer coisa.
+1269|Alpinista
+1270|Sem pressa. Todo topo começa com um bom passo.
+1271|Barqueiro do pântano
+1272|A neblina esconde as armadilhas. Olhe duas vezes antes de capturar algo.
+1273|Mensageira real
+1274|Carta urgente para o rei! Ele só dá um passo de cada vez, então logo o alcanço.
+1275|Escudeiro das sombras
+1276|Eu carrego o elmo do Cavaleiro Negro. Ele acha que eu falo demais.
+1277|Guardiã dos corvos
+1278|Meu corvo vê todas as casas. Ele só conta em troca de um biscoito.
+1279|Sala dos livros mágicos
+1280|Jardim real

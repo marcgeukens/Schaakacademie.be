@@ -1229,3 +1229,53 @@
 1228|Jump like a knight to all the carrots.
 1229|The Magic Spell
 1230|Turn one of your pieces into another piece and make it checkmate.
+1231|Royal seamstress
+1232|I’m sewing a cloak for the queen. She travels so far that it’s never long enough.
+1233|Royal cat
+1234|I’ve been in charge here for years. The king just doesn’t know it yet.
+1235|Page girl
+1236|Six books about openings. I only wanted the one with pictures.
+1237|Professor Owl
+1238|Before every move, ask one question: what does the other player want?
+1239|Keeper of magic books
+1240|Careful. In this book the pieces change shape when you say the right word.
+1241|Wizard’s apprentice
+1242|I turned my pawn into a queen. My teacher says you can also just walk it to the other side.
+1243|Bookworm
+1244|I eat one chess book a day. Endgames are the crunchiest.
+1245|Night watchman
+1246|Yawn… All the kings are asleep. They only wake up in the endgame.
+1247|Clockmaker
+1248|Look at the board first, then at the clock. Never the other way round.
+1249|Living armour
+1250|There’s nobody inside me. But I’ve never been captured either.
+1251|Little kitchen dragon
+1252|I light the oven. Once I also lit the curtains.
+1253|Young inventor
+1254|My invention can fly, sing and say check. Sometimes all at once.
+1255|Royal gardener
+1256|I clip chess pieces out of the hedge. The knight took me three summers.
+1257|Garden gnome
+1258|I’ve been standing on this square for forty years. Now that’s what I call a strong outpost.
+1259|Girl with the paper knight
+1260|My wheels go in straight lines, just like a rook. And just as fast!
+1261|Boy with the chessboard
+1262|I always practise here on my own. Shall we try a puzzle together?
+1263|Boy with the wooden horse
+1264|My horse jumps over everything. Even over my little sister.
+1265|Twins
+1266|We always play the same move. That’s why it’s always a draw.
+1267|Masked lady
+1268|Nobody knows who I am. Just like a pawn, which can still become anything.
+1269|Mountain climber
+1270|Don’t rush. Every summit starts with one good step.
+1271|Swamp boatman
+1272|The fog hides the traps. So look twice before you capture something.
+1273|Royal messenger
+1274|An urgent letter for the king! He only takes one step at a time, so I’ll catch up with him soon.
+1275|Shadow squire
+1276|I carry the Black Knight’s helmet. He thinks I talk too much.
+1277|Raven keeper
+1278|My raven sees every square on the board. He’ll only tell you for a biscuit.
+1279|Room of Magic Books
+1280|Royal Garden

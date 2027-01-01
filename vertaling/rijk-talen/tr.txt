@@ -1228,3 +1228,53 @@
 1228|Bütün havuçlara at gibi sıçra.
 1229|Sihirli Söz
 1230|Taşlarından birini başka bir taşa dönüştür ve şah mat yap.
+1231|Saray terzisi
+1232|Vezire bir pelerin dikiyorum. O kadar uzağa gidiyor ki hiçbir zaman yeterince uzun olmuyor.
+1233|Saray kedisi
+1234|Yıllardır buranın patronu benim. Şah henüz bilmiyor, o kadar.
+1235|Kitap taşıyan kız
+1236|Açılışlar üzerine altı kitap. Ben sadece resimli olanı istemiştim.
+1237|Profesör Baykuş
+1238|Her hamleden önce tek bir soru sor: Karşımdaki ne istiyor?
+1239|Sihirli kitapların bekçisi
+1240|Dikkat. Bu kitapta doğru sözü söylersen taşlar şekil değiştirir.
+1241|Büyücü çırağı
+1242|Piyonumu vezire dönüştürdüm. Ustam, onu karşıya yürütmenin de yettiğini söylüyor.
+1243|Kitap kurdu
+1244|Günde bir satranç kitabı yerim. En çıtırı oyun sonları.
+1245|Gece bekçisi
+1246|Esniyorum… Bütün şahlar uyuyor. Ancak oyun sonunda uyanırlar.
+1247|Saatçi
+1248|Önce tahtaya, sonra saate bak. Asla tersini yapma.
+1249|Canlı zırh
+1250|İçimde kimse yok. Ama beni şimdiye kadar kimse de alamadı.
+1251|Küçük mutfak ejderhası
+1252|Fırını ben yakarım. Bir keresinde perdeleri de yaktım.
+1253|Genç mucit
+1254|İcadım uçar, şarkı söyler ve şah der. Bazen hepsini aynı anda.
+1255|Saray bahçıvanı
+1256|Çitlerden satranç taşları kesiyorum. At üç yazımı aldı.
+1257|Bahçe cücesi
+1258|Kırk yıldır bu karede duruyorum. Sağlam ileri karakol diye buna derim.
+1259|Kâğıt şövalyeli kız
+1260|Tekerleklerim kale gibi dümdüz gider. Hem de onun kadar hızlı!
+1261|Satranç tahtalı çocuk
+1262|Burada hep yalnız çalışıyorum. Birlikte bir bulmaca deneyelim mi?
+1263|Tahta atlı çocuk
+1264|Atım her şeyin üstünden atlar. Küçük kız kardeşimin bile.
+1265|İkizler
+1266|Hep aynı hamleyi yaparız. O yüzden hep berabere biter.
+1267|Maskeli hanım
+1268|Kim olduğumu kimse bilmez. Her şey olabilecek bir piyon gibi.
+1269|Dağcı
+1270|Acele etme. Her zirve iyi bir adımla başlar.
+1271|Bataklık kayıkçısı
+1272|Sis tuzakları gizler. Bir taş almadan önce iki kez bak.
+1273|Saray habercisi
+1274|Şaha acil mektup var! Her seferinde tek adım atıyor, hemen yetişirim.
+1275|Gölge yaver
+1276|Kara Şövalye’nin miğferini taşırım. Çok konuştuğumu düşünüyor.
+1277|Kuzgun bekçisi
+1278|Kuzgunum tahtadaki her kareyi görür. Ama ancak bir bisküviye söyler.
+1279|Sihirli Kitaplar Odası
+1280|Saray Bahçesi
