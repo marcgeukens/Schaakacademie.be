@@ -38,7 +38,7 @@
 36|Unter den Feldern der Bibliothek liegen Schätze. Keine Eile.
 37|Finde c3, f6 und dann b7.
 38|Erst der Buchstabe, dann die Zahl.
-39|Die Scherbe fiel in den Garten hinter der Burg. Seitdem lebt dort der Stein! Die Türme schlafen nie, also bleib aus ihren Linien.
+39|Die Scherbe liegt im Garten hinter der Burg. Steinerne Türme halten dort Wache. Sie schlafen nie, also bleib aus ihren Linien.
 40|Der Weg zum Tor
 41|Jede Laterne muss brennen. Der Turm fährt nur geradeaus.
 42|Führ den Turm über d4, h4 und h7.
@@ -1014,7 +1014,7 @@
 1012|Der Bote kennt den alten Weg ins Tal. Dort warten zwei Könige seit Jahren auf einen Zug.
 1013|Eine Scherbe fehlt noch. In der Ferne brennt Licht, hoch oben in einem schwarzen Turm.
 1014|Zehn Scherben, ein Brett. Eine Frage bleibt: Wer flüsterte alle Geheimnisse weiter?
-1015|Die Scherbe ist frei, und der Stein schläft wieder. Aber jemand lässt dich nicht so einfach damit ziehen.
+1015|Du bist an den Wachen vorbei! Aber jemand lässt dich nicht so einfach mit der Scherbe ziehen.
 1016|N von 10 Scherben
 1017|Setze das Königliche Schachbrett wieder zusammen
 1018|Lebende Bretter
@@ -1029,9 +1029,9 @@
 1027|Erwischt. Jede Nacht bin ich zum Turm gerutscht, um alles weiterzusagen. Daher die Kratzer im Boden.
 1028|Schade. Sie war meine beste Spionin. Sie hat nie zu viel geredet.
 1029|Ab jetzt steht sie im Garten. Dort kann sie nur noch die Amseln belauschen. Rätsel gelöst!
-1030|Du bewegst dich noch! Zum Glück. Seit das Brett zerbrach, wird das Reich jede Nacht ein bisschen mehr zu Stein.
+1030|Da bist du ja! Seit das Brett zerbrach, streiten hier alle. Und jedes Gebiet hält seine eigene Scherbe fest.
 1031|Die Karte kommt gerade recht. Zehn Scherben, zehn Gebiete. Und die letzte hat der Schwarze Ritter selbst.
-1032|Die erste Scherbe! Und sieh dir den Thronsaal an: Der Stein weicht zurück. Es funktioniert.
+1032|Die erste Scherbe! Und hör mal: Im Thronsaal wird wieder gelacht. Es funktioniert.
 1035|Das weiße Pferd hat unsere Scherbe! Durch diesen Wald führen viele Wege. Ich schlage vor, wir schreiben sie erst alle auf.
 1036|Das weiße Pferd gibt dir die Scherbe. Es suchte nur jemanden, der mithalten kann.
 1037|Er kennt jede Handschrift im Reich. Löse seine Rätsel, dann verrät er, wer das eingeritzt hat.
@@ -1041,7 +1041,7 @@
 1041|Dieser Junge … war der Schwarze Ritter.
 1042|Die beiden Könige stehen auf, zum ersten Mal seit Jahren. „Sag ihm, dass es uns leidtut“, sagen sie.
 1043|Du hast es geschafft. So lange hat sich noch nie jemand mit mir beschäftigt.
-1044|Gib uns die letzte Scherbe. Das ganze Reich wird zu Stein.
+1044|Gib uns die letzte Scherbe. Ohne das Brett hört der Streit nie auf.
 1045|Dann gewinn sie. Erst vier Tore, dann ich. Eine ganze Partie. Nicht weglaufen, versprochen?
 1046|Das Königliche Schachbrett liegt in Stücken. Am Tisch ist ein Stuhl leer. Niemand will sagen, wem er gehörte.
 1047|Jeden Tag trug der Bote Briefe aus dem Schwarzen Turm aus. Heute liegen sie alle im Schlamm.
@@ -1053,14 +1053,14 @@
 1053|Der Meister sah ihn zuletzt auf dem Ball der Königin. Er stand allein in einer Ecke.
 1054|Der Drache blickt hinunter. Im Moor ruft jemand um Hilfe, zwischen Hunderten von Briefen.
 1055|Jeder Brief nennt denselben Ort: das Tal, in dem er als Kind Schach lernte.
-1056|Mach das Brett ganz, bevor alles Stein ist
+1056|Mach das Brett ganz und bring den Frieden zurück
 1057|Ein Brief mit schwarzem Siegel
 1058|Drei Scherben. Das hat noch niemand geschafft. Gib sie zurück! Wenn ich nicht mitspielen darf, spielt keiner.
 1059|Schon sechs. Du läufst nicht weg, wenn es schwer wird. Das bin ich nicht gewohnt.
 1060|Komm ruhig herauf. Ich habe das Brett aufgestellt. Für zwei.
 1061|„Du bist der erste Mensch, der sitzen blieb“, sagt er. „Mehr wollte ich nie.“
 1062|Die letzte Scherbe fällt an ihren Platz.
-1063|Feld für Feld bekommt das Reich seine Farben zurück.
+1063|Feld für Feld versöhnen sie sich.
 1064|Am großen Tisch ist kein Stuhl mehr leer.
 1065|Und jeden Abend fragt jemand: „Willst du spielen?“
 1066|Das Reich lebt wieder
@@ -1093,8 +1093,8 @@
 1093|Einer durfte nie mitmachen: der Schwarze Ritter. Er gewann immer, also spielte niemand mehr mit ihm.
 1094|Eines Nachts zerschlug er das Brett in zehn Scherben.
 1095|Der Schlag weckte sogar den Drachen.
-1096|Seitdem wird das Reich jede Nacht ein bisschen mehr zu Stein.
-1097|Finde die zehn Scherben. Mach das Brett ganz. Du bist am Zug.
+1096|Jedes Gebiet schnappte sich eine Scherbe und gibt sie nicht mehr her. Seitdem streiten alle.
+1097|Gewinne alle zehn zurück und mach das Brett ganz. Du bist am Zug.
 1098|Hierher reisen
 1099|Hineingehen
 1100|Tritt auf einen goldenen Kreis, dann wirst du zu dieser Figur.

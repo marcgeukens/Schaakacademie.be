@@ -38,7 +38,7 @@
 36|Hay tesoros escondidos bajo las casillas de la biblioteca. Sin prisa.
 37|Encuentra c3, f6 y después b7.
 38|Primero la letra, después el número.
-39|El fragmento cayó en el jardín de detrás del castillo. ¡Desde entonces, la piedra vive! Las torres no duermen nunca, así que aléjate de sus líneas.
+39|El fragmento está en el jardín de detrás del castillo. Unas torres de piedra lo vigilan. No duermen nunca, así que aléjate de sus líneas.
 40|La ruta de la puerta
 41|Hay que encender todos los faroles. La torre solo viaja en línea recta.
 42|Lleva la torre por d4, h4 y h7.
@@ -1014,7 +1014,7 @@
 1012|El mensajero conoce el viejo camino al valle. Allí dos reyes esperan desde hace años una jugada.
 1013|Falta un fragmento. A lo lejos arde una luz, en lo alto de una torre negra.
 1014|Diez fragmentos, un tablero. Queda una pregunta: ¿quién susurraba todos los secretos?
-1015|El fragmento está libre y la piedra duerme de nuevo. Pero hay alguien que no te dejará marchar con él así como así.
+1015|¡Has pasado a los guardianes! Pero hay alguien que no te dejará marchar con el fragmento así como así.
 1016|N de 10 fragmentos
 1017|Recompón el Tablero Real
 1018|Tableros vivientes
@@ -1029,9 +1029,9 @@
 1027|Me has pillado. Cada noche me deslizaba hasta la torre para contarlo todo. De ahí los arañazos del suelo.
 1028|Lástima. Era mi mejor espía. Nunca hablaba de más.
 1029|Desde ahora estará en el jardín. Allí solo podrá espiar a los mirlos. ¡Misterio resuelto!
-1030|¡Tú aún te mueves! Menos mal. Desde que se rompió el tablero, el reino se vuelve cada noche un poco más de piedra.
+1030|¡Aquí estás! Desde que se rompió el tablero, todos se pelean. Y cada región se aferra a su propio fragmento.
 1031|Ese mapa nos viene bien. Diez fragmentos, diez regiones. Y el último lo tiene el propio Caballero Negro.
-1032|¡El primer fragmento! Y mira la sala del trono: la piedra retrocede. Funciona.
+1032|¡El primer fragmento! Y escucha: en la sala del trono vuelven a reír. Funciona.
 1035|¡Ese caballo blanco tiene nuestro fragmento! Por este bosque pasan muchos caminos. Propongo que primero los anotemos todos.
 1036|El caballo blanco te da el fragmento. Solo buscaba a alguien que pudiera seguirle el paso.
 1037|Conoce todas las letras del reino. Resuelve sus acertijos y nos dirá quién grabó esto.
@@ -1041,7 +1041,7 @@
 1041|Ese niño… era el Caballero Negro.
 1042|Los dos reyes se levantan por primera vez en años. «Dile que lo sentimos», dicen.
 1043|Has llegado. Nadie me había dedicado nunca tanto tiempo.
-1044|Danos el último fragmento. Todo el reino se está volviendo de piedra.
+1044|Danos el último fragmento. Sin el tablero, las peleas no acabarán nunca.
 1045|Pues gánalo. Primero cuatro puertas, luego yo. Una partida entera. Sin escapar, ¿prometido?
 1046|El Tablero Real está hecho pedazos. En la mesa hay una silla vacía. Nadie quiere decir de quién era.
 1047|Cada día el mensajero repartía cartas de la Torre Negra. Hoy están todas en el barro.
@@ -1053,14 +1053,14 @@
 1053|El maestro lo vio por última vez en el baile de la reina. Estaba solo, en un rincón.
 1054|El dragón mira hacia abajo. En el pantano alguien pide ayuda entre cientos de cartas.
 1055|Todas las cartas nombran el mismo lugar: el valle donde aprendió a jugar de niño.
-1056|Recompón el tablero antes de que todo sea piedra
+1056|Recompón el tablero y devuelve la paz
 1057|Una carta con un sello negro
 1058|Tres fragmentos. Nadie lo había logrado. ¡Devuélvelos! Si yo no puedo jugar, no juega nadie.
 1059|Ya van seis. No te vas cuando se pone difícil. No estoy acostumbrado a eso.
 1060|Sube. He preparado el tablero. Para dos.
 1061|«Eres la primera persona que se quedó», dice. «Nunca quise nada más.»
 1062|El último fragmento encaja en su sitio.
-1063|Casilla a casilla, el reino recupera sus colores.
+1063|Casilla a casilla, hacen las paces.
 1064|En la gran mesa ya no queda ninguna silla vacía.
 1065|Y cada noche alguien pregunta: «¿Quieres jugar?»
 1066|El reino vuelve a vivir
@@ -1093,8 +1093,8 @@
 1093|A un hombre nunca lo dejaban jugar: el Caballero Negro. Siempre ganaba, así que ya nadie jugaba con él.
 1094|Una noche rompió el tablero en diez fragmentos.
 1095|El golpe despertó hasta al dragón.
-1096|Desde entonces, el reino se vuelve cada noche un poco más de piedra.
-1097|Encuentra los diez fragmentos. Recompón el tablero. Te toca.
+1096|Cada región agarró un fragmento y no quiere devolverlo. Desde entonces, todos se pelean.
+1097|Recupera los diez y recompón el tablero. Te toca.
 1098|Viajar aquí
 1099|Entrar
 1100|Pisa un círculo dorado y te conviertes en esa pieza.

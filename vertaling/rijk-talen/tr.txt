@@ -38,7 +38,7 @@
 36|Kütüphanenin karelerinin altında hazineler gizli. Acele yok.
 37|c3’ü, f6’yı, sonra da b7’yi bul.
 38|Önce harf, sonra sayı.
-39|Parça, kalenin arkasındaki bahçeye düştü. O günden beri oradaki taşlar canlı! Kaleler hiç uyumaz, o yüzden onların hatlarından uzak dur.
+39|Parça, kalenin arkasındaki bahçede. Orada taştan kaleler nöbet tutuyor. Hiç uyumazlar, o yüzden hatlarından uzak dur.
 40|Kapı yolu
 41|Bütün fenerler yanmalı. Kale yalnızca düz gider.
 42|Kaleyi d4, h4 ve h7’den geçir.
@@ -1014,7 +1014,7 @@
 1012|Haberci vadiye giden eski yolu biliyor. Orada iki şah yıllardır bir hamle bekliyor.
 1013|Bir parça daha eksik. Uzakta, kara bir kulenin tepesinde ışık yanıyor.
 1014|On parça, tek tahta. Geriye bir soru kaldı: bütün sırları kim fısıldıyordu?
-1015|Parça serbest, taşlar yine uykuda. Ama biri onu alıp gitmene kolay kolay izin vermeyecek.
+1015|Nöbetçileri geçtin! Ama biri parçayı alıp gitmene kolay kolay izin vermeyecek.
 1016|10 parçadan N tanesi
 1017|Kraliyet Satranç Tahtası’nı yeniden birleştir
 1018|Canlı tahtalar
@@ -1029,9 +1029,9 @@
 1027|Yakalandım. Her gece kuleye kayıp her şeyi anlatıyordum. Yerdeki çizikler oradan.
 1028|Yazık. En iyi casusumdu. Hiç fazla konuşmazdı.
 1029|Artık bahçede duracak. Orada yalnızca karatavukları dinleyebilir. Gizem çözüldü!
-1030|Sen hâlâ hareket ediyorsun! Neyse ki. Tahta kırıldığından beri krallık her gece biraz daha taşa dönüyor.
+1030|İşte geldin! Tahta kırıldığından beri burada herkes kavga ediyor. Her bölge de kendi parçasına sıkı sıkı sarılıyor.
 1031|Bu harita işimize yarar. On parça, on bölge. Sonuncusu da Kara Şövalye’nin kendisinde.
-1032|İlk parça! Taht odasına bak: taş geri çekiliyor. İşe yarıyor.
+1032|İlk parça! Dinle: taht odasında yine gülüyorlar. İşe yarıyor.
 1035|Parçamız o beyaz atta! Bu ormandan pek çok yol geçer. Önce hepsini yazalım derim.
 1036|Beyaz at sana parçayı veriyor. Yalnızca ona yetişebilecek birini arıyormuş.
 1037|Krallıktaki her el yazısını tanır. Bilmecelerini çöz, bunu kimin kazıdığını söylesin.
@@ -1041,7 +1041,7 @@
 1041|O çocuk… Kara Şövalye’ydi.
 1042|İki kral yıllar sonra ilk kez ayağa kalkıyor. “Ona üzgün olduğumuzu söyle” diyorlar.
 1043|Buraya ulaştın. Hiç kimse benimle bu kadar uzun uğraşmamıştı.
-1044|Bize son parçayı ver. Bütün krallık taşa dönüyor.
+1044|Bize son parçayı ver. Tahta olmadan kavgalar hiç bitmeyecek.
 1045|O zaman kazan. Önce dört kapı, sonra ben. Tam bir oyun. Kaçmak yok, söz mü?
 1046|Kraliyet Satranç Tahtası parçalanmış. Masada bir sandalye boş. Kimin olduğunu kimse söylemek istemiyor.
 1047|Ulak her gün Kara Kule’den mektup taşırdı. Bugün hepsi çamurda yatıyor.
@@ -1053,14 +1053,14 @@
 1053|Usta onu son kez kraliçenin balosunda görmüş. Bir köşede tek başına duruyormuş.
 1054|Ejderha aşağı bakıyor. Bataklıkta, yüzlerce mektubun arasında biri yardım istiyor.
 1055|Her mektup aynı yeri anlatıyor: çocukken satranç öğrendiği vadiyi.
-1056|Her şey taş olmadan tahtayı onar
+1056|Tahtayı onar ve barışı geri getir
 1057|Siyah mühürlü bir mektup
 1058|Üç parça. Bunu kimse başaramamıştı. Geri ver! Ben oynayamıyorsam kimse oynamaz.
 1059|Şimdiden altı. Zorlaşınca kaçmıyorsun. Buna alışık değilim.
 1060|Yukarı gel. Tahtayı kurdum. İki kişilik.
 1061|“Yanımda kalan ilk kişi sensin” diyor. “Hiçbir zaman daha fazlasını istemedim.”
 1062|Son parça yerine oturuyor.
-1063|Krallık kare kare renklerine kavuşuyor.
+1063|Kare kare barışıyorlar.
 1064|Büyük masada artık boş sandalye yok.
 1065|Ve her akşam biri soruyor: “Oynamak ister misin?”
 1066|Krallık yeniden canlandı
@@ -1093,8 +1093,8 @@
 1093|Bir kişi hiç katılamazdı: Kara Şövalye. Hep kazandığı için artık kimse onunla oynamıyordu.
 1094|Bir gece tahtayı on parçaya ayırdı.
 1095|Bu darbe ejderhayı bile uyandırdı.
-1096|O günden beri krallık her gece biraz daha taşa dönüyor.
-1097|On parçayı bul. Tahtayı onar. Hamle sırası sende.
+1096|Her bölge bir parça kaptı ve geri vermiyor. O günden beri herkes kavga ediyor.
+1097|Onunu da geri kazan ve tahtayı onar. Hamle sırası sende.
 1098|Buraya git
 1099|İçeri gir
 1100|Altın bir daireye bas, o taşa dönüş.

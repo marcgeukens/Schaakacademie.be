@@ -44,7 +44,7 @@ export function film({D,T,titel,geluid,zeg,direct=false,verder='',bij,vol,slotfi
     async()=>{kleur=[175,120,255];scene(decor(F+'wijd-black-tower.webp',1,1.07,12000)+vogels(5,14)+'<div class="rf-gloed paars"></div><div class="rf-flits"></div>'+img(F+'zwart.webp','rf-zwart')+img(F+'zwart.webp','rf-zwart schim'));await w(700);await spreek(T.i3,lees(T.i3));await w(300)},
     async()=>{scene(hemel(DF,mahal,'breek'),'nacht');setTimeout(()=>af||zeg('bons'),2300);await w(700);await spreek(T.i4,Math.max(5200,lees(T.i4)))},
     async()=>{kleur=[255,120,40];scene(decor(D.map+'verhaal-dragon-mountain.webp',1,1.06,8000)+'<div class="rf-gloed rood"></div>');await w(900);const p=spreek(T.i5,lees(T.i5));await w(1300);zeg('brul');await p;await w(400)},
-    async()=>{kleur=[150,170,210];scene(decor(D.map+'troon.webp',1.06,1,8500,'grijs')+volk(['anselmus','isabeau','roderik','liam'],'grijs'));await w(700);await spreek(T.i6,lees(T.i6))},
+    async()=>{kleur=[150,170,210];scene(decor(D.map+'troon.webp',1.06,1,8500,'donker')+volk(['anselmus','isabeau','roderik','liam']));await w(700);await spreek(T.i6,lees(T.i6))},
     async()=>{kleur=[255,215,130];scene(decor(D.map+'uitkijk.webp',1.07,1,8500)+vogels(6,14)+'<div class="rf-zon"></div><div class="rf-held">'+img(DF+'held1.webp')+img(DF+'held2.webp')+'</div>');await w(900);await spreek(T.i7,lees(T.i7))}];
    for(const s of S){if(af)return;await s()}if(!af)slot()};
   /* Beelden vooraf ophalen; het begint pas na een tik, zodat ook de muziek mag spelen. */

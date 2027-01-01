@@ -38,7 +38,7 @@
 36|Kuna hazina chini ya miraba ya maktaba. Hakuna haraka.
 37|Tafuta c3, f6, kisha b7.
 38|Kwanza herufi, kisha namba.
-39|Kipande kilianguka kwenye bustani nyuma ya kasri. Tangu hapo, mawe yako hai! Ngome hazilali kamwe, kwa hiyo kaa mbali na mistari yao.
+39|Kipande kiko kwenye bustani nyuma ya kasri. Ngome za mawe zinalinda hapo. Hazilali kamwe, kwa hiyo kaa mbali na mistari yao.
 40|Njia ya lango
 41|Kila taa lazima iwake. Ngome husafiri moja kwa moja tu.
 42|Pitisha ngome d4, h4 na h7.
@@ -1014,7 +1014,7 @@
 1012|Mjumbe anajua njia ya zamani ya kwenda bondeni. Huko wafalme wawili wanasubiri hatua kwa miaka mingi.
 1013|Kipande kimoja bado hakipo. Kwa mbali mwanga unawaka, juu ya mnara mweusi.
 1014|Vipande kumi, ubao mmoja. Limebaki swali moja: nani alinong’ona siri zote?
-1015|Kipande kiko huru, na mawe yamelala tena. Lakini kuna mtu ambaye hatakuacha uondoke nacho hivi hivi.
+1015|Umewapita walinzi! Lakini kuna mtu ambaye hatakuacha uondoke na kipande hivi hivi.
 1016|Vipande N kati ya 10
 1017|Unganisha tena Ubao wa Kifalme
 1018|Mbao zilizo hai
@@ -1029,9 +1029,9 @@
 1027|Nimekamatwa. Kila usiku niliteleza hadi mnarani kupeleka habari zote. Ndiyo maana sakafu ina mikwaruzo.
 1028|Pole. Alikuwa jasusi wangu bora. Hakuwahi kuongea sana.
 1029|Kuanzia sasa atakaa bustanini. Huko ataweza kuwasikiliza ndege tu. Fumbo limetatuliwa!
-1030|Wewe bado unasogea! Afadhali. Tangu ubao uvunjike, ufalme unageuka jiwe zaidi kidogo kila usiku.
+1030|Umefika! Tangu ubao uvunjike, kila mtu hapa anagombana. Na kila eneo linashikilia kipande chake.
 1031|Ramani hiyo itatufaa. Vipande kumi, maeneo kumi. Na cha mwisho anacho Shujaa Mweusi mwenyewe.
-1032|Kipande cha kwanza! Na tazama chumba cha enzi: jiwe linarudi nyuma. Inafanya kazi.
+1032|Kipande cha kwanza! Na sikiliza: wanacheka tena katika chumba cha enzi. Inafanya kazi.
 1035|Farasi yule mweupe ana kipande chetu! Njia nyingi zinapita msituni humu. Napendekeza tuziandike zote kwanza.
 1036|Farasi mweupe anakupa kipande. Alikuwa anamtafuta tu mtu anayeweza kumfuata.
 1037|Anajua kila mwandiko katika ufalme. Tegua mafumbo yake, naye atatuambia nani alichora hivi.
@@ -1041,7 +1041,7 @@
 1041|Mvulana huyo… alikuwa Shujaa Mweusi.
 1042|Wafalme wawili wanasimama kwa mara ya kwanza baada ya miaka. “Mwambie tunasikitika,” wanasema.
 1043|Umefika. Hakuna aliyewahi kunijali kwa muda mrefu hivi.
-1044|Tupe kipande cha mwisho. Ufalme wote unageuka jiwe.
+1044|Tupe kipande cha mwisho. Bila ubao, ugomvi hautaisha kamwe.
 1045|Basi kishinde. Kwanza milango minne, kisha mimi. Mchezo mzima. Hakuna kukimbia, ahadi?
 1046|Ubao wa Kifalme umevunjika vipande. Kiti kimoja mezani ni kitupu. Hakuna anayetaka kusema kilikuwa cha nani.
 1047|Kila siku mjumbe alipeleka barua kutoka Mnara Mweusi. Leo zote ziko matopeni.
@@ -1053,14 +1053,14 @@
 1053|Mwalimu alimwona mara ya mwisho kwenye dansi ya malkia. Alisimama peke yake pembeni.
 1054|Joka linatazama chini. Mtu anaomba msaada kwenye kinamasi, kati ya mamia ya barua.
 1055|Kila barua inataja mahali pale pale: bonde alikojifunza chesi akiwa mtoto.
-1056|Tengeneza ubao kabla kila kitu hakijawa jiwe
+1056|Tengeneza ubao na urudishe amani
 1057|Barua yenye muhuri mweusi
 1058|Vipande vitatu. Hakuna aliyewahi kufanikiwa. Virudishe! Nisipocheza mimi, hachezi mtu.
 1059|Sita tayari. Hukimbii mambo yanapokuwa magumu. Sijazoea hilo.
 1060|Panda juu. Nimeandaa ubao. Wa watu wawili.
 1061|“Wewe ni wa kwanza kubaki,” anasema. “Sikuwahi kutaka zaidi ya hilo.”
 1062|Kipande cha mwisho kinaingia mahali pake.
-1063|Mraba kwa mraba, ufalme unarudishiwa rangi zake.
+1063|Mraba kwa mraba, wanapatana.
 1064|Kwenye meza kubwa hakuna kiti kitupu tena.
 1065|Na kila jioni mtu huuliza: “Unataka kucheza?”
 1066|Ufalme uko hai tena
@@ -1093,8 +1093,8 @@
 1093|Mtu mmoja hakuruhusiwa kucheza: Shujaa Mweusi. Alishinda daima, hivyo hakuna aliyecheza naye tena.
 1094|Usiku mmoja aliuvunja ubao vipande kumi.
 1095|Kishindo hicho kiliamsha hata joka.
-1096|Tangu hapo, ufalme unageuka jiwe zaidi kidogo kila usiku.
-1097|Tafuta vipande kumi. Tengeneza ubao. Ni zamu yako.
+1096|Kila eneo lilinyakua kipande kimoja na halitaki kukirudisha. Tangu hapo kila mtu anagombana.
+1097|Virudishe vyote kumi na utengeneze ubao. Ni zamu yako.
 1098|Safiri hapa
 1099|Ingia ndani
 1100|Kanyaga duara la dhahabu na utakuwa kete hiyo.

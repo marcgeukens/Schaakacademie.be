@@ -38,7 +38,7 @@
 36|There are treasures hidden under the squares of the library. No rush.
 37|Find c3, f6 and then b7.
 38|First the letter, then the number.
-39|The shard fell in the garden behind the castle. The stone there has been alive ever since! The rooks never sleep, so stay out of their lines.
+39|The shard is in the garden behind the castle. Stone rooks stand guard there. They never sleep, so stay out of their lines.
 40|Gate route
 41|Every lantern must be lit. The rook only travels in straight lines.
 42|Take the rook past d4, h4 and h7.
@@ -1015,7 +1015,7 @@
 1012|The messenger knows the old road to the valley. Two kings have been waiting there for years for someone to move.
 1013|One shard is still missing. In the distance a light is burning, at the top of a black tower.
 1014|Ten shards, one board. One question remains: who whispered every secret?
-1015|The shard is free, and the stone is asleep again. But one person won’t simply let you walk away with it.
+1015|You made it past the guards! But one person won’t simply let you walk away with the shard.
 1016|N of 10 shards
 1017|Make the Royal Chessboard whole again
 1018|Living boards
@@ -1030,9 +1030,9 @@
 1027|Caught. Every night I slid to the tower to pass everything on. That’s where the scratches on the floor came from.
 1028|Pity. She was my best spy. She never talked too much.
 1029|From now on she stands in the garden. There she can only eavesdrop on the blackbirds. Mystery solved!
-1030|You can still move! Thank goodness. Since the board broke, the realm turns a little more to stone every night.
+1030|There you are! Since the board broke, everyone here has been quarrelling. And every region is clinging to its own shard.
 1031|That map will come in handy. Ten shards, ten regions. And the Black Knight himself has the last one.
-1032|The first shard! And look at the throne room: the stone is retreating. It works.
+1032|The first shard! And listen: they are laughing again in the throne room. It works.
 1035|That white horse has our shard! Many paths run through this forest. I suggest we write them all down first.
 1036|The white horse gives you the shard. It was only looking for someone who could keep up.
 1037|He knows every handwriting in the realm. Solve his riddles and he’ll tell us who scratched this.
@@ -1042,7 +1042,7 @@
 1041|That boy… was the Black Knight.
 1042|The two kings stand up for the first time in years. “Tell him we are sorry,” they say.
 1043|You made it. Nobody has ever spent this much time on me.
-1044|Give us the last shard. The whole realm is turning to stone.
+1044|Give us the last shard. Without the board, the quarrelling will never stop.
 1045|Then win it. Four gates first, then me. A whole game. No running away, promise?
 1046|The Royal Chessboard lies in pieces. One chair at the table is empty. Nobody wants to say whose it was.
 1047|Every day the messenger had letters to deliver, from the Black Tower. Today they are all lying in the mud.
@@ -1054,14 +1054,14 @@
 1053|The master last saw him at the queen’s ball. He was standing alone, in a corner.
 1054|The dragon looks down. Someone is calling for help in the marsh, among hundreds of letters.
 1055|Every letter names the same place: the valley where he learned chess as a child.
-1056|Make the board whole before everything turns to stone
+1056|Make the board whole and bring back the peace
 1057|A letter with a black seal
 1058|Three shards. Nobody ever managed that. Give them back! If I can’t play, nobody plays.
 1059|Six already. You don’t walk away when it gets hard. I’m not used to that.
 1060|Come on up. I’ve set up the board. For two.
 1061|“You are the first one who stayed,” he says. “That’s all I ever wanted.”
 1062|The last shard falls into place.
-1063|Square by square, the realm gets its colours back.
+1063|Square by square, they make up their quarrels.
 1064|At the great table, no chair is empty any more.
 1065|And every evening, someone asks: “Do you want to play?”
 1066|The realm is alive again
@@ -1094,8 +1094,8 @@
 1093|One man was never allowed to join in: the Black Knight. He always won, so nobody played him any more.
 1094|One night, he smashed the board into ten shards.
 1095|The blow even woke the dragon.
-1096|Since then, the realm turns a little more to stone every night.
-1097|Find the ten shards. Make the board whole. It’s your move.
+1096|Every region grabbed one shard and won’t give it back. Everyone has been quarrelling ever since.
+1097|Win back all ten and make the board whole. It’s your move.
 1098|Travel here
 1099|Go inside
 1100|Step on a golden circle and you become that piece.

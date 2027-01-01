@@ -38,7 +38,7 @@
 36|Há tesouros escondidos embaixo das casas da biblioteca. Sem pressa.
 37|Ache c3, f6 e depois b7.
 38|Primeiro a letra, depois o número.
-39|O pedaço caiu no jardim atrás do castelo. Desde então, a pedra ganhou vida! As torres nunca dormem, então fique longe das linhas delas.
+39|O caco está no jardim atrás do castelo. Torres de pedra montam guarda ali. Elas nunca dormem, então fique longe das linhas delas.
 40|O caminho do portão
 41|Todas as lanternas precisam acender. A torre só viaja em linha reta.
 42|Leve a torre por d4, h4 e h7.
@@ -1014,7 +1014,7 @@
 1012|O mensageiro conhece a velha estrada para o vale. Lá, dois reis esperam há anos por um lance.
 1013|Falta um pedaço. Ao longe brilha uma luz, no alto de uma torre negra.
 1014|Dez pedaços, um tabuleiro. Resta uma pergunta: quem sussurrava todos os segredos?
-1015|O pedaço está livre e a pedra voltou a dormir. Mas alguém não vai deixar você levá-lo tão fácil.
+1015|Você passou pelos guardas! Mas alguém não vai deixar você levar o caco tão fácil.
 1016|N de 10 pedaços
 1017|Reconstrua o Tabuleiro Real
 1018|Tabuleiros vivos
@@ -1029,9 +1029,9 @@
 1027|Fui descoberta. Toda noite eu deslizava até a torre para contar tudo. Daí os arranhões no chão.
 1028|Que pena. Era a minha melhor espiã. Nunca falava demais.
 1029|A partir de agora ela fica no jardim. Lá só pode espionar os melros. Mistério resolvido!
-1030|Você ainda se mexe! Que bom. Desde que o tabuleiro quebrou, o reino vira um pouco mais de pedra a cada noite.
+1030|Aí está você! Desde que o tabuleiro quebrou, todo mundo aqui briga. E cada região se agarra ao seu próprio caco.
 1031|Esse mapa vem a calhar. Dez cacos, dez regiões. E o último está com o próprio Cavaleiro Negro.
-1032|O primeiro caco! E olhe a sala do trono: a pedra está recuando. Funciona.
+1032|O primeiro caco! E escute: estão rindo de novo na sala do trono. Funciona.
 1035|Aquele cavalo branco está com o nosso caco! Muitos caminhos cruzam esta floresta. Sugiro anotar todos primeiro.
 1036|O cavalo branco lhe dá o caco. Ele só procurava alguém que conseguisse acompanhá-lo.
 1037|Ele conhece todas as letras do reino. Resolva os enigmas dele e ele dirá quem riscou isto.
@@ -1041,7 +1041,7 @@
 1041|Aquele menino… era o Cavaleiro Negro.
 1042|Os dois reis se levantam pela primeira vez em anos. “Diga a ele que sentimos muito”, dizem.
 1043|Você chegou. Ninguém nunca passou tanto tempo comigo.
-1044|Entregue o último caco. O reino inteiro está virando pedra.
+1044|Entregue o último caco. Sem o tabuleiro, as brigas nunca vão acabar.
 1045|Então ganhe. Primeiro quatro portões, depois eu. Uma partida inteira. Sem fugir, promete?
 1046|O Tabuleiro Real está em pedaços. Há uma cadeira vazia à mesa. Ninguém quer dizer de quem era.
 1047|Todo dia o mensageiro levava cartas da Torre Negra. Hoje estão todas na lama.
@@ -1053,14 +1053,14 @@
 1053|O mestre o viu pela última vez no baile da rainha. Estava sozinho, num canto.
 1054|O dragão olha para baixo. No pântano alguém pede ajuda, no meio de centenas de cartas.
 1055|Todas as cartas falam do mesmo lugar: o vale onde ele aprendeu xadrez quando criança.
-1056|Refaça o tabuleiro antes que tudo vire pedra
+1056|Refaça o tabuleiro e traga a paz de volta
 1057|Uma carta com um selo preto
 1058|Três cacos. Ninguém tinha conseguido. Devolva! Se eu não posso jogar, ninguém joga.
 1059|Já são seis. Você não foge quando fica difícil. Não estou acostumado com isso.
 1060|Pode subir. Eu arrumei o tabuleiro. Para dois.
 1061|“Você foi a primeira pessoa que ficou”, diz ele. “Eu nunca quis mais do que isso.”
 1062|O último caco se encaixa no lugar.
-1063|Casa por casa, o reino recupera suas cores.
+1063|Casa por casa, eles fazem as pazes.
 1064|Na grande mesa, nenhuma cadeira está mais vazia.
 1065|E toda noite alguém pergunta: “Quer jogar?”
 1066|O reino vive de novo
@@ -1093,8 +1093,8 @@
 1093|Um homem nunca podia participar: o Cavaleiro Negro. Ele sempre vencia, então ninguém mais jogava com ele.
 1094|Uma noite, ele quebrou o tabuleiro em dez cacos.
 1095|A pancada acordou até o dragão.
-1096|Desde então, o reino vira um pouco mais de pedra a cada noite.
-1097|Encontre os dez cacos. Refaça o tabuleiro. É a sua vez.
+1096|Cada região agarrou um caco e não quer devolver. Desde então, todo mundo briga.
+1097|Ganhe os dez de volta e refaça o tabuleiro. É a sua vez.
 1098|Viajar até aqui
 1099|Entrar
 1100|Pise num círculo dourado e você vira aquela peça.

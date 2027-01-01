@@ -38,7 +38,7 @@
 36|Des trésors sont cachés sous les cases de la bibliothèque. Rien ne presse.
 37|Trouve c3, f6, puis b7.
 38|D’abord la lettre, ensuite le chiffre.
-39|L’éclat est tombé dans le jardin derrière le château. Depuis, la pierre y est vivante ! Les tours ne dorment jamais, alors reste hors de leurs lignes.
+39|L’éclat est dans le jardin derrière le château. Des tours de pierre y montent la garde. Elles ne dorment jamais, alors reste hors de leurs lignes.
 40|La route de la porte
 41|Toutes les lanternes doivent s’allumer. La tour ne voyage qu’en ligne droite.
 42|Fais passer la tour par d4, h4 et h7.
@@ -1014,7 +1014,7 @@
 1012|Le messager connaît la vieille route de la vallée. Deux rois y attendent un coup depuis des années.
 1013|Il manque encore un éclat. Au loin brille une lumière, tout en haut d’une tour noire.
 1014|Dix éclats, un échiquier. Reste une question : qui murmurait tous les secrets ?
-1015|L’éclat est libre et la pierre s’est rendormie. Mais quelqu’un ne te laissera pas l’emporter si facilement.
+1015|Tu as passé les gardes ! Mais quelqu’un ne te laissera pas emporter l’éclat si facilement.
 1016|N éclats sur 10
 1017|Répare l’Échiquier royal
 1018|Échiquiers vivants
@@ -1029,9 +1029,9 @@
 1027|Démasquée. Chaque nuit, je glissais jusqu’à la tour pour tout raconter. D’où les rayures sur le sol.
 1028|Dommage. C’était ma meilleure espionne. Elle ne parlait jamais trop.
 1029|Désormais, elle restera au jardin. Elle ne pourra plus espionner que les merles. Mystère résolu !
-1030|Tu bouges encore ! Tant mieux. Depuis que l’échiquier s’est brisé, le royaume se change chaque nuit un peu plus en pierre.
+1030|Te voilà ! Depuis que l’échiquier s’est brisé, tout le monde se dispute ici. Et chaque région s’accroche à son éclat.
 1031|Cette carte tombe bien. Dix éclats, dix régions. Et le dernier, c’est le Chevalier noir lui-même qui l’a.
-1032|Le premier éclat ! Et regarde la salle du trône : la pierre recule. Ça marche.
+1032|Le premier éclat ! Et écoute : on rit de nouveau dans la salle du trône. Ça marche.
 1035|Ce cheval blanc a notre éclat ! Beaucoup de chemins traversent cette forêt. Je propose de tous les noter d’abord.
 1036|Le cheval blanc te donne l’éclat. Il cherchait seulement quelqu’un qui sache le suivre.
 1037|Il connaît toutes les écritures du royaume. Résous ses énigmes et il nous dira qui a gravé ceci.
@@ -1041,7 +1041,7 @@
 1041|Ce garçon… c’était le Chevalier noir.
 1042|Les deux rois se lèvent pour la première fois depuis des années. « Dis-lui que nous regrettons », disent-ils.
 1043|Tu es arrivé jusqu’ici. Personne ne s’est jamais occupé de moi si longtemps.
-1044|Donne-nous le dernier éclat. Tout le royaume devient pierre.
+1044|Donne-nous le dernier éclat. Sans l’échiquier, les disputes ne finiront jamais.
 1045|Alors gagne-le. D’abord quatre portes, puis moi. Une partie entière. Sans fuir, promis ?
 1046|L’Échiquier royal est en morceaux. À la table, une chaise est vide. Personne ne veut dire à qui elle était.
 1047|Chaque jour, le messager portait des lettres de la Tour noire. Aujourd’hui, elles sont toutes dans la boue.
@@ -1053,14 +1053,14 @@
 1053|Le maître l’a vu pour la dernière fois au bal de la reine. Il était seul, dans un coin.
 1054|Le dragon regarde en bas. Dans le marais, quelqu’un appelle à l’aide au milieu de centaines de lettres.
 1055|Toutes les lettres parlent du même endroit : la vallée où, enfant, il a appris les échecs.
-1056|Répare l’échiquier avant que tout soit de pierre
+1056|Répare l’échiquier et ramène la paix
 1057|Une lettre au sceau noir
 1058|Trois éclats. Personne n’avait réussi. Rends-les ! Si je ne peux pas jouer, personne ne joue.
 1059|Déjà six. Tu ne t’enfuis pas quand c’est difficile. Je n’ai pas l’habitude.
 1060|Monte donc. J’ai préparé l’échiquier. Pour deux.
 1061|« Tu es la première personne à être restée », dit-il. « Je n’ai jamais rien voulu d’autre. »
 1062|Le dernier éclat trouve sa place.
-1063|Case après case, le royaume retrouve ses couleurs.
+1063|Case après case, ils se réconcilient.
 1064|À la grande table, il n’y a plus de chaise vide.
 1065|Et chaque soir, quelqu’un demande : « Tu veux jouer ? »
 1066|Le royaume revit
@@ -1093,8 +1093,8 @@
 1093|Un homme ne pouvait jamais jouer : le Chevalier noir. Il gagnait toujours, alors plus personne ne jouait avec lui.
 1094|Une nuit, il a brisé l’échiquier en dix éclats.
 1095|Le choc a même réveillé le dragon.
-1096|Depuis, chaque nuit, le royaume se change un peu plus en pierre.
-1097|Trouve les dix éclats. Répare l’échiquier. À toi de jouer.
+1096|Chaque région a saisi un éclat et ne veut plus le rendre. Depuis, tout le monde se dispute.
+1097|Regagne les dix et répare l’échiquier. À toi de jouer.
 1098|Voyager ici
 1099|Entrer
 1100|Marche sur un cercle doré et tu deviens cette pièce.
