@@ -1190,3 +1190,5 @@
 1190|Veux-tu éteindre les couleurs ? À toi alors de trouver les cases sûres.
 1191|Oui, j’ose !
 1192|Non, laisse-les
+1193|Jouer jusqu’au bout
+1194|Termine toi-même ! Je me défends du mieux que je peux.

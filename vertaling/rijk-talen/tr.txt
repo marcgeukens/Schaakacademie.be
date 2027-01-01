@@ -1190,3 +1190,5 @@
 1190|Renkleri kapatmak ister misin? O zaman güvenli kareleri kendin bulursun.
 1191|Evet, varım!
 1192|Hayır, açık kalsın
+1193|Sonuna kadar oyna
+1194|Kendin bitir! Ben elimden geldiğince savunacağım.

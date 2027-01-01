@@ -17,7 +17,10 @@ export const KIND={
 "Goed gered!",
 "Je koning zit veilig!",
 "Schaak! Goed zo!",
-"Gevechten tonen"
+"Gevechten tonen",
+"Nieuwe kaart!",
+"Mijn kaarten",
+"Vijf sterren? Dan krijg je een kaart."
 ],
 "en": [
 "Watch out: {stuk}!",
@@ -36,7 +39,10 @@ export const KIND={
 "Good save!",
 "Your king is safe!",
 "Check! Well done!",
-"Show the fights"
+"Show the fights",
+"New card!",
+"My cards",
+"Five stars? You get a card."
 ],
 "es": [
 "¡Cuidado: {stuk}!",
@@ -55,7 +61,10 @@ export const KIND={
 "¡Bien salvado!",
 "¡Tu rey está a salvo!",
 "¡Jaque! ¡Muy bien!",
-"Mostrar los combates"
+"Mostrar los combates",
+"¡Nueva carta!",
+"Mis cartas",
+"¿Cinco estrellas? Te llevas una carta."
 ],
 "fr": [
 "Attention : {stuk} !",
@@ -74,7 +83,10 @@ export const KIND={
 "Bien sauvé !",
 "Ton roi est à l’abri !",
 "Échec ! Bravo !",
-"Montrer les combats"
+"Montrer les combats",
+"Nouvelle carte !",
+"Mes cartes",
+"Cinq étoiles ? Tu reçois une carte."
 ],
 "de": [
 "Achtung: {stuk}!",
@@ -93,7 +105,10 @@ export const KIND={
 "Gut gerettet!",
 "Dein König ist sicher!",
 "Schach! Gut gemacht!",
-"Kämpfe zeigen"
+"Kämpfe zeigen",
+"Neue Karte!",
+"Meine Karten",
+"Fünf Sterne? Dann bekommst du eine Karte."
 ],
 "pt": [
 "Cuidado: {stuk}!",
@@ -112,7 +127,10 @@ export const KIND={
 "Boa defesa!",
 "Seu rei está seguro!",
 "Xeque! Muito bem!",
-"Mostrar as lutas"
+"Mostrar as lutas",
+"Carta nova!",
+"Minhas cartas",
+"Cinco estrelas? Você ganha uma carta."
 ],
 "tr": [
 "Dikkat: {stuk}!",
@@ -131,7 +149,10 @@ export const KIND={
 "İyi kurtardın!",
 "Şahın güvende!",
 "Şah! Aferin!",
-"Dövüşleri göster"
+"Dövüşleri göster",
+"Yeni kart!",
+"Kartlarım",
+"Beş yıldız mı? Bir kart senin."
 ],
 "ar": [
 "انتبه: {stuk}!",
@@ -150,7 +171,10 @@ export const KIND={
 "إنقاذ جيد!",
 "ملكك في أمان!",
 "كش! أحسنت!",
-"إظهار المعارك"
+"إظهار المعارك",
+"بطاقة جديدة!",
+"بطاقاتي",
+"خمس نجوم؟ تحصل على بطاقة."
 ],
 "sw": [
 "Angalia: {stuk}!",
@@ -169,7 +193,10 @@ export const KIND={
 "Umeokoa vizuri!",
 "Mfalme wako yuko salama!",
 "Shaha! Safi sana!",
-"Onyesha mapigano"
+"Onyesha mapigano",
+"Kadi mpya!",
+"Kadi zangu",
+"Nyota tano? Unapata kadi."
 ],
 "zh": [
 "小心：{stuk}！",
@@ -188,7 +215,10 @@ export const KIND={
 "救得好！",
 "你的王安全了！",
 "将军！真棒！",
-"显示战斗动画"
+"显示战斗动画",
+"新卡片！",
+"我的卡片",
+"五颗星？就能得到一张卡片。"
 ],
 "yue": [
 "小心：{stuk}！",
@@ -207,7 +237,10 @@ export const KIND={
 "救得好！",
 "你個王安全晒！",
 "將軍！叻呀！",
-"顯示打鬥動畫"
+"顯示打鬥動畫",
+"新卡片！",
+"我嘅卡片",
+"五粒星？就有張卡片。"
 ],
 "hi": [
 "ध्यान दो: {stuk}!",
@@ -226,7 +259,10 @@ export const KIND={
 "अच्छा बचाया!",
 "तुम्हारा राजा सुरक्षित है!",
 "शह! शाबाश!",
-"मुक़ाबले दिखाओ"
+"मुक़ाबले दिखाओ",
+"नया कार्ड!",
+"मेरे कार्ड",
+"पाँच तारे? एक कार्ड तुम्हारा।"
 ],
 "mr": [
 "सांभाळ: {stuk}!",
@@ -245,7 +281,10 @@ export const KIND={
 "छान वाचवलं!",
 "तुझा राजा सुरक्षित आहे!",
 "शह! शाब्बास!",
-"लढती दाखवा"
+"लढती दाखवा",
+"नवीन कार्ड!",
+"माझी कार्डं",
+"पाच तारे? एक कार्ड तुझं."
 ],
 "bn": [
 "সাবধান: {stuk}!",
@@ -264,7 +303,10 @@ export const KIND={
 "ভালো বাঁচিয়েছ!",
 "তোমার রাজা নিরাপদ!",
 "কিস্তি! শাবাশ!",
-"লড়াই দেখাও"
+"লড়াই দেখাও",
+"নতুন কার্ড!",
+"আমার কার্ড",
+"পাঁচটা তারা? একটা কার্ড তোমার।"
 ],
 "ta": [
 "கவனம்: {stuk}!",
@@ -283,7 +325,10 @@ export const KIND={
 "நல்லா காப்பாத்தின!",
 "உன் ராஜா பத்திரம்!",
 "செக்! சபாஷ்!",
-"சண்டைகளைக் காட்டு"
+"சண்டைகளைக் காட்டு",
+"புதிய அட்டை!",
+"என் அட்டைகள்",
+"ஐந்து நட்சத்திரமா? ஓர் அட்டை உனக்கு."
 ],
 "te": [
 "జాగ్రత్త: {stuk}!",
@@ -302,7 +347,10 @@ export const KIND={
 "బాగా కాపాడావు!",
 "నీ రాజు క్షేమం!",
 "చెక్! శభాష్!",
-"పోరాటాలు చూపించు"
+"పోరాటాలు చూపించు",
+"కొత్త కార్డు!",
+"నా కార్డులు",
+"ఐదు నక్షత్రాలా? ఒక కార్డు నీదే."
 ]
 };
 KIND.in=KIND.en;KIND.latam=KIND.es;

@@ -1190,3 +1190,5 @@
 1190|Quer desligar as cores? Aí você mesmo descobre quais casas são seguras.
 1191|Sim, eu encaro!
 1192|Não, deixe ligadas
+1193|Jogue até o fim
+1194|Termine você! Eu me defendo o melhor que puder.

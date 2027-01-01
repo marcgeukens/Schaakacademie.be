@@ -1190,3 +1190,5 @@
 1190|Willst du die Farben ausschalten? Dann findest du die sicheren Felder selbst.
 1191|Ja, ich trau mich!
 1192|Nein, lass sie an
+1193|Zu Ende spielen
+1194|Bring es selbst zu Ende! Ich verteidige mich, so gut ich kann.

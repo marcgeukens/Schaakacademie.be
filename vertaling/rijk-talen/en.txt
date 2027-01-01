@@ -1191,3 +1191,5 @@
 1190|Want to turn off the colours? Then you find the safe squares yourself.
 1191|Yes, I dare!
 1192|No, leave them on
+1193|Play it out
+1194|Finish it yourself! I’ll defend as well as I can.

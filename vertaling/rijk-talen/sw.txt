@@ -1190,3 +1190,5 @@
 1190|Unataka kuzima rangi? Kisha utatafuta mwenyewe miraba iliyo salama.
 1191|Ndiyo, nathubutu!
 1192|Hapana, ziache
+1193|Cheza hadi mwisho
+1194|Malizia mwenyewe! Nitajilinda kadiri niwezavyo.

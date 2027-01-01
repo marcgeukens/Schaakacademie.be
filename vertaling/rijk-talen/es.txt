@@ -1190,3 +1190,5 @@
 1190|¿Quieres apagar los colores? Entonces buscas tú qué casillas son seguras.
 1191|¡Sí, me atrevo!
 1192|No, déjalos
+1193|Juégala hasta el final
+1194|¡Termínala tú! Yo me defiendo lo mejor que puedo.
