@@ -271,4 +271,6 @@ body[data-decor=wolken] #rkDecor i{filter:none!important;transform:none!importan
 /* De kaart hangt bovenaan vast: wat niet past, valt onderaan weg (daar is enkel zee). Zo staat er nooit iemand zonder hoofd. */
 .rk-staat{height:96%}
 @media(min-width:1000px) and (min-aspect-ratio:13/10) and (max-aspect-ratio:40/10){.rk-kaart .rk-wereld,.rk-zee{top:0;transform:translate(-50%,0)}.rk-introknop{bottom:calc(max(var(--h),calc(var(--bw)*.49)) - var(--h) + 14px)}}
+/* Het schervenkader staat linksonder, boven de open zee; rechtsonder ligt de Zwarte Toren. */
+@media(min-width:1000px) and (min-aspect-ratio:13/10) and (max-aspect-ratio:40/10){.rk-kaart .rk-doel,[dir=rtl] .rk-kaart .rk-doel{left:18px;right:auto}.rk-introknop{left:auto;right:max(14px,calc((var(--bw) - 100vw)/2 + 14px))}}
 .rk-lijf{--gr:1.5;letter-spacing:0}
