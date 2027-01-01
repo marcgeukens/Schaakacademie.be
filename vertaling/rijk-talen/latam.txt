@@ -1088,13 +1088,13 @@
 1088|Para tu mochila:
 1089|Tu escudo paró el error. ¡Inténtalo otra vez!
 1090|Jugar en 3D
-1091|Había una vez un reino donde nadie peleaba. Las peleas se resolvían en el Tablero Real.
-1092|Por eso siempre había paz.
-1093|A un hombre nunca lo dejaban jugar: el Caballero Negro. Siempre ganaba, así que ya nadie jugaba con él.
+1091|En este reino nunca hubo guerras. Cada conflicto se decidía en el Tablero Real.
+1092|Durante siglos, la paz resistió.
+1093|Un hombre dejó de ser bienvenido en la mesa: el Caballero Negro. Nadie podía vencerlo, así que nadie quería jugar contra él.
 1094|Una noche rompió el tablero en diez fragmentos.
-1095|El golpe despertó hasta al dragón.
-1096|Cada región agarró un fragmento y no quiere devolverlo. Desde entonces, todos se pelean.
-1097|Recupera los diez y recompón el tablero. Te toca.
+1095|El golpe despertó incluso al dragón.
+1096|Cada región se apoderó de un fragmento. Desde entonces, nadie se fía de nadie.
+1097|Recupéralos. Los diez. Te toca.
 1098|Viajar aquí
 1099|Entrar
 1100|Pisa un círculo dorado y te conviertes en esa pieza.

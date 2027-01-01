@@ -1088,13 +1088,13 @@
 1088|Pour ta besace :
 1089|Ton bouclier a paré l’erreur. Essaie encore !
 1090|Jouer en 3D
-1091|Il était une fois un royaume où personne ne se battait. Les disputes se réglaient sur l’Échiquier royal.
-1092|Ainsi, la paix régnait toujours.
-1093|Un homme ne pouvait jamais jouer : le Chevalier noir. Il gagnait toujours, alors plus personne ne jouait avec lui.
+1091|Ce royaume n’a jamais connu la guerre. Chaque conflit se réglait sur l’Échiquier royal.
+1092|Pendant des siècles, la paix a tenu.
+1093|Un homme n’était plus le bienvenu à la table : le Chevalier noir. Personne ne pouvait le battre, alors plus personne ne jouait contre lui.
 1094|Une nuit, il a brisé l’échiquier en dix éclats.
-1095|Le choc a même réveillé le dragon.
-1096|Chaque région a saisi un éclat et ne veut plus le rendre. Depuis, tout le monde se dispute.
-1097|Regagne les dix et répare l’échiquier. À toi de jouer.
+1095|Le choc a réveillé jusqu’au dragon.
+1096|Chaque région s’est emparée d’un éclat. Depuis, plus personne ne fait confiance à personne.
+1097|Regagne-les. Tous les dix. À toi de jouer.
 1098|Voyager ici
 1099|Entrer
 1100|Marche sur un cercle doré et tu deviens cette pièce.

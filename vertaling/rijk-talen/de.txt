@@ -1088,13 +1088,13 @@
 1088|Für deinen Rucksack:
 1089|Dein Schild hat den Fehler abgefangen. Versuch es noch mal!
 1090|In 3D spielen
-1091|Es war einmal ein Reich, in dem niemand kämpfte. Streit löste man dort auf dem Königlichen Schachbrett.
-1092|So herrschte immer Frieden.
-1093|Einer durfte nie mitmachen: der Schwarze Ritter. Er gewann immer, also spielte niemand mehr mit ihm.
+1091|Dieses Reich führte niemals Krieg. Jeder Streit wurde auf dem Königlichen Schachbrett entschieden.
+1092|Jahrhundertelang hielt der Frieden.
+1093|Ein Mann war am Tisch nicht mehr willkommen: der Schwarze Ritter. Niemand konnte ihn besiegen, also spielte niemand mehr gegen ihn.
 1094|Eines Nachts zerschlug er das Brett in zehn Scherben.
 1095|Der Schlag weckte sogar den Drachen.
-1096|Jedes Gebiet schnappte sich eine Scherbe und gibt sie nicht mehr her. Seitdem streiten alle.
-1097|Gewinne alle zehn zurück und mach das Brett ganz. Du bist am Zug.
+1096|Jedes Gebiet griff sich eine Scherbe. Seitdem traut keiner mehr dem anderen.
+1097|Hol sie zurück. Alle zehn. Du bist am Zug.
 1098|Hierher reisen
 1099|Hineingehen
 1100|Tritt auf einen goldenen Kreis, dann wirst du zu dieser Figur.

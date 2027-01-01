@@ -1088,13 +1088,13 @@
 1088|Para a sua mochila:
 1089|Seu escudo segurou o erro. Tente de novo!
 1090|Jogar em 3D
-1091|Era uma vez um reino onde ninguém fazia guerra. As brigas eram resolvidas no Tabuleiro Real.
-1092|Assim, sempre havia paz.
-1093|Um homem nunca podia participar: o Cavaleiro Negro. Ele sempre vencia, então ninguém mais jogava com ele.
+1091|Este reino nunca entrou em guerra. Cada conflito era decidido no Tabuleiro Real.
+1092|Durante séculos, a paz resistiu.
+1093|Um homem deixou de ser bem-vindo à mesa: o Cavaleiro Negro. Ninguém conseguia vencê-lo, então ninguém mais jogava contra ele.
 1094|Uma noite, ele quebrou o tabuleiro em dez cacos.
-1095|A pancada acordou até o dragão.
-1096|Cada região agarrou um caco e não quer devolver. Desde então, todo mundo briga.
-1097|Ganhe os dez de volta e refaça o tabuleiro. É a sua vez.
+1095|O golpe acordou até o dragão.
+1096|Cada região tomou um caco. Desde então, ninguém confia em ninguém.
+1097|Reconquiste todos. Os dez. É a sua vez.
 1098|Viajar até aqui
 1099|Entrar
 1100|Pise num círculo dourado e você vira aquela peça.

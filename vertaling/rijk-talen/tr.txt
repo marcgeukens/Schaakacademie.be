@@ -1088,13 +1088,13 @@
 1088|Çantana eklendi:
 1089|Kalkanın hatayı durdurdu. Tekrar dene!
 1090|3D oyna
-1091|Bir zamanlar kimsenin savaşmadığı bir krallık vardı. Kavgalar Kraliyet Satranç Tahtası’nda çözülürdü.
-1092|Böylece hep barış vardı.
-1093|Bir kişi hiç katılamazdı: Kara Şövalye. Hep kazandığı için artık kimse onunla oynamıyordu.
+1091|Bu krallık hiç savaşa girmedi. Her anlaşmazlık Kraliyet Satranç Tahtasında çözülürdü.
+1092|Barış yüzyıllarca sürdü.
+1093|Bir adam artık masada istenmiyordu: Kara Şövalye. Kimse onu yenemiyordu, bu yüzden kimse onunla oynamıyordu.
 1094|Bir gece tahtayı on parçaya ayırdı.
-1095|Bu darbe ejderhayı bile uyandırdı.
-1096|Her bölge bir parça kaptı ve geri vermiyor. O günden beri herkes kavga ediyor.
-1097|Onunu da geri kazan ve tahtayı onar. Hamle sırası sende.
+1095|Darbe ejderhayı bile uyandırdı.
+1096|Her bölge bir parçaya el koydu. O günden beri kimse kimseye güvenmiyor.
+1097|Onları geri kazan. Onunu da. Hamle sırası sende.
 1098|Buraya git
 1099|İçeri gir
 1100|Altın bir daireye bas, o taşa dönüş.

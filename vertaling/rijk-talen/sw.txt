@@ -1088,13 +1088,13 @@
 1088|Kwa mkoba wako:
 1089|Ngao yako imezuia kosa. Jaribu tena!
 1090|Cheza kwa 3D
-1091|Hapo zamani palikuwa na ufalme ambao hakuna aliyepigana. Ugomvi uliamuliwa kwenye Ubao wa Kifalme.
-1092|Hivyo kulikuwa na amani daima.
-1093|Mtu mmoja hakuruhusiwa kucheza: Shujaa Mweusi. Alishinda daima, hivyo hakuna aliyecheza naye tena.
+1091|Ufalme huu haukuwahi kupigana vita. Kila mgogoro uliamuliwa kwenye Ubao wa Kifalme wa Chesi.
+1092|Kwa karne nyingi, amani ilidumu.
+1093|Mtu mmoja hakukaribishwa tena mezani: Shujaa Mweusi. Hakuna aliyeweza kumshinda, kwa hiyo hakuna aliyecheza naye tena.
 1094|Usiku mmoja aliuvunja ubao vipande kumi.
-1095|Kishindo hicho kiliamsha hata joka.
-1096|Kila eneo lilinyakua kipande kimoja na halitaki kukirudisha. Tangu hapo kila mtu anagombana.
-1097|Virudishe vyote kumi na utengeneze ubao. Ni zamu yako.
+1095|Pigo hilo lilimwamsha hata joka.
+1096|Kila eneo lilichukua kipande. Tangu hapo, hakuna anayemwamini mwingine.
+1097|Virudishe. Vyote kumi. Ni zamu yako.
 1098|Safiri hapa
 1099|Ingia ndani
 1100|Kanyaga duara la dhahabu na utakuwa kete hiyo.
