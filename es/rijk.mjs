@@ -263,7 +263,8 @@ function schilderij(id,dan){
  o.querySelector('button').onclick=()=>{weg();dan?.()};document.body.append(o);addEventListener('hashchange',weg);if(!stil())o.animate([{opacity:0},{opacity:1}],{duration:700});K.speel('gong');o.querySelector('button').focus({preventScroll:true});
 }
 /* ---- verhaal ---- */
-const stappen=g=>g.st.filter(s=>!s.v||s.v.includes(S.niveau)),taakId=(g,s)=>g.id+':'+s.s+(s.id||'');
+/* Buiten het kasteel geeft wie je bezoekt ook zelf de opdrachten; de ridder spreekt daar enkel nog mee in de gesprekken. */
+const stappen=g=>g.st.filter(s=>!s.v||s.v.includes(S.niveau)).map(s=>s.k!=='zeg'&&s.g==='ridder'&&g.id!=='castle'&&g.gast?{...s,g:g.gast}:s),taakId=(g,s)=>g.id+':'+s.s+(s.id||'');
 /* Hoofdstukken: wie je aanspreekt, geeft je zijn opdrachten na elkaar. Pas bij een nieuw hoofdstuk wandel je verder. */
 function hoofdstuk(l){const s=[0];let n=0;l.forEach((x,i)=>{if(i&&l.length-i>1&&(n>=4||n>=2&&x.k==='zeg')&&l[i-1].k!=='zeg'){s.push(i);n=0}if(x.k!=='zeg')n++});return s}
 function verder(){const n=S.nu,g=geb(n.r),lopen=n.f==='stap'&&S.loop&&(n.i+1>=stappen(g).length||hoofdstuk(stappen(g)).includes(n.i+1));delete n.k;delete n.b;if(n.f==='stap'){n.i++;if(n.i>=stappen(g).length)n.f='ontmoeting'}else if(n.f==='herstel')n.f='opnieuw';bewaar();if(lopen)ga('wereld');else toon();scrollTo(0,0)}
