@@ -1468,4 +1468,11 @@
 1469|Veja e ouça como a peça se move. Depois toque nas mesmas casas, na mesma ordem.
 1470|Ouvir outra vez
 1471|Xeque, mas ainda não é mate. As casas marcadas mostram a saída.
+1472|Deixe seu guia terminar
+1473|Seguir sem vencer
+1474|Resolvido depois de outra tentativa
+1475|Leve esta peça para a casa marcada. Vê o que acontece então?
+1476|Acompanhe comigo. Eu termino a partida para você.
+1477|Nova relíquia
+1478|Esta região é mais difícil. A história continua em N.
 9999|Pedro Malasartes

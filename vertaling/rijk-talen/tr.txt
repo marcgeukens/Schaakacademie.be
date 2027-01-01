@@ -1468,4 +1468,11 @@
 1469|Taşın nasıl ilerlediğini izle ve dinle. Sonra aynı karelere aynı sırayla dokun.
 1470|Bir daha dinle
 1471|Şah, ama henüz mat değil. İşaretli kareler kaçış yolunu gösteriyor.
+1472|Bırak rehberin bitirsin
+1473|Kazanmadan devam et
+1474|Yeniden deneyince çözüldü
+1475|Bu taşı işaretli kareye götür. O zaman ne olduğunu görüyor musun?
+1476|Benimle izle. Senin yerine sonuna kadar oynayacağım.
+1477|Yeni yadigâr
+1478|Bu bölge daha zor. Hikâye burada devam ediyor: N.
 9999|Nasreddin Hoca

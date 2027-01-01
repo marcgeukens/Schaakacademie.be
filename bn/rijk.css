@@ -323,4 +323,9 @@ body:is([data-scherm=opdrachten],[data-scherm=mysterie],[data-scherm=bord],[data
 .rk-toneel{min-height:calc(100svh - 66px)!important}.rk-toneel .rk-kop img,.rk-toneel .rk-kop>*{max-height:92px;max-width:92px}.rk-toneel .rk-kop{max-height:92px;max-width:92px}.rk-toneel .rk-woord{padding:9px 16px}
 .rk-kaart{display:grid!important;grid-template-columns:min(calc((100svh - 66px)*1.777),72vw) minmax(0,1fr)!important;gap:14px!important}.rk-kaart .rk-wereld{width:100%!important}.rk-kaart>div:last-child{flex-flow:column!important;gap:10px}.rk-kaart .rk-doel,[dir=rtl] .rk-kaart .rk-doel{flex:none}.rk-wereld #rkInfo .rk-knop{min-height:34px;padding:3px 11px;font-size:13.5px}.rk-wereld #rkInfo .rk-mini-k{width:34px;height:34px}
 #rkHud .rk-gids:not(.bordgids){max-width:390px!important}}
+.rk-wereld #rkInfo .rk-later{flex:1 0 100%;order:2;max-width:210px;margin:5px auto 0;padding:5px 10px;border-radius:11px;background:#1a0e15d9;color:#e4ebe6;font-size:12.5px;line-height:1.35;text-align:center;white-space:normal}.rk-wereld #rkInfo:has(.rk-later){flex-wrap:wrap}
+.rk-buit li b small{display:block;margin-top:2px;font-size:12.5px;font-weight:400;line-height:1.3;color:#d6ddd7}
+/* de knop onderaan hoort bij het bord bovenaan: zelfde donkere plaat, zelfde gouden rand */
+#rkHud #hudDoe{min-height:46px;padding:8px 22px;border:1px solid #c8973f;border-radius:14px;background:#10231fe8!important;color:#ffe3a6!important;font-size:16px;text-shadow:none;box-shadow:0 3px 12px #0007}#rkHud #hudDoe[hidden]{display:none}#rkHud #hudDoe:hover{background:#1b3a33}#hudLoop.er{visibility:hidden}
+@media(min-width:821px){.rk-wereld #rkInfo:has(.rk-later){flex-flow:column;align-items:center;width:max-content;max-width:180px}.rk-wereld #rkInfo .rk-later{flex:none;max-width:180px;padding:4px 9px;font-size:12px}}
 .rk-lijf{--gr:1.5;letter-spacing:0}

@@ -1468,4 +1468,11 @@
 1469|Schau und hör zu, wie die Figur zieht. Tippe dann dieselben Felder in derselben Reihenfolge an.
 1470|Noch einmal anhören
 1471|Schach, aber noch kein Matt. Die markierten Felder zeigen den Ausweg.
+1472|Lass es deinen Begleiter beenden
+1473|Weiter, ohne zu gewinnen
+1474|Nach einem weiteren Versuch gelöst
+1475|Zieh diese Figur auf das markierte Feld. Siehst du, was dann passiert?
+1476|Schau zu. Ich spiele es für dich zu Ende.
+1477|Neues Relikt
+1478|Dieses Gebiet ist schwieriger. Die Geschichte geht in N weiter.
 9999|Der Baron

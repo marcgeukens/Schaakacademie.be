@@ -1468,4 +1468,11 @@
 1469|Tazama na usikilize jinsi kete inavyosogea. Kisha gusa miraba ileile kwa mpangilio uleule.
 1470|Sikiliza tena
 1471|Ni shaha, lakini bado si shahamati. Miraba yenye alama inaonyesha njia ya kutoroka.
+1472|Mwache kiongozi wako amalize
+1473|Endelea bila kushinda
+1474|Limetatuliwa baada ya kujaribu tena
+1475|Weka kete hii kwenye mraba wenye alama. Unaona kinachotokea hapo?
+1476|Tazama nami. Nitaucheza hadi mwisho kwa niaba yako.
+1477|Kumbukumbu mpya
+1478|Eneo hili ni gumu zaidi. Hadithi inaendelea hapa: N.
 9999|Abunuwasi

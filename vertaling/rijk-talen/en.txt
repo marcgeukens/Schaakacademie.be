@@ -1470,3 +1470,10 @@
 1469|Watch and listen as the piece moves. Then tap the same squares in the same order.
 1470|Listen again
 1471|Check, but not mate yet. The marked squares show the way out.
+1472|Let your guide finish it
+1473|Move on without winning
+1474|Solved after another try
+1475|Move this piece to the marked square. Do you see what happens then?
+1476|Watch along. I’ll play it out for you.
+1477|New relic
+1478|This region is harder. The story continues in N.

@@ -1468,4 +1468,11 @@
 1469|Regarde et écoute la pièce se déplacer. Touche ensuite les mêmes cases, dans le même ordre.
 1470|Réécouter
 1471|Échec, mais pas encore mat. Les cases marquées montrent la sortie.
+1472|Laisse ton guide terminer
+1473|Continuer sans gagner
+1474|Résolu après un nouvel essai
+1475|Place cette pièce sur la case marquée. Tu vois ce qui se passe alors ?
+1476|Regarde avec moi. Je termine la partie pour toi.
+1477|Nouvelle relique
+1478|Cette région est plus difficile. L’histoire continue ici : N.
 9999|Cyrano

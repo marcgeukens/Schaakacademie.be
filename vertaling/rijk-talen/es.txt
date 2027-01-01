@@ -1468,4 +1468,11 @@
 1469|Mira y escucha cómo se mueve la pieza. Después toca las mismas casillas en el mismo orden.
 1470|Escuchar otra vez
 1471|Jaque, pero todavía no es mate. Las casillas marcadas muestran la salida.
+1472|Deja que tu guía lo termine
+1473|Seguir sin ganar
+1474|Resuelto tras otro intento
+1475|Lleva esta pieza a la casilla marcada. ¿Ves lo que pasa entonces?
+1476|Mira conmigo. Lo termino yo por ti.
+1477|Nueva reliquia
+1478|Esta región es más difícil. La historia sigue en N.
 9999|Don Quijote
