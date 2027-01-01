@@ -1460,4 +1460,11 @@
 1461|Çatı bahçesi
 1462|Komik aynalar
 1463|Kara Şövalye’nin tahtı
+1464|Ayna düellosu
+1465|Yansıman yaptığın her hamleyi kopyalar. Onu kopyalayamayacağı bir hamleyle mat et.
+1466|Yansıman bu hamleyi kopyalayamaz ama bu mat değil. Ayna her şeyi yerine geri koyuyor.
+1467|Mat! Ayna çatlıyor.
+1468|Çanların ezgisi
+1469|Taşın nasıl ilerlediğini izle ve dinle. Sonra aynı karelere aynı sırayla dokun.
+1470|Bir daha dinle
 9999|Nasreddin Hoca

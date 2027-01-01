@@ -1460,4 +1460,11 @@
 1461|Le jardin sur le toit
 1462|Les miroirs déformants
 1463|Le trône du Chevalier noir
+1464|Le duel du miroir
+1465|Ton reflet copie tous tes coups. Fais-lui échec et mat avec un coup qu’il ne peut pas copier.
+1466|Ton reflet ne peut pas copier ce coup, mais ce n’est pas échec et mat. Le miroir remet tout en place.
+1467|Échec et mat ! Le miroir se fissure.
+1468|La mélodie des cloches
+1469|Regarde et écoute la pièce se déplacer. Touche ensuite les mêmes cases, dans le même ordre.
+1470|Réécouter
 9999|Cyrano

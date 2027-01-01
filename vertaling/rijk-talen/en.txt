@@ -1462,3 +1462,10 @@
 1461|The Rooftop Garden
 1462|The Crooked Mirrors
 1463|The Black Knight’s Throne
+1464|The mirror duel
+1465|Your reflection copies every move you make. Checkmate it with a move it can’t copy.
+1466|Your reflection can’t copy that move, but it isn’t checkmate. The mirror puts everything back.
+1467|Checkmate! The mirror cracks.
+1468|The bell song
+1469|Watch and listen as the piece moves. Then tap the same squares in the same order.
+1470|Listen again

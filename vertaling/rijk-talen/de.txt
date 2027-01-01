@@ -1460,4 +1460,11 @@
 1461|Der Dachgarten
 1462|Die Lachspiegel
 1463|Der Thron des Schwarzen Ritters
+1464|Das Spiegelduell
+1465|Dein Spiegelbild macht jeden deiner Züge nach. Setz es matt mit einem Zug, den es nicht nachmachen kann.
+1466|Diesen Zug kann dein Spiegelbild nicht nachmachen, aber es ist kein Matt. Der Spiegel stellt alles zurück.
+1467|Matt! Der Spiegel bekommt einen Sprung.
+1468|Das Glockenspiel
+1469|Schau und hör zu, wie die Figur zieht. Tippe dann dieselben Felder in derselben Reihenfolge an.
+1470|Noch einmal anhören
 9999|Der Baron

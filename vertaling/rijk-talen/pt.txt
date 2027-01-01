@@ -1460,4 +1460,11 @@
 1461|O jardim do terraço
 1462|Os espelhos malucos
 1463|O trono do Cavaleiro Negro
+1464|O duelo do espelho
+1465|Seu reflexo copia todos os seus lances. Dê xeque-mate nele com um lance que ele não possa copiar.
+1466|Seu reflexo não pode copiar esse lance, mas não é xeque-mate. O espelho põe tudo de volta no lugar.
+1467|Xeque-mate! O espelho rachou.
+1468|A melodia dos sinos
+1469|Veja e ouça como a peça se move. Depois toque nas mesmas casas, na mesma ordem.
+1470|Ouvir outra vez
 9999|Pedro Malasartes

@@ -1460,4 +1460,11 @@
 1461|El jardín de la azotea
 1462|Los espejos locos
 1463|El trono del Caballero Negro
+1464|El duelo del espejo
+1465|Tu reflejo copia todas tus jugadas. Dale jaque mate con una jugada que no pueda copiar.
+1466|Tu reflejo no puede copiar esa jugada, pero no es jaque mate. El espejo vuelve a colocarlo todo.
+1467|¡Jaque mate! El espejo se agrieta.
+1468|La melodía de las campanas
+1469|Mira y escucha cómo se mueve la pieza. Después toca las mismas casillas en el mismo orden.
+1470|Escuchar otra vez
 9999|Pedro Urdemales

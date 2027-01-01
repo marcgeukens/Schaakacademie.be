@@ -1460,4 +1460,11 @@
 1461|Bustani ya juu ya paa
 1462|Vioo vya vichekesho
 1463|Kiti cha enzi cha Shujaa Mweusi
+1464|Pambano la kioo
+1465|Taswira yako kwenye kioo huiga kila hatua yako. Ipige shahamati kwa hatua ambayo haiwezi kuiiga.
+1466|Taswira yako haiwezi kuiga hatua hiyo, lakini si shahamati. Kioo kinarudisha kila kitu mahali pake.
+1467|Shahamati! Kioo kinapasuka.
+1468|Wimbo wa kengele
+1469|Tazama na usikilize jinsi kete inavyosogea. Kisha gusa miraba ileile kwa mpangilio uleule.
+1470|Sikiliza tena
 9999|Abunuwasi
