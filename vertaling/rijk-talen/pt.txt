@@ -1452,4 +1452,12 @@
 1453|O rei o alcança. Ele está dentro do quadrado marcado, do peão até o outro lado.
 1454|Certo! Isso se chama oposição. Agora o outro rei precisa sair do caminho.
 1455|Quase. Procure uma casa bem em frente, com exatamente uma casa entre os reis.
+1456|O arsenal
+1457|A torre de vigia
+1458|A torre do sino
+1459|O jardim secreto
+1460|O quarto de vestir
+1461|O jardim do terraço
+1462|Os espelhos malucos
+1463|O trono do Cavaleiro Negro
 9999|Pedro Malasartes

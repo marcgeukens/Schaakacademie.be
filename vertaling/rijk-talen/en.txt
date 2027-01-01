@@ -1454,3 +1454,11 @@
 1453|The king catches it. He is inside the marked square, from the pawn to the other side.
 1454|Right! That’s called the opposition. Now the other king has to step aside.
 1455|Almost. Look for a square straight opposite, with exactly one square between the kings.
+1456|The Armoury
+1457|The Lookout
+1458|The Bell Tower
+1459|The Secret Garden
+1460|The Wardrobe
+1461|The Rooftop Garden
+1462|The Crooked Mirrors
+1463|The Black Knight’s Throne

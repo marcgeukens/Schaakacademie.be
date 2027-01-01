@@ -1452,4 +1452,12 @@
 1453|Le roi le rattrape. Il est dans le carré marqué, du pion jusqu’à l’autre côté.
 1454|Exact ! Ça s’appelle l’opposition. Maintenant, l’autre roi doit s’écarter.
 1455|Presque. Cherche une case juste en face, avec exactement une case entre les rois.
+1456|L’armurerie
+1457|La tour de guet
+1458|Le clocher
+1459|Le jardin secret
+1460|La garde-robe
+1461|Le jardin sur le toit
+1462|Les miroirs déformants
+1463|Le trône du Chevalier noir
 9999|Cyrano

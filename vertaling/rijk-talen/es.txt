@@ -1452,4 +1452,12 @@
 1453|El rey lo alcanza. Está dentro del cuadrado marcado, del peón al otro lado.
 1454|¡Exacto! Eso se llama oposición. Ahora el otro rey tiene que apartarse.
 1455|Casi. Busca una casilla justo enfrente, con exactamente una casilla entre los reyes.
+1456|La armería
+1457|El mirador
+1458|El campanario
+1459|El jardín secreto
+1460|El vestidor
+1461|El jardín de la azotea
+1462|Los espejos locos
+1463|El trono del Caballero Negro
 9999|Don Quijote
