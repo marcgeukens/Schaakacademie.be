@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-31",
+   "section": "World rankings",
+   "title": "Magnus Carlsen starts 2027 as number 1",
+   "summary": "The first world rankings of 2027 are here! Magnus Carlsen leads with 2804 points. Fabiano Caruana and Hikaru Nakamura share second place, 12 points behind. The top junior is Yagiz Kaan Erdogmus from Türkiye: he is 15 and already has 2719.",
+   "source": "Chess.com",
+   "url": "https://www.chess.com/news/view/january-2027-fide-rating-list"
+  },
   {
    "region": "world",
    "date": "2026-12-30",
@@ -21,15 +30,6 @@
   },
   {
    "region": "world",
-   "date": "2026-12-29",
-   "section": "World Schools",
-   "title": "Kurchatov School are world champions",
-   "summary": "Schools have a world championship too! In Istanbul 16 school teams played for the title. Kurchatov School won the final 3–1 against Wisdom School from Uzbekistan. Back in April, Kurchatov had still finished behind that same school.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
-  },
-  {
-   "region": "world",
    "date": "2026-12-28",
    "section": "World Rapid",
    "title": "Pranav (20) finishes ahead of Magnus Carlsen",
@@ -39,16 +39,12 @@
   },
   {
    "region": "world",
-   "date": "2026-12-10",
-   "section": "World Champion",
-   "title": "Sindarov (21) is the new World Champion",
-   "summary": "21-year-old Javokhir Sindarov beat Gukesh 7½–5½. Play through the last game and look for a moment where you would have done something different.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
-   "extra": {
-    "label": "Play through game 13",
-    "url": "https://worldchampionship.fide.com/game13"
-   }
+   "date": "2026-12-19",
+   "section": "Tata Steel Chess",
+   "title": "From guest to player in Wijk aan Zee",
+   "summary": "When he was ten, Ihor Samunenkov from Ukraine got to make the opening move in Wijk aan Zee, in the Netherlands. Now he is 17 and playing there himself, in the Challengers group! The top group, the Masters, starts on 16 January.",
+   "source": "ChessBase",
+   "url": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup"
   }
  ]
 }

@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-31",
+   "section": "World rankings",
+   "title": "Carlsen is No. 1, Pragg in the top 10",
+   "summary": "The first world rankings of 2027 are out! Magnus Carlsen leads with 2804 points, 12 more than Fabiano Caruana and Hikaru Nakamura. India's Praggnanandhaa is tenth with 2751. The top junior is 15-year-old Yagiz Kaan Erdogmus from Türkiye, with 2719.",
+   "source": "Chess.com",
+   "url": "https://www.chess.com/news/view/january-2027-fide-rating-list"
+  },
   {
    "region": "world",
    "date": "2026-12-30",
@@ -21,15 +30,6 @@
   },
   {
    "region": "world",
-   "date": "2026-12-29",
-   "section": "World Schools",
-   "title": "Kurchatov School are world champions",
-   "summary": "Schools have a world championship too! In Istanbul 16 school teams played for the title. Kurchatov School won the final 3–1 against Wisdom School from Uzbekistan. India's Velammal school came seventh.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
-  },
-  {
-   "region": "world",
    "date": "2026-12-28",
    "section": "World Rapid",
    "title": "Pranav (20) is World Champion!",
@@ -39,16 +39,12 @@
   },
   {
    "region": "world",
-   "date": "2026-12-10",
-   "section": "World Champion",
-   "title": "Sindarov (21) is the new World Champion",
-   "summary": "21-year-old Javokhir Sindarov beat Gukesh 7½–5½. Play through the last game and look for a moment where you would have done something different.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
-   "extra": {
-    "label": "Play through game 13",
-    "url": "https://worldchampionship.fide.com/game13"
-   }
+   "date": "2026-12-19",
+   "section": "Tata Steel Chess",
+   "title": "Arjun and Nihal head to Wijk aan Zee",
+   "summary": "Arjun Erigaisi and Nihal Sarin will play in the Masters in Wijk aan Zee, in the Netherlands, from 16 January. Look out for Ihor Samunenkov from Ukraine in the Challengers group too. At ten he was a guest there and made the opening move. Now he is 17 and a player himself!",
+   "source": "ChessBase",
+   "url": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup"
   }
  ]
 }

@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-31",
+   "section": "Dünya sıralaması",
+   "title": "Yağız Kaan (15) gençlerde dünya birincisi",
+   "summary": "2027’nin ilk dünya sıralaması açıklandı! 15 yaşındaki Yağız Kaan Erdoğmuş 2719 puanla gençler listesinin zirvesinde. Ediz Gürel de 2660 puanla hemen arkasında, ikinci sırada. Genel listede Magnus Carlsen 2804 puanla birinci; Fabiano Caruana ve Hikaru Nakamura 12 puan geride.",
+   "source": "Chess.com",
+   "url": "https://www.chess.com/news/view/january-2027-fide-rating-list"
+  },
   {
    "region": "world",
    "date": "2026-12-30",
@@ -21,15 +30,6 @@
   },
   {
    "region": "world",
-   "date": "2026-12-29",
-   "section": "Dünya Okullar Şampiyonası",
-   "title": "Dünya şampiyonu Kurchatov School",
-   "summary": "Okulların da dünya şampiyonası var! İstanbul’da 16 okul takımı şampiyonluk için yarıştı. Kurchatov School finalde Özbekistan’dan Wisdom School’u 3–1 yendi. Oysa nisan ayında aynı okulun gerisinde kalmıştı.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
-  },
-  {
-   "region": "world",
    "date": "2026-12-28",
    "section": "Dünya Hızlı Şampiyonası",
    "title": "Pranav (20) Magnus Carlsen’i geride bıraktı",
@@ -39,16 +39,12 @@
   },
   {
    "region": "world",
-   "date": "2026-12-10",
-   "section": "Dünya şampiyonu",
-   "title": "Yeni dünya şampiyonu Sindarov (21)",
-   "summary": "21 yaşındaki Javokhir Sindarov, Gukesh’i 7½–5½ yendi. Son oyunu tahtada oyna ve senin farklı oynayacağın bir an ara.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
-   "extra": {
-    "label": "13. oyunu izle",
-    "url": "https://worldchampionship.fide.com/game13"
-   }
+   "date": "2026-12-19",
+   "section": "Tata Steel Chess",
+   "title": "Yağız Kaan, Wijk aan Zee yolcusu",
+   "summary": "Yağız Kaan Erdoğmuş, Hollanda’nın Wijk aan Zee kasabasında Masters grubunda oynayacak. İlk tur 16 Ocak’ta. Challengers grubunda ise Ukraynalı Ihor Samunenkov var. On yaşındayken burada konuk olarak açılış hamlesini yapmıştı; şimdi 17 yaşında ve kendisi yarışıyor!",
+   "source": "ChessBase",
+   "url": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup"
   }
  ]
 }

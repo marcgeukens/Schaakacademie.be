@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-31",
+   "section": "Weltrangliste",
+   "title": "Magnus Carlsen startet 2027 als Nummer 1",
+   "summary": "Die erste Weltrangliste des Jahres 2027 ist da! Magnus Carlsen führt mit 2804 Punkten. Fabiano Caruana und Hikaru Nakamura folgen gemeinsam mit 12 Punkten Abstand. Bester Junior ist Yagiz Kaan Erdogmus aus der Türkei: Er ist 15 und hat schon 2719.",
+   "source": "Chess.com",
+   "url": "https://www.chess.com/news/view/january-2027-fide-rating-list"
+  },
   {
    "region": "world",
    "date": "2026-12-30",
@@ -21,15 +30,6 @@
   },
   {
    "region": "world",
-   "date": "2026-12-29",
-   "section": "Schul-WM",
-   "title": "Kurchatov School ist Weltmeister",
-   "summary": "Auch Schulen haben eine WM! In Istanbul spielten 16 Schulteams um den Titel. Die Kurchatov School gewann das Finale 3–1 gegen die Wisdom School aus Usbekistan. Im April war Kurchatov noch hinter genau dieser Schule gelandet.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
-  },
-  {
-   "region": "world",
    "date": "2026-12-28",
    "section": "Schnellschach-WM",
    "title": "Pranav (20) landet vor Magnus Carlsen",
@@ -39,16 +39,12 @@
   },
   {
    "region": "world",
-   "date": "2026-12-10",
-   "section": "Weltmeister",
-   "title": "Sindarov (21) ist der neue Weltmeister",
-   "summary": "Der 21-jährige Javokhir Sindarov besiegte Gukesh mit 7½–5½. Spiel die letzte Partie nach und such einen Moment, in dem du etwas anderes tun würdest.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
-   "extra": {
-    "label": "Partie 13 nachspielen",
-    "url": "https://worldchampionship.fide.com/game13"
-   }
+   "date": "2026-12-19",
+   "section": "Tata Steel Chess",
+   "title": "Vom Gast zum Spieler in Wijk aan Zee",
+   "summary": "Mit zehn Jahren durfte Ihor Samunenkov aus der Ukraine in Wijk aan Zee in den Niederlanden den Eröffnungszug machen. Jetzt ist er 17 und spielt selbst mit, bei den Challengers! In der Spitzengruppe, dem Masters, sind Vincent Keymer und Frederik Svane aus Deutschland dabei. Los geht es dort am 16. Januar.",
+   "source": "ChessBase",
+   "url": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup"
   }
  ]
 }

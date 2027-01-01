@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-31",
+   "section": "Wereldranglijst",
+   "title": "Magnus Carlsen begint 2027 als nummer 1",
+   "summary": "De eerste wereldranglijst van 2027 is er! Magnus Carlsen staat bovenaan met 2804 punten. Fabiano Caruana en Hikaru Nakamura volgen samen op 12 punten. Beste jeugdspeler is Yagiz Kaan Erdogmus uit Turkije: hij is 15 en heeft er al 2719.",
+   "source": "Chess.com",
+   "url": "https://www.chess.com/news/view/january-2027-fide-rating-list"
+  },
   {
    "region": "world",
    "date": "2026-12-30",
@@ -21,15 +30,6 @@
   },
   {
    "region": "world",
-   "date": "2026-12-29",
-   "section": "WK voor scholen",
-   "title": "Kurchatov School is wereldkampioen",
-   "summary": "Ook scholen hebben een WK! In Istanbul streden 16 schoolteams om de titel. De Kurchatov School won de finale met 3–1 van de Wisdom School uit Oezbekistan. In april eindigde Kurchatov nog achter diezelfde school.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
-  },
-  {
-   "region": "world",
    "date": "2026-12-28",
    "section": "WK rapid",
    "title": "Pranav (20) blijft Magnus Carlsen voor",
@@ -39,16 +39,12 @@
   },
   {
    "region": "world",
-   "date": "2026-12-10",
-   "section": "Wereldkampioen",
-   "title": "Sindarov (21) is de nieuwe wereldkampioen",
-   "summary": "De 21-jarige Javokhir Sindarov versloeg Gukesh met 7½–5½. Speel de laatste partij eens na en zoek een moment waarop jij iets anders zou doen.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
-   "extra": {
-    "label": "Speel partij 13 na",
-    "url": "https://worldchampionship.fide.com/game13"
-   }
+   "date": "2026-12-19",
+   "section": "Tata Steel Chess",
+   "title": "Van gast naar speler in Wijk aan Zee",
+   "summary": "Op zijn tiende mocht Ihor Samunenkov uit Oekraïne in Wijk aan Zee de openingszet doen. Nu is hij 17 en speelt hij er zelf mee, bij de Challengers! In de hoofdgroep, de Masters, spelen de Nederlanders Anish Giri en Jorden van Foreest. Die begint op 16 januari.",
+   "source": "ChessBase",
+   "url": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup"
   }
  ]
 }

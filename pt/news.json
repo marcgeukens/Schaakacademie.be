@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-31",
+   "section": "Ranking mundial",
+   "title": "Magnus Carlsen começa 2027 como número 1",
+   "summary": "Saiu o primeiro ranking mundial de 2027! Magnus Carlsen lidera com 2804 pontos. Fabiano Caruana e Hikaru Nakamura vêm empatados, 12 pontos atrás. O melhor júnior é o turco Yagiz Kaan Erdogmus: ele tem 15 anos e já soma 2719.",
+   "source": "Chess.com",
+   "url": "https://www.chess.com/news/view/january-2027-fide-rating-list"
+  },
   {
    "region": "world",
    "date": "2026-12-30",
@@ -21,15 +30,6 @@
   },
   {
    "region": "world",
-   "date": "2026-12-29",
-   "section": "Mundial escolar",
-   "title": "Kurchatov School é campeã mundial",
-   "summary": "As escolas também têm o seu Mundial! Em Istambul, 16 equipes escolares disputaram o título. A Kurchatov School venceu a final por 3–1 contra a Wisdom School, do Uzbequistão. Em abril, a Kurchatov ainda tinha ficado atrás dessa mesma escola.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
-  },
-  {
-   "region": "world",
    "date": "2026-12-28",
    "section": "Mundial de rápidas",
    "title": "Pranav (20) termina à frente de Magnus Carlsen",
@@ -39,16 +39,12 @@
   },
   {
    "region": "world",
-   "date": "2026-12-10",
-   "section": "Campeão mundial",
-   "title": "Sindarov (21) é o novo campeão mundial",
-   "summary": "Javokhir Sindarov, de 21 anos, venceu Gukesh por 7½–5½. Reproduza a última partida e procure um momento em que você jogaria diferente.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
-   "extra": {
-    "label": "Reproduza a partida 13",
-    "url": "https://worldchampionship.fide.com/game13"
-   }
+   "date": "2026-12-19",
+   "section": "Tata Steel Chess",
+   "title": "De convidado a jogador em Wijk aan Zee",
+   "summary": "Aos dez anos, o ucraniano Ihor Samunenkov fez o lance de abertura em Wijk aan Zee, na Holanda. Agora ele tem 17 e volta para jogar no grupo Challengers! O grupo principal, o Masters, começa em 16 de janeiro.",
+   "source": "ChessBase",
+   "url": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup"
   }
  ]
 }

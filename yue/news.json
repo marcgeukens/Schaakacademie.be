@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-31",
+   "section": "世界等級分",
+   "title": "新年第一榜：侯逸凡、卡爾森排第一",
+   "summary": "2027年第一份世界等級分榜出爐！卡爾森以2804分排第一，卡魯阿納同中村光落後佢12分。中國棋手韋奕有2758分，排第六。女子榜就由侯逸凡以2594分領先。青少年第一位係15歲嘅土耳其棋手埃爾多格穆斯，已經有2719分。",
+   "source": "Chess.com",
+   "url": "https://www.chess.com/news/view/january-2027-fide-rating-list"
+  },
   {
    "region": "world",
    "date": "2026-12-30",
@@ -21,15 +30,6 @@
   },
   {
    "region": "world",
-   "date": "2026-12-29",
-   "section": "世界學校團體賽",
-   "title": "庫爾恰托夫學校成為世界冠軍",
-   "summary": "學校都有自己嘅世界錦標賽！16支校隊喺伊斯坦堡爭冠軍。決賽庫爾恰托夫學校以3–1贏咗烏茲別克嘅Wisdom學校。今年4月，佢哋仲排喺呢間學校後面㗎。",
-   "source": "FIDE",
-   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
-  },
-  {
-   "region": "world",
    "date": "2026-12-28",
    "section": "世界快棋賽",
    "title": "雷挺婕：輸咗頭場，最後封后",
@@ -39,16 +39,12 @@
   },
   {
    "region": "world",
-   "date": "2026-12-10",
-   "section": "世界冠軍",
-   "title": "21歲辛達羅夫成為新世界冠軍",
-   "summary": "21歲嘅賈沃希爾·辛達羅夫以7½–5½贏咗古克什。將最後一盤行一次，搵下邊步你會行得唔同。",
-   "source": "FIDE",
-   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
-   "extra": {
-    "label": "重溫第13盤",
-    "url": "https://worldchampionship.fide.com/game13"
-   }
+   "date": "2026-12-19",
+   "section": "塔塔鋼鐵賽",
+   "title": "朱錦爾將會出戰維克安澤",
+   "summary": "新科女子世界超快棋冠軍朱錦爾，會參加荷蘭維克安澤嘅挑戰者組。同組嘅烏克蘭棋手薩穆年科夫都好有故事：佢十歲嗰年嚟呢度做客，行咗開幕第一步棋。而家佢17歲，自己都落場比賽喇！大師組1月16日開始。",
+   "source": "ChessBase",
+   "url": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup"
   }
  ]
 }

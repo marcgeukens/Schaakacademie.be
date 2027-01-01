@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "articles": [
+  {
+   "region": "world",
+   "date": "2026-12-31",
+   "section": "Orodha ya dunia",
+   "title": "Magnus Carlsen aanza 2027 akiwa namba 1",
+   "summary": "Orodha ya kwanza ya wachezaji bora duniani ya 2027 imetoka! Magnus Carlsen anaongoza kwa pointi 2804. Fabiano Caruana na Hikaru Nakamura wako pointi 12 nyuma yake. Kijana bora ni Yagiz Kaan Erdogmus wa Uturuki: ana miaka 15 na tayari ana 2719.",
+   "source": "Chess.com",
+   "url": "https://www.chess.com/news/view/january-2027-fide-rating-list"
+  },
   {
    "region": "world",
    "date": "2026-12-30",
@@ -21,15 +30,6 @@
   },
   {
    "region": "world",
-   "date": "2026-12-29",
-   "section": "Kombe la Dunia la shule",
-   "title": "Kurchatov School ni mabingwa wa dunia",
-   "summary": "Shule nazo zina mashindano yao ya dunia! Timu 16 za shule zilicheza Istanbul, zikiwemo za Kenya, Uganda na Afrika Kusini. Kurchatov School ilishinda fainali 3–1 dhidi ya Wisdom School ya Uzbekistan.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/"
-  },
-  {
-   "region": "world",
    "date": "2026-12-28",
    "section": "Kombe la Dunia la rapid",
    "title": "Pranav (20) amshinda Magnus Carlsen kwenye msimamo",
@@ -39,16 +39,12 @@
   },
   {
    "region": "world",
-   "date": "2026-12-10",
-   "section": "Bingwa wa dunia",
-   "title": "Sindarov (21) ndiye bingwa mpya wa dunia",
-   "summary": "Javokhir Sindarov mwenye umri wa miaka 21 alimshinda Gukesh kwa 7½–5½. Pitia mchezo wa mwisho na utafute wakati ambapo ungefanya jambo tofauti.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
-   "extra": {
-    "label": "Pitia mchezo wa 13",
-    "url": "https://worldchampionship.fide.com/game13"
-   }
+   "date": "2026-12-19",
+   "section": "Tata Steel Chess",
+   "title": "Kutoka mgeni hadi mchezaji Wijk aan Zee",
+   "summary": "Akiwa na miaka kumi, Ihor Samunenkov wa Ukraine alialikwa kucheza hatua ya ufunguzi huko Wijk aan Zee, Uholanzi. Sasa ana miaka 17 na atashindana mwenyewe katika kundi la Challengers! Kundi kuu, Masters, linaanza tarehe 16 Januari.",
+   "source": "ChessBase",
+   "url": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup"
   }
  ]
 }
