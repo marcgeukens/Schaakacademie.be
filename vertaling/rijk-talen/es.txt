@@ -1169,7 +1169,7 @@
 1169|Salva al rey
 1170|¡Estás en jaque! Encuentra una jugada que salve a tu rey.
 1171|Juega como el maestro
-1172|Una famosa partida antigua. ¿Qué jugaron aquí las blancas?
+1172|Una partida famosa. ¿Qué jugada se hizo aquí de verdad?
 1173|Sí, ¡captura!
 1174|No, ¡déjala!
 1175|¡Atascado! Deshaz una captura o empieza de nuevo.
@@ -1226,3 +1226,5 @@
 1226|Están repartidos por todo el reino. Encuéntralos y resuélvelos.
 1227|En busca de zanahorias
 1228|Salta como un caballo hasta todas las zanahorias.
+1229|El hechizo
+1230|Transforma una de tus piezas en otra y da jaque mate.

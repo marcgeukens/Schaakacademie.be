@@ -1169,7 +1169,7 @@
 1169|Mwokoe mfalme
 1170|Uko katika shahi! Tafuta hatua inayomwokoa mfalme wako.
 1171|Cheza kama bingwa
-1172|Mchezo maarufu wa zamani. Nyeupe alicheza hatua gani hapa?
+1172|Mchezo maarufu. Ni hatua gani iliyochezwa hapa kweli?
 1173|Ndiyo, kula!
 1174|Hapana, iache!
 1175|Umekwama! Rudisha hatua moja au anza upya.
@@ -1226,3 +1226,5 @@
 1226|Zimetawanyika kote katika ufalme. Zitafute na uzitatue.
 1227|Kutafuta Karoti
 1228|Ruka kama farasi hadi kwenye karoti zote.
+1229|Neno la Uchawi
+1230|Geuza kete yako moja iwe kete nyingine ili iwe shahamati.

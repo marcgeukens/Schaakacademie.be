@@ -233,7 +233,7 @@ function kaart(wil){
  const kijk=(x,zacht=1)=>{const k=$('.rk-kijk');if(k&&k.scrollWidth>k.clientWidth+4)k.scrollTo({left:x.x/100*k.scrollWidth-k.clientWidth/2,behavior:zacht&&!stil()?'smooth':'instant'})};kijk(ik,0);
  const info=id=>{const x=geb(id),s=st(x),i=G.indexOf(x);el.querySelectorAll('.rk-plek').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.g===id)));kijk(x);
   const w=$('#rkInfo'),film_='<button type="button" class="rk-mini-k" id="kF" aria-label="'+T.i_weer+'" title="'+T.i_weer+'">🎬</button>';w.style.left=Math.max(12,Math.min(88,x.x))+'%';w.style.top=x.y+'%';
-  w.innerHTML=(id!==S.hier?KN('kR','👣 '+T.rs_ga,'hoofd'):KN('kGa',(S.nu?.r===id||S.wacht[id]?T.voort:s==='klaar'?T.opnieuwspelen:T.rs_in)+' ›','hoofd')+(s==='klaar'&&S.loop?KN('kV',T.verken):'')+(s==='open'?'':film_))+(alles&&id===G.at(-1).id?'<p><strong>♛ '+T.einde+'</strong></p>':'');{const k=$('.rk-kijk');if(k&&k.scrollWidth>k.clientWidth+4){const sw=k.scrollWidth,cw=k.clientWidth,l=Math.max(0,Math.min(sw-cw,x.x/100*sw-cw/2)),h=w.offsetWidth/2+10;w.style.left=(2*h>cw?l+cw/2:Math.max(l+h,Math.min(l+cw-h,x.x/100*sw)))+'px'}}if(!stil())w.animate([{opacity:0,transform:'translate(-50%,6px)'},{opacity:1,transform:'translate(-50%,0)'}],{duration:220});
+  w.innerHTML=(id!==S.hier?KN('kR','👣 '+T.rs_ga,'hoofd'):KN('kGa',(S.nu?.r===id||S.wacht[id]?T.voort:s==='klaar'?T.opnieuwspelen:T.rs_in)+' ›','hoofd')+(s==='klaar'&&S.loop?KN('kV',T.verken):'')+(s==='open'?'':film_))+(alles&&id===G.at(-1).id?'<p><strong>♛ '+T.einde+'</strong></p>':'');{const k=$('.rk-kijk');if(k&&k.scrollWidth>k.clientWidth+4){const sw=k.scrollWidth,cw=k.clientWidth,l=Math.max(0,Math.min(sw-cw,x.x/100*sw-cw/2)),h=w.offsetWidth/2+10;w.style.left=(2*h>cw?l+cw/2:Math.max(l+h,Math.min(l+cw-h,x.x/100*sw)))+'px'}}{const r=w.getBoundingClientRect(),x_=Math.min(0,innerWidth-14-r.right)||Math.max(0,14-r.left);if(x_)w.style.left=w.offsetLeft+x_+'px'}if(!stil())w.animate([{opacity:0,transform:'translate(-50%,6px)'},{opacity:1,transform:'translate(-50%,0)'}],{duration:220});
   const kr=$('#kR');if(kr)kr.onclick=()=>{if(reist)return;kr.disabled=true;reis(id,()=>{info(id);($('#kGa')||kr).focus({preventScroll:true})})};const k=$('#kGa');if(k)k.onclick=()=>S.nu?.r===id?ga(S.loop?'wereld':'verhaal'):vertrek(id);const v=$('#kV');if(v)v.onclick=()=>ga('wereld/'+id);const f=$('#kF');if(f)f.onclick=()=>schilderij(id)};
  el.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{if(!reist)info(b.dataset.g)});info(geb(wil)?wil:nu);if(geb(wil)&&wil!==S.hier)na(()=>$('#kR')?.click(),700);
 }
@@ -537,7 +537,7 @@ async function zaakpuzzel(){
 let WERELD=null,Wbezig=null,hier='';
 const spreker=s=>s.k==='zeg'?s.r[0][0]:s.g||'ridder';
 function doelVan(id){const n=S.nu,L=D.level[id],g=geb(id);if(n?.r!==id||n.f==='loon')return null;const l=stappen(g);if(n.f==='stap'&&n.i<l.length){const w=spreker(l[n.i]),h=hoofdstuk(l).filter(i=>i<=n.i).length-1;return {g:w,f:D.figuur[w],plek:L.post[h%L.post.length]}}return {g:g.gast,f:D.figuur[g.gast],plek:L.poort,duel:1}}
-const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=d681b87b').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
+const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=49657247').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
   kistOpen:i=>S.schat.includes(i),klank:n=>K.speel(n),plek:(x,y)=>{K.speel('stap');$('.rk-welkom')?.click();{const o=$('#hudOnder');if(o?.querySelector('.rk-praat')){o.innerHTML='';knopHUD(nabij)}}S.plek={r:hier,x,y};if(!wereld.t)wereld.t=setTimeout(()=>{wereld.t=0;bewaar()},900)},dichtbij:q=>knopHUD(q),doe:q=>doe(q),waar:LB.waar,deurNaam}})))};
 async function wereld(id){
  id=geb(id)?.id||S.nu?.r||S.plek?.r;if(!id||!open(id))return ga('kaart');if(!S.loop&&(S.nu?.r===id||geb(id).kamer))return ga(S.nu?'verhaal':'kaart');
@@ -619,7 +619,7 @@ function raceEinde(w){const {n,id,f,klok}=RACE;clearInterval(klok);RACE=null;wis
 /* ---- Vriendenboek en dierenvrienden ---- */
 /* Elke bewoner heeft een eigen uitdaging: een puzzel op jouw niveau, of een van de schaakspelletjes van de site. Wie je verslaat, krijgt een ster in het vriendenboek. */
 /* Elk spel komt precies één keer voor, met hoogstens één arcadespel per plek; de anderen hebben een puzzel, een klus of gewoon een praatje. Zie spel in rijk-levels.mjs. */
-const SPELWIE={};for(const k of [...SOORTEN,'keuken','wortel'])D.spel.n[k]=T['pn_'+k];for(const k of Object.values(D.level))for(const w of k.w)if(w.spel)SPELWIE[w.f]=w.spel;
+T.stuk=D.stuk;T.india=!!D.coach?.includes?.('mahal');const SPELWIE={};for(const k of [...SOORTEN,'keuken','wortel'])D.spel.n[k]=T['pn_'+k];for(const k of Object.values(D.level))for(const w of k.w)if(w.spel)SPELWIE[w.f]=w.spel;
 const spelWin=f=>{const nieuw=!S.spel.includes(f);if(nieuw){S.spel.push(f);zakPlus();if(!S.ken.includes(f))S.ken.push(f);bewaar()}return nieuw};
 function spelVenster(k,w){
  const o=document.createElement('div'),vorig=document.activeElement;let gewonnen=0;o.className='rk-spelvenster';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label',D.spel.n[k]);

@@ -1169,7 +1169,7 @@
 1169|Sauve le roi
 1170|Tu es en échec ! Trouve un coup qui sauve ton roi.
 1171|Joue comme le maître
-1172|Une célèbre partie ancienne. Quel coup les Blancs ont-ils joué ici ?
+1172|Une partie célèbre. Quel coup a vraiment été joué ici ?
 1173|Oui, prends !
 1174|Non, n’y touche pas !
 1175|Bloqué ! Reprends une prise ou recommence.
@@ -1226,3 +1226,5 @@
 1226|Ils sont éparpillés dans le royaume. Trouve-les et résous-les.
 1227|La chasse aux carottes
 1228|Saute comme un cavalier jusqu’à toutes les carottes.
+1229|Le sortilège
+1230|Transforme une de tes pièces en une autre pour faire échec et mat.

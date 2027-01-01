@@ -1169,7 +1169,7 @@
 1169|Şahı kurtar
 1170|Şah altındasın! Şahını kurtaran bir hamle bul.
 1171|Usta gibi oyna
-1172|Ünlü bir eski oyun. Beyaz burada hangi hamleyi oynadı?
+1172|Ünlü bir oyun. Burada gerçekte hangi hamle oynandı?
 1173|Evet, al!
 1174|Hayır, dokunma!
 1175|Sıkıştın! Bir alışı geri al ya da baştan başla.
@@ -1226,3 +1226,5 @@
 1226|Krallığın dört bir yanına dağılmışlar. Bul ve çöz.
 1227|Havuç Avı
 1228|Bütün havuçlara at gibi sıçra.
+1229|Sihirli Söz
+1230|Taşlarından birini başka bir taşa dönüştür ve şah mat yap.

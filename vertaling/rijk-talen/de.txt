@@ -1169,7 +1169,7 @@
 1169|Rette den König
 1170|Du stehst im Schach! Finde einen Zug, der deinen König rettet.
 1171|Spiel wie der Meister
-1172|Eine berühmte alte Partie. Welchen Zug spielte Weiß hier?
+1172|Eine berühmte Partie. Welcher Zug wurde hier wirklich gespielt?
 1173|Ja, schlagen!
 1174|Nein, Finger weg!
 1175|Festgefahren! Nimm einen Schlag zurück oder fang neu an.
@@ -1226,3 +1226,5 @@
 1226|Sie liegen im ganzen Reich verstreut. Finde und löse sie.
 1227|Karottensuche
 1228|Spring wie ein Springer zu allen Karotten.
+1229|Der Zauberspruch
+1230|Verwandle eine deiner Figuren in eine andere, sodass es schachmatt ist.

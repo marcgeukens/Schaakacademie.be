@@ -1170,7 +1170,7 @@
 1169|Save the king
 1170|You are in check! Find a move that saves your king.
 1171|Play like the master
-1172|A famous old game. Which move did White play here?
+1172|A famous game. Which move was really played here?
 1173|Yes, capture!
 1174|No, leave it!
 1175|Stuck! Take back a capture or start over.
@@ -1227,3 +1227,5 @@
 1226|They’re scattered across the realm. Find them and solve them.
 1227|Carrot Hunt
 1228|Jump like a knight to all the carrots.
+1229|The Magic Spell
+1230|Turn one of your pieces into another piece and make it checkmate.

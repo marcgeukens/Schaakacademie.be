@@ -1169,7 +1169,7 @@
 1169|Salve o rei
 1170|Você está em xeque! Encontre um lance que salve o seu rei.
 1171|Jogue como o mestre
-1172|Uma famosa partida antiga. Que lance as brancas jogaram aqui?
+1172|Uma partida famosa. Que lance foi jogado aqui de verdade?
 1173|Sim, capture!
 1174|Não, deixe quieto!
 1175|Travou! Volte uma captura ou recomece.
@@ -1226,3 +1226,5 @@
 1226|Estão espalhados pelo reino. Encontre-os e resolva-os.
 1227|Caça às cenouras
 1228|Salte como um cavalo até todas as cenouras.
+1229|O feitiço
+1230|Transforme uma das suas peças em outra e dê xeque-mate.
