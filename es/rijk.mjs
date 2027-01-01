@@ -232,7 +232,9 @@ function reis(naar,dan){
  const af=()=>{reist=0;p.classList.remove('reist');if(r===ronde)dan()},eind=P.at(-1);p.style.left=eind[0]+'%';p.style.top=eind[1]+'%';if(stil())return af();
  p.classList.add('reist');w.querySelector('.rk-spoorlijn')?.remove();w.insertAdjacentHTML('beforeend','<svg class="rk-spoorlijn" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="'+P.map(x=>x.join()).join(' ')+'"/></svg>');
  let o=0;p.animate(P.map((x,i)=>{const k={left:x[0]+'%',top:x[1]+'%',offset:Math.min(1,o/som)};o+=len[i]||0;return k}),{duration:duur,easing:'linear'}).onfinish=()=>{w.querySelector('.rk-spoorlijn')?.remove();K.speel('poort');af()};
- const kar=p.querySelector('.rk-kar'),rijder=kar.querySelector('.rk-span');let n=0;const t=setInterval(()=>{if(!reist||!p.isConnected){clearInterval(t);rijder.style.backgroundPosition='0 0';return}n=(n+1)%8;rijder.style.backgroundPosition=n%4/3*100+'% '+(n>3?100:0)+'%';if(n%4===0)K.speel('stap');const q=p.getBoundingClientRect().left;if(Math.abs(q-vx)>.4)kar.style.transform=q<vx?'scaleX(-1)':'none';vx=q},85);let vx=p.getBoundingClientRect().left;
+ const kar=p.querySelector('.rk-kar'),rijder=kar.querySelector('.rk-span');let n=0;const t=setInterval(()=>{if(!reist||!p.isConnected){clearInterval(t);rijder.style.backgroundPosition='0 0';return}n=(n+1)%8;rijder.style.backgroundPosition=n%4/3*100+'% '+(n>3?100:0)+'%';if(n%4===0)K.speel('stap');const q=plek();ver=kant>0?Math.max(ver,q):Math.min(ver,q);if((ver-q)*kant>4)draai(-kant,q)},85);
+ /* De plek op de kaart telt, niet die op het scherm: de kaart schuift zelf mee. Omdraaien gebeurt pas na een echt stuk de andere kant op. */
+ const plek=()=>{const a=p.getBoundingClientRect(),b=w.getBoundingClientRect();return (a.left-b.left)/b.width*100},draai=(k,q)=>{kant=k;ver=q;kar.style.transform=k<0?'scaleX(-1)':'none'};let kant=1,ver=0;draai(((P.find(x=>Math.abs(x[0]-P[0][0])>4)||eind)[0]-P[0][0])<0?-1:1,0);ver=plek();
 }
 function kaart(wil){
  titelscherm().then(volVoorstel);S.hier||=S.nu?.r||S.plek?.r||G.filter(g=>klaar(g.id)).at(-1)?.id||'castle';reist=0;
