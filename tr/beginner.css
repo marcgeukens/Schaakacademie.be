@@ -47,3 +47,6 @@
 @media(prefers-reduced-motion:reduce){#main.duel-armour .ridder-sprite[data-mood="rest"]{animation:none}}
 .begin-mobileprompt{display:none}
 @media(max-width:980px){.begin-mobileprompt{display:block;font-size:19px;line-height:1.35;margin-bottom:12px}.begin-exercise:not(.no-board) .begin-task h2{display:none}}
+
+.vraag-stuk{display:inline-grid;place-items:center;vertical-align:middle;width:50px;height:50px;margin-inline-end:10px;border-radius:9px;background:#b88254;border:2px solid #ffd25a}.vraag-stuk .piece{display:block;width:42px;height:42px;position:static;transform:none}.vraag-stuk svg{display:block;width:100%;height:100%}
+@media(max-width:980px){#main .begin-course:has(#btheoryToggle[aria-expanded="false"]) .begin-task{order:2}.begin-task .eyebrow{margin:0}}
