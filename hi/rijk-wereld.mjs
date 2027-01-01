@@ -33,7 +33,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',bee
  const dpr=()=>Math.min(innerWidth<821?2.6:2,window.devicePixelRatio||1),maat=()=>[houder.clientWidth||innerWidth,houder.clientHeight||innerHeight];
  class Rijk extends P.Scene{
   constructor(){super('rijk')}
-  preload(){if(coach)this.load.spritesheet('coach',coach,{frameWidth:360,frameHeight:360});this.load.image('ridderfiguur',app+'assets/rijk/ridder-figuur.webp?5');this.load.atlas('w',map+'wereld.webp',map+'wereld.json')}
+  preload(){if(coach)this.load.image('coach',coach);this.load.image('ridderfiguur',app+'assets/rijk/ridder-figuur.webp?5');this.load.atlas('w',map+'wereld.webp',map+'wereld.json')}
   create(){
    const F=this.textures.get('w');this.meta={};for(const [n,f] of Object.entries(F.frames))this.meta[n]=f.customData||{};
    for(const p of ['player','player-alt','ridder'])for(const r of ['SE','SW','NW','NE'])this.anims.create({key:p+r,frames:[1,2,3,4].map(i=>({key:'w',frame:p+'-'+r+'-'+i})).filter(f=>F.has(f.frame)),frameRate:8,repeat:-1});
@@ -301,7 +301,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',bee
    const ring=this.add.ellipse(a,b+6,96,46).setStrokeStyle(4,0xffd25a).setDepth(-65);alles.push(ring,this.add.ellipse(a,b+12,52,22,0,.35).setDepth(-50));if(!stil())this.tweens.add({targets:ring,scale:1.22,alpha:.25,duration:1000,yoyo:true,repeat:-1});
    /* De Ridder heeft wandelbeelden, het hof staat er als figuur uit de atlas. */
    if(r&&coach){/* Elke taal heeft een eigen coach: diens portret in een gouden medaillon, als een baken in het landschap. */
-    const q=this.add.graphics();q.fillStyle(0xd9a441).fillTriangle(-20,-44,20,-44,0,2).fillCircle(0,-82,56).fillStyle(0x14223c).fillCircle(0,-82,50);const i=this.add.image(0,-80,'coach',5).setScale(.262),m=this.make.graphics({add:false});f=this.add.container(a,b+10,[q,i])}
+    const q=this.add.graphics();q.fillStyle(0xd9a441).fillTriangle(-20,-44,20,-44,0,2).fillCircle(0,-82,56).fillStyle(0x14223c).fillCircle(0,-82,50);const ct=this.textures.get('coach'),cq=ct.getSourceImage().width/3;if(!ct.has('5'))ct.add('5',0,2*cq,cq,cq,cq);const i=this.add.image(0,-80,'coach','5').setScale(.262*360/cq),m=this.make.graphics({add:false});f=this.add.container(a,b+10,[q,i])}
    else if(r)f=this.add.image(a,b+14,'ridderfiguur').setOrigin(.47,1).setScale(.147);else{const m=pivot[d.f];f=this.add.image(a,b+14,'w',d.f).setOrigin(m.p[0],1).setScale(1.06/m.q)}
    f.setDepth(b+1);alles.push(f);if(!stil()&&!r)this.tweens.add({targets:f,scaleY:f.scaleY*1.018,duration:1300,yoyo:true,repeat:-1,ease:'Sine.inOut'});
    const u=this.add.container(r&&coach?a:hoofdX(f),Math.min(b-(r&&coach?186:164),b+14-(f.displayHeight||0)-46)),ug=this.add.graphics();ug.fillStyle(0xffd25a).fillCircle(0,0,17).fillTriangle(-8,13,8,13,0,27).fillStyle(0x231606);d.duel?ug.fillRect(-2.5,-10,5,20).fillRect(-8,3,16,4):ug.fillRect(-2.5,-10,5,12).fillCircle(0,7,3.2);u.add(ug).setDepth(6000);u.isMerk=1;this.gk=r&&coach?null:{f,u,o:f.originX};alles.push(u);if(!stil())this.tweens.add({targets:u,y:u.y-9,duration:620,yoyo:true,repeat:-1,ease:'Sine.inOut'});
