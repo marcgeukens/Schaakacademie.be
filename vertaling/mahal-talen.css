@@ -7,3 +7,4 @@
 @media(max-width:720px){.mahal-talen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px 10px}.mahal-talen>span{display:none}.mahal-talen a,.mahal-talen b{padding:2px 4px;font-size:17px}}
 /* Alleen op de startpagina, want tijdens het spelen is elke hoogte welkom. */
 body:not(:has(.mahal-hero,#main .welcome)) .mahal-talen{display:none}
+@media(max-width:345px){#main .pic-tile strong{font-size:clamp(13px,4.6vw,17px)!important;overflow-wrap:anywhere;max-width:100%}#main .pic-tile{min-width:0;overflow:hidden}body #nav.navlinks button{font-size:8px!important}}

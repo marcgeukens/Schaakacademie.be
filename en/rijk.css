@@ -330,3 +330,4 @@ body:is([data-scherm=opdrachten],[data-scherm=mysterie],[data-scherm=bord],[data
 .rf .rf-over,[dir=rtl] .rf .rf-over{bottom:auto;top:max(14px,env(safe-area-inset-top));z-index:9}
 /* het klokkenspel: de regel onder het bord is er altijd, ook leeg */
 .rk-spel.sp-klok .rk-uit,.rk-spel.sp-klok .rk-uit:empty{min-height:1.5em;margin:0 0 6px;line-height:1.5}.rk-spel.sp-klok .rk-chips span{display:inline-block;min-height:1.6em;line-height:1.6}
+.rk-praat .rk-kop{border-radius:18px;overflow:hidden}.rk-niveau select,#niveau select,.rk-blad select{background:#10231f;color:#ffe3a6;border:1px solid #c8973f88;border-radius:10px;padding:8px 12px}

@@ -112,7 +112,7 @@ function mahalHTML(){
 function hofSpelen(){
  $('#main').innerHTML=header(${q(t.tegels[3][0])},${q(t.tegels[3][1])})
   +'<div class="pic-grid two"><button id="joustStart" class="pic-tile k3"><span class="pic-emoji">🐎</span><strong>Het steekspel</strong><small>${kort('Drie levens')}</small></button><button id="finalStart" class="pic-tile k2"><span class="pic-emoji strijd"></span><strong>De eindstrijd</strong><small>${kort('De Ridder op volle kracht')}</small></button></div>'
-  +'<div class="hof-spelen">'+HOFSPEL.k.map(([k,t,d,w])=>'<a href="'+HOFSPEL.u+'#'+k+'">'+botFace(w,'','')+'<span><strong>'+esc(t)+'</strong><small>'+esc(d)+'</small></span></a>').join('')+'</div>'
+  +'<div class="hof-spelen">'+HOFSPEL.k.map(([k,t,d,w])=>'<a href="'+HOFSPEL.u+'#'+k+'">'+botFace(w)+'<span><strong>'+esc(t)+'</strong><small>'+esc(d)+'</small></span></a>').join('')+'</div>'
   +'<a class="vriend-kaart" href="./uitleg/schaken-met-een-vriend.html"><span aria-hidden="true">'+pieceMarkup('N')+pieceMarkup('n')+'</span><span><strong>'+'Speel met een vriend'+'</strong><small>'+'Stuur een link en speel samen schaak. Gratis, zonder account en zonder chat.'+'</small></span><b aria-hidden="true">›</b></a>';
  bind('joustStart',startJoust);bind('finalStart',startFinal);
 }

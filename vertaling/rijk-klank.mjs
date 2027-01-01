@@ -2,7 +2,7 @@
    De keuze aan of uit is dezelfde als op de startpagina (schaakacademie-geluid). */
 const HOUT=/*SFX*/{};
 export function maakKlank({indisch=false}={}){
- const SL='schaakacademie-geluid';let C=null,uit=null,ruis=null,bed=null,klok=[],plaats='',laatst=0;const B={},P={};
+ const SL='schaakacademie-geluid';let gesproken=-1e5,C=null,uit=null,ruis=null,bed=null,klok=[],plaats='',laatst=0;const B={},P={};
  const MU='schaak-muziek',lees=k=>{try{return localStorage.getItem(k)!=='off'}catch{return true}},aan=()=>lees(SL),muziekAan=()=>lees(MU);
  const open=()=>{
   if(!aan()&&!muziekAan())return null;const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;
@@ -29,7 +29,7 @@ export function maakKlank({indisch=false}={}){
   kist:()=>{for(let i=0;i<7;i++)plof(i*.045,.2,420+i*60,.04);[1318,1760].forEach((f,i)=>bel(f,.42+i*.1,.12))},verlies:()=>[5,3,2,0].forEach((n,i)=>snaar(D*R[n],i*.24,.36)),
   bons:()=>{toon(105,0,.2,.5,'sine',uit,44);plof(0,.4,300,.13)},
   sluip:()=>{plof(0,.13,520,.05);plof(.15,.11,470,.05)},brul:()=>{toon(70,0,1.1,.3,'sawtooth',uit,42);plof(.05,.4,260,.5);plof(.25,.45,420,.7);plof(.5,.3,900,.6)},gong:()=>{toon(98,0,1.6,.4,'sine',uit,92);toon(233,0,1.1,.12);plof(0,.2,900,.05)},tik:()=>{plof(0,.35,1500,.03);plof(.12,.3,1100,.03)},
-  praat:()=>{snaar(D*2*R[Math.floor(Math.random()*5)],0,.17)},stap:()=>plof(0,.1,plaats==='marsh'?300:620+Math.random()*160,.05),dier:()=>[0,3,5,3,5].forEach((n,i)=>snaar(D*4*R[n],i*.09,.24))};
+  /* altijd twee korte, stijgende tonen: nooit te verwarren met 'fout' (twee dalende snaren) */praat:()=>{gesproken=performance.now();toon(D*3,0,.16,.1,'triangle');toon(D*4,.1,.22,.1,'triangle')},stap:()=>plof(0,.1,plaats==='marsh'?300:620+Math.random()*160,.05),dier:()=>[0,3,5,3,5].forEach((n,i)=>snaar(D*4*R[n],i*.09,.24))};
  const speel=(n,x)=>{const nu=performance.now();if(!aan()||!open()||C.state!=='running'||n==='stap'&&nu-laatst<150)return;if(n==='stap')laatst=nu;try{KLANK[n]?.(x)}catch{}};
  /* Sfeer: een zacht ruisbed, natuurgeluiden en nu en dan enkele snaren. Tijdens het schaken is het stil. */
  const SFEER={castle:{r:[2100,.045],m:1},pawnlands:{r:[700,.03],v:1,m:1},rookfort:{r:[380,.07],m:1},knightwood:{r:[900,.03],v:1.5,m:1},'bishop-temple':{r:[260,.04],b:1,m:1},'queens-court':{r:[2100,.045],v:.4,m:1},'dragon-mountain':{r:[120,.24],k:1,m:.5},marsh:{r:[520,.035],f:1,m:.6},'kings-valley':{r:[1500,.04],v:1,m:1},'black-tower':{r:[310,.11],m:.5,d:1},sluip:{r:[190,.09],h:1,m:.55,d:1},geheim:{r:[260,.05],b:1,m:.6,d:1},zaal:{r:[900,.012],k:.35,m:1.1}};
@@ -43,7 +43,7 @@ export function maakKlank({indisch=false}={}){
   if(nat&&F.h){const klop=()=>{toon(54,0,.16,.2,'sine',g,40);toon(50,.24,.15,.13,'sine',g,38);later(klop,1500)};later(klop,900)}
   if(nat&&F.k){const knap=()=>{plof(0,(.05+Math.random()*.09)*F.k,1700+Math.random()*1700,.03,g);later(knap,120+Math.random()*620)};later(knap,500)}
   if(nat&&F.b){const klep=()=>{toon(196,0,3.2,.05,'sine',g);toon(541,0,1.6,.016,'sine',g);later(klep,11000+Math.random()*9000)};later(klep,2500)}
-  if(mel&&F.m){let n=2;const lijn=()=>{const aantal=3+Math.floor(Math.random()*4),rust=indisch?.46:.38;let w=0;for(let i=0;i<aantal;i++){n=Math.max(0,Math.min(5,n+[-2,-1,-1,1,1,2][Math.floor(Math.random()*6)]));if(i===aantal-1)n=Math.random()<.6?0:3;snaar(D*(F.d?1:2)*R[n],w,.085*F.m,g);if(!i||i===aantal-1)snaar(D*(F.d?.5:1),w,.06*F.m,g);w+=rust*(Math.random()<.3?2:1)}later(lijn,w*1000+3800+Math.random()*4500)};later(lijn,1600)}
+  if(mel&&F.m){let n=2;const lijn=()=>{if(performance.now()-gesproken<5000)return later(lijn,3500);const aantal=3+Math.floor(Math.random()*4),rust=indisch?.46:.38;let w=0;for(let i=0;i<aantal;i++){n=Math.max(0,Math.min(5,n+[-2,-1,-1,1,1,2][Math.floor(Math.random()*6)]));if(i===aantal-1)n=Math.random()<.6?0:3;snaar(D*(F.d?1:2)*R[n],w,.085*F.m,g);if(!i||i===aantal-1)snaar(D*(F.d?.5:1),w,.06*F.m,g);w+=rust*(Math.random()<.3?2:1)}later(lijn,w*1000+3800+Math.random()*4500)};later(lijn,1600)}
  }
  /* Achtergrondmuziek: zacht, in een lus, met een vloeiende overgang. */
  let lied=null,bron='';const muziek=src=>{if(src===bron&&(lied||!src))return;bron=src;const oud=lied;lied=null;if(oud){const v=oud.volume;let i=0;const t=setInterval(()=>{oud.volume=Math.max(0,v*(1-++i/12));if(i>=12){clearInterval(t);oud.pause()}},60)}if(!src||!muziekAan())return;const m=lied=new Audio(src);m.loop=true;m.volume=0;const op=()=>{let i=0;const t=setInterval(()=>{if(lied!==m)return clearInterval(t);m.volume=Math.min(.32,.32*++i/25);if(i>=25)clearInterval(t)},80)};m.play().then(op).catch(()=>{const f=()=>{if(lied===m)m.play().then(op).catch(()=>{})};addEventListener('pointerdown',f,{once:true})})};
