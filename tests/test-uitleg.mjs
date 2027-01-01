@@ -10,3 +10,5 @@ for(const [k,t] of Object.entries(B))t.l.forEach((o,i)=>{n++;const s=R.parse(o.f
 /* de andere talen hebben dezelfde stellingen en antwoorden */
 for(const l of ['en','in','es','latam','fr','zh','yue','hi','ta','bn','mr','te','de','pt','tr','sw','ar']){const C=JSON.parse(fs.readFileSync(new URL('../'+l+'/klas.json',import.meta.url),'utf8')).thema;for(const k in B)C[k].l.forEach((o,i)=>{assert.equal(o.f,B[k].l[i].f);assert.deepEqual(o.a,B[k].l[i].a);if(k==='pin')assert(!/[a-z]{2} op [a-h]\d/.test(o.e)||l==='nl',l+' onvertaald '+i)})}
 console.log('uitleg klopt',n);
+/* Een deur met een slot hangt altijd vast aan iemand die echt een spel heeft, anders gaat ze nooit open. */
+for(const f of ['rijk.html','en/realm.html','in/realm.html','hi/realm.html','es/realm.html']){const D=JSON.parse(fs.readFileSync(new URL('../'+f,import.meta.url),'utf8').match(/id="rk-data">(.*?)<\/script>/s)[1]);for(const [k,l] of Object.entries(D.level))for(const d of l.deur||[])if(d.slot!==undefined)assert(l.w[d.slot]?.spel,f+' '+k+': deur naar '+d.naar+' gaat nooit open')}
