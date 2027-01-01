@@ -1186,3 +1186,7 @@
 1186|O fragmento voltou! Agora jogue com todos que moram aqui.
 1187|Fale com as pessoas daqui e jogue os jogos delas.
 1188|Suba a escada em caracol ou jogue uma partida dos velhos mestres.
+1189|Cores
+1190|Quer desligar as cores? Aí você mesmo descobre quais casas são seguras.
+1191|Sim, eu encaro!
+1192|Não, deixe ligadas

@@ -1187,3 +1187,7 @@
 1186|The shard is back! Now play with everyone who lives here.
 1187|Talk to the people here and play their games.
 1188|Climb the spiral stairs, or play a game by the old masters.
+1189|Colours
+1190|Want to turn off the colours? Then you find the safe squares yourself.
+1191|Yes, I dare!
+1192|No, leave them on

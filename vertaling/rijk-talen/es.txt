@@ -1186,3 +1186,7 @@
 1186|¡El fragmento ha vuelto! Ahora juega con todos los que viven aquí.
 1187|Habla con la gente de aquí y juega a sus juegos.
 1188|Sube la escalera de caracol o juega una partida de los viejos maestros.
+1189|Colores
+1190|¿Quieres apagar los colores? Entonces buscas tú qué casillas son seguras.
+1191|¡Sí, me atrevo!
+1192|No, déjalos

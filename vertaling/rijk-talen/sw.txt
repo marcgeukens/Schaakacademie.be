@@ -1186,3 +1186,7 @@
 1186|Kipande kimerudi! Sasa cheza na kila anayeishi hapa.
 1187|Ongea na watu wa hapa na ucheze michezo yao.
 1188|Panda ngazi ya mzunguko, au cheza mchezo wa mabingwa wa zamani.
+1189|Rangi
+1190|Unataka kuzima rangi? Kisha utatafuta mwenyewe miraba iliyo salama.
+1191|Ndiyo, nathubutu!
+1192|Hapana, ziache

@@ -1186,3 +1186,7 @@
 1186|Die Scherbe ist zurück! Spiel jetzt mit allen, die hier wohnen.
 1187|Sprich mit den Leuten hier und spiel ihre Spiele.
 1188|Steig die Wendeltreppe hinauf oder spiel eine Partie der alten Meister.
+1189|Farben
+1190|Willst du die Farben ausschalten? Dann findest du die sicheren Felder selbst.
+1191|Ja, ich trau mich!
+1192|Nein, lass sie an

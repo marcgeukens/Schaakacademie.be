@@ -1186,3 +1186,7 @@
 1186|Parça geri döndü! Şimdi burada yaşayan herkesle oyna.
 1187|Buradaki insanlarla konuş ve oyunlarını oyna.
 1188|Döner merdiveni çık ya da eski ustaların bir oyununu oyna.
+1189|Renkler
+1190|Renkleri kapatmak ister misin? O zaman güvenli kareleri kendin bulursun.
+1191|Evet, varım!
+1192|Hayır, açık kalsın

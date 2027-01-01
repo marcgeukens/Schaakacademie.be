@@ -1186,3 +1186,7 @@
 1186|L’éclat est de retour ! Joue maintenant avec tous ceux qui vivent ici.
 1187|Parle aux gens d’ici et joue à leurs jeux.
 1188|Monte l’escalier en colimaçon ou joue une partie des vieux maîtres.
+1189|Couleurs
+1190|Veux-tu éteindre les couleurs ? À toi alors de trouver les cases sûres.
+1191|Oui, j’ose !
+1192|Non, laisse-les
