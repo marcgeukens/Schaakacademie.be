@@ -1204,9 +1204,18 @@
 1204|Faço biscoitos em forma de peças de xadrez. A dama sempre acaba primeiro.
 1205|Uma torre pesa cinco peões, um cavalo três. Na massa e no tabuleiro.
 1206|Uma troca? Com prazer. Mas conte primeiro o que você ganha e o que você dá.
-1207|Atrás desta porta há um velho segredo. Eu tenho a chave. Só não lembro onde.
+1207|Atrás desta porta há um velho segredo. Decifre meu código e ela se abre.
 1208|Aqui embaixo é silencioso. Dá para ouvir até um peão pensar.
 1209|Esta noite vi o cavalo saltar além de Júpiter. Certinho, em forma de L.
 1210|As nuvens nunca ficam prontas. As aberturas também não.
 1211|Cavalo alado
 1212|Hiii! (Ele quer voar. Você tem coragem de subir nas costas dele?)
+1213|Assalto à cozinha
+1214|Recolha toda a comida! Você anda como a peça ao seu lado.
+1215|Agora fica divertido: o que você pega decide como você anda depois.
+1216|Cuidado, um rato! Depois de cada lance seu, ele dá um passo até a comida.
+1217|Ah, não! O rato levou um pedaço!
+1218|Peguei você! O rato foge correndo.
+1219|Que delícia! Está tudo na sua cesta.
+1220|Terraço das nuvens
+1221|Clique! A grande porta se abre. Eu também estou curioso para ver o que há atrás dela.

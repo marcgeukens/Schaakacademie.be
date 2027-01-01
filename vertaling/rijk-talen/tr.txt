@@ -1204,9 +1204,18 @@
 1204|Satranç taşı şeklinde kurabiye yapıyorum. İlk biten hep vezir oluyor.
 1205|Bir kale beş piyon eder, bir at üç. Hamurda da tahtada da.
 1206|Değişim mi? Seve seve. Ama önce ne aldığını ve ne verdiğini say.
-1207|Bu kapının ardında eski bir sır var. Anahtar bende. Sadece nerede olduğunu hatırlamıyorum.
+1207|Bu kapının ardında eski bir sır var. Şifremi çöz, kapı açılsın.
 1208|Burası çok sessiz. Bir piyonun düşündüğünü bile duyarsın.
 1209|Dün gece atın Jüpiter’in yanından sıçradığını gördüm. Tertemiz, L şeklinde.
 1210|Bulutlar hiç bitmez. Açılışlar da öyle.
 1211|Kanatlı at
 1212|İhihi! (Uçmak istiyor. Sırtına binmeye cesaretin var mı?)
+1213|Mutfak Baskını
+1214|Bütün yiyecekleri topla! Yanındaki taş gibi yürürsün.
+1215|Şimdi eğlence başlıyor: topladığın şey, sonra nasıl yürüyeceğini belirler.
+1216|Dikkat, bir fare! Her hamlenden sonra yiyeceğe doğru bir adım atar.
+1217|Eyvah, fare bir lokma kaptı!
+1218|Yakalandın! Fare kaçıyor.
+1219|Nefis! Hepsi sepetinde.
+1220|Bulut Terası
+1221|Klik! Büyük kapı açılıyor. Ardında ne olduğunu ben de merak ediyorum.

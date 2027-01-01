@@ -1204,9 +1204,18 @@
 1204|Ich backe Kekse in Form von Schachfiguren. Die Dame ist immer zuerst weg.
 1205|Ein Turm wiegt fünf Bauern, ein Springer drei. Im Teig und auf dem Brett.
 1206|Tauschen? Gern. Aber zähl zuerst, was du bekommst und was du gibst.
-1207|Hinter dieser Tür liegt ein altes Geheimnis. Ich habe den Schlüssel. Ich weiß nur nicht mehr, wo.
+1207|Hinter dieser Tür liegt ein altes Geheimnis. Knack meinen Code, dann geht sie auf.
 1208|Es ist still hier unten. Man hört sogar einen Bauern nachdenken.
 1209|Letzte Nacht sah ich den Springer am Jupiter vorbeispringen. Ganz sauber, in L-Form.
 1210|Wolken sind nie fertig. Eröffnungen auch nicht.
 1211|Geflügeltes Pferd
 1212|Wieher! (Es will fliegen. Traust du dich auf seinen Rücken?)
+1213|Küchenraubzug
+1214|Sammle alles Essen ein! Du ziehst wie die Figur neben dir.
+1215|Jetzt wird es lustig: Was du aufhebst, bestimmt, wie du weiterziehst.
+1216|Achtung, eine Maus! Nach jedem deiner Züge macht sie einen Schritt zum Essen.
+1217|Oje, die Maus hat sich einen Happen geschnappt!
+1218|Erwischt! Die Maus läuft weg.
+1219|Lecker! Alles liegt in deinem Korb.
+1220|Wolkenterrasse
+1221|Klick! Die große Tür geht auf. Ich bin selbst gespannt, was dahinter ist.

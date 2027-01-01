@@ -1204,9 +1204,18 @@
 1204|Hago galletas con forma de piezas de ajedrez. La dama siempre se acaba primero.
 1205|Una torre pesa cinco peones; un caballo, tres. En la masa y en el tablero.
 1206|¿Un cambio? Con gusto. Pero cuenta primero lo que recibes y lo que das.
-1207|Detrás de esta puerta hay un viejo secreto. Tengo la llave. Solo que ya no sé dónde.
+1207|Detrás de esta puerta hay un viejo secreto. Descifra mi código y se abrirá.
 1208|Aquí abajo hay silencio. Se oye pensar hasta a un peón.
 1209|Anoche vi al caballo saltar más allá de Júpiter. Muy limpio, en forma de L.
 1210|Las nubes nunca están terminadas. Las aperturas tampoco.
 1211|Caballo alado
 1212|¡Hiii! (Quiere volar. ¿Te atreves a subirte a su lomo?)
+1213|Asalto a la cocina
+1214|¡Recoge toda la comida! Te mueves como la pieza que tienes al lado.
+1215|Ahora viene lo divertido: lo que recoges decide cómo te mueves después.
+1216|¡Cuidado, un ratón! Tras cada jugada tuya da un paso hacia la comida.
+1217|¡Ay, el ratón se llevó un bocado!
+1218|¡Te pillé! El ratón sale corriendo.
+1219|¡Qué rico! Todo está en tu cesta.
+1220|Terraza de las nubes
+1221|¡Clic! La gran puerta se abre. Yo también tengo curiosidad por ver qué hay detrás.

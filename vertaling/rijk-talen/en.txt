@@ -1205,9 +1205,18 @@
 1204|I bake biscuits shaped like chess pieces. The queen always goes first.
 1205|A rook weighs five pawns, a knight three. In dough and on the board.
 1206|A trade? Gladly. But first count what you get and what you give.
-1207|There’s an old secret behind this door. I have the key. I just can’t remember where.
+1207|There’s an old secret behind this door. Crack my code and it will open.
 1208|It’s quiet down here. You can even hear a pawn think.
 1209|Last night I saw the knight leap past Jupiter. Neatly, in an L shape.
 1210|Clouds are never finished. Neither are openings.
 1211|Winged horse
 1212|Neigh! (He wants to fly. Do you dare climb on his back?)
+1213|Kitchen Raid
+1214|Pick up all the food! You move like the piece beside you.
+1215|Now for the fun part: what you pick up decides how you move next.
+1216|Watch out, a mouse! After each of your moves it takes a step towards the food.
+1217|Oh no, the mouse snatched a bite!
+1218|Caught you! The mouse runs off.
+1219|Yum! Everything is in your basket.
+1220|Cloud Terrace
+1221|Click! The great door swings open. I’m curious myself what’s behind it.

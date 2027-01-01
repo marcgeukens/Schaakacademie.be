@@ -1204,9 +1204,18 @@
 1204|Je fais des biscuits en forme de pièces d’échecs. La dame part toujours en premier.
 1205|Une tour pèse cinq pions, un cavalier trois. Dans la pâte comme sur l’échiquier.
 1206|Un échange ? Volontiers. Mais compte d’abord ce que tu gagnes et ce que tu donnes.
-1207|Derrière cette porte dort un vieux secret. J’ai la clé. Je ne sais juste plus où.
+1207|Derrière cette porte dort un vieux secret. Perce mon code et elle s’ouvrira.
 1208|C’est calme ici. On entend même un pion réfléchir.
 1209|Cette nuit, j’ai vu le cavalier sauter par-dessus Jupiter. Bien proprement, en L.
 1210|Les nuages ne sont jamais finis. Les ouvertures non plus.
 1211|Cheval ailé
 1212|Hiii ! (Il veut voler. Tu oses monter sur son dos ?)
+1213|Razzia en cuisine
+1214|Ramasse toute la nourriture ! Tu te déplaces comme la pièce à côté de toi.
+1215|Maintenant, ça devient drôle : ce que tu ramasses décide comment tu avances ensuite.
+1216|Attention, une souris ! Après chacun de tes coups, elle fait un pas vers la nourriture.
+1217|Oh non, la souris a chipé une bouchée !
+1218|Je t’ai vue ! La souris s’enfuit.
+1219|Miam ! Tout est dans ton panier.
+1220|Terrasse des nuages
+1221|Clic ! La grande porte s’ouvre. Je suis curieux, moi aussi, de voir ce qu’il y a derrière.
