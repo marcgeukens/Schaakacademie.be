@@ -1313,3 +1313,4 @@
 1313|¡Trampa! Esa pieza estaba defendida. Pierdes más de lo que ganas.
 1314|¡Trampa! Tu pieza protegía otra cosa, y ahora la pierdes.
 1315|¡Un bocado! Ganas material y no pasa nada malo.
+1316|Elige tu mundo

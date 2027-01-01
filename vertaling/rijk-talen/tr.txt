@@ -1313,3 +1313,4 @@
 1313|Tuzak! O taş korunuyordu. Kazandığından fazlasını kaybedersin.
 1314|Tuzak! Taşın başka bir şeyi koruyordu, şimdi onu kaybediyorsun.
 1315|Bir lokma! Taş kazanırsın ve kötü bir şey olmaz.
+1316|Dünyanı seç

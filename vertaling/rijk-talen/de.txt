@@ -1313,3 +1313,4 @@
 1313|Falle! Diese Figur war gedeckt. Du verlierst mehr, als du gewinnst.
 1314|Falle! Deine Figur hat etwas anderes bewacht, und das verlierst du jetzt.
 1315|Ein Happen! Du gewinnst Material und nichts Schlimmes passiert.
+1316|Wähle deine Welt

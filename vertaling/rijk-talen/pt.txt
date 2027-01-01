@@ -1313,3 +1313,4 @@
 1313|Armadilha! Essa peça estava protegida. Você perde mais do que ganha.
 1314|Armadilha! Sua peça protegia outra coisa, e agora você a perde.
 1315|Um petisco! Você ganha material e nada de ruim acontece.
+1316|Escolha seu mundo

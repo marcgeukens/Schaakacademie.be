@@ -276,3 +276,11 @@ body[data-decor=wolken] #rkDecor i{filter:none!important;transform:none!importan
 /* Ook de twee eerste helden staan als hele figuur op de kaart, niet als rond kopje. */
 .rk-staat.kop{height:96%;aspect-ratio:138/192;border:0;border-radius:0;background:50% 100%/contain no-repeat}
 .rk-staat.kop{height:80%}
+/* Kies je wereld: Chesselot of Chess Mahal. */
+.rk-werelden{width:fit-content;margin:0 0 12px;padding:7px 10px 8px;border:1px solid #c8973f88;border-radius:14px;background:#1a0e15ea}.rk-werelden small{display:block;margin:0 0 5px;text-align:center;font-size:13px;color:#e4ebe6}.rk-werelden div{display:flex;gap:8px}.rk-werelden :is(a,span){display:flex;flex-direction:column;align-items:center;gap:3px;min-width:84px;color:#e4ebe6;text-decoration:none}.rk-werelden img{display:block;width:52px;height:52px;border-radius:50%;border:2px solid #c8973f88;transition:transform .2s}.rk-werelden b{font-size:13px;line-height:1.2;white-space:nowrap}.rk-werelden .nu img{border-color:#ffd25a;box-shadow:0 0 0 2px #ffd25a66}.rk-werelden .nu b{color:#ffd98d}.rk-werelden a:is(:hover,:focus-visible) img{transform:scale(1.1);border-color:#ffd98d}
+@media(min-width:1000px) and (min-aspect-ratio:13/10) and (max-aspect-ratio:40/10){.rk-kaart .rk-werelden{position:fixed;left:18px;bottom:96px;margin:0;box-shadow:0 10px 30px #000a}}
+/* Het paneel linksboven houdt altijd dezelfde hoogte, zodat de pijltjes niet verspringen. */
+@media(min-width:821px){.rk-gids:not(.bordgids) #hudDoel{min-height:78px;align-content:center}}
+/* Groot scherm, al vanaf de intro. */
+.rf-groot{position:absolute;z-index:5;left:18px;bottom:max(26px,env(safe-area-inset-bottom));min-height:44px;padding:0 18px;border:1px solid #ffd25a;border-radius:22px;background:#1a0e15cc;color:#ffe6a8;font:700 15px/1 system-ui,sans-serif;cursor:pointer}.rf-groot[hidden]{display:none}.rf-groot i{font-style:normal;font-size:18px}.rf-groot:is(:hover,:focus-visible){background:#ffd25a;color:#231606}[dir=rtl] .rf-groot{left:auto;right:18px}
+@media(min-width:821px){.rf-groot{bottom:calc(7vh + 12px)}}

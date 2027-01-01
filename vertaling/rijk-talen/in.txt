@@ -13,7 +13,7 @@
 474|The Realm of Chess Mahal
 475|Chess adventure: the Realm of Chess Mahal
 485|Back to Chess Mahal
-604|Painted map of the realm with castles, a forest, a palace, a fiery mountain and a dark tower
+604|Painted map of the realm with palaces, a forest, a fiery mountain and a dark tower
 605|Enter the Realm of Chess Mahal
 625|I only build straight walls. Slanted ones are for the palace on the hill.
 635|Palace keeper
@@ -56,3 +56,17 @@
 778|The words weren’t written but scratched into the paper, with something very hard. Ambar writes with a goose quill, and his hand trembles.
 783|Leela danced the last waltz at midnight. Yet a cook swore that at that very moment she was standing dead still in the corner. Two queens, then.
 795|Bablu was stuck in the mud that night, counting owls to stay awake. He once counted the ballroom, too: eight statues by day, seven at midnight.
+0|Royal Palace
+39|The shard is in the garden behind the palace. Stone rooks stand guard there. They never sleep, so stay out of their lines.
+98|Elephant Fort
+124|Knight’s Grove
+371|Finish the Royal Palace.
+375|Win the duel in the Royal Palace.
+405|Let the towers of the Elephant Fort see each other again.
+453|Win the duel in the Elephant Fort.
+481|My palace
+536|Your palace grows with what you really learn.
+924|I’m stuck on two chess puzzles. Will you help me? You’ll get something for your palace.
+1075|Help the residents. Their gifts will fill your palace.
+1195|Palace Kitchen
+484|Hero’s diary

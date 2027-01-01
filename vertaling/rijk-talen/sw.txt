@@ -1313,3 +1313,4 @@
 1313|Mtego! Kete hiyo ilikuwa inalindwa. Unapoteza zaidi ya unachopata.
 1314|Mtego! Kete yako ilikuwa inalinda kitu kingine, na sasa unakipoteza.
 1315|Kitafunio! Unapata kete na hakuna baya linalotokea.
+1316|Chagua ulimwengu wako

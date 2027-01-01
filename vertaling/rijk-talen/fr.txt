@@ -1313,3 +1313,4 @@
 1313|Piège ! Cette pièce était protégée. Tu perds plus que tu ne gagnes.
 1314|Piège ! Ta pièce gardait autre chose, et maintenant tu le perds.
 1315|Une bouchée ! Tu gagnes du matériel et rien de grave n’arrive.
+1316|Choisis ton monde

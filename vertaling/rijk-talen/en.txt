@@ -1314,3 +1314,4 @@
 1313|Trap! That piece was protected. You lose more than you gain.
 1314|Trap! Your piece was guarding something else, and now you lose it.
 1315|A snack! You win material and nothing bad happens.
+1316|Choose your world
