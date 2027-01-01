@@ -45,10 +45,10 @@ export function film({D,T,titel,geluid,zeg,direct=false,verder='',bij,vol,groot=
     async()=>{scene(hemel(DF,mahal,'breek'),'nacht');setTimeout(()=>af||zeg('bons'),2300);await w(700);await spreek(T.i4,Math.max(5200,lees(T.i4)))},
     async()=>{kleur=[255,120,40];scene(decor(D.map+'verhaal-dragon-mountain.webp',1,1.06,8000)+'<div class="rf-gloed rood"></div>');await w(900);const p=spreek(T.i5,lees(T.i5));await w(1300);zeg('brul');await p;await w(400)},
     async()=>{kleur=[150,170,210];scene(decor(D.map+'troon.webp',1.06,1,8500,'donker')+volk(['anselmus','isabeau','roderik','liam']));await w(700);await spreek(T.i6,lees(T.i6))},
-    async()=>{kleur=[255,215,130];scene(decor(D.map+'uitkijk.webp',1.07,1,8500)+vogels(6,14)+'<div class="rf-zon"></div><div class="rf-held">'+img(DF+'held1.webp')+img(DF+'held2.webp')+'</div>');await w(900);await spreek(T.i7,lees(T.i7))}];
+    async()=>{kleur=[255,215,130];scene(decor(F+'wijd-kings-valley.webp',1.07,1,8500)+vogels(6,14)+'<div class="rf-zon"></div><div class="rf-held">'+img(DF+'held1.webp')+img(DF+'held2.webp')+'</div>');await w(900);await spreek(T.i7,lees(T.i7))}];
    for(const s of S){if(af)return;await s()}if(!af)slot()};
   /* Beelden vooraf ophalen; het begint pas na een tik, zodat ook de muziek mag spelen. */
-  const klaarzetten=laad([...['rijk','black-tower','castle'].map(k=>F+'wijd-'+k+'.webp'),F+'burcht.webp',F+'zwart.webp',D.map+'troon.webp',D.map+'uitkijk.webp',DF+'held1.webp',DF+'held2.webp',...['joris','isabeau','fabiaan','machteld','anselmus','roderik','liam'].map(k=>F+k+'.webp'),D.map+'verhaal-dragon-mountain.webp',...['lucht','velden'+(mahal?'-mahal':''),'verweg'+(mahal?'-mahal':'')].map(k=>DF+k+'.webp')]);
+  const klaarzetten=laad([...['rijk','black-tower','castle'].map(k=>F+'wijd-'+k+'.webp'),F+'burcht.webp',F+'zwart.webp',D.map+'troon.webp',F+'wijd-kings-valley.webp',DF+'held1.webp',DF+'held2.webp',...['joris','isabeau','fabiaan','machteld','anselmus','roderik','liam'].map(k=>F+k+'.webp'),D.map+'verhaal-dragon-mountain.webp',...['lucht','velden'+(mahal?'-mahal':''),'verweg'+(mahal?'-mahal':'')].map(k=>DF+k+'.webp')]);
   if(direct){speel();return}
   const s=scene(decor(F+'wijd-castle.webp',1.07,1,26000,'donker')+vogels(7,14,0,38000)+'<div class="rf-titel"><h1>'+titel+'</h1><span class="rf-lijn"></span><button type="button" class="rk-knop hoofd rf-start">▶ '+(verder||T.i_start)+'</button>'+(verder?'<button type="button" class="rf-weer">🎬 '+T.i_weer+'</button>':'')+'</div>');const b=s.querySelector('.rf-start');if(verder){over.hidden=true;vonken();b.onclick=()=>{vol?.();einde()};s.querySelector('.rf-weer').onclick=()=>{vol?.();bij?.();over.hidden=false;cancelAnimationFrame(lus);s.querySelectorAll('button').forEach(x=>x.disabled=true);speel()}}else b.onclick=()=>{vol?.();b.disabled=true;speel()};b.focus({preventScroll:true});
  });
@@ -68,12 +68,12 @@ export function gebiedfilm({D,T,g,i,zeg}){
   const spreek=async(t,ms)=>{tekst.textContent=t;tekst.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:900,fill:'both'});await w(ms);if(!af){tekst.animate([{opacity:1},{opacity:0}],{duration:450,fill:'both'});await w(450)}};
   {const c=o.querySelector('canvas'),x=c.getContext('2d'),P=Array.from({length:innerWidth<700?30:64},()=>({x:Math.random(),y:Math.random(),v:.0006+Math.random()*.0016,r:.7+Math.random()*2.2,f:Math.random()*6}));let om=0;const t=()=>{if(af)return;lus=requestAnimationFrame(t);if(om^=1)return;if(c.width!==innerWidth||c.height!==innerHeight){c.width=innerWidth;c.height=innerHeight}x.clearRect(0,0,c.width,c.height);x.fillStyle='rgb('+kleur+')';for(const p of P){p.y-=p.v*2;p.x+=Math.sin(p.f+=.024)*.001;if(p.y<-.02){p.y=1.02;p.x=Math.random()}x.globalAlpha=.25+.55*Math.abs(Math.sin(p.f*2));x.beginPath();x.arc(p.x*c.width,p.y*c.height,p.r,0,7);x.fill()}};t()}
   const cam=(s,x,y,a,b,ms,k='')=>'<div class="rf-cam '+k+'" style="transform-origin:'+x+'% '+y+'%;--a:'+a+';--b:'+b+';animation:rfcam '+ms+'ms cubic-bezier(.35,.05,.3,1) both">'+'<img src="'+s+'" alt="" style="object-position:'+x+'% '+y+'%"></div>';
-  const wijd=D.map+'film/wijd-'+g.id+'.webp',kl=laad([wijd,schild,D.map+g.bg+'.webp',D.map+'film/'+g.gast+'.webp']);
+  const wijd=D.map+'film/wijd-'+g.id+'.webp',kl=laad([wijd,schild,D.map+'film/'+g.gast+'.webp']);
   (async()=>{
    await kl;if(af)return;
    /* Nooit inzoomen op de kaart: dat wordt wazig. De schildering staat er op ware grootte, met een heel trage beweging. */
    zeg(g.id==='dragon-mountain'?'brul':'gong');const s=scene(cam(wijd,i%2?60:40,45,1.08,1,9000)+vogels(5+i%4,[15,17,18,14,16,13,14,17,13,18][i],/pawnlands|bishop|queens/.test(g.id))+(/rookfort|black-tower/.test(g.id)?'<div class="rf-flits"></div>':'')+'<div class="rf-naam"><small>'+(i+1)+' / 10</small><h2>'+g.n+'</h2><span class="rf-lijn"></span></div>');await w(4400);if(af)return;
    s.querySelector('.rf-naam').animate([{opacity:1},{opacity:0}],{duration:500,fill:'both'});await w(900);if(af)return;scene(cam(schild,i%2?40:60,45,1,1.05,9000));await w(500);await spreek(T['vs_'+i],5800);if(af)return;
-   scene(cam(D.map+g.bg+'.webp',50,40,1.05,1,8000,'donker')+'<div class="rf-gast">'+img(D.map+'film/'+g.gast+'.webp')+'</div>');await w(700);zeg('praat');await spreek('“'+g.duel.i+'”',5200);einde()})();
+   scene(cam(wijd,62,45,1.05,1,8000,'donker')+'<div class="rf-gast">'+img(D.map+'film/'+g.gast+'.webp')+'</div>');await w(700);zeg('praat');await spreek('“'+g.duel.i+'”',5200);einde()})();
  });
 }
