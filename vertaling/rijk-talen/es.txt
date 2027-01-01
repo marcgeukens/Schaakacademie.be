@@ -1278,3 +1278,24 @@
 1278|Mi cuervo ve todas las casillas. Solo te lo cuenta por una galleta.
 1279|Sala de los libros mágicos
 1280|Jardín real
+1281|La dama va recto y en diagonal, tan lejos como quiera. Pero nunca por encima de otras piezas.
+1282|Al rey nunca se le captura. Si está en jaque y no puede salir, es jaque mate.
+1283|Tres reglas para la apertura: peones al centro, caballos y alfiles fuera, rey a salvo.
+1284|Jaque mate significa que el rey está atacado y no tiene salida. Revisa siempre todas sus casillas.
+1285|Un peón que llega a la última fila puede ser cualquier pieza menos rey. Casi siempre se elige una dama.
+1286|En el final, el rey también juega. Llévalo al centro.
+1287|Enroca a tiempo. Así tu rey duerme seguro detrás de sus peones.
+1288|Cada pieza merece un guardián. Antes de moverte, mira qué dejas sin protección.
+1289|No muerdas todo. Mira primero si pueden recapturar tu pieza.
+1290|¿Has visto una buena jugada? Busca un momento si hay otra mejor.
+1291|Mantén juntos tus peones. Un peón solo es difícil de proteger.
+1292|Un caballo en una casilla de donde ningún peón puede echarlo vale oro.
+1293|A las torres les encantan las columnas abiertas. Ponlas donde no haya peones en medio.
+1294|¿Has perdido? Busca la jugada en la que se torció. De eso se aprende más que de ganar.
+1295|El caballo salta en forma de L: dos casillas rectas y una al lado.
+1296|Clavada significa que es mejor que la pieza no se mueva, porque detrás hay algo más valioso.
+1297|No saques la dama demasiado pronto. La persiguen y el otro gana jugadas gratis.
+1298|Busca primero los jaques, luego las capturas y después las amenazas.
+1299|El rey da un paso en cualquier dirección. Pero nunca a una casilla atacada.
+1300|¿Vas ganando? Cambia piezas, no peones.
+1301|Mira siempre qué ataca la última jugada. Ahí empieza toda amenaza.

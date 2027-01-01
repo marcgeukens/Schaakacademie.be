@@ -1278,3 +1278,24 @@
 1278|Kuzgunum tahtadaki her kareyi görür. Ama ancak bir bisküviye söyler.
 1279|Sihirli Kitaplar Odası
 1280|Saray Bahçesi
+1281|Vezir düz ve çapraz, istediği kadar uzağa gider. Ama asla başka taşların üstünden geçmez.
+1282|Şah asla alınmaz. Şah çekilmişse ve kurtulamıyorsa, bu şah mattır.
+1283|Açılış için üç kural: piyonlar merkeze, atlar ve filler dışarı, şah güvenliğe.
+1284|Şah mat, şahın saldırı altında olması ve kaçışının kalmaması demektir. Bu yüzden hep tüm karelerine bak.
+1285|Son sıraya ulaşan piyon, şah dışında her taş olabilir. Çoğu zaman vezir seçilir.
+1286|Oyun sonunda şah da oyuna katılır. Onu merkeze getir.
+1287|Zamanında rok yap. O zaman şahın piyonlarının arkasında güvenle uyur.
+1288|Her taş bir koruyucuyu hak eder. Gitmeden önce neyi korumasız bıraktığına bak.
+1289|Her şeye atlama. Önce taşını geri alabilirler mi diye bak.
+1290|İyi bir hamle mi buldun? Bir an daha iyisini ara.
+1291|Piyonlarını bir arada tut. Yalnız bir piyonu korumak zordur.
+1292|Hiçbir piyonun kovamayacağı karedeki at altın değerindedir.
+1293|Kaleler açık hatları sever. Onları piyonların yolu kapatmadığı yere koy.
+1294|Kaybettin mi? İşlerin bozulduğu hamleyi bul. Bundan, kazanmaktan daha çok şey öğrenirsin.
+1295|At L şeklinde zıplar: iki kare düz, bir kare yana.
+1296|Açmaz, taşın yerinde kalmasının daha iyi olması demektir, çünkü arkasında daha değerli bir şey vardır.
+1297|Vezirini çok erken çıkarma. Kovalanır ve karşındaki bedava hamle kazanır.
+1298|Önce şahlara, sonra alışlara, sonra tehditlere bak.
+1299|Şah her yöne tek adım atar. Ama asla saldırı altındaki bir kareye gitmez.
+1300|Öndeysen taşları değiş, piyonları değil.
+1301|Son hamlenin neye saldırdığına hep bak. Her tehdit orada başlar.

@@ -1278,3 +1278,24 @@
 1278|Kunguru wangu huona kila mraba. Atakuambia tu ukimpa biskuti.
 1279|Chumba cha Vitabu vya Uchawi
 1280|Bustani ya Kifalme
+1281|Malkia huenda moja kwa moja na kimshazari, mbali anavyotaka. Lakini kamwe haruki kete nyingine.
+1282|Mfalme haliwi kamwe. Akiwa kwenye shaha na hawezi kutoka, hiyo ni shahamati.
+1283|Sheria tatu za mwanzo: vitunda katikati, farasi na maaskofu nje, mfalme mahali salama.
+1284|Shahamati maana yake mfalme ameshambuliwa na hana njia ya kutoka. Kwa hiyo kagua miraba yake yote kila mara.
+1285|Kitunda kinachofika safu ya mwisho kinaweza kuwa kete yoyote isipokuwa mfalme. Mara nyingi huchaguliwa malkia.
+1286|Mwishoni mwa mchezo mfalme naye hucheza. Mlete katikati.
+1287|Fanya kasri mapema. Hapo mfalme wako atalala salama nyuma ya vitunda vyake.
+1288|Kila kete inastahili mlinzi. Kabla ya kuondoka, angalia unachoacha bila ulinzi.
+1289|Usile kila kitu. Angalia kwanza kama wanaweza kula kete yako.
+1290|Umeona hatua nzuri? Tafuta kidogo kama kuna bora zaidi.
+1291|Weka vitunda vyako pamoja. Kitunda kilicho peke yake ni vigumu kukilinda.
+1292|Farasi kwenye mraba ambapo hakuna kitunda kinachoweza kumfukuza ana thamani ya dhahabu.
+1293|Ngome hupenda safu wazi. Ziweke mahali pasipo na vitunda njiani.
+1294|Umeshindwa? Tafuta hatua ambapo mambo yaliharibika. Utajifunza zaidi kuliko kushinda.
+1295|Farasi huruka kwa umbo la L: miraba miwili mbele na mmoja pembeni.
+1296|Kubanwa maana yake ni afadhali kete ibaki, kwa sababu nyuma yake kuna kitu cha thamani zaidi.
+1297|Usimtoe malkia mapema mno. Atafukuzwa, na mwenzako atapata hatua za bure.
+1298|Tafuta shaha kwanza, kisha kula, kisha vitisho.
+1299|Mfalme hupiga hatua moja upande wowote. Lakini kamwe si kwenye mraba unaoshambuliwa.
+1300|Uko mbele? Basi badilishana kete kubwa, si vitunda.
+1301|Kila mara tazama hatua ya mwisho inashambulia nini. Hapo ndipo kila tishio huanzia.

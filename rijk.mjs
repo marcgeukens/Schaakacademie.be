@@ -537,7 +537,7 @@ async function zaakpuzzel(){
 let WERELD=null,Wbezig=null,hier='';
 const spreker=s=>s.k==='zeg'?s.r[0][0]:s.g||'ridder';
 function doelVan(id){const n=S.nu,L=D.level[id],g=geb(id);if(n?.r!==id||n.f==='loon')return null;const l=stappen(g);if(n.f==='stap'&&n.i<l.length){const w=spreker(l[n.i]),h=hoofdstuk(l).filter(i=>i<=n.i).length-1;return {g:w,f:D.figuur[w],plek:L.post[h%L.post.length]}}return {g:g.gast,f:D.figuur[g.gast],plek:L.poort,duel:1}}
-const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=5e269786').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
+const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=efbab752').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,level:D.level,vloer:D.vloer,stil,op:{
   kistOpen:i=>S.schat.includes(i),klank:n=>K.speel(n),plek:(x,y)=>{K.speel('stap');$('.rk-welkom')?.click();{const o=$('#hudOnder');if(o?.querySelector('.rk-praat')){o.innerHTML='';knopHUD(nabij)}}S.plek={r:hier,x,y};if(!wereld.t)wereld.t=setTimeout(()=>{wereld.t=0;bewaar()},900)},dichtbij:q=>knopHUD(q),doe:q=>doe(q),waar:LB.waar,deurNaam}})))};
 async function wereld(id){
  id=geb(id)?.id||S.nu?.r||S.plek?.r;if(!id||!open(id))return ga('kaart');if(!S.loop&&(S.nu?.r===id||geb(id).kamer))return ga(S.nu?'verhaal':'kaart');

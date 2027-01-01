@@ -1278,3 +1278,24 @@
 1278|Mein Rabe sieht jedes Feld. Er verrät es nur für einen Keks.
 1279|Zimmer der Zauberbücher
 1280|Königlicher Garten
+1281|Die Dame zieht gerade und schräg, so weit sie will. Aber nie über andere Figuren hinweg.
+1282|Ein König wird nie geschlagen. Steht er im Schach und kommt nicht heraus, ist es schachmatt.
+1283|Drei Regeln für die Eröffnung: Bauern ins Zentrum, Springer und Läufer raus, König in Sicherheit.
+1284|Schachmatt heißt: Der König ist angegriffen und hat keinen Ausweg. Prüf also immer alle seine Felder.
+1285|Ein Bauer, der die letzte Reihe erreicht, darf jede Figur werden außer König. Meist nimmt man eine Dame.
+1286|Im Endspiel spielt der König mit. Bring ihn ins Zentrum.
+1287|Rochiere rechtzeitig. Dann schläft dein König sicher hinter seinen Bauern.
+1288|Jede Figur verdient einen Beschützer. Schau vor dem Ziehen, was du ungedeckt zurücklässt.
+1289|Schnapp nicht nach allem. Schau zuerst, ob sie zurückschlagen können.
+1290|Einen guten Zug gefunden? Such kurz nach einem besseren.
+1291|Halte deine Bauern zusammen. Ein Bauer allein ist schwer zu schützen.
+1292|Ein Springer auf einem Feld, von dem ihn kein Bauer vertreiben kann, ist Gold wert.
+1293|Türme lieben offene Linien. Stell sie dorthin, wo keine Bauern im Weg stehen.
+1294|Verloren? Such den Zug, bei dem es schiefging. Daraus lernst du mehr als aus einem Sieg.
+1295|Der Springer springt in einem L: zwei Felder geradeaus und eins zur Seite.
+1296|Gefesselt heißt: Die Figur bleibt besser stehen, denn hinter ihr steht etwas Wertvolleres.
+1297|Hol deine Dame nicht zu früh heraus. Sie wird gejagt, und der andere gewinnt Züge.
+1298|Such zuerst nach Schachs, dann nach Schlagzügen, dann nach Drohungen.
+1299|Der König macht einen Schritt in jede Richtung. Aber nie auf ein angegriffenes Feld.
+1300|Liegst du vorn? Dann tausche Figuren, keine Bauern.
+1301|Schau immer, was der letzte Zug angreift. Dort beginnt jede Drohung.

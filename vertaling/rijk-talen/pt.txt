@@ -1278,3 +1278,24 @@
 1278|Meu corvo vê todas as casas. Ele só conta em troca de um biscoito.
 1279|Sala dos livros mágicos
 1280|Jardim real
+1281|A dama anda em linha reta e na diagonal, até onde quiser. Mas nunca por cima de outras peças.
+1282|O rei nunca é capturado. Se está em xeque e não consegue sair, é xeque-mate.
+1283|Três regras para a abertura: peões no centro, cavalos e bispos para fora, rei em segurança.
+1284|Xeque-mate quer dizer que o rei está atacado e não tem saída. Por isso, confira sempre todas as casas dele.
+1285|Um peão que chega à última fileira pode virar qualquer peça, menos rei. Quase sempre se escolhe a dama.
+1286|No final, o rei também joga. Leve-o para o centro.
+1287|Faça o roque na hora certa. Assim seu rei dorme seguro atrás dos peões.
+1288|Toda peça merece um guarda. Antes de sair, veja o que você deixa sem proteção.
+1289|Não morda tudo. Veja primeiro se podem recapturar sua peça.
+1290|Achou um bom lance? Procure mais um pouco por um melhor.
+1291|Mantenha seus peões juntos. Um peão sozinho é difícil de proteger.
+1292|Um cavalo numa casa de onde nenhum peão pode expulsá-lo vale ouro.
+1293|As torres adoram colunas abertas. Coloque-as onde não há peões no caminho.
+1294|Perdeu? Procure o lance em que deu errado. Com isso se aprende mais do que ganhando.
+1295|O cavalo salta em L: duas casas em frente e uma para o lado.
+1296|Cravada quer dizer que é melhor a peça não sair, porque atrás dela há algo mais valioso.
+1297|Não saia com a dama cedo demais. Ela é perseguida e o outro ganha lances de graça.
+1298|Procure primeiro os xeques, depois as capturas, depois as ameaças.
+1299|O rei dá um passo em qualquer direção. Mas nunca para uma casa atacada.
+1300|Está na frente? Troque peças, não peões.
+1301|Olhe sempre o que o último lance ataca. É ali que toda ameaça começa.

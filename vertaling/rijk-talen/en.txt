@@ -1279,3 +1279,24 @@
 1278|My raven sees every square on the board. He’ll only tell you for a biscuit.
 1279|Room of Magic Books
 1280|Royal Garden
+1281|The queen moves straight and diagonally, as far as she likes. But never over other pieces.
+1282|A king is never captured. If he is in check and can’t get out, it’s checkmate.
+1283|Three rules for the opening: pawns to the centre, knights and bishops out, king to safety.
+1284|Checkmate means the king is attacked and has no way out. So always check all of his squares.
+1285|A pawn that reaches the last rank can become any piece except a king. Usually you choose a queen.
+1286|In the endgame the king joins in. Bring him to the centre.
+1287|Castle in good time. Then your king sleeps safely behind his pawns.
+1288|Every piece deserves a guard. Before you move away, check what you leave unprotected.
+1289|Don’t snack on everything. First check whether they can take your piece back.
+1290|Found a good move? Take a moment to look for a better one.
+1291|Keep your pawns together. A pawn on its own is hard to protect.
+1292|A knight on a square where no pawn can chase it away is worth gold.
+1293|Rooks love open files. Put them where no pawns are in the way.
+1294|Lost a game? Find the move where it went wrong. You learn more from that than from winning.
+1295|The knight jumps in an L shape: two squares straight and one to the side.
+1296|Pinned means a piece had better stay put, because something more valuable stands behind it.
+1297|Don’t bring your queen out too early. She gets chased, and the other player gains free moves.
+1298|Look for checks first, then captures, then threats.
+1299|The king takes one step in any direction. But never onto a square that is under attack.
+1300|Are you ahead? Then trade pieces, not pawns.
+1301|Always look at what the last move attacks. That’s where every threat begins.

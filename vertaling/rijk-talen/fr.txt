@@ -1278,3 +1278,24 @@
 1278|Mon corbeau voit toutes les cases. Il ne parle que contre un biscuit.
 1279|Salle des livres magiques
 1280|Jardin royal
+1281|La dame va tout droit et en diagonale, aussi loin qu’elle veut. Mais jamais par-dessus d’autres pièces.
+1282|On ne prend jamais le roi. S’il est en échec et ne peut pas en sortir, c’est échec et mat.
+1283|Trois règles pour l’ouverture : des pions au centre, cavaliers et fous dehors, le roi à l’abri.
+1284|Échec et mat : le roi est attaqué et n’a aucune issue. Vérifie donc toujours toutes ses cases.
+1285|Un pion qui atteint la dernière rangée peut devenir n’importe quelle pièce sauf un roi. Le plus souvent, on choisit une dame.
+1286|En finale, le roi joue aussi. Amène-le au centre.
+1287|Roque à temps. Ton roi dormira tranquille derrière ses pions.
+1288|Chaque pièce mérite un gardien. Avant de bouger, regarde ce que tu laisses sans protection.
+1289|Ne croque pas tout. Regarde d’abord si on peut reprendre ta pièce.
+1290|Tu vois un bon coup ? Cherche encore un instant s’il y en a un meilleur.
+1291|Garde tes pions ensemble. Un pion tout seul est difficile à protéger.
+1292|Un cavalier sur une case d’où aucun pion ne peut le chasser vaut de l’or.
+1293|Les tours adorent les colonnes ouvertes. Mets-les là où aucun pion ne gêne.
+1294|Perdu ? Cherche le coup où tout a basculé. On en apprend plus que d’une victoire.
+1295|Le cavalier saute en L : deux cases tout droit et une sur le côté.
+1296|Clouée, ça veut dire que la pièce ferait mieux de rester, car derrière elle il y a plus précieux.
+1297|Ne sors pas ta dame trop tôt. On la chasse, et l’autre gagne des coups gratuits.
+1298|Cherche d’abord les échecs, puis les prises, puis les menaces.
+1299|Le roi fait un pas dans n’importe quelle direction. Mais jamais sur une case attaquée.
+1300|Tu as l’avantage ? Échange des pièces, pas des pions.
+1301|Regarde toujours ce que le dernier coup attaque. C’est là que commence chaque menace.
