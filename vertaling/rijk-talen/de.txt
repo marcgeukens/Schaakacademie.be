@@ -1,4 +1,3 @@
-9999|Der Baron
 0|Königsburg
 1|Brett, Zugfolge, Bauer, König und Turm
 2|Das Königliche Schachbrett liegt in zehn Scherben, verstreut im ganzen Reich. Die erste fiel hier ganz in der Nähe.
@@ -1314,3 +1313,143 @@
 1314|Falle! Deine Figur hat etwas anderes bewacht, und das verlierst du jetzt.
 1315|Ein Happen! Du gewinnst Material und nichts Schlimmes passiert.
 1316|Wähle deine Welt
+1317|Das Gasthaus zum Apfelbaum
+1318|Kürbisbauer
+1319|Dieser Kürbis ist so groß, dass er als Turm zählt.
+1320|Stell deine Türme auf eine Linie ohne Bauern. Da haben sie Platz.
+1321|Gans mit Krone
+1322|Gack! Ich wurde umgewandelt. Nein, nicht in eine Dame. In eine Gans.
+1323|Bring deine Dame nicht zu früh heraus. Sie wird gejagt, und das kostet dich Zeit.
+1324|Mädchen mit dem Drachen
+1325|Mein Drachen macht, was er will. Mein Läufer zum Glück nicht.
+1326|Ein Läufer liebt lange, leere Diagonalen. Stell ihm also keine Bauern in den Weg.
+1327|Die Windmühle
+1328|Müllerin
+1329|Jeden Morgen laufe ich mit dem König um die Wette zum Bäcker. Er geht immer so langsam.
+1330|Ist das Endspiel ein Wettlauf? Zähl erst die Züge, und lauf dann los.
+1331|Vogelscheuche
+1332|Ich stehe hier seit drei Jahren still. Im Schach nennt man das schlecht spielen.
+1333|Zieh in der Eröffnung jede Figur einmal, nicht eine Figur fünfmal.
+1334|Das Maulwurfshaus
+1335|Maulwurf
+1336|Ich sehe fast nichts, aber ein Matt rieche ich drei Tunnel weit.
+1337|Schau immer, ob dein König ein Luftloch hat. Ein Bauernzug kann schon reichen.
+1338|Das Baumhaus
+1339|Eichhörnchen von der Post
+1340|Post für dich! Ich weiß nur nicht mehr, in welchem Baum ich sie versteckt habe.
+1341|Steht eine Figur ohne Schutz? Sie ist oft das Ziel des nächsten Tricks.
+1342|Kleiner Zentaur
+1343|Ich bin halb Pferd. Also springe ich, und dann stolpere ich.
+1344|Ein Springer in der Mitte deckt acht Felder ab. In der Ecke nur zwei.
+1345|Der hohle Baum
+1346|Alter Baum
+1347|Nur keine Eile. Für meinen ersten Zug brauchte ich hundert Jahre.
+1348|Denk zuerst: Was will mein Gegner? Und erst dann: Was will ich?
+1349|Mama Igel
+1350|Vier Kinder, und keines sitzt still. Genau wie Bauern.
+1351|Bauern nebeneinander schützen sich gegenseitig. Ein einsamer Bauer braucht Hilfe.
+1352|Die Kristallhöhle
+1353|Weiser Fuchs
+1354|In dieser Höhle musst du springen, nicht laufen. Die Kristalle sind kitzliger, als sie aussehen.
+1355|Zähl nicht die Felder, sondern die Sprünge. Nach jedem Sprung steht ein Springer auf der anderen Farbe.
+1356|Blättermädchen
+1357|Mein Umhang ist aus Blättern. Im Herbst friere ich.
+1358|Versteck deine Pläne nicht zu gut. Du musst sie selbst noch wiederfinden.
+1359|Das Pilzgasthaus
+1360|Herr Frosch
+1361|Quak! Du kommst genau richtig. Meine Uhr steht seit Dienstag.
+1362|Noch viel Zeit? Nutze sie für die schweren Züge, nicht für die leichten.
+1363|Krokodil mit Regenschirm
+1364|Ich beiße nicht. Ich schlage nur Figuren, und das sehr höflich.
+1365|Schlagen ist keine Pflicht. Frag dich erst, ob deine Figur danach noch gut steht.
+1366|Schildkröte
+1367|Seit zehn Jahren lese ich dieses Buch über Blitzschach. Ich bin auf Seite vier.
+1368|Langsam und richtig schlägt schnell und falsch.
+1369|Die Drachenschmiede
+1370|Schmiedin
+1371|Ich schmiede Türme. Sie sind schwer, aber sie gehen immer geradeaus.
+1372|Zwei Türme auf derselben Linie sind zusammen viel stärker als einzeln.
+1373|Hornbläser
+1374|TUUT! Das heißt Schach. TUUT TUUT heißt Pause.
+1375|Nicht jedes Schach ist gut. Gib nur Schach, wenn es dir etwas bringt.
+1376|Die Schatzkammer
+1377|Drachenküken
+1378|Ich bin gerade erst geschlüpft. Ist das schon das Mittelspiel?
+1379|Erst deine Figuren heraus, dann deinen König in Sicherheit, und erst dann angreifen.
+1380|Bergziege
+1381|Mäh. Ich stehe immer weit oben. Nur meine Noten nicht.
+1382|Eine Figur auf einem starken Feld, von dem sie niemand vertreiben kann, ist Gold wert.
+1383|Der Sternentempel
+1384|Sternenkundige
+1385|Gestern Nacht sah ich zwei Könige am Himmel tanzen. Sie hielten höflich Abstand.
+1386|Stehen sich die Könige direkt gegenüber, muss der ausweichen, der am Zug ist.
+1387|Brummkönig
+1388|Ein Schritt. Immer nur ein Schritt. Und dann fragen sie, warum ich brummig bin.
+1389|Im Endspiel ist der König eine starke Figur. Bring ihn in die Mitte.
+1390|Die Höhle hinter dem Wasserfall
+1391|Sumpfgroßmutter
+1392|Meine Laterne brennt seit meiner ersten Partie. Ich denke noch über Zug zwölf nach.
+1393|Verloren? Such den Zug, bei dem es schiefging. Da lernst du am meisten.
+1394|Junge mit dem Schmetterlingsnetz
+1395|Ich fange keine Schmetterlinge. Ich fange gute Ideen. Die flattern auch.
+1396|Einen guten Zug gefunden? Dann schau kurz, ob es einen besseren gibt.
+1397|Der Eiskeller
+1398|Schneeritter
+1399|Komm rein, aber mach die Tür zu. Bei Besuch schmelze ich.
+1400|Ein Turm zieht geradeaus, bis ihn etwas aufhält. Auf dem Eis kann er nicht früher stoppen.
+1401|Yeti
+1402|Alle sagen, es gibt mich nicht. Das sagen sie auch über meinen Angriff.
+1403|Du drohst etwas? Gut. Du drohst zwei Dinge auf einmal? Viel besser.
+1404|Der Spiegelsaal
+1405|Spiegelmann
+1406|Im Spiegel gewinne ich immer. Mein Spiegelbild sieht das anders.
+1407|Ein Läufer bleibt sein Leben lang auf derselben Farbe. Schau also zuerst, welche Farbe dein Ziel hat.
+1408|Weißes Kaninchen
+1409|Zu spät, zu spät! Die Dame wartet auf ihren Tee, und ich habe einen König auf dem Tablett.
+1410|Zwei Läufer zusammen sehen jede Farbe. Gib also nicht einfach einen her.
+1411|Das Theater
+1412|Opernsängerin
+1413|Ich singe meine Mattzüge. Die Nachbarn fragen, ob ich öfter verlieren könnte.
+1414|Dame und König zusammen setzen matt. Die Dame allein macht oft patt. Also aufpassen!
+1415|Schauspieler
+1416|Ich tat so, als würde ich verlieren. Ich spielte es so gut, dass ich wirklich verlor.
+1417|Macht dein Gegner einen seltsamen Zug? Glaub ihm nicht. Rechne nach.
+1418|Das Uhrenzimmer
+1419|Uhrwerk-Eule
+1420|Schuhu-tick, schuhu-tack. Wer mich aufzieht, darf zuerst ziehen.
+1421|Wenig Zeit? Schau in fester Reihenfolge: Schach, Schlagen, Drohen.
+1422|Fledermaus-Butler
+1423|Tee? Ich serviere kopfüber. Halt deine Tasse gut fest.
+1424|Dreh das Brett im Kopf um. Was würdest du spielen, wenn du Schwarz wärst?
+1425|Lesender Wasserspeier
+1426|Ich sitze seit sechshundert Jahren auf diesem Dach. Das ist mein erstes Buch mit Bildern.
+1427|Kennst du die schönsten Mattbilder auswendig, siehst du sie auch in deinen eigenen Partien.
+1428|Geisterdame
+1429|Ich wurde 1612 geschlagen. Ich bin immer noch böse darüber.
+1430|Schau vor jedem Zug, wo deine Dame angegriffen werden könnte.
+1431|Kleines Gespenst
+1432|Buh! Erschrocken? Nein? Dann übe ich noch ein bisschen.
+1433|Eine Drohung, die du siehst, ist nicht mehr gruselig. Such sie also rechtzeitig.
+1434|Schwarze Katze
+1435|Miau. Ich bringe kein Unglück. Du hast nur vergessen zu rochieren.
+1436|Rochiere rechtzeitig. Dann steht dein König sicher und dein Turm spielt gleich mit.
+1437|Dunkle Wächterin
+1438|Hier kommt niemand vorbei. Außer du fragst freundlich.
+1439|Du kannst dich auf drei Arten verteidigen: wegziehen, dazwischenstellen oder den Angreifer schlagen.
+1440|Das Bauernrennen
+1441|Erreicht der weiße Bauer die andere Seite, oder holt der König ihn ein? Weiß ist am Zug.
+1442|Rutschen auf dem Eis
+1443|Der Turm rutscht, bis ihn etwas aufhält. Bring ihn auf das grüne Feld.
+1444|Der Lichtstrahl
+1445|Bring den Läufer in möglichst wenigen Zügen auf das grüne Feld.
+1446|Der Kristallsprung
+1447|Bring den Springer auf das grüne Feld. Lande nie auf einem Feld, das Schwarz angreift.
+1448|König gegenüber König
+1449|Stell deinen König dem anderen König direkt gegenüber, mit genau einem Feld dazwischen.
+1450|Ja, er schafft es!
+1451|Nein, zu spät!
+1452|Der Bauer schafft es. Der König steht außerhalb des markierten Quadrats und kann ihn nicht einholen.
+1453|Der König holt ihn ein. Er steht im markierten Quadrat, vom Bauern bis zur anderen Seite.
+1454|Richtig! Das heißt Opposition. Jetzt muss der andere König ausweichen.
+1455|Fast. Such ein Feld direkt gegenüber, mit genau einem Feld zwischen den Königen.
+9999|Der Baron

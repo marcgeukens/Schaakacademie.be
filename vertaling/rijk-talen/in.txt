@@ -70,3 +70,4 @@
 1075|Help the residents. Their gifts will fill your palace.
 1195|Palace Kitchen
 484|Hero’s diary
+1383|The Star Hall

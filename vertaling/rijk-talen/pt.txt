@@ -1,4 +1,3 @@
-9999|Pedro Malasartes
 0|Castelo Real
 1|Tabuleiro, vez de jogar, peão, rei e torre
 2|O Tabuleiro Real está quebrado em dez pedaços, espalhados por todo o reino. O primeiro caiu aqui perto.
@@ -1314,3 +1313,143 @@
 1314|Armadilha! Sua peça protegia outra coisa, e agora você a perde.
 1315|Um petisco! Você ganha material e nada de ruim acontece.
 1316|Escolha seu mundo
+1317|A Estalagem da Macieira
+1318|Fazendeiro das abóboras
+1319|Esta abóbora é tão grande que conta como torre.
+1320|Ponha suas torres numa coluna sem peões. Ali elas têm espaço.
+1321|Gansa de coroa
+1322|Quá! Fui promovida. Não, não a dama. A gansa.
+1323|Não tire a dama cedo demais. Vão persegui-la, e isso custa tempo.
+1324|Menina da pipa
+1325|Minha pipa faz o que quer. Meu bispo, por sorte, não.
+1326|Um bispo adora diagonais longas e vazias. Então não ponha seus peões no caminho dele.
+1327|O moinho de vento
+1328|Moleira
+1329|Toda manhã eu aposto corrida com o rei até a padaria. Ele anda sempre tão devagar.
+1330|O final é uma corrida? Conte primeiro os lances, e só depois corra.
+1331|Espantalho
+1332|Estou parado há três anos. No xadrez, isso se chama jogar mal.
+1333|Na abertura, mova cada peça uma vez, não uma peça cinco vezes.
+1334|A casa da toupeira
+1335|Toupeira
+1336|Quase não enxergo, mas farejo um xeque-mate a três túneis de distância.
+1337|Veja sempre se o seu rei tem uma casa de fuga. Um lance de peão pode bastar.
+1338|A casa na árvore
+1339|Esquilo carteiro
+1340|Correio para você! Só não lembro em qual árvore eu escondi.
+1341|Tem uma peça sem proteção? Ela costuma ser o alvo do próximo truque.
+1342|Pequeno centauro
+1343|Sou metade cavalo. Então eu salto, e depois tropeço.
+1344|Um cavalo no centro controla oito casas. No canto, só duas.
+1345|A árvore oca
+1346|Árvore velha
+1347|Não tenha pressa. Meu primeiro lance levou cem anos.
+1348|Primeiro pense: o que meu adversário quer? E só depois: o que eu quero?
+1349|Mamãe ouriço
+1350|Quatro filhos e nenhum fica quieto. Igualzinho aos peões.
+1351|Peões lado a lado se protegem. Um peão sozinho precisa de ajuda.
+1352|A caverna de cristal
+1353|Raposa sábia
+1354|Nesta caverna é preciso saltar, não andar. Os cristais sentem mais cócegas do que parece.
+1355|Não conte as casas, conte os saltos. Depois de cada salto, o cavalo está na outra cor.
+1356|Menina das folhas
+1357|Minha capa é feita de folhas. No outono eu passo frio.
+1358|Não esconda seus planos bem demais. Você ainda precisa encontrá-los.
+1359|A Estalagem do Cogumelo
+1360|Senhor Sapo
+1361|Croac! Você chegou bem na hora. Meu relógio parou na terça.
+1362|Sobrou muito tempo? Use nos lances difíceis, não nos fáceis.
+1363|Crocodilo de guarda-chuva
+1364|Eu não mordo. Só capturo peças, e com muita educação.
+1365|Capturar não é obrigatório. Primeiro pergunte se a sua peça vai continuar bem colocada.
+1366|Tartaruga
+1367|Leio este livro sobre xadrez rápido há dez anos. Estou na página quatro.
+1368|Devagar e certo vence rápido e errado.
+1369|A forja do dragão
+1370|Ferreira
+1371|Eu forjo torres. São pesadas, mas vão sempre em linha reta.
+1372|Duas torres na mesma coluna são muito mais fortes juntas do que separadas.
+1373|Tocador de trompa
+1374|TUUU! Isso é xeque. TUUU TUUU é recreio.
+1375|Nem todo xeque é bom. Só dê xeque quando você ganha algo com isso.
+1376|A câmara do tesouro
+1377|Filhote de dragão
+1378|Acabei de sair do ovo. Já é o meio-jogo?
+1379|Primeiro tire suas peças, depois ponha o rei em segurança, e só então ataque.
+1380|Cabra da montanha
+1381|Méé. Estou sempre lá no alto. Só as minhas notas que não.
+1382|Uma peça numa casa forte de onde ninguém consegue expulsá-la vale ouro.
+1383|O templo das estrelas
+1384|Astrônoma
+1385|Ontem à noite vi dois reis dançando no céu. Mantinham uma distância educada.
+1386|Quando os reis ficam frente a frente, quem tem a vez precisa sair do caminho.
+1387|Rei rabugento
+1388|Um passo. Sempre um passo só. E depois perguntam por que sou rabugento.
+1389|No final, o rei é uma peça forte. Leve-o para o centro.
+1390|A caverna atrás da cachoeira
+1391|Vovó do pântano
+1392|Minha lanterna está acesa desde a minha primeira partida. Ainda estou pensando no lance doze.
+1393|Perdeu? Procure o lance em que deu errado. É aí que mais se aprende.
+1394|Menino da rede de borboletas
+1395|Não pego borboletas. Pego boas ideias. Elas também voam por aí.
+1396|Achou um bom lance? Olhe um instante se não há um melhor.
+1397|A adega de gelo
+1398|Cavaleiro de neve
+1399|Entre, mas feche a porta. Visitas me derretem.
+1400|Uma torre vai reto até que algo a pare. No gelo ela não consegue parar antes.
+1401|Yeti
+1402|Todos dizem que eu não existo. Dizem o mesmo do meu ataque.
+1403|Está ameaçando algo? Bom. Duas coisas ao mesmo tempo? Muito melhor.
+1404|O salão dos espelhos
+1405|Homem-espelho
+1406|No espelho eu sempre ganho. Meu reflexo discorda.
+1407|Um bispo fica na mesma cor a vida toda. Então olhe primeiro a cor do seu alvo.
+1408|Coelho branco
+1409|Atrasado, atrasado! A dama espera o chá e eu estou com um rei na bandeja.
+1410|Dois bispos juntos enxergam todas as cores. Então não entregue um à toa.
+1411|O teatro
+1412|Cantora de ópera
+1413|Eu canto os meus xeques-mate. Os vizinhos perguntam se posso perder mais vezes.
+1414|Dama e rei juntos dão mate. A dama sozinha muitas vezes afoga o rei. Cuidado!
+1415|Ator
+1416|Fingi que estava perdendo. Atuei tão bem que perdi de verdade.
+1417|Seu adversário fez um lance estranho? Não acredite. Calcule.
+1418|A sala dos relógios
+1419|Coruja de corda
+1420|Uh-tique, uh-taque. Quem me dá corda joga primeiro.
+1421|Pouco tempo? Olhe sempre na mesma ordem: xeques, capturas, ameaças.
+1422|Morcego mordomo
+1423|Chá? Eu sirvo de cabeça para baixo. Segure bem a xícara.
+1424|Vire o tabuleiro na sua cabeça. O que você jogaria se fosse as pretas?
+1425|Gárgula leitora
+1426|Estou neste telhado há seiscentos anos. É meu primeiro livro com figuras.
+1427|Se você souber de cor os mates mais bonitos, vai vê-los também nas suas partidas.
+1428|Dama fantasma
+1429|Fui capturada em 1612. Ainda estou brava com isso.
+1430|Antes de cada lance, veja onde sua dama poderia ser atacada.
+1431|Fantasminha
+1432|Buu! Assustei você? Não? Então vou treinar mais um pouco.
+1433|Uma ameaça que você vê não assusta mais. Então procure-a a tempo.
+1434|Gato preto
+1435|Miau. Eu não dou azar. Você só esqueceu de rocar.
+1436|Roque a tempo. Seu rei fica seguro e sua torre entra logo no jogo.
+1437|Guardiã sombria
+1438|Por aqui ninguém passa. A não ser que peça com gentileza.
+1439|Há três jeitos de se defender: sair, bloquear ou capturar o atacante.
+1440|A corrida do peão
+1441|O peão branco chega ao outro lado ou o rei o alcança? As brancas jogam.
+1442|Deslizando no gelo
+1443|A torre desliza até que algo a pare. Leve-a até a casa verde.
+1444|O raio de luz
+1445|Leve o bispo até a casa verde com o mínimo de lances.
+1446|O salto de cristal
+1447|Leve o cavalo até a casa verde. Nunca caia numa casa atacada pelas pretas.
+1448|Rei diante de rei
+1449|Ponha seu rei bem de frente para o outro rei, com exatamente uma casa entre eles.
+1450|Sim, ele consegue!
+1451|Não, tarde demais!
+1452|O peão consegue. O rei está fora do quadrado marcado e não o alcança.
+1453|O rei o alcança. Ele está dentro do quadrado marcado, do peão até o outro lado.
+1454|Certo! Isso se chama oposição. Agora o outro rei precisa sair do caminho.
+1455|Quase. Procure uma casa bem em frente, com exatamente uma casa entre os reis.
+9999|Pedro Malasartes

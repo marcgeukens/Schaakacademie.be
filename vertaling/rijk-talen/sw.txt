@@ -1,4 +1,3 @@
-9999|Abunuwasi
 0|Kasri la Kifalme
 1|Ubao, zamu, kitunda, mfalme na ngome
 2|Ubao wa Kifalme wa Sataranji umevunjika vipande kumi, vimetawanyika katika ufalme wote. Cha kwanza kilianguka karibu na hapa.
@@ -1314,3 +1313,143 @@
 1314|Mtego! Kete yako ilikuwa inalinda kitu kingine, na sasa unakipoteza.
 1315|Kitafunio! Unapata kete na hakuna baya linalotokea.
 1316|Chagua ulimwengu wako
+1317|Nyumba ya Wageni ya Mtufaha
+1318|Mkulima wa maboga
+1319|Boga hili ni kubwa mno hadi linahesabiwa kama ngome.
+1320|Weka ngome zako kwenye safu isiyo na vitunda. Huko zina nafasi.
+1321|Bata bukini mwenye taji
+1322|Kwak! Nimepandishwa cheo. Hapana, si kuwa malkia. Kuwa bata.
+1323|Usimtoe malkia wako mapema mno. Atafukuzwa, nawe utapoteza muda.
+1324|Msichana wa tiara
+1325|Tiara yangu hufanya inavyotaka. Kwa bahati askofu wangu hafanyi hivyo.
+1326|Askofu hupenda njia ndefu za mshazari zilizo wazi. Basi usiweke vitunda vyako njiani mwake.
+1327|Kinu cha upepo
+1328|Mwanamke msagaji
+1329|Kila asubuhi nashindana mbio na mfalme hadi kwa mwokaji. Yeye hutembea polepole sana.
+1330|Je, mwisho wa mchezo ni mbio? Hesabu hatua kwanza, kisha ndipo ukimbie.
+1331|Sanamu ya kutisha ndege
+1332|Nimesimama bila kusogea miaka mitatu. Katika chesi huko ni kucheza vibaya.
+1333|Mwanzoni, sogeza kila kete mara moja, si kete moja mara tano.
+1334|Nyumba ya fuko
+1335|Fuko
+1336|Sioni karibu chochote, lakini nanusa shahamati kutoka mahandaki matatu.
+1337|Angalia kila mara kama mfalme wako ana mahali pa kukimbilia. Hatua moja ya kitunda inaweza kutosha.
+1338|Nyumba ya mtini
+1339|Kindi wa posta
+1340|Barua yako! Ila sikumbuki niliificha kwenye mti gani.
+1341|Kuna kete isiyo na ulinzi? Mara nyingi ndiyo shabaha ya mbinu inayofuata.
+1342|Mtoto nusu farasi
+1343|Mimi ni nusu farasi. Basi naruka, halafu najikwaa.
+1344|Farasi aliye katikati hulinda miraba minane. Kwenye kona ni miwili tu.
+1345|Mti wenye shimo
+1346|Mti mzee
+1347|Usiharakishe. Hatua yangu ya kwanza ilichukua miaka mia.
+1348|Kwanza fikiria: mpinzani wangu anataka nini? Kisha tu: mimi nataka nini?
+1349|Mama nungunungu
+1350|Watoto wanne na hakuna anayetulia. Kama vitunda tu.
+1351|Vitunda vilivyo kando kwa kando hulindana. Kitunda cha peke yake kinahitaji msaada.
+1352|Pango la fuwele
+1353|Mbweha mwenye busara
+1354|Katika pango hili lazima uruke, usitembee. Fuwele hutekenyeka kuliko zinavyoonekana.
+1355|Usihesabu miraba, hesabu miruko. Baada ya kila mruko farasi husimama kwenye rangi nyingine.
+1356|Msichana wa majani
+1357|Joho langu ni la majani. Yanapopukutika nasikia baridi.
+1358|Usifiche mipango yako vizuri mno. Wewe mwenyewe bado unapaswa kuipata.
+1359|Nyumba ya Wageni ya Uyoga
+1360|Bwana Chura
+1361|Kroo! Umefika kwa wakati. Saa yangu ilisimama Jumanne.
+1362|Una muda mwingi? Utumie kwenye hatua ngumu, si rahisi.
+1363|Mamba mwenye mwavuli
+1364|Siumi. Ninakula kete tu, tena kwa adabu sana.
+1365|Si lazima ule kete. Jiulize kwanza kama kete yako bado itakaa pazuri.
+1366|Kobe
+1367|Nimesoma kitabu hiki cha chesi ya haraka miaka kumi. Nipo ukurasa wa nne.
+1368|Polepole na sahihi hushinda haraka na makosa.
+1369|Karakana ya joka
+1370|Mhunzi
+1371|Ninafua ngome. Ni nzito, lakini huenda moja kwa moja daima.
+1372|Ngome mbili kwenye safu moja zina nguvu zaidi pamoja kuliko zikiwa mbali.
+1373|Mpiga baragumu
+1374|TUUU! Maana yake shaha. TUUU TUUU maana yake mapumziko.
+1375|Si kila shaha ni nzuri. Toa shaha tu inapokupa faida.
+1376|Chumba cha hazina
+1377|Kinda la joka
+1378|Nimeanguliwa sasa hivi. Je, tayari ni katikati ya mchezo?
+1379|Kwanza toa kete zako, kisha mlinde mfalme wako, ndipo ushambulie.
+1380|Mbuzi wa mlimani
+1381|Mee. Mimi husimama juu daima. Ila alama zangu za shule hapana.
+1382|Kete iliyo kwenye mraba imara ambapo hakuna anayeweza kuifukuza ina thamani ya dhahabu.
+1383|Hekalu la nyota
+1384|Mwanaastronomia
+1385|Jana usiku niliona wafalme wawili wakicheza dansi angani. Waliachiana nafasi kwa adabu.
+1386|Wafalme wakikabiliana, mwenye zamu lazima akae pembeni.
+1387|Mfalme mnuna
+1388|Hatua moja. Daima hatua moja tu. Kisha wanauliza kwa nini nimenuna.
+1389|Mwishoni mwa mchezo mfalme ni kete yenye nguvu. Mlete katikati.
+1390|Pango nyuma ya maporomoko
+1391|Bibi wa kinamasi
+1392|Taa yangu inawaka tangu mchezo wangu wa kwanza. Bado nafikiria hatua ya kumi na mbili.
+1393|Umeshindwa? Tafuta hatua ambapo mambo yaliharibika. Hapo ndipo unajifunza zaidi.
+1394|Mvulana mwenye wavu wa vipepeo
+1395|Sikamati vipepeo. Nakamata mawazo mazuri. Nayo hurukaruka.
+1396|Umepata hatua nzuri? Basi angalia kidogo kama kuna iliyo bora zaidi.
+1397|Ghala la barafu
+1398|Shujaa wa theluji
+1399|Ingia, lakini funga mlango. Wageni hunifanya niyeyuke.
+1400|Ngome huenda moja kwa moja hadi kitu kiizuie. Kwenye barafu haiwezi kusimama mapema.
+1401|Yeti
+1402|Kila mtu husema sipo. Wanasema hivyo pia kuhusu shambulio langu.
+1403|Unatishia kitu? Vizuri. Unatishia vitu viwili kwa pamoja? Bora zaidi.
+1404|Ukumbi wa vioo
+1405|Mtu wa kioo
+1406|Kwenye kioo mimi hushinda daima. Taswira yangu haikubali.
+1407|Askofu hubaki kwenye rangi moja maisha yake yote. Basi angalia kwanza rangi ya lengo lako.
+1408|Sungura mweupe
+1409|Nimechelewa, nimechelewa! Malkia anasubiri chai yake, nami nina mfalme kwenye sinia.
+1410|Maaskofu wawili pamoja huona rangi zote. Basi usimtoe mmoja ovyo.
+1411|Ukumbi wa maigizo
+1412|Mwimbaji wa opera
+1413|Ninaimba shahamati zangu. Majirani wanauliza kama naweza kushindwa mara nyingi zaidi.
+1414|Malkia na mfalme pamoja hutoa shahamati. Malkia peke yake mara nyingi huleta sare ya kukwama. Kuwa makini!
+1415|Mwigizaji
+1416|Nilijifanya kushindwa. Niliigiza vizuri mno hadi nikashindwa kweli.
+1417|Mpinzani wako amecheza hatua ya ajabu? Usimwamini. Piga hesabu.
+1418|Chumba cha saa
+1419|Bundi wa mitambo
+1420|Huu-tik, huu-tak. Anayenizungusha ufunguo ndiye anaanza.
+1421|Muda ni mfupi? Angalia kwa mpangilio uleule: shaha, kula, vitisho.
+1422|Popo mtumishi
+1423|Chai? Mimi huhudumia kichwa chini. Shika kikombe chako vizuri.
+1424|Geuza ubao akilini mwako. Ungecheza nini kama ungekuwa Nyeusi?
+1425|Sanamu msomaji
+1426|Nipo kwenye paa hili miaka mia sita. Hiki ni kitabu changu cha kwanza chenye picha.
+1427|Ukijua kwa moyo shahamati nzuri zaidi, utaziona pia katika michezo yako.
+1428|Bibi mzuka
+1429|Nililiwa mwaka 1612. Bado nina hasira.
+1430|Kabla ya kila hatua, angalia malkia wako anaweza kushambuliwa wapi.
+1431|Mzuka mdogo
+1432|Buu! Nimekushtua? Hapana? Basi nitafanya mazoezi zaidi.
+1433|Tishio unaloliona haliogopeshi tena. Basi litafute mapema.
+1434|Paka mweusi
+1435|Nyau. Sileti bahati mbaya. Ulisahau tu kufanya rokadi.
+1436|Fanya rokadi mapema. Mfalme wako atakuwa salama na ngome yako itaingia mchezoni mara moja.
+1437|Mlinzi mweusi
+1438|Hakuna anayepita hapa. Ila ukiomba kwa upole.
+1439|Kuna njia tatu za kujilinda: kuondoka, kuziba, au kumla mshambuliaji.
+1440|Mbio za kitunda
+1441|Je, kitunda cheupe kitafika upande wa pili, au mfalme atakikamata? Ni zamu ya Nyeupe.
+1442|Kuteleza kwenye barafu
+1443|Ngome huteleza hadi kitu kiizuie. Ipeleke kwenye mraba wa kijani.
+1444|Mwale wa mwanga
+1445|Mpeleke askofu kwenye mraba wa kijani kwa hatua chache iwezekanavyo.
+1446|Mruko wa fuwele
+1447|Mpeleke farasi kwenye mraba wa kijani. Usitue kamwe kwenye mraba unaoshambuliwa na Nyeusi.
+1448|Mfalme mbele ya mfalme
+1449|Weka mfalme wako mbele kabisa ya mfalme mwingine, kukiwa na mraba mmoja tu katikati.
+1450|Ndiyo, kinafika!
+1451|Hapana, kimechelewa!
+1452|Kitunda kinafika. Mfalme yuko nje ya eneo la mraba lililowekwa alama na hawezi kukikamata.
+1453|Mfalme anakikamata. Yuko ndani ya eneo la mraba lililowekwa alama, kutoka kwa kitunda hadi upande wa pili.
+1454|Sawa! Hiyo huitwa upinzani wa wafalme. Sasa mfalme mwingine lazima akae pembeni.
+1455|Karibu. Tafuta mraba ulio mbele kabisa, kukiwa na mraba mmoja tu kati ya wafalme.
+9999|Abunuwasi

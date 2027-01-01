@@ -1,4 +1,3 @@
-9999|Nasreddin Hoca
 0|Kraliyet Kalesi
 1|Tahta, sıra, piyon, şah ve kale
 2|Kraliyet Satranç Tahtası on parçaya ayrıldı ve parçalar bütün krallığa dağıldı. İlki yakınlara düştü.
@@ -1314,3 +1313,143 @@
 1314|Tuzak! Taşın başka bir şeyi koruyordu, şimdi onu kaybediyorsun.
 1315|Bir lokma! Taş kazanırsın ve kötü bir şey olmaz.
 1316|Dünyanı seç
+1317|Elma Ağacı Hanı
+1318|Balkabağı çiftçisi
+1319|Bu balkabağı o kadar büyük ki kale sayılıyor.
+1320|Kalelerini piyonsuz bir sütuna koy. Orada rahatça hareket ederler.
+1321|Taçlı kaz
+1322|Gak! Terfi ettim. Hayır, vezir olmadım. Kaz oldum.
+1323|Vezirini çok erken çıkarma. Kovalanır, sen de zaman kaybedersin.
+1324|Uçurtmalı kız
+1325|Uçurtmam ne isterse onu yapıyor. Neyse ki filim öyle değil.
+1326|Fil uzun ve boş çaprazları sever. Bu yüzden piyonlarını onun yoluna koyma.
+1327|Yel değirmeni
+1328|Değirmenci kadın
+1329|Her sabah şahla fırına kadar yarışırım. Hep öyle yavaş yürür ki.
+1330|Oyunsonu bir yarış mı? Önce hamleleri say, sonra koş.
+1331|Korkuluk
+1332|Üç yıldır kıpırdamadan duruyorum. Satrançta buna kötü oynamak denir.
+1333|Açılışta her taşı bir kez oyna, bir taşı beş kez değil.
+1334|Köstebek evi
+1335|Köstebek
+1336|Neredeyse hiç görmem ama matın kokusunu üç tünel öteden alırım.
+1337|Şahının kaçış karesi var mı, hep bak. Tek bir piyon hamlesi yetebilir.
+1338|Ağaç ev
+1339|Postacı sincap
+1340|Sana mektup var! Ama hangi ağaca sakladığımı hatırlamıyorum.
+1341|Korumasız bir taş mı var? Bir sonraki numaranın hedefi çoğu zaman odur.
+1342|Küçük sentor
+1343|Yarım atım. O yüzden zıplarım, sonra da tökezlerim.
+1344|Merkezdeki at sekiz kareyi tutar. Köşedeki yalnızca iki kareyi.
+1345|Kovuk ağaç
+1346|Yaşlı ağaç
+1347|Acele etme. İlk hamlem yüz yıl sürdü.
+1348|Önce düşün: Rakibim ne istiyor? Ancak ondan sonra: Ben ne istiyorum?
+1349|Anne kirpi
+1350|Dört çocuk, biri bile yerinde durmuyor. Tıpkı piyonlar gibi.
+1351|Yan yana piyonlar birbirini korur. Yalnız piyonun yardıma ihtiyacı vardır.
+1352|Kristal mağara
+1353|Bilge tilki
+1354|Bu mağarada yürünmez, zıplanır. Kristaller göründüğünden daha gıdıklıdır.
+1355|Kareleri değil, sıçrayışları say. Her sıçrayıştan sonra at öbür renkte durur.
+1356|Yaprak kız
+1357|Pelerinim yapraklardan. Sonbaharda üşüyorum.
+1358|Planlarını fazla iyi saklama. Sonra sen de bulabilmelisin.
+1359|Mantar Hanı
+1360|Kurbağa Bey
+1361|Vrak! Tam zamanında geldin. Saatim salıdan beri durmuş.
+1362|Çok zamanın mı kaldı? Onu kolay hamlelerde değil, zor hamlelerde kullan.
+1363|Şemsiyeli timsah
+1364|Ben ısırmam. Yalnızca taş alırım, hem de çok kibarca.
+1365|Almak zorunda değilsin. Önce sor: Taşın ondan sonra da iyi duracak mı?
+1366|Kaplumbağa
+1367|Hızlı satranç üzerine bu kitabı on yıldır okuyorum. Dördüncü sayfadayım.
+1368|Yavaş ve doğru, hızlı ve yanlışı yener.
+1369|Ejderha demirhanesi
+1370|Demirci
+1371|Ben kale döverim. Ağırdırlar ama hep dümdüz giderler.
+1372|Aynı sütundaki iki kale birlikte, ayrı ayrı olduklarından çok daha güçlüdür.
+1373|Borucu
+1374|DÜÜT! Bu şah demek. DÜÜT DÜÜT teneffüs demek.
+1375|Her şah iyi değildir. Yalnızca sana bir şey kazandırıyorsa şah çek.
+1376|Hazine odası
+1377|Yavru ejderha
+1378|Yumurtadan yeni çıktım. Oyunortası geldi mi bile?
+1379|Önce taşlarını çıkar, sonra şahını güvene al, ancak ondan sonra saldır.
+1380|Dağ keçisi
+1381|Mee. Ben hep yükseklerdeyim. Notlarım hariç.
+1382|Kimsenin kovamadığı güçlü bir karedeki taş altın değerindedir.
+1383|Yıldız tapınağı
+1384|Gökbilimci
+1385|Dün gece gökyüzünde dans eden iki şah gördüm. Aralarında kibarca mesafe bıraktılar.
+1386|Şahlar karşı karşıya durunca, hamle sırası kimdeyse o yana çekilir.
+1387|Huysuz şah
+1388|Bir adım. Hep tek bir adım. Sonra da neden huysuzum diye soruyorlar.
+1389|Oyunsonunda şah güçlü bir taştır. Onu merkeze getir.
+1390|Şelalenin ardındaki mağara
+1391|Bataklık ninesi
+1392|Fenerim ilk oyunumdan beri yanıyor. Hâlâ on ikinci hamleyi düşünüyorum.
+1393|Kaybettin mi? İşlerin ters gittiği hamleyi bul. En çok orada öğrenirsin.
+1394|Kelebek ağlı çocuk
+1395|Ben kelebek yakalamam. İyi fikirler yakalarım. Onlar da uçuşur.
+1396|İyi bir hamle mi buldun? Bir de bak, belki daha iyisi vardır.
+1397|Buz mahzeni
+1398|Kar şövalyesi
+1399|İçeri gel ama kapıyı kapat. Misafir gelince eriyorum.
+1400|Kale, bir şey onu durdurana kadar düz gider. Buzun üstünde daha önce duramaz.
+1401|Yeti
+1402|Herkes benim var olmadığımı söyler. Saldırım için de aynısını söylerler.
+1403|Bir şeyi mi tehdit ediyorsun? Güzel. Aynı anda iki şeyi mi? Çok daha güzel.
+1404|Aynalı salon
+1405|Ayna adam
+1406|Aynada hep ben kazanırım. Yansımam aynı fikirde değil.
+1407|Fil ömrü boyunca aynı renkte kalır. Onun için önce hedefinin rengine bak.
+1408|Beyaz tavşan
+1409|Geç kaldım, geç kaldım! Vezir çayını bekliyor, tepsimde de bir şah var.
+1410|İki fil birlikte bütün renkleri görür. Birini öylece verme.
+1411|Tiyatro
+1412|Opera şarkıcısı
+1413|Ben matlarımı şarkı gibi söylerim. Komşular daha sık kaybedebilir miyim diye soruyor.
+1414|Vezirle şah birlikte mat eder. Vezir tek başına çoğu zaman pat yapar. Dikkat et!
+1415|Oyuncu
+1416|Kaybediyormuş gibi yaptım. O kadar iyi oynadım ki sahiden kaybettim.
+1417|Rakibin tuhaf bir hamle mi yaptı? Ona hemen inanma. Hesapla.
+1418|Saat odası
+1419|Kurmalı baykuş
+1420|Uhu-tik, uhu-tak. Beni kim kurarsa ilk hamleyi o yapar.
+1421|Zamanın az mı? Hep aynı sırayla bak: şahlar, taş almalar, tehditler.
+1422|Yarasa uşak
+1423|Çay? Ben baş aşağı servis yaparım. Fincanını sıkı tut.
+1424|Tahtayı kafanda çevir. Siyah olsaydın ne oynardın?
+1425|Kitap okuyan gargoyl
+1426|Altı yüz yıldır bu çatıdayım. Bu, ilk resimli kitabım.
+1427|En güzel mat resimlerini ezbere bilirsen, kendi oyunlarında da görürsün.
+1428|Hayalet hanım
+1429|1612’de alındım. Hâlâ buna kızgınım.
+1430|Her hamleden önce bak: Vezirine nereden saldırılabilir?
+1431|Küçük hayalet
+1432|Böö! Korktun mu? Hayır mı? O zaman biraz daha çalışayım.
+1433|Gördüğün tehdit artık korkutucu değildir. Onu zamanında ara.
+1434|Kara kedi
+1435|Miyav. Ben uğursuzluk getirmem. Sen sadece rok yapmayı unuttun.
+1436|Zamanında rok yap. Şahın güvende olur, kalen de hemen oyuna girer.
+1437|Kara muhafız
+1438|Buradan kimse geçemez. Kibarca sorarsan başka.
+1439|Savunmanın üç yolu var: kaçmak, araya girmek ya da saldıranı almak.
+1440|Piyon yarışı
+1441|Beyaz piyon karşıya ulaşır mı, yoksa şah onu yakalar mı? Hamle sırası beyazda.
+1442|Buzda kaymak
+1443|Kale bir şey onu durdurana kadar kayar. Onu yeşil kareye götür.
+1444|Işık huzmesi
+1445|Fili olabildiğince az hamlede yeşil kareye götür.
+1446|Kristal sıçrayışı
+1447|Atı yeşil kareye götür. Siyahın saldırdığı bir kareye asla konma.
+1448|Şaha karşı şah
+1449|Şahını öbür şahın tam karşısına koy, arada tam bir kare kalsın.
+1450|Evet, yetişir!
+1451|Hayır, çok geç!
+1452|Piyon yetişir. Şah işaretli karenin dışında, onu yakalayamaz.
+1453|Şah onu yakalar. Piyondan karşı kenara uzanan işaretli karenin içinde duruyor.
+1454|Doğru! Buna opozisyon denir. Şimdi öbür şah yana çekilmek zorunda.
+1455|Az kaldı. Tam karşıda, şahların arasında tam bir kare kalan bir yer ara.
+9999|Nasreddin Hoca

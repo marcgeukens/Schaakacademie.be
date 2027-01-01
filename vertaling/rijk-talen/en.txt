@@ -1315,3 +1315,142 @@
 1314|Trap! Your piece was guarding something else, and now you lose it.
 1315|A snack! You win material and nothing bad happens.
 1316|Choose your world
+1317|The Apple Tree Inn
+1318|Pumpkin farmer
+1319|This pumpkin is so big it counts as a rook.
+1320|Put your rooks on a file without pawns. That’s where they have room.
+1321|Goose with a crown
+1322|Honk! I got promoted. No, not to a queen. To a goose.
+1323|Don’t bring your queen out too early. She’ll get chased away, and that costs you time.
+1324|Girl with the kite
+1325|My kite does whatever it wants. Luckily my bishop doesn’t.
+1326|A bishop loves long, empty diagonals. So don’t put your pawns in its way.
+1327|The Windmill
+1328|Miller’s wife
+1329|Every morning I race the king to the bakery. He always walks so slowly.
+1330|Is the endgame a race? Count the moves first, and only then run.
+1331|Scarecrow
+1332|I’ve been standing still for three years. In chess that’s called playing badly.
+1333|In the opening, move every piece once, not one piece five times.
+1334|The Mole House
+1335|Mole
+1336|I can hardly see, but I can smell a checkmate from three tunnels away.
+1337|Always check whether your king has an escape hole. One pawn move can be enough.
+1338|The Tree House
+1339|Squirrel postman
+1340|Mail for you! I just can’t remember which tree I hid it in.
+1341|Is there a piece without protection? It’s often the target of the next trick.
+1342|Little centaur
+1343|I’m half horse. So I jump, and then I trip.
+1344|A knight in the centre covers eight squares. In the corner only two.
+1345|The Hollow Tree
+1346|Old tree
+1347|Don’t rush. My first move took me a hundred years.
+1348|First think: what does my opponent want? And only then: what do I want?
+1349|Mother hedgehog
+1350|Four children and not one that sits still. Just like pawns.
+1351|Pawns side by side protect each other. A lonely pawn needs help.
+1352|The Crystal Cave
+1353|Wise fox
+1354|In this cave you must jump, not walk. The crystals are more ticklish than they look.
+1355|Don’t count the squares, count the jumps. After every jump a knight stands on the other colour.
+1356|Leaf girl
+1357|My cloak is made of leaves. In autumn I get cold.
+1358|Don’t hide your plans too well. You still have to find them yourself.
+1359|The Mushroom Inn
+1360|Mister Frog
+1361|Ribbit! You’re right on time. My watch stopped on Tuesday.
+1362|Plenty of time left? Use it on the hard moves, not the easy ones.
+1363|Crocodile with an umbrella
+1364|I don’t bite. I only capture pieces, and very politely too.
+1365|You don’t have to capture. First ask yourself if your piece will still be well placed.
+1366|Tortoise
+1367|I’ve been reading this book about speed chess for ten years. I’m on page four.
+1368|Slow and right beats fast and wrong.
+1369|The Dragon Forge
+1370|Smith
+1371|I forge rooks. They’re heavy, but they always go straight ahead.
+1372|Two rooks on the same file are much stronger together than apart.
+1373|Horn blower
+1374|TOOT! That means check. TOOT TOOT means break time.
+1375|Not every check is good. Only give check when it gets you something.
+1376|The Treasure Chamber
+1377|Dragon hatchling
+1378|I just hatched. Is this the middlegame already?
+1379|First bring your pieces out, then make your king safe, and only then attack.
+1380|Mountain goat
+1381|Meh. I always stand high up. Just not my grades.
+1382|A piece on a strong square that nobody can chase away is worth gold.
+1383|The Star Temple
+1384|Astronomer
+1385|Last night I saw two kings dancing in the sky. They kept a polite distance.
+1386|When the kings face each other, the one to move has to step aside.
+1387|Grumpy king
+1388|One step. Always just one step. And then they ask why I’m grumpy.
+1389|In the endgame the king is a strong piece. Bring him to the centre.
+1390|The Cave behind the Waterfall
+1391|Marsh grandmother
+1392|My lantern has been burning since my first game. I’m still thinking about move twelve.
+1393|Lost? Find the move where it went wrong. That’s where you learn the most.
+1394|Boy with the butterfly net
+1395|I don’t catch butterflies. I catch good ideas. They flutter too.
+1396|Found a good move? Then look for a moment if there’s a better one.
+1397|The Ice Cellar
+1398|Snow knight
+1399|Come in, but close the door. Visitors make me melt.
+1400|A rook goes straight until something stops it. On the ice it can’t stop any sooner.
+1401|Yeti
+1402|Everybody says I don’t exist. They say the same about my attack.
+1403|Threatening something? Good. Threatening two things at once? Much better.
+1404|The Hall of Mirrors
+1405|Mirror man
+1406|In the mirror I always win. My reflection disagrees.
+1407|A bishop stays on the same colour all its life. So first look at the colour of your target.
+1408|White rabbit
+1409|Too late, too late! The queen is waiting for her tea and I’ve got a king on the tray.
+1410|Two bishops together see every colour. So don’t just give one away.
+1411|The Theatre
+1412|Opera singer
+1413|I sing my checkmates. The neighbours ask if I could lose more often.
+1414|Queen and king together give checkmate. The queen alone often gives stalemate. So watch out!
+1415|Actor
+1416|I pretended to lose. I played it so well that I really lost.
+1417|Does your opponent make a strange move? Don’t believe it. Work it out.
+1418|The Clock Room
+1419|Clockwork owl
+1420|Hoo-tick, hoo-tock. Whoever winds me up may move first.
+1421|Short of time? Look in a fixed order: checks, captures, threats.
+1422|Bat butler
+1423|Tea? I serve it upside down. Hold on to your cup.
+1424|Turn the board around in your head. What would you play if you were Black?
+1425|Reading gargoyle
+1426|I’ve been on this roof for six hundred years. This is my first book with pictures.
+1427|If you know the finest mating patterns by heart, you’ll see them in your own games too.
+1428|Ghost lady
+1429|I was captured in 1612. I’m still angry about it.
+1430|Before every move, check where your queen could be attacked.
+1431|Little ghost
+1432|Boo! Did I scare you? No? Then I’ll practise some more.
+1433|A threat you can see isn’t scary any more. So look for it in time.
+1434|Black cat
+1435|Meow. I don’t bring bad luck. You just forgot to castle.
+1436|Castle in time. Then your king is safe and your rook joins in right away.
+1437|Dark guard
+1438|Nobody gets past me. Unless you ask nicely.
+1439|There are three ways to defend: move away, block, or capture the attacker.
+1440|The pawn race
+1441|Will the white pawn reach the other side, or will the king catch it? White to move.
+1442|Sliding on the ice
+1443|The rook slides until something stops it. Bring it to the green square.
+1444|The beam of light
+1445|Bring the bishop to the green square in as few moves as possible.
+1446|The crystal jump
+1447|Bring the knight to the green square. Never land on a square that Black attacks.
+1448|King facing king
+1449|Put your king straight opposite the other king, with exactly one square in between.
+1450|Yes, it makes it!
+1451|No, too late!
+1452|The pawn makes it. The king is outside the marked square and can’t catch it.
+1453|The king catches it. He is inside the marked square, from the pawn to the other side.
+1454|Right! That’s called the opposition. Now the other king has to step aside.
+1455|Almost. Look for a square straight opposite, with exactly one square between the kings.

@@ -1,4 +1,3 @@
-9999|Cyrano
 0|Château royal
 1|Échiquier, tours de jeu, pion, roi et tour
 2|L’Échiquier royal est brisé en dix éclats, dispersés dans tout le royaume. Le premier est tombé tout près d’ici.
@@ -1314,3 +1313,143 @@
 1314|Piège ! Ta pièce gardait autre chose, et maintenant tu le perds.
 1315|Une bouchée ! Tu gagnes du matériel et rien de grave n’arrive.
 1316|Choisis ton monde
+1317|L’auberge du Pommier
+1318|Fermier aux citrouilles
+1319|Cette citrouille est si grosse qu’elle compte comme une tour.
+1320|Mets tes tours sur une colonne sans pions. Là, elles ont de la place.
+1321|Oie couronnée
+1322|Coin ! J’ai été promue. Non, pas en dame. En oie.
+1323|Ne sors pas ta dame trop tôt. On la chassera, et tu perdras du temps.
+1324|Fille au cerf-volant
+1325|Mon cerf-volant fait ce qu’il veut. Mon fou, heureusement, non.
+1326|Un fou adore les longues diagonales vides. Alors ne mets pas tes pions sur son chemin.
+1327|Le moulin à vent
+1328|Meunière
+1329|Chaque matin, je fais la course avec le roi jusqu’à la boulangerie. Il marche toujours si lentement.
+1330|La finale est une course ? Compte d’abord les coups, et cours ensuite.
+1331|Épouvantail
+1332|Je suis immobile depuis trois ans. Aux échecs, on appelle ça mal jouer.
+1333|Dans l’ouverture, joue chaque pièce une fois, pas une pièce cinq fois.
+1334|La maison de la taupe
+1335|Taupe
+1336|Je ne vois presque rien, mais je sens un mat à trois tunnels d’ici.
+1337|Vérifie toujours que ton roi a une case de fuite. Un seul coup de pion peut suffire.
+1338|La cabane dans l’arbre
+1339|Écureuil facteur
+1340|Du courrier pour toi ! Je ne sais plus dans quel arbre je l’ai caché.
+1341|Une pièce sans protection ? C’est souvent la cible du prochain piège.
+1342|Petit centaure
+1343|Je suis à moitié cheval. Alors je saute, et puis je trébuche.
+1344|Au centre, un cavalier contrôle huit cases. Dans le coin, seulement deux.
+1345|L’arbre creux
+1346|Vieil arbre
+1347|Ne te presse pas. Mon premier coup m’a pris cent ans.
+1348|Demande-toi d’abord : que veut mon adversaire ? Et seulement après : qu’est-ce que je veux ?
+1349|Maman hérisson
+1350|Quatre enfants, et pas un seul qui reste assis. Comme les pions.
+1351|Des pions côte à côte se protègent. Un pion seul a besoin d’aide.
+1352|La grotte de cristal
+1353|Renard sage
+1354|Dans cette grotte, il faut sauter, pas marcher. Les cristaux sont plus chatouilleux qu’ils n’en ont l’air.
+1355|Ne compte pas les cases, compte les sauts. Après chaque saut, le cavalier est sur l’autre couleur.
+1356|Fille aux feuilles
+1357|Ma cape est faite de feuilles. En automne, j’ai froid.
+1358|Ne cache pas trop bien tes plans. Il faut encore que tu les retrouves toi-même.
+1359|L’auberge du Champignon
+1360|Monsieur Grenouille
+1361|Coâ ! Tu arrives pile à l’heure. Ma montre est arrêtée depuis mardi.
+1362|Il te reste beaucoup de temps ? Garde-le pour les coups difficiles, pas pour les faciles.
+1363|Crocodile au parapluie
+1364|Je ne mords pas. Je prends seulement des pièces, et très poliment.
+1365|Prendre n’est pas obligatoire. Demande-toi d’abord si ta pièce sera encore bien placée après.
+1366|Tortue
+1367|Je lis ce livre sur les échecs rapides depuis dix ans. J’en suis à la page quatre.
+1368|Lent et juste bat rapide et faux.
+1369|La forge du dragon
+1370|Forgeronne
+1371|Je forge des tours. Elles sont lourdes, mais elles vont toujours tout droit.
+1372|Deux tours sur la même colonne sont bien plus fortes ensemble que séparées.
+1373|Sonneur de cor
+1374|TUUUT ! Ça veut dire échec. TUUUT TUUUT veut dire pause.
+1375|Tous les échecs ne sont pas bons. Donne échec seulement si ça te rapporte quelque chose.
+1376|La salle du trésor
+1377|Bébé dragon
+1378|Je viens d’éclore. C’est déjà le milieu de partie ?
+1379|Sors d’abord tes pièces, mets ensuite ton roi à l’abri, et attaque seulement après.
+1380|Chèvre des montagnes
+1381|Mêêê. Je suis toujours tout en haut. Pas mes notes, hélas.
+1382|Une pièce sur une case forte d’où personne ne peut la chasser vaut de l’or.
+1383|Le temple des étoiles
+1384|Astronome
+1385|Hier soir, j’ai vu deux rois danser dans le ciel. Ils gardaient poliment leurs distances.
+1386|Quand les rois sont face à face, celui qui doit jouer doit s’écarter.
+1387|Roi grognon
+1388|Un pas. Toujours un seul pas. Et après, on me demande pourquoi je grogne.
+1389|En finale, le roi est une pièce forte. Amène-le au centre.
+1390|La grotte derrière la cascade
+1391|Grand-mère du marais
+1392|Ma lanterne brûle depuis ma première partie. Je réfléchis encore au coup douze.
+1393|Perdu ? Cherche le coup où tout a basculé. C’est là qu’on apprend le plus.
+1394|Garçon au filet à papillons
+1395|Je n’attrape pas de papillons. J’attrape de bonnes idées. Elles volettent aussi.
+1396|Tu as trouvé un bon coup ? Regarde un instant s’il n’y en a pas un meilleur.
+1397|La cave de glace
+1398|Chevalier de neige
+1399|Entre, mais ferme la porte. Les visites me font fondre.
+1400|Une tour va tout droit jusqu’à ce que quelque chose l’arrête. Sur la glace, elle ne peut pas s’arrêter plus tôt.
+1401|Yéti
+1402|Tout le monde dit que je n’existe pas. On dit la même chose de mon attaque.
+1403|Tu menaces quelque chose ? Bien. Deux choses à la fois ? Beaucoup mieux.
+1404|La salle des miroirs
+1405|Homme-miroir
+1406|Dans le miroir, je gagne toujours. Mon reflet n’est pas d’accord.
+1407|Un fou reste toute sa vie sur la même couleur. Regarde donc d’abord la couleur de ta cible.
+1408|Lapin blanc
+1409|En retard, en retard ! La dame attend son thé, et j’ai un roi sur le plateau.
+1410|Deux fous ensemble voient toutes les couleurs. N’en donne donc pas un comme ça.
+1411|Le théâtre
+1412|Chanteuse d’opéra
+1413|Je chante mes mats. Les voisins demandent si je pourrais perdre plus souvent.
+1414|La dame et le roi ensemble font mat. La dame seule fait souvent pat. Attention !
+1415|Comédien
+1416|J’ai fait semblant de perdre. J’ai si bien joué que j’ai vraiment perdu.
+1417|Ton adversaire joue un coup bizarre ? Ne le crois pas. Calcule.
+1418|La salle des horloges
+1419|Hibou mécanique
+1420|Hou-tic, hou-tac. Celui qui me remonte joue le premier.
+1421|Peu de temps ? Regarde toujours dans le même ordre : échecs, prises, menaces.
+1422|Chauve-souris majordome
+1423|Du thé ? Je sers la tête en bas. Tiens bien ta tasse.
+1424|Retourne l’échiquier dans ta tête. Que jouerais-tu si tu avais les noirs ?
+1425|Gargouille lectrice
+1426|Je suis sur ce toit depuis six cents ans. C’est mon premier livre avec des images.
+1427|Si tu connais par cœur les plus beaux mats, tu les verras aussi dans tes parties.
+1428|Dame fantôme
+1429|On m’a prise en 1612. Je suis encore fâchée.
+1430|Avant chaque coup, regarde où ta dame pourrait être attaquée.
+1431|Petit fantôme
+1432|Bouh ! Je t’ai fait peur ? Non ? Alors je m’entraîne encore un peu.
+1433|Une menace que tu vois ne fait plus peur. Alors cherche-la à temps.
+1434|Chat noir
+1435|Miaou. Je ne porte pas malheur. Tu as juste oublié de roquer.
+1436|Roque à temps. Ton roi est en sécurité et ta tour entre tout de suite en jeu.
+1437|Gardienne sombre
+1438|Personne ne passe. Sauf si tu demandes gentiment.
+1439|On peut se défendre de trois façons : partir, s’interposer ou prendre l’attaquant.
+1440|La course du pion
+1441|Le pion blanc arrive-t-il de l’autre côté, ou le roi le rattrape-t-il ? Aux blancs de jouer.
+1442|Glissade sur la glace
+1443|La tour glisse jusqu’à ce que quelque chose l’arrête. Amène-la sur la case verte.
+1444|Le rayon de lumière
+1445|Amène le fou sur la case verte en le moins de coups possible.
+1446|Le saut de cristal
+1447|Amène le cavalier sur la case verte. N’atterris jamais sur une case attaquée par les noirs.
+1448|Roi face au roi
+1449|Place ton roi juste en face de l’autre roi, avec exactement une case entre les deux.
+1450|Oui, il y arrive !
+1451|Non, trop tard !
+1452|Le pion y arrive. Le roi est hors du carré marqué et ne peut pas le rattraper.
+1453|Le roi le rattrape. Il est dans le carré marqué, du pion jusqu’à l’autre côté.
+1454|Exact ! Ça s’appelle l’opposition. Maintenant, l’autre roi doit s’écarter.
+1455|Presque. Cherche une case juste en face, avec exactement une case entre les rois.
+9999|Cyrano

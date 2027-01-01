@@ -1,4 +1,3 @@
-9999|Don Quijote
 0|Castillo Real
 1|Tablero, turnos, peón, rey y torre
 2|El Tablero Real está roto en diez fragmentos, repartidos por todo el reino. El primero cayó aquí cerca.
@@ -1314,3 +1313,143 @@
 1314|¡Trampa! Tu pieza protegía otra cosa, y ahora la pierdes.
 1315|¡Un bocado! Ganas material y no pasa nada malo.
 1316|Elige tu mundo
+1317|La posada del Manzano
+1318|Granjero de calabazas
+1319|Esta calabaza es tan grande que cuenta como torre.
+1320|Pon tus torres en una columna sin peones. Ahí tienen espacio.
+1321|Gansa con corona
+1322|¡Cuac! Me coronaron. No, no en dama. En gansa.
+1323|No saques la dama demasiado pronto. La perseguirán y perderás tiempo.
+1324|Niña de la cometa
+1325|Mi cometa hace lo que quiere. Mi alfil, por suerte, no.
+1326|A un alfil le encantan las diagonales largas y vacías. No pongas tus peones en su camino.
+1327|El molino de viento
+1328|Molinera
+1329|Cada mañana corro contra el rey hasta la panadería. Siempre va tan despacio.
+1330|¿El final es una carrera? Primero cuenta las jugadas, y después corre.
+1331|Espantapájaros
+1332|Llevo tres años sin moverme. En ajedrez eso se llama jugar mal.
+1333|En la apertura, mueve cada pieza una vez, no una pieza cinco veces.
+1334|La casa del topo
+1335|Topo
+1336|Casi no veo nada, pero huelo un jaque mate a tres túneles de distancia.
+1337|Mira siempre si tu rey tiene una casilla de escape. Puede bastar una jugada de peón.
+1338|La casa del árbol
+1339|Ardilla cartera
+1340|¡Correo para ti! Solo que ya no sé en qué árbol lo escondí.
+1341|¿Hay una pieza sin protección? Suele ser el blanco del próximo truco.
+1342|Pequeño centauro
+1343|Soy mitad caballo. Así que salto, y luego tropiezo.
+1344|Un caballo en el centro controla ocho casillas. En la esquina, solo dos.
+1345|El árbol hueco
+1346|Árbol viejo
+1347|No tengas prisa. Mi primera jugada me llevó cien años.
+1348|Primero piensa: ¿qué quiere mi rival? Y solo después: ¿qué quiero yo?
+1349|Mamá erizo
+1350|Cuatro hijos y ninguno se queda quieto. Igual que los peones.
+1351|Los peones juntos se protegen. Un peón solo necesita ayuda.
+1352|La cueva de cristal
+1353|Zorro sabio
+1354|En esta cueva hay que saltar, no caminar. Los cristales tienen más cosquillas de lo que parece.
+1355|No cuentes las casillas, cuenta los saltos. Tras cada salto, el caballo queda en el otro color.
+1356|Chica de las hojas
+1357|Mi capa es de hojas. En otoño paso frío.
+1358|No escondas demasiado bien tus planes. Tú también tienes que encontrarlos después.
+1359|La posada de la Seta
+1360|Don Rana
+1361|¡Croac! Llegas justo a tiempo. Mi reloj se paró el martes.
+1362|¿Te sobra tiempo? Úsalo en las jugadas difíciles, no en las fáciles.
+1363|Cocodrilo con paraguas
+1364|Yo no muerdo. Solo capturo piezas, y con mucha educación.
+1365|Capturar no es obligatorio. Primero pregúntate si tu pieza seguirá bien colocada.
+1366|Tortuga
+1367|Llevo diez años leyendo este libro sobre ajedrez rápido. Voy por la página cuatro.
+1368|Lento y bien gana a rápido y mal.
+1369|La fragua del dragón
+1370|Herrera
+1371|Yo forjo torres. Pesan mucho, pero siempre van recto.
+1372|Dos torres en la misma columna son mucho más fuertes juntas que separadas.
+1373|Tocador de cuerno
+1374|¡TUUU! Eso es jaque. TUUU TUUU es recreo.
+1375|No todos los jaques son buenos. Da jaque solo si ganas algo con él.
+1376|La cámara del tesoro
+1377|Cría de dragón
+1378|Acabo de salir del huevo. ¿Esto ya es el medio juego?
+1379|Primero saca tus piezas, luego pon a salvo tu rey, y solo entonces ataca.
+1380|Cabra montesa
+1381|Beee. Siempre estoy en lo más alto. Mis notas, no.
+1382|Una pieza en una casilla fuerte de la que nadie puede echarla vale oro.
+1383|El templo de las estrellas
+1384|Astrónoma
+1385|Anoche vi a dos reyes bailar en el cielo. Guardaban una distancia muy educada.
+1386|Cuando los reyes están frente a frente, al que le toca mover tiene que apartarse.
+1387|Rey gruñón
+1388|Un paso. Siempre un solo paso. Y luego preguntan por qué gruño.
+1389|En el final, el rey es una pieza fuerte. Llévalo al centro.
+1390|La cueva detrás de la cascada
+1391|Abuela del pantano
+1392|Mi farol arde desde mi primera partida. Todavía estoy pensando la jugada doce.
+1393|¿Has perdido? Busca la jugada en la que se torció todo. Ahí es donde más se aprende.
+1394|Niño de la red de mariposas
+1395|No cazo mariposas. Cazo buenas ideas. También revolotean.
+1396|¿Has encontrado una buena jugada? Mira un momento si hay otra mejor.
+1397|La bodega de hielo
+1398|Caballero de nieve
+1399|Entra, pero cierra la puerta. Las visitas me derriten.
+1400|Una torre va recto hasta que algo la detiene. En el hielo no puede parar antes.
+1401|Yeti
+1402|Todos dicen que no existo. Lo mismo dicen de mi ataque.
+1403|¿Amenazas algo? Bien. ¿Amenazas dos cosas a la vez? Mucho mejor.
+1404|El salón de los espejos
+1405|Hombre espejo
+1406|En el espejo siempre gano. Mi reflejo no está de acuerdo.
+1407|Un alfil se queda toda la vida en el mismo color. Mira primero de qué color es tu meta.
+1408|Conejo blanco
+1409|¡Tarde, tarde! La dama espera su té y llevo un rey en la bandeja.
+1410|Dos alfiles juntos ven todos los colores. Así que no regales uno sin más.
+1411|El teatro
+1412|Cantante de ópera
+1413|Yo canto mis jaques mate. Los vecinos preguntan si puedo perder más a menudo.
+1414|La dama y el rey juntos dan mate. La dama sola suele dejar ahogado. ¡Cuidado!
+1415|Actor
+1416|Fingí que perdía. Actué tan bien que perdí de verdad.
+1417|¿Tu rival hace una jugada rara? No te la creas. Calcúlala.
+1418|La sala de los relojes
+1419|Búho de cuerda
+1420|Uuh-tic, uuh-tac. Quien me da cuerda mueve primero.
+1421|¿Poco tiempo? Mira siempre en el mismo orden: jaques, capturas, amenazas.
+1422|Murciélago mayordomo
+1423|¿Té? Lo sirvo boca abajo. Sujeta bien la taza.
+1424|Dale la vuelta al tablero en tu cabeza. ¿Qué jugarías si llevaras las negras?
+1425|Gárgola lectora
+1426|Llevo seiscientos años en este tejado. Es mi primer libro con dibujos.
+1427|Si te sabes de memoria los mates más bonitos, también los verás en tus partidas.
+1428|Dama fantasma
+1429|Me capturaron en 1612. Todavía estoy enfadada.
+1430|Antes de cada jugada, mira dónde podrían atacar a tu dama.
+1431|Fantasmita
+1432|¡Buu! ¿Te he asustado? ¿No? Entonces practico un poco más.
+1433|Una amenaza que ves ya no da miedo. Así que búscala a tiempo.
+1434|Gato negro
+1435|Miau. No traigo mala suerte. Es que olvidaste enrocar.
+1436|Enroca a tiempo. Tu rey queda a salvo y tu torre entra enseguida en juego.
+1437|Guardiana oscura
+1438|Por aquí no pasa nadie. Salvo que lo pidas con amabilidad.
+1439|Hay tres formas de defenderse: irse, interponerse o capturar al atacante.
+1440|La carrera del peón
+1441|¿Llega el peón blanco al otro lado o lo alcanza el rey? Juegan las blancas.
+1442|Deslizarse por el hielo
+1443|La torre se desliza hasta que algo la detiene. Llévala a la casilla verde.
+1444|El rayo de luz
+1445|Lleva el alfil a la casilla verde en las menos jugadas posibles.
+1446|El salto de cristal
+1447|Lleva el caballo a la casilla verde. Nunca caigas en una casilla atacada por las negras.
+1448|Rey frente a rey
+1449|Pon tu rey justo enfrente del otro rey, con exactamente una casilla en medio.
+1450|¡Sí, llega!
+1451|¡No, demasiado tarde!
+1452|El peón llega. El rey está fuera del cuadrado marcado y no puede alcanzarlo.
+1453|El rey lo alcanza. Está dentro del cuadrado marcado, del peón al otro lado.
+1454|¡Exacto! Eso se llama oposición. Ahora el otro rey tiene que apartarse.
+1455|Casi. Busca una casilla justo enfrente, con exactamente una casilla entre los reyes.
+9999|Don Quijote
