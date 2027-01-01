@@ -266,4 +266,6 @@ body[data-decor=wolken] #rkDecor i{filter:none!important;transform:none!importan
 .va-dein{position:absolute;inset:0;animation:vadein 1.1s ease-in-out infinite alternate;transform-origin:50% 80%}@keyframes vadein{from{transform:rotate(-2deg) translateY(-2%)}to{transform:rotate(2deg) translateY(3%)}}
 .va-dein img{position:absolute;inset:0;width:100%;height:100%}.va-dein img.va-held{inset:auto auto 42% 27%;width:auto;height:112%}.va-dein img.va-man{inset:auto auto 52% 53%;width:auto;height:138%}
 .rk-vaart.terug .va-boot{animation-name:vaterug}@keyframes vaterug{from{transform:translate(14%,-46%) scale(.56)}to{transform:translate(-120%,70%) scale(1.15)}}.rk-vaart.terug .va-dein{scale:-1 1}
+/* Onderweg is de wagen kleiner, zodat hij geen naambordjes verstopt. */
+.rk-pion.reist{width:clamp(92px,6.9%,128px)}
 .rk-lijf{--gr:1.5;letter-spacing:0}
