@@ -1469,3 +1469,4 @@
 1468|The bell song
 1469|Watch and listen as the piece moves. Then tap the same squares in the same order.
 1470|Listen again
+1471|Check, but not mate yet. The marked squares show the way out.

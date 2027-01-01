@@ -192,7 +192,7 @@ const series={
  eind:['Every step counts','Four endgames, each with only one good move.',[
   ['8/8/4k3/8/3K4/8/4P3/8 w - - 0 1',['d4e4'],'Look for the opposition.','On e4 you directly face the black king on e6. He has to give way.'],
   ['8/8/8/8/5k2/8/3KP3/8 w - - 0 1',['d2d3'],'Forget your pawn for a moment. Which king move holds back the black king?','Your king is in front of the pawn and the black king can\'t get through.'],
-  ['8/8/8/3k4/8/2K5/3P4/8 w - - 0 1',['c3d3'],'Again only one good move. The pawn mustn\'t run yet.','On d3 you take the opposition against the king on d5.'],
+  ['8/8/8/3k4/8/2K5/3P4/8 w - - 0 1',['c3d3'],'Again only one good move. The pawn mustn’t run yet.','On d3 you take the opposition against the king on d5.'],
   ['7K/8/k1P5/7p/8/8/8/8 w - - 0 1',['h8g7'],'A miracle by Réti from 1921. Your pawn seems lost and theirs unstoppable. Yet it\'s a draw!','Your king walks diagonally and approaches both pawns at once. He always reaches one of the two goals.']]]
 };
 for(const x of lessons)if(series[x.id])x.items.push({kind:'series',rounds:series[x.id][2].length,title:series[x.id][0],prompt:series[x.id][1],list:series[x.id][2]});

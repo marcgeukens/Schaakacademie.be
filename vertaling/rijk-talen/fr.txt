@@ -1467,4 +1467,5 @@
 1468|La mélodie des cloches
 1469|Regarde et écoute la pièce se déplacer. Touche ensuite les mêmes cases, dans le même ordre.
 1470|Réécouter
+1471|Échec, mais pas encore mat. Les cases marquées montrent la sortie.
 9999|Cyrano

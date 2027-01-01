@@ -344,9 +344,11 @@ function opdracht(s,id,kopje,v,klaarF){
  let woordGoed='',schuld=null;const een_=()=>woordGoed||=een(T.goed),een2=()=>D.moed[Math.abs([...id].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7))%D.moed.length],volg=s.k==='kies'?[...s.c.keys()].sort(()=>Math.random()-.5):[];
  const mogelijk=()=>{const l=legal(p);if(s.k!=='pad')return l;return l.filter(m=>type(p.b[m.f])!=='K')};
  const mis=()=>{K.speel('fout');if(RACE)RACE.extra+=7;fout++;kies=null;uit=een(T.fout);if(fout===1&&s.puzzel&&!hulp&&!S.mist.some(y=>y.th===s.puzzel.th&&y.i===s.puzzel.i)){schuld=s.puzzel;S.mist.push(schuld);S.mist=S.mist.slice(-40);bewaar()}teken();if(!stil())el.querySelector('.pz-bord')?.animate([{transform:'none'},{transform:'translateX(-7px)'},{transform:'translateX(7px)'},{transform:'none'}],{duration:240})};
+ /* Schaak, maar geen mat: de zet wordt even getoond, met de velden waarlangs de ander ontsnapt. Enkel als het echte antwoord wel mat geeft. */
+ const bijna=m=>{if(RACE||s.k!=='zet'||deel2)return false;const q=play(p,m),l=inCheck(q)?legal(q):[],mat=legal(p).some(x=>{if(!s.a.includes(code(x)))return false;const y=play(p,x);return inCheck(y)&&!legal(y).length});if(!l.length||!mat)return false;const oud=p,ol=laatst;mis();wacht=true;p=q;laatst=[m.f,m.t];tip=[...new Set(l.map(x=>x.t))];uit=T.sk_weg;teken(m);na(()=>{p=oud;laatst=ol;tip=[];wacht=false;teken()},stil()?2600:2300);return true};
  const raak=m=>{if(af)return;eind=p;setTimeout(()=>K.speel('goed'),m?170:0);af=true;kies=null;tip=[];opgelost(s.s,id,!fout&&!hulp);teken(m);if(s.k==='zet'&&laatst.length)magie(p,laatst[1],kant);el.querySelector('#oV')?.focus({preventScroll:true})};
  const zet=m=>{
-  if(s.k==='zet'){if(wacht)return;if(!(deel2?deel2.goed.some(g=>code(g)===code(m)):s.a.includes(code(m))))return mis();slag=p.b[m.t]||m.ep?1:0;p=play(p,m);if(inCheck(p))slag=2;laatst=[m.f,m.t];
+  if(s.k==='zet'){if(wacht)return;if(!(deel2?deel2.goed.some(g=>code(g)===code(m)):s.a.includes(code(m))))return bijna(m)||mis();slag=p.b[m.t]||m.ep?1:0;p=play(p,m);if(inCheck(p))slag=2;laatst=[m.f,m.t];
    const v=deel2?null:vervolg(p);if(deel2){deel2=null;if(s.r)wijs=s.r.length;return raak(m)}if(!v)return raak(m);
    wacht=true;kies=null;tip=[];uit=woordGoed||een(T.goed);teken(m);if(inCheck(p))magie(p,m.t,kant);return na(()=>{slag=p.b[v.a.t]?1:0;p=play(p,v.a);laatst=[v.a.f,v.a.t];deel2=v;wacht=false;teken(v.a)},950)}
   slag=p.b[m.t]?1:0;p={...play(p,m),c:'w',ep:-1};zetten++;laatst=[m.f,m.t];kies=m.t;tip=[];if(doelen.includes(m.t)&&!gedaan.includes(m.t))gedaan.push(m.t);if(gedaan.length===doelen.length)return raak(m);

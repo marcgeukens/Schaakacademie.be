@@ -1467,4 +1467,5 @@
 1468|La melodía de las campanas
 1469|Mira y escucha cómo se mueve la pieza. Después toca las mismas casillas en el mismo orden.
 1470|Escuchar otra vez
+1471|Jaque, pero todavía no es mate. Las casillas marcadas muestran la salida.
 9999|Pedro Urdemales

@@ -1467,4 +1467,5 @@
 1468|Çanların ezgisi
 1469|Taşın nasıl ilerlediğini izle ve dinle. Sonra aynı karelere aynı sırayla dokun.
 1470|Bir daha dinle
+1471|Şah, ama henüz mat değil. İşaretli kareler kaçış yolunu gösteriyor.
 9999|Nasreddin Hoca
