@@ -285,3 +285,5 @@ body[data-decor=wolken] #rkDecor i{filter:none!important;transform:none!importan
 @media(min-width:821px){.rf-groot{bottom:calc(7vh + 12px)}}
 /* Op een groot scherm is de wereldkeuze één klein knopje in de balk, naast het logo; de kaart blijft vrij. */
 .rk-top .rk-werelden{margin-inline:14px auto;margin-block:0;padding:0;border:0;background:none}body:not([data-scherm=kaart]) .rk-top .rk-werelden{display:none}.rk-top .rk-werelden :is(small,.nu){display:none}.rk-top .rk-werelden a{flex-direction:row;gap:8px;min-width:0;padding:3px 14px 3px 4px;border:1px solid #c8973f66;border-radius:22px}.rk-top .rk-werelden a::after{content:"⇄";font-size:15px;color:#ffd98d}.rk-top .rk-werelden a:is(:hover,:focus-visible){background:#ffffff14;border-color:#ffd98d}.rk-top .rk-werelden img{width:32px;height:32px;border-width:1px;transform:none!important}.rk-top .rk-werelden b{font-size:14px}
+/* De reiziger staat met beide voeten op de weg. */
+.rk-pion:not(.reist){transform:translate(-50%,-97%);z-index:2}.rk-pion:not(.reist) .rk-staat{height:86%}.rk-pion:not(.reist) .rk-staat.kop{height:72%}.rk-pion:not(.reist)::after{left:37%;right:37%;height:9%;bottom:-2%}
