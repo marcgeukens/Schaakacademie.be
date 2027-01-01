@@ -1,5 +1,5 @@
 /* Bewoners die enkel in één taal voorkomen, elk met een eigen praatje. Volgorde = gebied: kasteel, pionnenland, torenfort, loperstempel, damenrijk, vallei, moeras, drakenberg.
-   Het eerste veld is het beeld in assets/rijk/bew. PLEK is de tegel waar deze gast in elk gebied staat. */
+   Het eerste veld is het beeld in assets/rijk/fig. PLEK is de tegel waar deze gast in elk gebied staat. */
 export const EIGENPLEK={'castle-throne':[17,5],pawnlands:[0,6],rookfort:[5,10],'bishop-temple':[13,5],'queens-court':[5,11],'kings-valley':[10,12],marsh:[9,2],'dragon-mountain':[8,12]};
 /* In Chess Mahal krijgen enkele gewone bewoners een Indiase gedaante. */
 /* In de Indiase troonzaal staat de gast op een andere tegel. */
