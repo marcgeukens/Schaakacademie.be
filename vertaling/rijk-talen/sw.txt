@@ -1490,4 +1490,5 @@
 1491|Dhahabu yako
 1492|Anacheka hadi mlima unatetemeka. “Umeshinda kwa haki. Baki na dhahabu yako!”
 1493|Lo, imepita! Inasimama kwenye kijani tu kama kuna kitu nyuma yake. Jaribu kuja kutoka upande mwingine.
+1494|Askofu hubaki kwenye rangi yake daima.
 9999|Abunuwasi

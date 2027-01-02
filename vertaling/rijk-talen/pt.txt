@@ -1490,4 +1490,5 @@
 1491|Seu saque
 1492|Ela ri tanto que a montanha treme. “Vitória justa. Fique com o seu ouro!”
 1493|Opa, passou! Ela só para na verde se houver algo logo atrás. Tente chegar por outro lado.
+1494|Um bispo fica sempre na sua cor.
 9999|Pedro Malasartes

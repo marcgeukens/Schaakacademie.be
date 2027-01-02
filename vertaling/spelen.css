@@ -14,3 +14,5 @@
 .sp-bord button{position:relative}.sp-r,.sp-f{position:absolute;font:700 clamp(10px,1.7vmin,14px)/1 system-ui,sans-serif;color:#5b3a1c;pointer-events:none}.sp-bord .d .sp-r,.sp-bord .d .sp-f{color:#f6e6c8}.sp-r{left:4px;top:4px}.sp-f{right:4px;bottom:3px}
 .sp-memo .voor{border-width:3px}.sp-memo img.maat{object-fit:contain;padding:6% 6% 16%;box-sizing:border-box}.sp-memo small{padding:3px;font-size:clamp(11px,1.9svh,15px);font-weight:700}.sp-memo .paar{opacity:.8}
 .sp-memo small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media(max-width:620px){.sp-memo small{font-size:10px;padding:2px 1px}}
+
+.sp-ruiters[hidden]{display:none!important}

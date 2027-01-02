@@ -1492,3 +1492,4 @@
 1491|Your loot
 1492|She laughs so hard the mountain shakes. “Fair and square. Keep your gold!”
 1493|Whoops, too far! It only stops on green if something is right behind it. Try coming from another side.
+1494|A bishop always stays on its own colour.

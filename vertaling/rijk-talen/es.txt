@@ -1490,4 +1490,5 @@
 1491|Tu botín
 1492|Se ríe tan fuerte que tiembla la montaña. «Has ganado limpiamente. ¡Quédate con tu oro!»
 1493|¡Uy, te has pasado! Solo se para en la verde si justo detrás hay algo. Prueba a llegar por otro lado.
+1494|Un alfil siempre se queda en su color.
 9999|Don Quijote

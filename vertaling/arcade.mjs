@@ -51,8 +51,8 @@ function toren(c,x,y,b,h,boven,kind){
 /* ---- gemeenschappelijke lus ---- */
 function lus(stap,teken){let vorig=0,id=0,aan=true;const f=n=>{if(!aan)return;const d=Math.min(.033,(n-vorig)/1000||0);vorig=n;if(!document.hidden)stap(d);teken();id=requestAnimationFrame(f)};id=requestAnimationFrame(f);return ()=>{aan=false;cancelAnimationFrame(id)}}
 /* ================= HET VLIEGENDE PAARD ================= */
-function vlieg({houder,kind,mild=kind,T,ruiter,score,klaar}){
- const G=1500,FL=-445,dk=maakDoek(houder,{}),{cv,c}=dk,dl=deeltjes(),paard=laadStuk('N',0),dame=laadStuk('Q',0),pion=laadStuk('P',0),gz=laadFoto(ruiter);
+function vlieg({houder,kind,mild=kind,T,score,klaar}){
+ const G=1500,FL=-445,dk=maakDoek(houder,{}),{cv,c}=dk,dl=deeltjes(),paard=laadStuk('N',0),dame=laadStuk('Q',0),pion=laadStuk('P',0);
  let st='wacht',y=270,vy=0,x=0,t=0,p=0,pionnen=0,super_=0,levens=mild?3:1,knip=0,vl=0,schok=0,T_=[],P_=[],volg=0,dood=0;
  const gat=()=>mild?klem(265-p*1.4,190,265):klem(222-p*1.5,152,222),snel=()=>(mild?klem(150+p*1.6,150,225):klem(185+p*2,185,290))*(super_>0?1.55:1),px=()=>Math.min(dk.W*.28,210);
  const fladder=()=>{if(st==='wacht')st='speel';if(st!=='speel')return;vy=FL;vl=1;geluid.flap()};
@@ -74,7 +74,7 @@ function vlieg({houder,kind,mild=kind,T,ruiter,score,klaar}){
  const ruiterTeken=(X,Y,h)=>{c.save();c.translate(X,Y);c.rotate(h);const v=Math.sin(t*(st==='speel'?16:9))*.55-vl*.6;
   if(super_>0){c.globalAlpha=.35+.15*Math.sin(t*20);c.fillStyle='#ffd76a';c.beginPath();c.arc(0,0,48,0,TAU);c.fill();c.globalAlpha=1}
   const vleugel=(k,al)=>{c.save();c.translate(-8,2);c.rotate(v*k-.25);c.globalAlpha=al;c.fillStyle='#fffaf0';c.strokeStyle='#4a3726';c.lineWidth=2;c.beginPath();c.moveTo(4,4);c.bezierCurveTo(-8,-26,-34,-34,-50,-28);c.quadraticCurveTo(-42,-18,-46,-12);c.quadraticCurveTo(-34,-10,-36,-2);c.quadraticCurveTo(-24,0,-24,8);c.quadraticCurveTo(-10,10,4,4);c.closePath();c.fill();c.stroke();c.restore()};
-  vleugel(-.7,.75);beeld(c,super_>0?dame:paard,0,0,66,0,super_>0?1:-1);if(kind||super_<=0)rond(c,gz,-9,-27,17,'#efbd59');vleugel(1,1);c.restore()};
+  vleugel(-.7,.75);beeld(c,super_>0?dame:paard,0,0,66,0,super_>0?1:-1);vleugel(1,1);c.restore()};
  const teken=()=>{const W=dk.W;dk.wis();c.save();if(schok>0)c.translate(rnd(-7,7)*schok*2.5,rnd(-7,7)*schok*2.5);decor(c,W,x,t,kind,Math.floor(p/12));
   for(const o of T_){if(o.kapot)continue;toren(c,o.x,-20,o.b,o.m-o.g/2+20,true,kind);toren(c,o.x,o.m+o.g/2,o.b,540-o.m-o.g/2,false,kind)}
   for(const q of P_){const f=Math.sin(t*4+q.x*.02)*5;c.fillStyle='#ffd76a55';c.beginPath();c.arc(q.x,q.y+f,22,0,TAU);c.fill();beeld(c,pion,q.x,q.y+f,40)}
