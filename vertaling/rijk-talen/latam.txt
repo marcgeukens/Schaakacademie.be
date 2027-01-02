@@ -1489,4 +1489,5 @@
 1490|Mamá juega con el rey negro. ¡Dale jaque mate!
 1491|Tu botín
 1492|Se ríe tan fuerte que tiembla la montaña. “Ganaste limpiamente. ¡Quédate con tu oro!”
+1493|¡Uy, te pasaste! Solo se detiene en la verde si justo detrás hay algo. Prueba llegando por otro lado.
 9999|Pedro Urdemales

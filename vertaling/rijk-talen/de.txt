@@ -1489,4 +1489,5 @@
 1490|Mama spielt den schwarzen König. Setz sie matt!
 1491|Deine Beute
 1492|Sie lacht so laut, dass der Berg bebt. „Ehrlich gewonnen. Behalte dein Gold!“
+1493|Hoppla, zu weit! Er hält auf Grün nur, wenn direkt dahinter etwas steht. Komm mal von einer anderen Seite.
 9999|Der Baron

@@ -1489,4 +1489,5 @@
 1490|A mamãe joga com o rei preto. Dê xeque-mate nela!
 1491|Seu saque
 1492|Ela ri tanto que a montanha treme. “Vitória justa. Fique com o seu ouro!”
+1493|Opa, passou! Ela só para na verde se houver algo logo atrás. Tente chegar por outro lado.
 9999|Pedro Malasartes

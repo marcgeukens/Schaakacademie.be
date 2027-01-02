@@ -1489,4 +1489,5 @@
 1490|Annem siyah şahla oynuyor. Onu mat et!
 1491|Ganimetin
 1492|Öyle çok gülüyor ki dağ titriyor. “Hakkıyla kazandın. Altının sende kalsın!”
+1493|Eyvah, fazla kaydı! Yeşilde ancak hemen arkasında bir şey varsa durur. Başka bir yönden gelmeyi dene.
 9999|Nasreddin Hoca

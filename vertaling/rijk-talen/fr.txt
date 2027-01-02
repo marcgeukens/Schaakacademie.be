@@ -1489,4 +1489,5 @@
 1490|Maman joue le roi noir. Mets-la mat !
 1491|Ton butin
 1492|Elle rit si fort que la montagne tremble. « Bien gagné. Garde ton or ! »
+1493|Oups, trop loin ! Elle ne s’arrête sur le vert que si quelque chose la bloque juste derrière. Essaie d’un autre côté.
 9999|Cyrano
