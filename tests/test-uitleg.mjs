@@ -12,3 +12,6 @@ for(const l of ['en','in','es','latam','fr','zh','yue','hi','ta','bn','mr','te',
 console.log('uitleg klopt',n);
 /* Een deur met een slot hangt altijd vast aan iemand die echt een spel heeft, anders gaat ze nooit open. */
 for(const f of ['rijk.html','en/realm.html','in/realm.html','hi/realm.html','es/realm.html']){const D=JSON.parse(fs.readFileSync(new URL('../'+f,import.meta.url),'utf8').match(/id="rk-data">(.*?)<\/script>/s)[1]);for(const [k,l] of Object.entries(D.level))for(const d of l.deur||[])if(d.slot!==undefined)assert(l.w[d.slot]?.spel,f+' '+k+': deur naar '+d.naar+' gaat nooit open')}
+
+/* De opdrachten in het avontuur: elk antwoord is een geldige zet, geen pat, en een matopdracht is ook echt mat (en een gewone opdracht niet stiekem). */
+{const D=JSON.parse(fs.readFileSync(new URL('../rijk.html',import.meta.url),'utf8').match(/id="rk-data">(.*?)<\/script>/s)[1]);let m=0;const w=o=>{if(!o||typeof o!=='object')return;if(o.k==='zet'&&typeof o.f==='string'&&Array.isArray(o.a)){const s=R.parse(o.f);for(const c of o.a){const z=vind(s,c);assert(z,o.f+' '+c);const n=R.play(s,z);assert(R.legal(n).length||R.inCheck(n),'pat '+o.f);assert.equal(mat(n),/mat/i.test(o.p),o.p+' '+o.f+' '+c);m++}}for(const k in o)w(o[k])};w(D);assert(m>20);console.log('avontuur klopt',m)}

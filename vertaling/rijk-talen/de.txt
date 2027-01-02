@@ -223,7 +223,7 @@
 222|König und Dame stehen auf derselben Linie.
 223|Wenn du vorn liegst, ist Tauschen dein Freund. Je weniger Figuren, desto größer wird dein Vorsprung.
 224|Tausch die Damen.
-225|Nach dem Tausch hast du einen Turm und Schwarz nichts. Hier entscheidet es sogar sofort: Schwarz kann die Grundreihe nicht mehr decken.
+225|Nach dem Tausch hast du einen Turm und Schwarz nichts.
 226|Deine Dame und die schwarze stehen sich gegenüber.
 227|Ich verrate dir nicht mehr, wonach du suchen sollst. Der Drache tut das auch nicht.
 228|Die Säulen auf diesem Pfad verwandeln dich. Frag nicht wie. Frag wann.

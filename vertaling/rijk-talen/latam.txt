@@ -223,7 +223,7 @@
 222|El rey y la dama están en la misma columna.
 223|Cuando vas ganando, los cambios son tus amigos. Cuantas menos piezas, más pesa tu ventaja.
 224|Cambia las damas.
-225|Tras el cambio tú tienes una torre y las negras nada. Aquí incluso decide enseguida: ya no pueden defender la última fila.
+225|Tras el cambio tú tienes una torre y las negras nada.
 226|Tu dama y la de las negras están frente a frente.
 227|Ya no te digo qué buscar. El dragón tampoco lo hace.
 228|Las columnas de este camino te transforman. No preguntes cómo. Pregunta cuándo.

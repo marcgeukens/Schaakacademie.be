@@ -224,7 +224,7 @@
 222|The king and the queen are on the same file.
 223|When you’re ahead, trades are your friend. The fewer pieces, the bigger your lead becomes.
 224|Trade the queens.
-225|After the trade you have a rook and Black has nothing. Here it even decides at once: Black can’t defend the back rank any more.
+225|After the trade you have a rook and Black has nothing.
 226|Your queen and Black’s queen are facing each other.
 227|I won’t tell you what to look for any more. Neither does the dragon.
 228|The pillars on this path transform you. Don’t ask how. Ask when.

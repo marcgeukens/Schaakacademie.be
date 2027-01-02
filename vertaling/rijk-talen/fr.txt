@@ -223,7 +223,7 @@
 222|Le roi et la dame sont sur la même colonne.
 223|Quand tu as l’avantage, les échanges sont tes amis. Moins il y a de pièces, plus ton avance pèse.
 224|Échange les dames.
-225|Après l’échange, tu as une tour et les Noirs n’ont rien. Ici, c’est même décisif tout de suite : ils ne peuvent plus défendre la dernière rangée.
+225|Après l’échange, tu as une tour et les Noirs n’ont rien.
 226|Ta dame et celle des Noirs sont face à face.
 227|Je ne te dis plus quoi chercher. Le dragon non plus.
 228|Les colonnes de ce chemin te transforment. Ne demande pas comment. Demande quand.

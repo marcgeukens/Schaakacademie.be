@@ -223,7 +223,7 @@
 222|Şahla vezir aynı sütunda.
 223|Öndeysen değişim dostundur. Taş azaldıkça üstünlüğün büyür.
 224|Vezirleri değiş.
-225|Değişimden sonra senin bir kalen var, siyahın hiçbir şeyi yok. Burada iş hemen bitiyor bile: siyah son yatayı artık koruyamaz.
+225|Değişimden sonra senin bir kalen var, siyahın hiçbir şeyi yok.
 226|Senin vezirinle siyahınki karşı karşıya.
 227|Neyi arayacağını artık söylemiyorum. Ejderha da söylemez.
 228|Bu yoldaki sütunlar seni başka bir taşa çevirir. Nasıl diye sorma. Ne zaman diye sor.

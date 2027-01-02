@@ -223,7 +223,7 @@
 222|O rei e a dama estão na mesma coluna.
 223|Quando você está na frente, trocar é bom negócio. Quanto menos peças, maior fica a sua vantagem.
 224|Troque as damas.
-225|Depois da troca, você tem uma torre e as pretas não têm nada. Aqui isso até decide na hora: elas não conseguem mais defender a última fileira.
+225|Depois da troca, você tem uma torre e as pretas não têm nada.
 226|A sua dama e a das pretas estão frente a frente.
 227|Não digo mais o que procurar. O dragão também não diz.
 228|As colunas deste caminho transformam você. Não pergunte como. Pergunte quando.
