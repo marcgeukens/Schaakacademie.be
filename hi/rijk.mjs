@@ -1,6 +1,6 @@
 /* Het rijk van Chesselot: een schaakavontuur zonder account. Verhaal en opdrachten staan in rijk-inhoud.mjs; hier staat enkel hoe ze gespeeld worden.
    Alles blijft op het toestel (localStorage 'realm-progress-v1'). Onderdelen: voortgang, bord, verhaal, opdrachten, duel, kaart, kasteel, kroniek, relikwieën, dossier. */
-import {maakSleep} from './sleep.mjs?v=4e34cacb';import * as LB from './rijk-bord.mjs?v=2bffa4fb';import {maakKlank} from './rijk-klank.mjs';import {film,gebiedfilm} from './rijk-film.mjs';import {gevecht,vooraf,toont,wisselToont,opnieuw as nieuweGevechten,bezig as gevechtKlaar} from './rijk-gevecht.mjs';import {maakZaak} from './rijk-zaak.mjs';import {trapspel} from './rijk-trapspel.mjs';import {keuken} from './rijk-keuken.mjs';import {schat} from './rijk-schat.mjs';import {spelletje,SOORTEN} from './rijk-spelletjes.mjs';
+import {maakSleep} from './sleep.mjs?v=4e34cacb';import * as LB from './rijk-bord.mjs?v=2bffa4fb';import {maakKlank} from './rijk-klank.mjs';import {film,gebiedfilm} from './rijk-film.mjs';import {gevecht,vooraf,toont,wisselToont,opnieuw as nieuweGevechten,bezig as gevechtKlaar} from './rijk-gevecht.mjs';import {maakZaak} from './rijk-zaak.mjs';import {trapspel} from './rijk-trapspel.mjs';import {keuken} from './rijk-keuken.mjs';import {schat} from './rijk-schat.mjs';import {land} from './rijk-land.mjs';import {spelletje,SOORTEN} from './rijk-spelletjes.mjs';
 const FILES='abcdefgh', W='w', B='b';
 const opp=c=>c==='w'?'b':'w', color=p=>p&&(/[A-Z]/.test(p)?'w':'b'), type=p=>p?.toUpperCase(), xy=i=>[i%8,Math.floor(i/8)], at=(x,y)=>x>=0&&x<8&&y>=0&&y<8?y*8+x:-1, sq=i=>FILES[i%8]+(8-Math.floor(i/8)), idx=s=>at(FILES.indexOf(s[0]),8-Number(s[1]));
 const knight=[[1,2],[2,1],[-1,2],[-2,1],[1,-2],[2,-1],[-1,-2],[-2,-1]],diag=[[1,1],[1,-1],[-1,1],[-1,-1]],orth=[[1,0],[-1,0],[0,1],[0,-1]],king=[...orth,...diag];
@@ -113,7 +113,7 @@ function decor(b){if(b===achter)return;achter=b;document.body.dataset.decor=b;co
 const feest=()=>{K.speel('win');if(stil())return;const d=document.createElement('div');d.className='rk-feest';d.setAttribute('aria-hidden','true');for(let i=0;i<60;i++){const c=document.createElement('i');c.style.cssText='left:'+Math.random()*100+'%;background:'+een(['#efbd59','#fff3d0','#7fb2ff','#c8332e','#8be0ab'])+';animation-delay:'+Math.random()*.7+'s;animation-duration:'+(1.8+Math.random()*1.4)+'s';d.append(c)}document.body.append(d);setTimeout(()=>d.remove(),4200)};
 /* Op een telefoon past elke opdracht zonder scrollen: wat te hoog is, gaat van het bord af (nooit kleiner dan 230 px). */
 /* Binnen één spel staat het bord vast: zelfde plaats, zelfde maat. Komt er tekst bij, dan maakt de tekst zich kleiner, niet het bord. */
-let vast={};const passen=()=>{const q=el.querySelector('.rk-spel');if(!q)return;const w=q.querySelector('.rk-praat .rk-woord'),kd=q.querySelector('.rk-kader');
+let vast={};const passen=()=>{const q=el.querySelector('.rk-spel');if(!q||q.classList.contains('sp-land'))return;const w=q.querySelector('.rk-praat .rk-woord'),kd=q.querySelector('.rk-kader');
  q.classList.remove('pk1','pk2','pk3','kk1','kk2','kk3');if(w)w.style.minHeight='';if(kd)kd.style.maxHeight='';const bk=q.querySelector('.rk-bord');if(bk)bk.style.marginTop='';
  const b=q.querySelector('.rk-bord .pz-bord');if(!b||innerWidth>820||innerWidth>innerHeight)return pasMaat(q);
  const maat=()=>b.getBoundingClientRect(),hoog=()=>maat().top+scrollY,over=()=>document.documentElement.scrollHeight-document.documentElement.clientHeight;
@@ -680,7 +680,7 @@ function raceEinde(w){const {n,id,f,klok}=RACE;clearInterval(klok);RACE=null;wis
 /* ---- Vriendenboek en dierenvrienden ---- */
 /* Elke bewoner heeft een eigen uitdaging: een puzzel op jouw niveau, of een van de schaakspelletjes van de site. Wie je verslaat, krijgt een ster in het vriendenboek. */
 /* Elk spel komt precies één keer voor, met hoogstens één arcadespel per plek; de anderen hebben een puzzel, een klus of gewoon een praatje. Zie spel in rijk-levels.mjs. */
-T.stuk=D.stuk;T.india=!!D.coach?.includes?.('mahal');const SPELWIE={};for(const k of [...SOORTEN,'keuken','wortel','schat'])D.spel.n[k]=T['pn_'+k];for(const k of Object.values(D.level))for(const w of k.w)if(w.spel)SPELWIE[w.f]=w.spel;
+T.stuk=D.stuk;T.india=!!D.coach?.includes?.('mahal');const SPELWIE={};for(const k of [...SOORTEN,'keuken','wortel','schat','land'])D.spel.n[k]=T['pn_'+k];for(const k of Object.values(D.level))for(const w of k.w)if(w.spel)SPELWIE[w.f]=w.spel;
 const spelWin=f=>{const nieuw=!S.spel.includes(f);if(nieuw){S.spel.push(f);zakPlus();if(!S.ken.includes(f))S.ken.push(f);bewaar()}return nieuw};
 function spelVenster(k,w){
  const o=document.createElement('div'),vorig=document.activeElement;let gewonnen=0;o.className='rk-spelvenster';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label',D.spel.n[k]);
@@ -689,8 +689,8 @@ function spelVenster(k,w){
  addEventListener('message',hoor);addEventListener('hashchange',weg);addEventListener('keydown',toets);o.querySelector('.rk-terug').onclick=weg;K.sfeer('');document.body.append(o);o.querySelector('iframe').onload=e=>e.target.contentWindow.focus();
 }
 function proef(id,i){
- const w=D.level[id]?.w[+i],k=w&&SPELWIE[w.f],kk=/^(keuken|wortel)$/.test(k);if(!kk&&k!=='schat'&&!SOORTEN.includes(k))return ga(geb(id)?'wereld/'+id:'kaart');decor(k==='keuken'||geb(id).kamer?'veld/'+id:geb(id).bg);const r=ronde;
- (k==='schat'?schat:kk?keuken:spelletje)({soort:k,draak:D.deel+'assets/rijk/draak-',vecht:(fen,zin,af)=>speelUit(parse(fen),'w','#'+w.f,()=>af(false),{kop:'🐉 '+T.pn_schat+' · 3/3',zin,af,onder:(s,e)=>'<div class="sc-draak sc-onder p'+(e?.u==='w'?4:inCheck(s)?3:1)+'" aria-hidden="true"><img src="'+D.deel+'assets/rijk/draak-'+(e?.u==='w'?4:inCheck(s)&&s.c==='b'?3:1)+'.webp" alt=""></div>'}),man:mannetje,R:{parse,play,legal,inCheck,attacks,attacked,color,type,sq},el,T,K,esc,bord,KN,stuk,glij,niveau:S.niveau??1,ver:Math.max(0,G.findIndex(g=>g.id===(geb(id).kamer||id))),wie:D.deel+'assets/rijk/fig/'+fb(w.f)+'.webp',naam:w.n,klaar:()=>{if(spelWin(w.f))feest();else K.speel('win')},terug:'wereld/'+id,meter,sterren,stil,leeft:()=>r===ronde});
+ const w=D.level[id]?.w[+i],k=w&&SPELWIE[w.f],kk=/^(keuken|wortel)$/.test(k);if(!kk&&k!=='schat'&&k!=='land'&&!SOORTEN.includes(k))return ga(geb(id)?'wereld/'+id:'kaart');decor(k==='keuken'||geb(id).kamer?'veld/'+id:geb(id).bg);const r=ronde;
+ (k==='schat'?schat:k==='land'?land:kk?keuken:spelletje)({soort:k,draak:D.deel+'assets/rijk/draak-',vecht:(fen,zin,af)=>speelUit(parse(fen),'w','#'+w.f,()=>af(false),{kop:'🐉 '+T.pn_schat+' · 3/3',zin,af,onder:(s,e)=>'<div class="sc-draak sc-onder p'+(e?.u==='w'?4:inCheck(s)?3:1)+'" aria-hidden="true"><img src="'+D.deel+'assets/rijk/draak-'+(e?.u==='w'?4:inCheck(s)&&s.c==='b'?3:1)+'.webp" alt=""></div>'}),man:mannetje,R:{parse,play,legal,inCheck,attacks,attacked,color,type,sq},el,T,K,esc,bord,KN,stuk,glij,niveau:S.niveau??1,ver:Math.max(0,G.findIndex(g=>g.id===(geb(id).kamer||id))),wie:D.deel+'assets/rijk/fig/'+fb(w.f)+'.webp',naam:w.n,klaar:()=>{if(spelWin(w.f))feest();else K.speel('win')},terug:'wereld/'+id,meter,sterren,stil,leeft:()=>r===ronde});
 }
 /* Een vergeten schaakbord: een stelling op maat van het gebied. De eerste keer zit er iets in het laatje. */
 async function vondst(id,i){

@@ -1491,4 +1491,15 @@
 1492|Öyle çok gülüyor ki dağ titriyor. “Hakkıyla kazandın. Altının sende kalsın!”
 1493|Eyvah, fazla kaydı! Yeşilde ancak hemen arkasında bir şey varsa durur. Başka bir yönden gelmeyi dene.
 1494|Fil her zaman kendi renginde kalır.
+1495|Kralın Tarlaları
+1496|Sen şahsın. Yeni karelerin etrafını dolaş ve kendi rengine dön. O zaman hepsi senin olur!
+1497|Parmağını sürükle ya da ok tuşlarını kullan
+1498|Dikkat, kale! Sadece düz gider. Onun yatay ve dikey hatlarından uzak dur.
+1499|Fil sadece çapraz gider. Çaprazlarına dikkat et.
+1500|Vezir hem düz hem çapraz gider. Dışarıda fazla kalma!
+1501|Aldın! Onun izinin üzerinden geçtin.
+1502|Ah, biri senin izinin üzerinden geçti. Toprakların sende kalıyor.
+1503|O diyar artık senin!
+1504|Kalplerin bitti
+1505|Kimse bu kadar küçük adımlarla bu kadar uzağa gidemez. Yaşasın şah!
 9999|Nasreddin Hoca

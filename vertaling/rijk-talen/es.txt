@@ -1491,4 +1491,15 @@
 1492|Se ríe tan fuerte que tiembla la montaña. «Has ganado limpiamente. ¡Quédate con tu oro!»
 1493|¡Uy, te has pasado! Solo se para en la verde si justo detrás hay algo. Prueba a llegar por otro lado.
 1494|Un alfil siempre se queda en su color.
+1495|Los campos del rey
+1496|Eres el rey. Da una vuelta alrededor de casillas nuevas y regresa a tu color. ¡Entonces serán tuyas!
+1497|Arrastra el dedo o usa las flechas
+1498|¡Cuidado, la torre! Solo va en línea recta. Aléjate de sus filas y columnas.
+1499|El alfil solo va en diagonal. Ojo con sus diagonales.
+1500|La dama va recto y en diagonal. ¡No te quedes fuera mucho tiempo!
+1501|¡Capturada! Has cruzado su rastro.
+1502|¡Ay! Alguien ha cruzado tu rastro. Tu tierra sigue siendo tuya.
+1503|¡Ese reino es tuyo!
+1504|Te has quedado sin corazones
+1505|Nadie llega tan lejos con pasos tan pequeños. ¡Viva el rey!
 9999|Don Quijote

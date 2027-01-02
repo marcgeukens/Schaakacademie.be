@@ -1491,4 +1491,15 @@
 1492|Anacheka hadi mlima unatetemeka. “Umeshinda kwa haki. Baki na dhahabu yako!”
 1493|Lo, imepita! Inasimama kwenye kijani tu kama kuna kitu nyuma yake. Jaribu kuja kutoka upande mwingine.
 1494|Askofu hubaki kwenye rangi yake daima.
+1495|Mashamba ya Mfalme
+1496|Wewe ni mfalme. Zunguka miraba mipya kisha urudi kwenye rangi yako. Hapo itakuwa yako!
+1497|Buruta kidole chako au tumia vitufe vya mishale
+1498|Angalia, ngome! Inakwenda moja kwa moja tu. Kaa mbali na safu na mistari yake.
+1499|Askofu huenda kimshazari tu. Jihadhari na mishazari yake.
+1500|Malkia huenda moja kwa moja na kimshazari. Usikae nje muda mrefu!
+1501|Umemkamata! Umevuka njia yake.
+1502|Lo, kuna aliyevuka njia yako. Ardhi yako inabaki yako.
+1503|Ufalme huo ni wako!
+1504|Mioyo yako imekwisha
+1505|Hakuna anayefika mbali hivyo kwa hatua ndogo hivyo. Aishi mfalme!
 9999|Abunuwasi

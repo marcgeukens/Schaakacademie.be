@@ -1493,3 +1493,14 @@
 1492|She laughs so hard the mountain shakes. “Fair and square. Keep your gold!”
 1493|Whoops, too far! It only stops on green if something is right behind it. Try coming from another side.
 1494|A bishop always stays on its own colour.
+1495|Royal Fields
+1496|You’re the king. Loop around new squares and get back to your own colour. Then they’re yours!
+1497|Drag your finger or use the arrow keys
+1498|Look out, the rook! It only moves in straight lines. Stay off its ranks and files.
+1499|The bishop only moves diagonally. Watch out for its diagonals.
+1500|The queen moves straight and diagonally. Don’t stay out too long!
+1501|Captured! You crossed its trail.
+1502|Ouch, someone crossed your trail. You keep your land.
+1503|That realm is yours!
+1504|You’re out of hearts
+1505|Nobody gets so far with such small steps. Long live the king!

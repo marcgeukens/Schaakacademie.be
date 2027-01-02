@@ -1491,4 +1491,15 @@
 1492|Sie lacht so laut, dass der Berg bebt. „Ehrlich gewonnen. Behalte dein Gold!“
 1493|Hoppla, zu weit! Er hält auf Grün nur, wenn direkt dahinter etwas steht. Komm mal von einer anderen Seite.
 1494|Ein Läufer bleibt immer auf seiner Farbe.
+1495|Königsfelder
+1496|Du bist der König. Lauf eine Runde um neue Felder und kehr auf deine Farbe zurück. Dann gehören sie dir!
+1497|Zieh mit dem Finger oder nimm die Pfeiltasten
+1498|Vorsicht, der Turm! Er zieht nur gerade. Bleib weg von seinen Reihen und Linien.
+1499|Der Läufer zieht nur schräg. Achte auf seine Diagonalen.
+1500|Die Dame zieht gerade und schräg. Bleib nicht zu lange draußen!
+1501|Geschlagen! Du hast seine Spur gekreuzt.
+1502|Autsch, jemand hat deine Spur gekreuzt. Dein Land behältst du.
+1503|Dieses Reich gehört dir!
+1504|Deine Herzen sind aufgebraucht
+1505|Niemand kommt mit so kleinen Schritten so weit. Es lebe der König!
 9999|Der Baron

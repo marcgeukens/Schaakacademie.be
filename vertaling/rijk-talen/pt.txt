@@ -1491,4 +1491,15 @@
 1492|Ela ri tanto que a montanha treme. “Vitória justa. Fique com o seu ouro!”
 1493|Opa, passou! Ela só para na verde se houver algo logo atrás. Tente chegar por outro lado.
 1494|Um bispo fica sempre na sua cor.
+1495|Os campos do rei
+1496|Você é o rei. Dê uma volta em torno de casas novas e retorne à sua cor. Aí elas serão suas!
+1497|Arraste o dedo ou use as setas
+1498|Cuidado, a torre! Ela só anda em linha reta. Fique longe das fileiras e colunas dela.
+1499|O bispo só anda na diagonal. Cuidado com as diagonais dele.
+1500|A dama anda reto e na diagonal. Não fique fora por muito tempo!
+1501|Capturada! Você cruzou o rastro dela.
+1502|Ai, alguém cruzou o seu rastro. Suas terras continuam suas.
+1503|Esse reino é seu!
+1504|Seus corações acabaram
+1505|Ninguém vai tão longe com passos tão pequenos. Viva o rei!
 9999|Pedro Malasartes

@@ -1491,4 +1491,15 @@
 1492|Elle rit si fort que la montagne tremble. « Bien gagné. Garde ton or ! »
 1493|Oups, trop loin ! Elle ne s’arrête sur le vert que si quelque chose la bloque juste derrière. Essaie d’un autre côté.
 1494|Un fou reste toujours sur sa couleur.
+1495|Les champs du roi
+1496|Tu es le roi. Fais une boucle autour de nouvelles cases et reviens sur ta couleur. Elles seront à toi !
+1497|Glisse ton doigt ou utilise les flèches
+1498|Attention, la tour ! Elle ne va que tout droit. Évite ses rangées et ses colonnes.
+1499|Le fou ne va qu’en diagonale. Méfie-toi de ses diagonales.
+1500|La dame va tout droit et en diagonale. Ne reste pas dehors trop longtemps !
+1501|Pièce prise ! Tu as croisé sa trace.
+1502|Aïe, quelqu’un a croisé ta trace. Tu gardes tes terres.
+1503|Ce royaume est à toi !
+1504|Tu n’as plus de cœurs
+1505|Personne n’est jamais allé si loin à si petits pas. Vive le roi !
 9999|Cyrano
