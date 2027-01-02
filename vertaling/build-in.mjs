@@ -92,12 +92,12 @@ s=patch(s,[
   ["if(piece==='N')text=text.replace(/\\b([Dd])e paard/g,(_,c)=>c==='D'?'Het paard':'het paard').replace(/\\b([Dd])ie paard/g,'$1at paard').replace(/\\b(trouw|klein|onbewaakt|echt)e paard/g,'$1 paard');",""],
  ...HOME.filter(([a])=>!/nl\[-_\]BE|\^nl/.test(String(a))),...hofLijst('in',undefined,true),stukken],'index.html');
 {const a=s.indexOf('function coachTalk(d,text){'),b=s.indexOf('function coachTalkAll(',a);s=s.slice(0,a)+'/*COACH*/'+s.slice(b)}
-s=vertaal(s);s=patch(s,[['<h1>Chess Mahal</h1>','<h1>Born in India. <em>Your move!</em></h1>']],'start');s=hofWoorden(vertaal(code(s)),'in').replace('/*COACH*/',()=>coachEN).replace(/\.\/leren-schaken\.html/g,'./learn/').replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chess Mahal</p>');
+s=vertaal(s);s=patch(s,[['<h1>Chess Mahal</h1>','<h1>A free chess adventure. <em>Your move!</em></h1>']],'start');s=hofWoorden(vertaal(code(s)),'in').replace('/*COACH*/',()=>coachEN).replace(/\.\/leren-schaken\.html/g,'./learn/').replace('<p class="diploma-small">schaakacademie.be</p>','<p class="diploma-small">Chess Mahal</p>');
 if(/[\u0900-\u097f]/.test(s))throw Error('nog Hindi in de code: '+s.match(/.{0,40}[\u0900-\u097f]+.{0,40}/)[0]);
 s=dagLinks(s,'in');
 /* Wachtwoord en statistieken staan alleen op de bronsite; het schildje op de oorkonde is dat van Chess Mahal. */
 s=s.replace(/\.\/(statistieken|wachtwoord)\.html/g,'https://schaakacademie.be/$1.html').replace(/assets\/schaakacademie-schild\.svg/g,'assets/icoon-mahal.png');
-const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64'),T='Chess Mahal | Free chess for kids',DS='Learn and play chess for free with Vikram Ustad. Lessons, puzzles and mini-games for kids and beginners, in English, Hindi, Tamil, Bengali, Marathi and Telugu.',U=BASE;
+const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64'),T='Chess Mahal | A free chess adventure',DS='Learn and play chess for free with Vikram Ustad. An adventure, lessons, puzzles and mini-games for beginners, in English, Hindi, Tamil, Bengali, Marathi and Telugu.',U=BASE;
 let top=h.slice(0,m.index);const st=top.indexOf('<style>'),en=top.lastIndexOf('</style>');
 const kop='<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#3a1230"><meta name="referrer" content="no-referrer">'
  +'<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; connect-src \'self\' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src \'self\'; script-src \'self\' \'wasm-unsafe-eval\' \''+hash+'\'; style-src \'self\' \'unsafe-inline\'; img-src \'self\' data:; object-src \'none\'; base-uri \'none\'; form-action \'none\'">'
