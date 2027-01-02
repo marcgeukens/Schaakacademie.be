@@ -240,11 +240,11 @@ const SPELEN={
  },
  /* Hofmemory: paren van dezelfde persoon. */
  memo(){
-  stop();const wie=D.hof.map(x=>x.i).slice(0,8);while(wie.length<8)wie.push('Q');const k=schud([...wie,...wie]);let open=[],weg=new Set(),n=0,vast=false;doek('memo','','0');
-  const beeld=w=>w==='Q'?stuk('Q'):'<img src="'+prent(w)+'" alt="" width="200" height="200"><small>'+esc(naam(w))+'</small>';
-  $('#spVeld').innerHTML='<div class="sp-memo">'+k.map((w,i)=>'<button type="button" data-k="'+i+'" aria-label="'+(i+1)+'"><span class="rug">♛</span><span class="voor">'+beeld(w)+'</span></button>').join('')+'</div>';const kn=[...el.querySelectorAll('[data-k]')];
-  const draai=(i,aan)=>{kn[i].classList.toggle('open',aan);kn[i].setAttribute('aria-label',aan?naam(k[i])||'♛':String(i+1))};
-  kn.forEach((b,i)=>b.onclick=()=>{if(vast||weg.has(i)||open.includes(i))return;draai(i,true);open.push(i);if(open.length<2)return;tel(++n);const [a,c]=open;open=[];if(k[a]===k[c]){weg.add(a).add(c);kn[a].classList.add('paar');kn[c].classList.add('paar');zeg('✓ '+naam(k[a]),'blij');if(weg.size===16)na(()=>einde(true,n),600)}else{vast=true;zeg(T.memo_d,'denk');na(()=>{draai(a,false);draai(c,false);vast=false},950)}});
+  stop();/* Vier van het hof en vier van de bende: gezichten die je echt uit elkaar kunt houden. */const er=(l,v)=>[...v.filter(i=>l.some(x=>x.i===i)),...l.map(x=>x.i).filter(i=>!v.includes(i))].slice(0,4),wie=[...er(D.hof,['zwart','isabeau','roderik','joris']),...er(D.bende,['blub','oehoe','vonk','kwak'])];while(wie.length<8)wie.push('Q');const tint=Object.fromEntries(wie.map((w,i)=>[w,i*45+20]));const k=schud([...wie,...wie]);let open=[],weg=new Set(),n=0,vast=false;doek('memo','','0');
+  const maat=w=>D.hof.some(x=>x.i===w)?null:D.bende.find(x=>x.i===w),noem=w=>maat(w)?.n||naam(w),beeld=w=>w==='Q'?stuk('Q'):'<img'+(maat(w)?' class="maat"':'')+' src="'+(maat(w)?D.app+'assets/bots/'+w+'.svg':prent(w))+'" alt="" width="200" height="200"><small style="background:hsl('+tint[w]+' 62% 30%)">'+esc(noem(w))+'</small>';
+  $('#spVeld').innerHTML='<div class="sp-memo">'+k.map((w,i)=>'<button type="button" data-k="'+i+'" aria-label="'+(i+1)+'"><span class="rug">♛</span><span class="voor" style="background:hsl('+(tint[w]??35)+' 45% 62%);border-color:hsl('+(tint[w]??35)+' 70% 60%)">'+beeld(w)+'</span></button>').join('')+'</div>';const kn=[...el.querySelectorAll('[data-k]')];
+  const draai=(i,aan)=>{kn[i].classList.toggle('open',aan);kn[i].setAttribute('aria-label',aan?noem(k[i])||'♛':String(i+1))};
+  kn.forEach((b,i)=>b.onclick=()=>{if(vast||weg.has(i)||open.includes(i))return;draai(i,true);open.push(i);if(open.length<2)return;tel(++n);const [a,c]=open;open=[];if(k[a]===k[c]){weg.add(a).add(c);kn[a].classList.add('paar');kn[c].classList.add('paar');zeg('✓ '+noem(k[a]),'blij');if(weg.size===16)na(()=>einde(true,n),600)}else{vast=true;zeg(T.memo_d,'denk');na(()=>{draai(a,false);draai(c,false);vast=false},950)}});
  },
  /* Puzzelstorm: drie minuten, drie fouten. */
  async storm(){
