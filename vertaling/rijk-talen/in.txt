@@ -71,3 +71,22 @@
 1195|Palace Kitchen
 484|Hero’s diary
 1383|The Star Hall
+300|The Royal Chessboard is complete again. The gates are open, the soup is warm, and the Black Warrior is learning to dance. Badly.
+360|Black Warrior’s Sword
+479|The relics of the Royal Chessboard have vanished. Travel through ten regions, solve chess puzzles and challenge the Black Warrior.
+603|You defeated the Black Warrior. He bowed first.
+606|Explore ten regions, solve the mystery and defeat the Black Warrior.
+684|The Black Warrior
+737|Someone at court whispers every secret to the Black Warrior. A clue lies hidden in nine regions. Watch for a golden glint, pick them up and cross off whoever can’t have done it.
+816|That’s what I like to hear. So does the Black Warrior, I’m afraid.
+900|I’m waiting for the Black Warrior. He doesn’t dare come out.
+991|At the top of the tower, the Black Warrior takes off his glove. He holds out his hand to you. The last game begins.
+1026|So that’s how the Black Warrior knew all my secrets! I told them standing right next to her.
+1031|That map will come in handy. Ten shards, ten regions. And the Black Warrior himself has the last one.
+1039|All the letters have been fished out. They are from the Black Warrior, and every one says the same: “Does anyone want to play?”
+1041|That boy… was the Black Warrior.
+1071|Someone tells the Black Warrior everything. Who?
+1093|One man was no longer welcome at the table: the Black Warrior. Nobody could beat him, so nobody would play him.
+1275|Shadow apprentice
+1276|I carry the Black Warrior’s helmet. He thinks I talk too much.
+1463|The Black Warrior’s Throne

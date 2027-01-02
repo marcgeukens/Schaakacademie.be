@@ -33,7 +33,7 @@ export async function maakWereld({houder,app,map=app+'assets/rijk/',coach='',bee
  const dpr=()=>Math.min(innerWidth<821?2.6:2,window.devicePixelRatio||1),maat=()=>[houder.clientWidth||innerWidth,houder.clientHeight||innerHeight];
  class Rijk extends P.Scene{
   constructor(){super('rijk')}
-  preload(){if(coach)this.load.image('coach',coach);this.load.image('ridderfiguur',app+'assets/rijk/ridder-figuur.webp?5');this.load.atlas('w',map+'wereld.webp',map+'wereld.json')}
+  preload(){if(coach)this.load.image('coach',coach);this.load.image('ridderfiguur',app+'assets/rijk/ridder-figuur.webp?5');this.load.atlas('w',map+'wereld.webp?6',map+'wereld.json')}
   create(){
    const F=this.textures.get('w');this.meta={};for(const [n,f] of Object.entries(F.frames))this.meta[n]=f.customData||{};
    for(const p of ['player','player-alt','ridder'])for(const r of ['SE','SW','NW','NE'])this.anims.create({key:p+r,frames:[1,2,3,4].map(i=>({key:'w',frame:p+'-'+r+'-'+i})).filter(f=>F.has(f.frame)),frameRate:8,repeat:-1});

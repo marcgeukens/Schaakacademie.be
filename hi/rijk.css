@@ -335,4 +335,5 @@ body:is([data-scherm=opdrachten],[data-scherm=mysterie],[data-scherm=bord],[data
 @media(min-width:821px){body[data-scherm=wereld] #rkWereld{inset:0}body[data-scherm=wereld] .rk-top{background:linear-gradient(#0f090de0,#0f090d90 55%,#0f090d00)!important;border-color:transparent!important;text-shadow:0 1px 4px #000}}
 /* vegen over een knop is geen scrollen: zo komt elke tik aan */
 #rkHud button{touch-action:none}
+.rf-klank{position:absolute;z-index:9;left:18px;top:max(14px,env(safe-area-inset-top));width:46px;height:46px;border:1px solid #ffffff55;border-radius:50%;background:#1a0e15b8;color:#fff;font-size:20px;line-height:1;cursor:pointer}.rf-klank:is(:hover,:focus-visible){border-color:#ffd25a}[dir=rtl] .rf-klank{left:auto;right:18px}
 .rk-lijf{--gr:1.5;letter-spacing:0}
