@@ -97,7 +97,7 @@ if(/[\u0900-\u097f]/.test(s))throw Error('nog Hindi in de code: '+s.match(/.{0,4
 s=dagLinks(s,'in');
 /* Wachtwoord en statistieken staan alleen op de bronsite; het schildje op de oorkonde is dat van Chess Mahal. */
 s=s.replace(/\.\/(statistieken|wachtwoord)\.html/g,'https://schaakacademie.be/$1.html').replace(/assets\/schaakacademie-schild\.svg/g,'assets/icoon-mahal.png');
-const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64'),T='Chess Mahal | Free chess for kids in India',DS='Learn and play chess for free with Vikram Ustad. Lessons, puzzles and mini-games for kids and beginners, in English, Hindi, Tamil, Bengali, Marathi and Telugu.',U=BASE;
+const hash='sha256-'+crypto.createHash('sha256').update(s).digest('base64'),T='Chess Mahal | Free chess for kids',DS='Learn and play chess for free with Vikram Ustad. Lessons, puzzles and mini-games for kids and beginners, in English, Hindi, Tamil, Bengali, Marathi and Telugu.',U=BASE;
 let top=h.slice(0,m.index);const st=top.indexOf('<style>'),en=top.lastIndexOf('</style>');
 const kop='<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#3a1230"><meta name="referrer" content="no-referrer">'
  +'<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; connect-src \'self\' https://rrsoralrmfvqnvxsoxie.supabase.co; worker-src \'self\'; script-src \'self\' \'wasm-unsafe-eval\' \''+hash+'\'; style-src \'self\' \'unsafe-inline\'; img-src \'self\' data:; object-src \'none\'; base-uri \'none\'; form-action \'none\'">'
