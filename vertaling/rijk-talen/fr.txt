@@ -1087,7 +1087,7 @@
 1088|Pour ta besace :
 1089|Ton bouclier a paré l’erreur. Essaie encore !
 1090|Jouer en 3D
-1091|Ce royaume n’a jamais connu la guerre. Chaque conflit se réglait sur l’Échiquier royal.
+1091|Ce royaume n’a jamais connu la guerre. Chaque conflit se réglait sur un échiquier magique.
 1092|Pendant des siècles, la paix a tenu.
 1093|Un homme n’était plus le bienvenu à la table : le Chevalier noir. Personne ne pouvait le battre, alors plus personne ne jouait contre lui.
 1094|Une nuit, il a brisé l’échiquier en dix éclats.

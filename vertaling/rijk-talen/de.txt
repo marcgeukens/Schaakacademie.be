@@ -1087,7 +1087,7 @@
 1088|Für deinen Rucksack:
 1089|Dein Schild hat den Fehler abgefangen. Versuch es noch mal!
 1090|In 3D spielen
-1091|Dieses Reich führte niemals Krieg. Jeder Streit wurde auf dem Königlichen Schachbrett entschieden.
+1091|Dieses Reich führte niemals Krieg. Jeder Streit wurde auf einem magischen Schachbrett entschieden.
 1092|Jahrhundertelang hielt der Frieden.
 1093|Ein Mann war am Tisch nicht mehr willkommen: der Schwarze Ritter. Niemand konnte ihn besiegen, also spielte niemand mehr gegen ihn.
 1094|Eines Nachts zerschlug er das Brett in zehn Scherben.

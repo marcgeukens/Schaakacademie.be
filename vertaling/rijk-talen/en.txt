@@ -1089,7 +1089,7 @@
 1088|For your backpack:
 1089|Your shield caught the mistake. Try again!
 1090|Play in 3D
-1091|This realm never went to war. Every conflict was decided on the Royal Chessboard.
+1091|This realm never went to war. Every conflict was decided on a magical chessboard.
 1092|For centuries, the peace held.
 1093|One man was no longer welcome at the table: the Black Knight. Nobody could beat him, so nobody would play him.
 1094|One night, he smashed the board into ten shards.

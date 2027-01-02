@@ -1087,7 +1087,7 @@
 1088|Para tu mochila:
 1089|Tu escudo paró el error. ¡Inténtalo otra vez!
 1090|Jugar en 3D
-1091|En este reino nunca hubo guerras. Cada conflicto se decidía en el Tablero Real.
+1091|En este reino nunca hubo guerras. Cada conflicto se decidía en un tablero de ajedrez mágico.
 1092|Durante siglos, la paz resistió.
 1093|Un hombre dejó de ser bienvenido en la mesa: el Caballero Negro. Nadie podía vencerlo, así que nadie quería jugar contra él.
 1094|Una noche rompió el tablero en diez fragmentos.

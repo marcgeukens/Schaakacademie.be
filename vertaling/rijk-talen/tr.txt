@@ -1087,7 +1087,7 @@
 1088|Çantana eklendi:
 1089|Kalkanın hatayı durdurdu. Tekrar dene!
 1090|3D oyna
-1091|Bu krallık hiç savaşa girmedi. Her anlaşmazlık Kraliyet Satranç Tahtasında çözülürdü.
+1091|Bu krallık hiç savaşa girmedi. Her anlaşmazlık sihirli bir satranç tahtasında çözülürdü.
 1092|Barış yüzyıllarca sürdü.
 1093|Bir adam artık masada istenmiyordu: Kara Şövalye. Kimse onu yenemiyordu, bu yüzden kimse onunla oynamıyordu.
 1094|Bir gece tahtayı on parçaya ayırdı.

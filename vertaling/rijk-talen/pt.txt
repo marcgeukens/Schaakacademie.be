@@ -1087,7 +1087,7 @@
 1088|Para a sua mochila:
 1089|Seu escudo segurou o erro. Tente de novo!
 1090|Jogar em 3D
-1091|Este reino nunca entrou em guerra. Cada conflito era decidido no Tabuleiro Real.
+1091|Este reino nunca entrou em guerra. Cada conflito era decidido num tabuleiro de xadrez mágico.
 1092|Durante séculos, a paz resistiu.
 1093|Um homem deixou de ser bem-vindo à mesa: o Cavaleiro Negro. Ninguém conseguia vencê-lo, então ninguém mais jogava contra ele.
 1094|Uma noite, ele quebrou o tabuleiro em dez cacos.
