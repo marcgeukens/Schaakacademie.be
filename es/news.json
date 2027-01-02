@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
+  {
+   "region": "world",
+   "date": "2027-01-01",
+   "section": "Blitz de Año Nuevo",
+   "title": "Aarit (11), segundo en Estocolmo",
+   "summary": "Estocolmo estrenó el año con ajedrez rápido: 149 jugadores y 11 rondas. El indio Aarit Kapil, de solo 11 años, era el número 39 de la lista inicial. ¡No perdió ninguna partida y quedó segundo con 9½ puntos! Solo lo superó el neerlandés Arthur de Winter, con 10.",
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news-bites/aarit-kapil-2nd-rilton-new-years-blitz-2027"
+  },
   {
    "region": "world",
    "date": "2026-12-31",
@@ -27,15 +36,6 @@
    "summary": "¡Diez títulos mundiales de blitz, y ya van cinco seguidos! En la semifinal, Magnus Carlsen empató cuatro partidas con Yu Yangyi y ganó en una partida extra de desempate. La final fue más rápida: 2½–½ contra el turco Ediz Gurel, de 18 años.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "Mundial de rápidas",
-   "title": "Pranav (20) supera a Magnus Carlsen",
-   "summary": "Nadie pudo con él: Pranav Venkatesh, indio de 20 años, sumó 10 puntos en 13 partidas y es campeón mundial de rápidas. Y eso que empezó el 45.º de la lista. Magnus Carlsen se quedó a medio punto.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },
   {
    "region": "world",

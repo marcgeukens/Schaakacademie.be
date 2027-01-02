@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
+  {
+   "region": "world",
+   "date": "2027-01-01",
+   "section": "خاطف رأس السنة",
+   "title": "آريت (11) يحل ثانيًا في ستوكهولم",
+   "summary": "استقبلت ستوكهولم العام الجديد بالشطرنج الخاطف: 149 لاعبًا و11 جولة. الهندي آريت كابيل عمره 11 عامًا فقط، وكان في المركز 39 في قائمة البداية. لم يخسر أي مباراة وحل ثانيًا برصيد 9½ نقطة! ولم يتفوق عليه سوى الهولندي آرثر دي وينتر برصيد 10 نقاط.",
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news-bites/aarit-kapil-2nd-rilton-new-years-blitz-2027"
+  },
   {
    "region": "world",
    "date": "2026-12-31",
@@ -27,15 +36,6 @@
    "summary": "عشرة ألقاب عالمية في الشطرنج الخاطف، منها خمسة متتالية! في نصف النهائي تعادل ماغنوس كارلسن أربع مرات مع يو يانغي، ثم فاز في مباراة فاصلة إضافية. وكان النهائي أسرع: 2½–½ أمام التركي أديز غوريل، وعمره 18 عامًا.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "بطولة العالم للشطرنج السريع",
-   "title": "براناف (20) يتقدم على ماغنوس كارلسن",
-   "summary": "لم يستطع أحد أن يهزمه: براناف فينكاتيش من الهند، وعمره 20 عامًا، جمع 10 نقاط من 13 مباراة وأصبح بطل العالم في الشطرنج السريع. مع أنه بدأ في المركز 45 فقط على القائمة. وتأخر عنه ماغنوس كارلسن بنصف نقطة.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },
   {
    "region": "world",

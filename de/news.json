@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
+  {
+   "region": "world",
+   "date": "2027-01-01",
+   "section": "Neujahrsblitz",
+   "title": "Aarit (11) wird Zweiter in Stockholm",
+   "summary": "Stockholm begann das neue Jahr mit Blitzschach: 149 Teilnehmer, 11 Runden. Aarit Kapil aus Indien ist erst 11 und stand auf Platz 39 der Startliste. Er verlor keine einzige Partie und wurde mit 9½ Punkten Zweiter! Nur Arthur de Winter aus den Niederlanden war mit 10 Punkten besser.",
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news-bites/aarit-kapil-2nd-rilton-new-years-blitz-2027"
+  },
   {
    "region": "world",
    "date": "2026-12-31",
@@ -27,15 +36,6 @@
    "summary": "Zehnmal Blitz-Weltmeister, und das jetzt fünfmal in Folge! Im Halbfinale spielte Magnus Carlsen viermal remis gegen Yu Yangyi. Erst eine zusätzliche Entscheidungspartie brachte den Sieg. Im Finale ging es schneller: 2½–½ gegen den 18-jährigen Ediz Gurel aus der Türkei.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "Schnellschach-WM",
-   "title": "Pranav (20) landet vor Magnus Carlsen",
-   "summary": "Niemand konnte ihn schlagen: Der 20-jährige Pranav Venkatesh aus Indien holte 10 Punkte aus 13 Partien und ist Weltmeister im Schnellschach. Dabei war er nur als Nummer 45 gestartet. Magnus Carlsen fehlte am Ende ein halber Punkt.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },
   {
    "region": "world",

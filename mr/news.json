@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
+  {
+   "region": "world",
+   "date": "2027-01-01",
+   "section": "नववर्ष ब्लिट्झ",
+   "title": "११ वर्षांचा आरित स्टॉकहोममध्ये दुसरा",
+   "summary": "नव्या वर्षाची जबरदस्त सुरुवात! १ जानेवारीला स्टॉकहोममधल्या ब्लिट्झ स्पर्धेत भारताचा ११ वर्षांचा आरित कपिल दुसरा आला. १४९ खेळाडूंच्या सुरुवातीच्या यादीत तो ३९वा होता. तरीही तो एकही डाव हरला नाही आणि ११ फेऱ्यांत त्याने ९½ गुण मिळवले. नेदरलँड्सचा आर्थर डी विंटर १० गुणांसह जिंकला.",
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news-bites/aarit-kapil-2nd-rilton-new-years-blitz-2027"
+  },
   {
    "region": "world",
    "date": "2026-12-31",
@@ -16,15 +25,6 @@
    "section": "जागतिक ब्लिट्झ",
    "title": "११ वर्षांच्या बोधनाला रौप्य",
    "summary": "इतक्या लहान वयात या अंतिम फेरीत याआधी कोणीच पोहोचलं नव्हतं! इंग्लंडच्या ११ वर्षांच्या बोधना शिवानंदनने उपांत्य फेरी २½–½ अशी जिंकली. अंतिम फेरीत चीनच्या झू जिनरने तिला ३–१ असं हरवलं. झूचं हे पहिलंच विश्वविजेतेपद आहे.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-30",
-   "section": "जागतिक ब्लिट्झ",
-   "title": "कार्लसनचं दहावं ब्लिट्झ विजेतेपद",
-   "summary": "दहा वेळा जागतिक ब्लिट्झ विजेता, आणि आता सलग पाचव्यांदा! उपांत्य फेरीत मॅग्नस कार्लसन आणि यू यांगयी यांचे चारही डाव बरोबरीत सुटले. मग कार्लसनने एक जादा निर्णायक डाव जिंकला. अंतिम फेरीत त्याने तुर्कीच्या १८ वर्षांच्या एदिझ गुरेलला २½–½ असं हरवलं.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },

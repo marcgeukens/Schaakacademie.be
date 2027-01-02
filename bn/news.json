@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
+  {
+   "region": "world",
+   "date": "2027-01-01",
+   "section": "নববর্ষের ব্লিৎজ",
+   "title": "স্টকহোমে দ্বিতীয় ১১ বছরের আরিত",
+   "summary": "নতুন বছরের দারুণ শুরু! ১ জানুয়ারি স্টকহোমের ব্লিৎজ প্রতিযোগিতায় দ্বিতীয় হয়েছে ভারতের ১১ বছরের আরিত কপিল। ১৪৯ জনের শুরুর তালিকায় সে ছিল ৩৯ নম্বরে। তবু একটা খেলাও হারেনি, ১১ রাউন্ডে পেয়েছে ৯½ পয়েন্ট। ১০ পয়েন্ট নিয়ে জিতেছেন নেদারল্যান্ডসের আর্থার ডি উইন্টার।",
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news-bites/aarit-kapil-2nd-rilton-new-years-blitz-2027"
+  },
   {
    "region": "world",
    "date": "2026-12-31",
@@ -16,15 +25,6 @@
    "section": "বিশ্ব ব্লিৎজ",
    "title": "রুপো জিতল ১১ বছরের বোধনা",
    "summary": "এত কম বয়সে এই ফাইনালে আগে কেউ ওঠেনি! ইংল্যান্ডের ১১ বছরের বোধনা শিবানন্দন সেমিফাইনাল জিতেছে ২½–½ ব্যবধানে। ফাইনালে চিনের ঝু জিনার তাকে ৩–১ ব্যবধানে হারান। এটাই ঝু-র প্রথম বিশ্বখেতাব।",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-30",
-   "section": "বিশ্ব ব্লিৎজ",
-   "title": "কার্লসেনের দশম ব্লিৎজ খেতাব",
-   "summary": "দশবার বিশ্ব ব্লিৎজ চ্যাম্পিয়ন, তার মধ্যে এবার টানা পঞ্চমবার! সেমিফাইনালে ম্যাগনাস কার্লসেন আর ইউ ইয়াংইর চারটে খেলাই ড্র হয়, তারপর একটা বাড়তি ফয়সালার খেলা জেতেন কার্লসেন। ফাইনালে তুরস্কের ১৮ বছরের এদিজ গুরেলকে হারান ২½–½ ব্যবধানে।",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },

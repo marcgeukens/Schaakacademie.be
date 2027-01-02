@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
+  {
+   "region": "world",
+   "date": "2027-01-01",
+   "section": "Nieuwjaarsblitz",
+   "title": "Nederlander wint, Aarit (11) wordt tweede",
+   "summary": "Het nieuwe jaar begon in Stockholm met snelschaak: 149 spelers, 11 ronden. De Nederlander Arthur de Winter won met 10 punten. Vlak achter hem eindigde Aarit Kapil uit India, pas 11 jaar! Hij begon als 39e op de lijst, verloor geen enkele partij en haalde 9½ punten.",
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news-bites/aarit-kapil-2nd-rilton-new-years-blitz-2027"
+  },
   {
    "region": "world",
    "date": "2026-12-31",
@@ -27,15 +36,6 @@
    "summary": "Tien keer wereldkampioen blitz, en nu vijf keer op rij! In de halve finale speelde Magnus Carlsen vier keer gelijk tegen Yu Yangyi. Pas in een extra beslissende partij won hij. De finale ging vlotter: 2½–½ tegen de 18-jarige Ediz Gurel uit Turkije.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "WK rapid",
-   "title": "Pranav (20) blijft Magnus Carlsen voor",
-   "summary": "Niemand kon hem verslaan: de 20-jarige Pranav Venkatesh uit India haalde 10 punten uit 13 partijen en is wereldkampioen rapid. Hij begon nochtans pas als 45e op de lijst. Magnus Carlsen strandde op een half punt.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },
   {
    "region": "world",

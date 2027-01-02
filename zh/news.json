@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
+  {
+   "region": "world",
+   "date": "2027-01-01",
+   "section": "新年超快棋赛",
+   "title": "11岁的阿里特在斯德哥尔摩夺得亚军",
+   "summary": "元旦这天，斯德哥尔摩用一场超快棋赛迎接新年：149名棋手，11轮比赛。印度棋手阿里特·卡皮尔只有11岁，赛前排在第39位。结果他一盘没输，拿到9½分，获得第二名！冠军是荷兰棋手德温特，得了10分。",
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news-bites/aarit-kapil-2nd-rilton-new-years-blitz-2027"
+  },
   {
    "region": "world",
    "date": "2026-12-31",
@@ -16,15 +25,6 @@
    "section": "世界超快棋赛",
    "title": "朱锦尔首夺世界冠军",
    "summary": "中国棋手朱锦尔赢得女子世界超快棋冠军，这是她的第一个世界冠军！决赛中她以3–1战胜英格兰的博达娜·西瓦南丹。博达娜只有11岁，是这项赛事历史上最年轻的决赛选手。",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-30",
-   "section": "世界超快棋赛",
-   "title": "卡尔森第十次夺得超快棋世界冠军",
-   "summary": "十次夺冠，而且是连续第五次！半决赛里，卡尔森和中国棋手余泱漪连下四盘和棋，最后靠一盘加赛才分出胜负。决赛就快多了：他以2½–½战胜18岁的土耳其棋手居雷尔。",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },

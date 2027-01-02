@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
+  {
+   "region": "world",
+   "date": "2027-01-01",
+   "section": "New Year's Blitz",
+   "title": "Aarit (11) takes second in Stockholm",
+   "summary": "What a way to start 2027! India's Aarit Kapil, aged 11, came second in a New Year's Day blitz in Stockholm with 149 players. He was 39th on the starting list, but scored 9½ out of 11 without losing a game. Arthur de Winter from the Netherlands won with 10. India's Gaurang Bagwe was third.",
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news-bites/aarit-kapil-2nd-rilton-new-years-blitz-2027"
+  },
   {
    "region": "world",
    "date": "2026-12-31",
@@ -16,15 +25,6 @@
    "section": "World Blitz",
    "title": "Bodhana (11) wins World Blitz silver",
    "summary": "No one this young has ever reached this final! Bodhana Sivanandan from England, aged 11, won her semifinal 2½–½. In the final Zhu Jiner from China was too strong and won 3–1. It is Zhu's first world title.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-30",
-   "section": "World Blitz",
-   "title": "Ten World Blitz titles for Magnus Carlsen",
-   "summary": "Ten blitz titles, and now five in a row! Magnus Carlsen drew four games with Yu Yangyi in the semifinal before winning one extra deciding game. The final went faster: he beat 18-year-old Ediz Gurel from Türkiye 2½–½.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
   },

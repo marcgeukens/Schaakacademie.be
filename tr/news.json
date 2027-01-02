@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "articles": [
+  {
+   "region": "world",
+   "date": "2027-01-01",
+   "section": "Yeni Yıl Yıldırım Turnuvası",
+   "title": "Aarit (11) Stockholm’de ikinci oldu",
+   "summary": "Stockholm yeni yıla yıldırım satrançla girdi: 149 oyuncu, 11 tur. Hindistan’dan Aarit Kapil daha 11 yaşında ve başlangıç listesinde 39. sıradaydı. Hiç yenilmeden 9½ puan topladı ve ikinci oldu! Onu yalnızca 10 puanla Hollandalı Arthur de Winter geçti.",
+   "source": "ChessBase India",
+   "url": "https://chessbase.in/news-bites/aarit-kapil-2nd-rilton-new-years-blitz-2027"
+  },
   {
    "region": "world",
    "date": "2026-12-31",
@@ -27,15 +36,6 @@
    "summary": "Bu finale daha önce hiç bu kadar genç biri çıkmamıştı! İngiltere’den 11 yaşındaki Bodhana Sivanandan yarı finali 2½–½ kazandı. Finalde Çin’den Zhu Jiner daha güçlüydü ve 3–1 galip geldi. Bu, Zhu’nun ilk dünya şampiyonluğu.",
    "source": "FIDE",
    "url": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/"
-  },
-  {
-   "region": "world",
-   "date": "2026-12-28",
-   "section": "Dünya Hızlı Şampiyonası",
-   "title": "Pranav (20) Magnus Carlsen’i geride bıraktı",
-   "summary": "Onu kimse yenemedi: Hindistan’dan 20 yaşındaki Pranav Venkatesh, 13 oyunda 10 puanla dünya hızlı satranç şampiyonu oldu. Oysa başlangıç listesinde ancak 45. sıradaydı. Magnus Carlsen yarım puan geride kaldı.",
-   "source": "FIDE",
-   "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
   },
   {
    "region": "world",
