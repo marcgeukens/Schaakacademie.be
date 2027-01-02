@@ -6,7 +6,7 @@ const t=(nl,en)=>({nl,en});
 export const TEKST={
  titel:t('Het rijk van Chesselot','The Realm of Chesselot'),
  meta:t('Schaakavontuur: het rijk van Chesselot','Chess adventure: the Realm of Chesselot'),
- omschrijving:t('Een gratis schaakavontuur met een wereldkaart, tien gebieden, echte partijen en 64 relikwieën. Zonder account.','A free chess adventure with a world map, ten regions, real games and 64 relics. No account needed.'),
+ omschrijving:t('Een gratis schaakavontuur met een wereldkaart, tien gebieden, echte partijen en 64 relikwieën.','A free chess adventure with a world map, ten regions, real games and 64 relics.'),
  start:t('Betreed het rijk','Enter the realm'),verder:t('Ga verder met je avontuur','Continue your adventure'),lood:t('De relikwieën van het Koninklijke Schaakbord zijn verdwenen. Trek door tien gebieden, los schaakraadsels op en daag de Zwarte Ridder uit.','The relics of the Royal Chessboard have vanished. Travel through ten regions, solve chess puzzles and challenge the Black Knight.'),
  kaart:t('Kaart','Map'),kasteel:t('Mijn kasteel','My castle'),kroniek:t('Mijn kroniek','My chronicle'),relikwieen:t('Relikwieën','Relics'),dossier:t('Ridderdossier','Knight’s file'),naarsite:t('Terug naar de schaakacademie','Back to Chesselot'),
  kiesmissie:t('Kies je volgende missie','Choose your next quest'),klaar:t('Voltooid','Completed'),bezig:t('Bezig','In progress'),open:t('Klaar om te vertrekken','Ready to go'),dicht:t('Nog gesloten','Still closed'),eerst:t('Rond eerst dit gebied af: ','Finish this region first: '),

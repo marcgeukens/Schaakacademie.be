@@ -474,7 +474,7 @@
 473|Trouve les 63 autres reliques.
 474|Le royaume de Chesselot
 475|Aventure d’échecs : le royaume de Chesselot
-476|Une aventure d’échecs gratuite avec une carte du monde, dix régions, de vraies parties et 64 reliques. Sans inscription.
+476|Une aventure d’échecs gratuite avec une carte du monde, dix régions, de vraies parties et 64 reliques.
 477|Entrer dans le royaume
 478|Continue ton aventure
 479|Les reliques de l’Échiquier royal ont disparu. Traverse dix régions, résous des problèmes d’échecs et défie le Chevalier noir.

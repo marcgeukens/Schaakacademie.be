@@ -474,7 +474,7 @@
 473|Ache as outras 63 relíquias.
 474|O reino de Chesselot
 475|Aventura de xadrez: o reino de Chesselot
-476|Uma aventura de xadrez grátis com mapa-múndi, dez regiões, partidas de verdade e 64 relíquias. Sem cadastro.
+476|Uma aventura de xadrez grátis com mapa-múndi, dez regiões, partidas de verdade e 64 relíquias.
 477|Entre no reino
 478|Continue a sua aventura
 479|As relíquias do Tabuleiro Real sumiram. Viaje por dez regiões, resolva problemas de xadrez e desafie o Cavaleiro Negro.

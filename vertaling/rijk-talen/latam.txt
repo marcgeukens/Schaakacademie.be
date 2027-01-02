@@ -474,7 +474,7 @@
 473|Encuentra las otras 63 reliquias.
 474|El reino de Chesselot
 475|Aventura de ajedrez: el reino de Chesselot
-476|Una aventura de ajedrez gratuita con mapa del mundo, diez regiones, partidas de verdad y 64 reliquias. Sin registro.
+476|Una aventura de ajedrez gratuita con mapa del mundo, diez regiones, partidas de verdad y 64 reliquias.
 477|Entra en el reino
 478|Continúa tu aventura
 479|Las reliquias del Tablero Real han desaparecido. Viaja por diez regiones, resuelve problemas de ajedrez y desafía al Caballero Negro.

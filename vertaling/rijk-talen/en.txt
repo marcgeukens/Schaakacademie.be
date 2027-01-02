@@ -475,7 +475,7 @@
 473|Find all 63 other relics.
 474|The Realm of Chesselot
 475|Chess adventure: the Realm of Chesselot
-476|A free chess adventure with a world map, ten regions, real games and 64 relics. No account needed.
+476|A free chess adventure with a world map, ten regions, real games and 64 relics.
 477|Enter the realm
 478|Continue your adventure
 479|The relics of the Royal Chessboard have vanished. Travel through ten regions, solve chess puzzles and challenge the Black Knight.

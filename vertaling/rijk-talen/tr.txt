@@ -474,7 +474,7 @@
 473|Öteki 63 yadigârın hepsini bul.
 474|Chesselot Diyarı
 475|Satranç macerası: Chesselot Diyarı
-476|Dünya haritası, on bölge, gerçek oyunlar ve 64 yadigârla ücretsiz bir satranç macerası. Üyelik gerekmez.
+476|Dünya haritası, on bölge, gerçek oyunlar ve 64 yadigârla ücretsiz bir satranç macerası.
 477|Diyara gir
 478|Macerana devam et
 479|Kraliyet Satranç Tahtası’nın yadigârları kayboldu. On bölgeyi dolaş, satranç bulmacaları çöz ve Kara Şövalye’ye meydan oku.

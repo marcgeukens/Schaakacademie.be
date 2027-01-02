@@ -474,7 +474,7 @@
 473|Finde alle 63 anderen Relikte.
 474|Das Reich von Chesselot
 475|Schachabenteuer: das Reich von Chesselot
-476|Ein kostenloses Schachabenteuer mit Weltkarte, zehn Gebieten, echten Partien und 64 Relikten. Kein Konto nötig.
+476|Ein kostenloses Schachabenteuer mit Weltkarte, zehn Gebieten, echten Partien und 64 Relikten.
 477|Betritt das Reich
 478|Setz dein Abenteuer fort
 479|Die Relikte des Königlichen Schachbretts sind verschwunden. Reise durch zehn Gebiete, lös Schachaufgaben und fordere den Schwarzen Ritter heraus.
