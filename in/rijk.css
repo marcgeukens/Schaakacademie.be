@@ -333,3 +333,5 @@ body:is([data-scherm=opdrachten],[data-scherm=mysterie],[data-scherm=bord],[data
 .rk-praat .rk-kop{border-radius:18px;overflow:hidden}.rk-niveau select,#niveau select,.rk-blad select{background:#10231f;color:#ffe3a6;border:1px solid #c8973f88;border-radius:10px;padding:8px 12px}
 /* breed scherm: de balk ligt doorzichtig over de tekening, zodat je meer van de plek ziet */
 @media(min-width:821px){body[data-scherm=wereld] #rkWereld{inset:0}body[data-scherm=wereld] .rk-top{background:linear-gradient(#0f090de0,#0f090d90 55%,#0f090d00)!important;border-color:transparent!important;text-shadow:0 1px 4px #000}}
+/* vegen over een knop is geen scrollen: zo komt elke tik aan */
+#rkHud button{touch-action:none}

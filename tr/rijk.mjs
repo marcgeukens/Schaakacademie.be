@@ -164,9 +164,9 @@ let terugDoel='kaart';
 /* Elk onderdeel klinkt anders: reismuziek op de kaart, trommels bij de race, sluipen op het levende bord, stille natuur bij een opdracht. */
 const LIED=n=>D.deel+'assets/rijk/film/'+n+'.mp3';
 function klankbeeld(h){const s=h[0]||'kaart',r=geb(h[1])?.id||S.nu?.r||'castle';
- if(S.niveau===null)return K.muziek('');if(s==='kaart'){K.sfeer('');return K.muziek(LIED('kaart'+(D.thema?'-mahal':'')))}
- if(s==='race'){K.sfeer('');return K.muziek(LIED('race'))}if(s==='verhaal'&&/^(duel|tip|ontmoeting|draak)$/.test(S.nu?.f||'')||s==='bord'&&h[1]==='draak'){K.sfeer('');return K.muziek(LIED('duel'))}
- K.muziek('');if(s==='wereld')return;K.sfeer(s==='bord'?h[1]?'sluip':'zaal':s==='mysterie'?'geheim':/^(verhaal|hulp|dier|kist|uitdaging|proef)$/.test(s)?r+'~':'zaal')}
+ if(S.niveau===null)return K.muziek('');if(s==='kaart'||s==='wereld'){if(s==='kaart')K.sfeer('');return K.muziek(LIED('kaart'+(D.thema?'-mahal':'')),s==='kaart'?.3:.16)}
+ if(s==='race'){K.sfeer('');return K.muziek(LIED('race'),.3)}if(s==='verhaal'&&/^(duel|tip|ontmoeting|draak)$/.test(S.nu?.f||'')||s==='bord'&&h[1]==='draak'){K.sfeer('');return K.muziek(LIED('duel'),.3)}
+ K.muziek('');K.sfeer(s==='bord'?h[1]?'sluip':'zaal':s==='mysterie'?'geheim':/^(verhaal|hulp|dier|kist|uitdaging|proef)$/.test(s)?r+'~':'zaal')}
 function toon(){
  stopRace();
  wis();const h=location.hash.slice(1).split('/');document.body.dataset.scherm=h[0]||'kaart';
@@ -574,7 +574,7 @@ async function zaakpuzzel(){
 let WERELD=null,Wbezig=null,hier='';
 const spreker=s=>s.k==='zeg'?s.r[0][0]:s.g||'ridder';
 function doelVan(id){const n=S.nu,L=D.level[id],g=geb(id);if(n?.r!==id||n.f==='loon')return null;const l=stappen(g);if(n.f==='stap'&&n.i<l.length){const w=spreker(l[n.i]),h=hoofdstuk(l).filter(i=>i<=n.i).length-1;return {g:w,f:D.figuur[w],plek:L.post[h%L.post.length]}}return {g:g.gast,f:D.figuur[g.gast],plek:L.poort,duel:1}}
-const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=65ea5045').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,beeld:D.beeld,level:D.level,vloer:D.vloer,stil,op:{
+const laadWereld=async()=>{WERELD??=await (Wbezig??=import('./rijk-wereld.mjs?v=7e138d04').then(m=>m.maakWereld({houder:$('#rkWereld'),app:D.deel,map:D.map,coach:D.coach,beeld:D.beeld,level:D.level,vloer:D.vloer,stil,op:{
   kistOpen:i=>S.schat.includes(i),klank:(n,x)=>K.speel(n,x),spel:i=>ga('proef/'+hier+'/'+i),plek:(x,y)=>{K.speel('stap');$('.rk-welkom')?.click();{const o=$('#hudOnder');if(o?.querySelector('.rk-praat')){o.innerHTML='';knopHUD(nabij)}}S.plek={r:hier,x,y};if(!wereld.t)wereld.t=setTimeout(()=>{wereld.t=0;bewaar()},900)},dichtbij:q=>knopHUD(q),doe:q=>doe(q),waar:LB.waar,deurNaam}})))};
 async function wereld(id){
  id=geb(id)?.id||S.nu?.r||S.plek?.r;if(!id||!open(id))return ga('kaart');if(!S.loop&&(S.nu?.r===id||geb(id).kamer))return ga(S.nu?'verhaal':'kaart');
@@ -597,6 +597,11 @@ function welkom(id,g,d){const o=document.createElement('button');o.type='button'
 /* Hoe je loopt, hoef je maar één keer te lezen. */
 const uitlegNodig=()=>{try{if(localStorage.getItem('rijk-loopuitleg'))return false;localStorage.setItem('rijk-loopuitleg','1');return true}catch{return false}};
 let nabij=null,net=false,beurtW={},volgHUD=null;
+/* Een vinger die tijdens het tikken wat verschuift, telt ook als tik: de browser stuurt dan soms geen klik. */
+{let knop=null,geklikt=0;const van=e=>e.target.closest?.('#rkHud button');addEventListener('click',()=>{geklikt=performance.now()},true);
+addEventListener('pointerdown',e=>{knop=e.pointerType==='touch'?van(e):null},true);
+const los_=e=>{const b=knop;knop=null;if(!b||e.pointerType!=='touch')return;const r=b.getBoundingClientRect(),t=performance.now();if(e.clientX<r.left-14||e.clientX>r.right+14||e.clientY<r.top-14||e.clientY>r.bottom+14)return;setTimeout(()=>{if(geklikt<t&&b.isConnected&&!b.disabled&&!b.hidden)b.click()},90)};
+addEventListener('pointerup',los_,true)}
 /* Met de pijltjes blader je door iedereen in dit gebied: eerst wie op je wacht, dan wie je nog niet sprak, dan de rest. */
 /* Waar sta je in dit gebied? Een rij stappen, dan het duel, dan de scherf. */
 const stand=id=>{const n=S.nu?.r===id?S.nu:null,m=stappen(geb(id)).length+1;return n?[n.f==='stap'?Math.min(n.i,m-1):m-1,m]:null},hoofdLabel=id=>{const x=stand(id);return '<em class="rk-hoofdlabel">★ <span>'+T.q_h+'</span>'+(x?' '+(x[0]+1)+'/'+x[1]:'')+'</em>'},

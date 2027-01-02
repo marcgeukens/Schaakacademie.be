@@ -145,9 +145,9 @@ let terugDoel='kaart';
 /* Elk onderdeel klinkt anders: reismuziek op de kaart, trommels bij de race, sluipen op het levende bord, stille natuur bij een opdracht. */
 const LIED=n=>D.deel+'assets/rijk/film/'+n+'.mp3';
 function klankbeeld(h){const s=h[0]||'kaart',r=geb(h[1])?.id||S.nu?.r||'castle';
- if(S.niveau===null)return K.muziek('');if(s==='kaart'){K.sfeer('');return K.muziek(LIED('kaart'+(D.thema?'-mahal':'')))}
- if(s==='race'){K.sfeer('');return K.muziek(LIED('race'))}if(s==='verhaal'&&/^(duel|tip|ontmoeting|draak)$/.test(S.nu?.f||'')||s==='bord'&&h[1]==='draak'){K.sfeer('');return K.muziek(LIED('duel'))}
- K.muziek('');if(s==='wereld')return;K.sfeer(s==='bord'?h[1]?'sluip':'zaal':s==='mysterie'?'geheim':/^(verhaal|hulp|dier|kist|uitdaging|proef)$/.test(s)?r+'~':'zaal')}
+ if(S.niveau===null)return K.muziek('');if(s==='kaart'||s==='wereld'){if(s==='kaart')K.sfeer('');return K.muziek(LIED('kaart'+(D.thema?'-mahal':'')),s==='kaart'?.3:.16)}
+ if(s==='race'){K.sfeer('');return K.muziek(LIED('race'),.3)}if(s==='verhaal'&&/^(duel|tip|ontmoeting|draak)$/.test(S.nu?.f||'')||s==='bord'&&h[1]==='draak'){K.sfeer('');return K.muziek(LIED('duel'),.3)}
+ K.muziek('');K.sfeer(s==='bord'?h[1]?'sluip':'zaal':s==='mysterie'?'geheim':/^(verhaal|hulp|dier|kist|uitdaging|proef)$/.test(s)?r+'~':'zaal')}
 function toon(){
  stopRace();
  wis();const h=location.hash.slice(1).split('/');document.body.dataset.scherm=h[0]||'kaart';
@@ -578,6 +578,11 @@ function welkom(id,g,d){const o=document.createElement('button');o.type='button'
 /* Hoe je loopt, hoef je maar één keer te lezen. */
 const uitlegNodig=()=>{try{if(localStorage.getItem('rijk-loopuitleg'))return false;localStorage.setItem('rijk-loopuitleg','1');return true}catch{return false}};
 let nabij=null,net=false,beurtW={},volgHUD=null;
+/* Een vinger die tijdens het tikken wat verschuift, telt ook als tik: de browser stuurt dan soms geen klik. */
+{let knop=null,geklikt=0;const van=e=>e.target.closest?.('#rkHud button');addEventListener('click',()=>{geklikt=performance.now()},true);
+addEventListener('pointerdown',e=>{knop=e.pointerType==='touch'?van(e):null},true);
+const los_=e=>{const b=knop;knop=null;if(!b||e.pointerType!=='touch')return;const r=b.getBoundingClientRect(),t=performance.now();if(e.clientX<r.left-14||e.clientX>r.right+14||e.clientY<r.top-14||e.clientY>r.bottom+14)return;setTimeout(()=>{if(geklikt<t&&b.isConnected&&!b.disabled&&!b.hidden)b.click()},90)};
+addEventListener('pointerup',los_,true)}
 /* Met de pijltjes blader je door iedereen in dit gebied: eerst wie op je wacht, dan wie je nog niet sprak, dan de rest. */
 /* Waar sta je in dit gebied? Een rij stappen, dan het duel, dan de scherf. */
 const stand=id=>{const n=S.nu?.r===id?S.nu:null,m=stappen(geb(id)).length+1;return n?[n.f==='stap'?Math.min(n.i,m-1):m-1,m]:null},hoofdLabel=id=>{const x=stand(id);return '<em class="rk-hoofdlabel">★ <span>'+T.q_h+'</span>'+(x?' '+(x[0]+1)+'/'+x[1]:'')+'</em>'},
