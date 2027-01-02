@@ -1475,4 +1475,18 @@
 1476|Tazama nami. Nitaucheza hadi mwisho kwa niaba yako.
 1477|Kumbukumbu mpya
 1478|Eneo hili ni gumu zaidi. Hadithi inaendelea hapa: N.
+1479|Hazina ya joka
+1480|Nyamaza, mama amelala! Kusanya dhahabu, lakini usisimame kwenye mraba mwekundu. Hapo ndipo atakapotazama.
+1481|Lo, amekuona! Kimya kabisa sasa.
+1482|Ameamka! Kimbia, na dhahabu yako yote!
+1483|Mshumaa umezimika. Haraka, ondoka na dhahabu yako!
+1484|Nyatia utoke
+1485|Nunua jeshi lako
+1486|Sasa nunua jeshi. Dhahabu usiyotumia ni yako.
+1487|Hiyo haitoshi. Nitakukopesha dhahabu kidogo kwa siri.
+1488|Huwezi kumpiga shahamati kwa hilo. Chukua angalau ngome au malkia.
+1489|Mpe mama changamoto
+1490|Mama anacheza na mfalme mweusi. Mpige shahamati!
+1491|Dhahabu yako
+1492|Anacheka hadi mlima unatetemeka. “Umeshinda kwa haki. Baki na dhahabu yako!”
 9999|Abunuwasi

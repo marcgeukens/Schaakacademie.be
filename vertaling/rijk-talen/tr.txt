@@ -1475,4 +1475,18 @@
 1476|Benimle izle. Senin yerine sonuna kadar oynayacağım.
 1477|Yeni yadigâr
 1478|Bu bölge daha zor. Hikâye burada devam ediyor: N.
+1479|Ejderhanın hazinesi
+1480|Şşt, annem uyuyor! Altın topla ama kırmızı karede durma. Birazdan oraya bakacak.
+1481|Eyvah, seni gördü! Şimdi çıt çıkarma.
+1482|Uyandı! Koş, bütün altınınla!
+1483|Mum söndü. Çabuk, altınını al ve kaç!
+1484|Sessizce kaç
+1485|Ordunu satın al
+1486|Şimdi bir ordu satın al. Harcamadığın altın senin ganimetin.
+1487|Bu yetmez. Sana gizlice biraz altın ödünç vereyim.
+1488|Bununla mat edemezsin. En az bir kale ya da bir vezir al.
+1489|Anneme meydan oku
+1490|Annem siyah şahla oynuyor. Onu mat et!
+1491|Ganimetin
+1492|Öyle çok gülüyor ki dağ titriyor. “Hakkıyla kazandın. Altının sende kalsın!”
 9999|Nasreddin Hoca

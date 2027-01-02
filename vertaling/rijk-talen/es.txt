@@ -1475,4 +1475,18 @@
 1476|Mira conmigo. Lo termino yo por ti.
 1477|Nueva reliquia
 1478|Esta región es más difícil. La historia sigue en N.
+1479|El tesoro del dragón
+1480|¡Chist, mamá duerme! Recoge oro, pero no te pares en una casilla roja. Allí mirará enseguida.
+1481|¡Uy, te ha visto! Ahora, ni un ruido.
+1482|¡Está despierta! ¡Corre, con todo tu oro!
+1483|La vela se ha apagado. ¡Rápido, vete con tu oro!
+1484|Escabullirse
+1485|Compra tu ejército
+1486|Ahora compra un ejército. Lo que no gastes es tu botín.
+1487|Eso no alcanza. Te presto un poco de oro a escondidas.
+1488|Con eso no puedes dar mate. Toma al menos una torre o una dama.
+1489|Desafía a mamá
+1490|Mamá juega con el rey negro. ¡Dale jaque mate!
+1491|Tu botín
+1492|Se ríe tan fuerte que tiembla la montaña. «Has ganado limpiamente. ¡Quédate con tu oro!»
 9999|Don Quijote

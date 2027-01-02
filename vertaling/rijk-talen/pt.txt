@@ -1475,4 +1475,18 @@
 1476|Acompanhe comigo. Eu termino a partida para você.
 1477|Nova relíquia
 1478|Esta região é mais difícil. A história continua em N.
+1479|O tesouro do dragão
+1480|Psiu, a mamãe está dormindo! Pegue ouro, mas não pare numa casa vermelha. É para lá que ela vai olhar.
+1481|Opa, ela viu você! Agora, silêncio total.
+1482|Ela acordou! Corra, com todo o seu ouro!
+1483|A vela se apagou. Rápido, fuja com o seu ouro!
+1484|Sair de fininho
+1485|Compre seu exército
+1486|Agora compre um exército. O que você não gastar é o seu saque.
+1487|Isso não basta. Vou emprestar um pouco de ouro escondido.
+1488|Com isso não dá para dar mate. Pegue pelo menos uma torre ou uma dama.
+1489|Desafie a mamãe
+1490|A mamãe joga com o rei preto. Dê xeque-mate nela!
+1491|Seu saque
+1492|Ela ri tanto que a montanha treme. “Vitória justa. Fique com o seu ouro!”
 9999|Pedro Malasartes

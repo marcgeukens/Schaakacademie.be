@@ -1475,4 +1475,18 @@
 1476|Schau zu. Ich spiele es für dich zu Ende.
 1477|Neues Relikt
 1478|Dieses Gebiet ist schwieriger. Die Geschichte geht in N weiter.
+1479|Der Schatz des Drachen
+1480|Pst, Mama schläft! Sammle Gold, aber bleib nicht auf einem roten Feld stehen. Dorthin schaut sie gleich.
+1481|Oje, sie hat dich gesehen! Jetzt mucksmäuschenstill.
+1482|Sie ist wach! Lauf, mit all deinem Gold!
+1483|Die Kerze ist abgebrannt. Schnell weg mit deinem Gold!
+1484|Davonschleichen
+1485|Kauf deine Armee
+1486|Kauf jetzt eine Armee. Was du übrig behältst, ist deine Beute.
+1487|Das reicht nicht. Ich leihe dir heimlich etwas Gold.
+1488|Damit kannst du nicht mattsetzen. Nimm mindestens einen Turm oder eine Dame.
+1489|Fordere Mama heraus
+1490|Mama spielt den schwarzen König. Setz sie matt!
+1491|Deine Beute
+1492|Sie lacht so laut, dass der Berg bebt. „Ehrlich gewonnen. Behalte dein Gold!“
 9999|Der Baron

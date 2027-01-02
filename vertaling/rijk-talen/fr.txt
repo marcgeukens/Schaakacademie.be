@@ -1475,4 +1475,18 @@
 1476|Regarde avec moi. Je termine la partie pour toi.
 1477|Nouvelle relique
 1478|Cette région est plus difficile. L’histoire continue ici : N.
+1479|Le trésor du dragon
+1480|Chut, maman dort ! Ramasse de l’or, mais ne t’arrête pas sur une case rouge. C’est là qu’elle va regarder.
+1481|Aïe, elle t’a vu ! Plus un bruit maintenant.
+1482|Elle est réveillée ! Cours, avec tout ton or !
+1483|La bougie est éteinte. Vite, file avec ton or !
+1484|S’éclipser
+1485|Achète ton armée
+1486|Achète maintenant une armée. Ce que tu ne dépenses pas, c’est ton butin.
+1487|Ce n’est pas assez. Je te prête un peu d’or en cachette.
+1488|Impossible de mater avec ça. Prends au moins une tour ou une dame.
+1489|Défier maman
+1490|Maman joue le roi noir. Mets-la mat !
+1491|Ton butin
+1492|Elle rit si fort que la montagne tremble. « Bien gagné. Garde ton or ! »
 9999|Cyrano

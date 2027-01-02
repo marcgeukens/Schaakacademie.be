@@ -1477,3 +1477,17 @@
 1476|Watch along. I’ll play it out for you.
 1477|New relic
 1478|This region is harder. The story continues in N.
+1479|The Dragon’s Treasure
+1480|Shh, Mum is asleep! Collect gold, but don’t stop on a red square. That’s where she’ll look next.
+1481|Uh-oh, she saw you! Quiet as a mouse now.
+1482|She’s awake! Run, with all your gold!
+1483|The candle has burned out. Quick, off with your gold!
+1484|Sneak away
+1485|Buy your army
+1486|Now buy an army. Whatever you don’t spend is your loot.
+1487|That’s not enough. I’ll secretly lend you some gold.
+1488|You can’t give checkmate with that. Take at least a rook or a queen.
+1489|Challenge Mum
+1490|Mum plays the black king. Checkmate her!
+1491|Your loot
+1492|She laughs so hard the mountain shakes. “Fair and square. Keep your gold!”
