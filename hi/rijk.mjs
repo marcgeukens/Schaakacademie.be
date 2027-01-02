@@ -382,7 +382,7 @@ function speelUit(begin,kant,g,verder){
  const teken=m=>{if(r!==ronde)return;const s=parse(fens.at(-1)),e=einde(),mijn=s.c===kant&&!e&&!bezig,doel=kies===null?[]:legal(s).filter(m=>m.f===kies).map(m=>m.t);
   el.innerHTML='<div class="rk-spel"><div class="rk-bord">'+bord(s,{kant,kies,doel,laatst,tip})+'</div><div class="rk-zij"><a class="rk-terug" href="#'+terugDoel+'"><i aria-hidden="true">‹</i> '+T.terug+'</a><h2 class="rk-spelnaam">▶ '+T.uit_kn+'</h2>'+praat(g,g==='ridder'?e?e.u==='w'?'win':'opgelucht':'denk':e?'goed':'uitleg',e?e.u==='w'?een(T.goed):T[e.r]:zeg)+'<div class="rk-kader"><p class="rk-vraag">'+T.doel.mat+'</p><p class="rk-uit" role="status" aria-live="polite">'+(e?'<strong>'+T[e.r]+'</strong>':bezig?'…':(inCheck(s)?'<strong>'+T.schaak+'</strong> ':'')+(kant==='w'?T.wit:T.zwart))+'</p><div class="rk-rij">'+(e?KN('vV',T.volgende+' ›','hoofd')+KN('vO','↻ '+T.tr_weer):KN('vT','💡 '+T.tip,'',mijn?'':' disabled')+(gids?'':KN('vZ','↶ '+T.terugzet,'',mijn&&fens.length>2?'':' disabled')+(fens.length>16?KN('vG',T.stop,'',mijn?'':' disabled'):''))+KN('vV',T.volgende+' ›','stil'))+'</div></div></div></div>';
   if(m)glij(m.f,m.t);el.querySelectorAll('.pz-bord [data-i]').forEach(b=>b.onclick=()=>{if(!mijn)return;const i=+b.dataset.i,ms=kies===null?[]:legal(s).filter(m=>m.f===kies&&m.t===i);if(ms.length>1)return promoKeuze(s,ms,zet);if(ms.length)return zet(ms[0]);kies=s.b[i]&&color(s.b[i])===kant?i:null;teken()});
-  const o=(i,f)=>{const b=$('#'+i);if(b)b.onclick=f};o('vV',verder);o('vG',async()=>{gids=1;zeg=T.meekijk;bezig=true;kies=null;tip=[];teken();for(let k=0;k<80&&!einde();k++){const v=parse(fens.at(-1)),m=await denk(v,v.c===kant?[20,13,0]:[0,1,.5]);if(r!==ronde||!m)return;await new Promise(f=>setTimeout(f,stil()?700:450));if(r!==ronde)return;doe(m);teken(m)}bezig=false;gids=0;teken()});o('vO',()=>speelUit(begin,kant,g,verder));o('vZ',()=>{fens.splice(-2);laatst=[];tip=[];kies=null;teken()});o('vT',async()=>{bezig=true;teken();const m=await denk(s,[20,13,0]);if(r!==ronde)return;bezig=false;tip=[m.f,m.t];kies=m.f;teken()})};
+  const o=(i,f)=>{const b=$('#'+i);if(b)b.onclick=f};o('vV',verder);o('vG',async()=>{gids=1;zeg=T.meekijk;bezig=true;kies=null;tip=[];teken();for(let k=0;k<80&&!einde();k++){const v=parse(fens.at(-1)),m=await denk(v,v.c===kant?[20,18,0]:[20,7,0],v.c===kant?fens:null);if(r!==ronde||!m)return;await new Promise(f=>setTimeout(f,stil()?700:450));if(r!==ronde)return;doe(m);teken(m)}bezig=false;gids=0;teken()});o('vO',()=>speelUit(begin,kant,g,verder));o('vZ',()=>{fens.splice(-2);laatst=[];tip=[];kies=null;teken()});o('vT',async()=>{bezig=true;teken();const m=await denk(s,[20,18,0],fens);if(r!==ronde)return;bezig=false;tip=[m.f,m.t];kies=m.f;teken()})};
  const doe=m=>{const v=parse(fens.at(-1)),q=play(v,m);slag=inCheck(q)?2:v.b[m.t]||m.ep?1:0;fens.push(fen4(q));laatst=[m.f,m.t];kies=null;tip=[];const e=einde();if(e)setTimeout(()=>K.speel(e.u==='w'?'win':'goed'),420)};
  const zet=m=>{doe(m);bezig=!einde();teken(m);if(bezig)antwoord()};
  const antwoord=async()=>{bezig=true;const t0=Date.now(),m=await denk(parse(fens.at(-1)),[[0,2,.3],[3,5,.1],[8,8,0],[12,10,0]][S.niveau??0]);await new Promise(f=>setTimeout(f,Math.max(0,550-(Date.now()-t0))));if(r!==ronde||!m)return;doe(m);bezig=false;teken(m)};
@@ -412,7 +412,22 @@ export function uitslag(fens,doel){
  if(doel==='opening'&&fens.length>=21){const thuis=[[57,'N'],[62,'N'],[58,'B'],[61,'B']],weg=s.b.filter(p=>p==='N'||p==='B').length-thuis.filter(([i,p])=>s.b[i]===p).length,m=balans(s);return m<-1?{u:'v',r:'o_verlies'}:weg>=3?{u:'w',r:'o_win'}:{u:'r',r:'o_gelijk'}}
  return null;
 }
-async function denk(s,k){const l=legal(s);try{if(Math.random()>=k[2]){motor??=new (await import(D.app+'stockfish-client.mjs')).StockfishClient();const u=await motor.search(fen4(s)+' 0 1',{skill:k[0],depth:k[1],movetime:350,recover:true}),m=l.find(m=>code(m)===u.move);if(m)return m}}catch{}
+/* Eigen kleine rekenaar, voor als de schaakmotor niet wil starten: geen willekeurige zetten, maar stap voor stap naar mat. */
+function reken(s,gezien=[],ms=450){
+ const W={P:1,N:3,B:3,R:5,Q:9,K:0},wie=s.c,eind=performance.now()+ms,oud=new Set(gezien.map(f=>f.split(' ').slice(0,2).join(' ')));
+ const waarde=q=>{let v=0,wk=0,zk=0,mijn=0,hun=0;q.b.forEach((p,i)=>{if(!p)return;const u=color(p)===wie,t=type(p);if(t==='K'){if(u)wk=i;else zk=i}else if(u){v+=W[t];mijn+=W[t];if(t==='P')v+=(color(p)==='w'?7-(i>>3):i>>3)*.12}else{v-=W[t];hun+=W[t]}});
+  v*=100;if(mijn-hun>=4&&hun<4){const x=zk%8,y=zk>>3,rand=Math.max(Math.abs(x-3.5),Math.abs(y-3.5))+Math.min(Math.abs(x-3.5),Math.abs(y-3.5))*.5,af=Math.max(Math.abs(x-wk%8),Math.abs(y-(wk>>3)));v+=rand*14-af*9;let vrij=0;const z={...q,c:wie==='w'?'b':'w'};for(const m of legal(z))if(m.f===zk)vrij++;v-=vrij*7}return v};
+ const zoek=(q,d,a,b,n)=>{const l=legal(q);if(!l.length)return inCheck(q)?-1e6+n:0;if(d<=0)return q.c===wie?waarde(q):-waarde(q);if(performance.now()>eind)throw 0;
+  l.sort((x,y)=>(q.b[y.t]?1:0)-(q.b[x.t]?1:0));for(const m of l){const v=-zoek(play(q,m),d-1,-b,-a,n+1);if(v>a)a=v;if(a>=b)break}return a};
+ let l=legal(s).map(m=>({m,v:0}));let best=l[0]?.m;
+ try{for(const d of [1,3,5]){let a=-1e9;for(const o of l){const q=play(s,o.m);let v=-zoek(q,d,-1e9,-a,1);if(oud.has(fen4(q).split(' ').slice(0,2).join(' ')))v-=v<9e5?60:0;o.v=v;if(v>a)a=v}l.sort((x,y)=>y.v-x.v);best=l[0].m;if(l[0].v>9e5)break}}catch(e){if(e!==0)throw e}
+ return best;
+}
+/* De partij als begin + zetten, uit de bewaarde stellingen. */
+const lijnVan=f=>{const u=[];for(let i=1;i<f.length;i++){const s=parse(f[i-1]),m=legal(s).find(m=>fen4(play(s,m))===f[i]);if(!m)return {};u.push(code(m))}return u.length?{van:f[0]+' 0 1',moves:u}:{}};
+let stuk_=0;/* na vier mislukte pogingen op rij wachten we niet meer op de motor */
+async function denk(s,k,fens=null){const l=legal(s),sterk=k[0]>=8;if(!l.length)return null;if(Math.random()>=k[2])for(let keer=0;keer<(sterk?2:1)&&stuk_<4;keer++)try{motor??=new (await import(D.app+'stockfish-client.mjs')).StockfishClient();const u=await motor.search(fen4(s)+' 0 1',{skill:k[0],depth:k[1],movetime:fens?700:350,recover:true,...(fens?lijnVan(fens):{})}),m=l.find(m=>code(m)===u.move);if(m){stuk_=0;return m}stuk_++}catch{stuk_++}
+ if(sterk)return reken(s,fens||[]);
  const slag=l.filter(m=>s.b[m.t]);return slag.length&&Math.random()<.5?een(slag):een(l)}
 function duel(g){
  const n=S.nu,d=g.duel,k=kracht(g);decor(d.b);n.pot??={fens:[d.f[S.niveau??0]],h:0};const P=n.pot;let kies=null,laatst=[],tip=[],bezig=false,zeg=d.i,mood='stoer',gids=0;const r=ronde;bewaar();if(P.fens.length<2)nieuweGevechten();
@@ -424,11 +439,11 @@ function duel(g){
   el.querySelectorAll('.pz-bord [data-i]').forEach(b=>b.onclick=()=>{if(!mijn||bezig)return;const i=+b.dataset.i,ms=kies===null?[]:legal(s).filter(m=>m.f===kies&&m.t===i);if(ms.length>1)return promoKeuze(s,ms,speel);if(ms.length)return speel(ms[0]);kies=s.b[i]&&color(s.b[i])==='w'?i:null;teken()});
   const o=(i,f)=>{const b=$('#'+i);if(b)b.onclick=f};
   o('uG',e=>e.currentTarget.setAttribute('aria-checked',wisselToont()));o('uV',()=>af(e));o('uR',()=>{if(!zakWeg('z'))return;P.fens.splice(-2);laatst=[];tip=[];kies=null;bewaar();teken()});o('uS',()=>gids?loon(0):begeleid());o('uZ',()=>{P.fens.splice(-2);P.h++;laatst=[];tip=[];kies=null;bewaar();teken()});
-  o('uT',async()=>{P.h++;bewaar();bezig=true;teken();const m=await denk(s,[20,12,0]);if(r!==ronde)return;bezig=false;tip=[m.f,m.t];kies=m.f;teken()});
+  o('uT',async()=>{P.h++;bewaar();bezig=true;teken();const m=await denk(s,[20,18,0],P.fens);if(r!==ronde)return;bezig=false;tip=[m.f,m.t];kies=m.f;teken()});
   if(e&&!gids)el.querySelector('#uV').focus({preventScroll:true});
  };
  /* Je gids speelt de partij voor je uit, zet voor zet, zodat je ziet hoe het moet. Hoogstens twintig zetten; doorklikken mag altijd. */
- const begeleid=async()=>{if(bezig)return;gids=1;P.h++;bezig=true;kies=null;tip=[];laatst=[];teken();for(let k=0;k<40;k++){await new Promise(f=>setTimeout(f,stil()?900:650));if(r!==ronde||S.nu?.pot!==P)return;if(uitslag(P.fens,d.doel))break;const s=parse(P.fens.at(-1)),m=await denk(s,s.c==='w'?[20,12,0]:k_gids);if(!m||r!==ronde||S.nu?.pot!==P)return;const q=play(s,m);klink(s,m,q);P.fens.push(fen4(q));laatst=[m.f,m.t];teken(m)}};
+ const begeleid=async()=>{if(bezig)return;gids=1;P.h++;bezig=true;kies=null;tip=[];laatst=[];teken();for(let k=0;k<40;k++){await new Promise(f=>setTimeout(f,stil()?900:650));if(r!==ronde||S.nu?.pot!==P)return;if(uitslag(P.fens,d.doel))break;const s=parse(P.fens.at(-1)),m=s.c==='w'?await denk(s,[20,18,0],P.fens):await denk(s,k_gids);if(!m||r!==ronde||S.nu?.pot!==P)return;const q=play(s,m);klink(s,m,q);P.fens.push(fen4(q));laatst=[m.f,m.t];teken(m)}};
  const k_gids=[0,1,.5];
  const klink=(v,m,q)=>{slag=inCheck(q)?2:v.b[m.t]||m.ep?1:0;const e=uitslag([...P.fens,fen4(q)],d.doel);if(e)setTimeout(()=>K.speel(e.u==='w'?'win':e.u==='v'?'verlies':'goed'),420)};
  const speel=m=>{const v=parse(P.fens.at(-1)),s=play(v,m);klink(v,m,s);P.fens.push(fen4(s));laatst=[m.f,m.t];kies=null;tip=[];bewaar();if(!uitslag(P.fens,d.doel))bezig=true;teken(m);vecht(v,m);if(bezig)antwoord()};

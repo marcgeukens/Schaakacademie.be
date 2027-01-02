@@ -40,12 +40,14 @@ export class StockfishClient {
       }catch(e){if(!this.failed)this._fail(e);throw e}
     })();return this.ready;
   }
-  search(fen,{depth=11,movetime=350,skill=20,searchmove=null,recover=false}={}){
+  search(fen,{depth=11,movetime=350,skill=20,searchmove=null,recover=false,van=null,moves=[]}={}){
+    /* van + moves: de partij tot hier, zodat de motor herhalingen ziet. */
+    const lijn=van&&!/[\r\n]/.test(van)&&moves.length&&moves.every(m=>uciMove.test(m))?van+' moves '+moves.join(' '):fen;
     if(typeof fen!=='string'||/[\r\n]/.test(fen)||searchmove!==null&&!uciMove.test(searchmove))return Promise.reject(Error('Invalid position.'));
     const task=this.tail.catch(()=>{}).then(async()=>{
       if(recover&&this.failed&&!this.disposed){this.failed=false;this.ready=null}
       await this.warmup();depth=Math.max(1,Math.min(18,Math.round(Number(depth)||11)));movetime=Math.max(100,Math.min(2000,Math.round(Number(movetime)||350)));skill=Math.max(0,Math.min(20,Math.round(Number(skill)||0)));
-      this._send('setoption name Skill Level value '+skill);this._send('setoption name MultiPV value 1');this._send('position fen '+fen);
+      this._send('setoption name Skill Level value '+skill);this._send('setoption name MultiPV value 1');this._send('position fen '+lijn);
       let bestInfo=null;
       return this._wait('go depth '+depth+' movetime '+movetime+(searchmove?' searchmoves '+searchmove:''),line=>{
         bestInfo=readSearchInfo(line)||bestInfo;

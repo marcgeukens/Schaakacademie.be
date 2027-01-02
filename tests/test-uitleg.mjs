@@ -15,3 +15,7 @@ for(const f of ['rijk.html','en/realm.html','in/realm.html','hi/realm.html','es/
 
 /* De opdrachten in het avontuur: elk antwoord is een geldige zet, geen pat, en een matopdracht is ook echt mat (en een gewone opdracht niet stiekem). */
 {const D=JSON.parse(fs.readFileSync(new URL('../rijk.html',import.meta.url),'utf8').match(/id="rk-data">(.*?)<\/script>/s)[1]);let m=0;const w=o=>{if(!o||typeof o!=='object')return;if(o.k==='zet'&&typeof o.f==='string'&&Array.isArray(o.a)){const s=R.parse(o.f);for(const c of o.a){const z=vind(s,c);assert(z,o.f+' '+c);const n=R.play(s,z);assert(R.legal(n).length||R.inCheck(n),'pat '+o.f);assert.equal(mat(n),/mat/i.test(o.p),o.p+' '+o.f+' '+c);m++}}for(const k in o)w(o[k])};w(D);assert(m>20);console.log('avontuur klopt',m)}
+
+/* Het vangnet zonder schaakmotor zet een kale koning altijd mat, zonder pat of rondjes. */
+{const b=js.slice(js.indexOf('function reken('),js.indexOf('/* De partij als begin')),f4=js.split('\n').find(x=>x.startsWith('const fen4=')).split(',geb=')[0]+';',Q=new Function(a+f4+b+';return {parse,play,legal,inCheck,type,fen4,reken}')();
+for(const f of ['8/8/8/1q6/4K2p/8/3k4/8 b - -','8/8/8/3k4/8/8/P4K2/6Q1 w - -','8/5k2/8/8/8/8/R7/1R4K1 w - -']){let s=Q.parse(f),me=s.c,n=0,h=[f];while(n<30&&Q.legal(s).length){const l=Q.legal(s);let m;if(s.c===me){n++;m=Q.reken(s,h)}else m=l.find(m=>s.b[m.t])||l[n%l.length];s=Q.play(s,m);h.push(Q.fen4(s))}assert(!Q.legal(s).length&&Q.inCheck(s),'geen mat: '+f)}console.log('vangnet klopt')}
